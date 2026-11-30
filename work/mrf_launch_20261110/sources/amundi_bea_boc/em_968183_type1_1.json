@@ -1,0 +1,60 @@
+{
+  "Data": [
+    {
+      "FUNDCODE": "968183",
+      "TITLE": "东方汇理灵活配置平稳基金：2026产品资料概要",
+      "ShortTitle": "东方汇理灵活配置平稳人民币对冲累算",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2026-10-28T00:00:00",
+      "PUBLISHDATEDesc": "2026-10-28",
+      "ATTACHTYPE": "0",
+      "ID": "AN202610281831063770"
+    },
+    {
+      "FUNDCODE": "968183",
+      "TITLE": "东方汇理灵活配置平稳基金：2026招募说明书",
+      "ShortTitle": "东方汇理灵活配置平稳人民币对冲累算",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2026-10-28T00:00:00",
+      "PUBLISHDATEDesc": "2026-10-28",
+      "ATTACHTYPE": "0",
+      "ID": "AN202610281831063769"
+    },
+    {
+      "FUNDCODE": "968183",
+      "TITLE": "东方汇理灵活配置平稳基金：2026招募说明书",
+      "ShortTitle": "东方汇理灵活配置平稳人民币对冲累算",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2026-07-29T00:00:00",
+      "PUBLISHDATEDesc": "2026-07-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202607291827441659"
+    },
+    {
+      "FUNDCODE": "968183",
+      "TITLE": "东方汇理灵活配置平稳基金：2026产品资料概要",
+      "ShortTitle": "东方汇理灵活配置平稳人民币对冲累算",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2026-07-29T00:00:00",
+      "PUBLISHDATEDesc": "2026-07-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202607291827441657"
+    },
+    {
+      "FUNDCODE": "968183",
+      "TITLE": "东方汇理灵活配置平稳基金：2026产品资料概要",
+      "ShortTitle": "东方汇理灵活配置平稳人民币对冲累算",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2026-04-30T00:00:00",
+      "PUBLISHDATEDesc": "2026-04-30",
+      "ATTACHTYPE": "0",
+      "ID": "AN202604301821799815"
+    }
+  ],
+  "ErrCode": 0,
+  "ErrMsg": null,
+  "TotalCount": 5,
+  "Expansion": 1,
+  "PageSize": 100,
+  "PageIndex": 1
+}

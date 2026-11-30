@@ -1,0 +1,65 @@
+[
+  {
+    "key": "main",
+    "start": "2025-03",
+    "months": 19,
+    "funds": 22,
+    "shares": 98,
+    "mape": 0.41548532829171564,
+    "latest": {
+      "month": "2026-09",
+      "target": 1131.960991,
+      "total": 757.781065466,
+      "difference": -374.17992553399995,
+      "relative_error": -0.3305590285434138,
+      "cnh_minus_2pct_total": 744.960669466,
+      "cnh_plus_2pct_total": 770.6014614659999,
+      "holdout": true
+    },
+    "training_mape": 0.4387444113409983,
+    "holdout_mape": 0.36509064835160326,
+    "solver_gap": 0.0
+  },
+  {
+    "key": "long",
+    "start": "2024-01",
+    "months": 33,
+    "funds": 17,
+    "shares": 84,
+    "mape": 0.4374331325670111,
+    "latest": {
+      "month": "2026-09",
+      "target": 1131.960991,
+      "total": 718.455850044,
+      "difference": -413.5051409559999,
+      "relative_error": -0.3652998153149254,
+      "cnh_minus_2pct_total": 706.397044044,
+      "cnh_plus_2pct_total": 730.514656044,
+      "holdout": true
+    },
+    "training_mape": 0.44423594652857284,
+    "holdout_mape": 0.40682046973998337,
+    "solver_gap": 0.0
+  },
+  {
+    "key": "recent",
+    "start": "2026-04",
+    "months": 6,
+    "funds": 23,
+    "shares": 100,
+    "mape": 0.3387302148807501,
+    "latest": {
+      "month": "2026-09",
+      "target": 1131.960991,
+      "total": 782.917265466,
+      "difference": -349.0437255339999,
+      "relative_error": -0.30835313964807815,
+      "cnh_minus_2pct_total": 770.096869466,
+      "cnh_plus_2pct_total": 795.737661466,
+      "holdout": false
+    },
+    "training_mape": null,
+    "holdout_mape": null,
+    "solver_gap": 0.0
+  }
+]

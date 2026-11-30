@@ -1,0 +1,1291 @@
+=== PDF PAGE 1 ===
+GAOTENG ASIAN INCOME FUND
+
+(A Sub-Fund of GaoTeng WeFund)
+
+SEMI-ANNUAL REPORT (UNAUDITED)
+
+For the period ended 30 June 2026
+
+=== PDF PAGE 2 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+CONTENTS
+
+                                                                              Pages
+
+Management and administration                                                        1
+
+Statement of financial position (unaudited)                                                2
+
+Statement of profit and loss and other comprehensive income (unaudited)                       3
+
+Statement of changes in net assets attributable to unitholders (unaudited)                      4 - 7
+
+Notes to the financial statements (unaudited)                                            8 - 12
+
+Investment portfolio (unaudited)                                                     13 - 25
+
+Statement of movements in portfolio holdings (unaudited)                                  26 - 27
+
+=== PDF PAGE 3 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+MANAGEMENT AND ADMINISTRATION
+
+MANAGER                             TRUSTEE, REGISTRAR AND TRANSFER AGENT
+GaoTeng Global Asset Management Limited      ICBC (Asia) Trustee Company Limited
+Unit 2105-07, 21/F Man Yee Building,              33/F, ICBC Tower
+68 Des Voeux Road Central                   3 Garden Road
+Central, Hong Kong                                 Central, Hong Kong
+
+DIRECTORS OF THE MANAGER            CUSTODIAN
+Wanying Bi                                            Industrial and Commercial Bank of China (Asia) Limited
+Yu Li                                              33/F, ICBC Tower
+                                          3 Garden Road
+                                                     Central, Hong Kong
+
+SOLICITORS TO THE MANAGER            AUDITOR
+Deacons                                         Ernst & Young
+5/F, Alexandra House                              27/F, One Taikoo Place
+18 Chater Road                             979 King’s Road
+Central, Hong Kong                            Quarry Bay, Hong Kong
+
+
+
+
+
+                                                                      - 1 -
+
+=== PDF PAGE 4 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+STATEMENT OF FINANCIAL POSITION (UNAUDITED)
+
+As at 30 June 2026
+                                                                    30 June      31 December
+                                                                      2026             2025
+                                                       USD          USD
+ASSETS
+ Financial assets at fair value through profit or loss
+   - Debt securities                                                     990,392,716       860,715,447
+   - Currency forward contracts                                              3,434,335          3,200,035
+ Interest receivables
+    - Debt securities                                                       13,291,131         11,377,168
+ Subscription receivable                                                   14,771,702          1,182,613
+Amounts due from brokers                                                42,037,180         25,660,683
+Cash and cash equivalents                                                 4,811,273          4,025,037
+Other receivables                                                                                                  -            10,545
+
+TOTAL ASSETS                                                       1,068,738,337       906,171,528
+
+LIABILITIES
+ Financial liabilities at fair value through profit or loss
+    - Currency forward contracts                                             1,158,531          1,796,814
+Redemption payable                                                      242,972          9,076,321
+Management fee payable                                                  727,055           674,955
+Trustee fee payable                                                       147,623           130,676
+Transaction handling fees payable                                            35,145            34,815
+Amounts due to brokers                                                  70,590,630         22,088,928
+Other payables                                                             82,461            79,151
+
+TOTAL LIABILITIES (EXCLUDING NET ASSETS ATTRIBUTABLE TO
+ UNITHOLDERS)                                                       72,984,417         33,881,660
+
+NET ASSETS ATTRIBUTABLE TO UNITHOLDERS                        995,753,920       872,289,868
+
+
+
+
+
+                                                                      - 2 -
+
+=== PDF PAGE 5 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+STATEMENT OF PROFIT OR LOSS AND OTHER COMPREHENSIVE INCOME (UNAUDITED)
+
+For the period ended 30 June 2026
+                                                                   For the period        For the period
+                                                            ended 30 June       ended 30 June
+                                                                    2026               2025
+                                                      USD            USD
+INCOME
+Interest income from debt securities                                      25,115,300            8,758,426
+Bank interest income                                                    919              13,479
+Net gains/(losses) on financial assets at fair value through profit or
+   loss                                                                   (3,036,803)          10,821,812
+Net foreign currency gains/(losses)                                          (692,269)              (42,444)
+Other income                                                              5,980             691,214
+Total income                                                          21,393,127          20,242,487
+
+EXPENSES
+Management fee#                                                         (3,962,273)           (1,508,934)
+Trustee fee*                                                               (420,097)             (164,505)
+Administration fees*                                                        (124,370)              (67,872)
+Auditor’s remuneration                                                        (16,380)              (15,489)
+Legal and professional fees                                                   (14,737)                (5,590)
+Custodian fee *                                                            (110,466)              (22,676)
+Transaction costs                                                                (1,628)                (1,792)
+Transaction handling fees*                                                  (110,590)              (82,180)
+Other expenses                                                              (18,068)              (30,194)
+Expenses reimbursement^                                                                                   -                 71
+Total expenses                                                            (4,778,609)           (1,899,161)
+
+Operating profits                                                       16,614,518           18,343,326
+
+Distributions to unitholders                                                 (1,092,788)             (229,941)
+
+Profit before tax                                                       15,521,730          18,113,385
+
+Withholding tax                                                               (14,007)              (13,654)
+Increase in net assets attributable to unitholders for the period              15,507,723           18,099,731
+
+#   Expenses paid/payable to the Manager.
+*   Expenses paid/payable to the Trustee, the Custodian or their connected persons.
+^  Expenses voluntarily absorbed by the Manager.
+
+
+
+
+
+                                                                      - 3 -
+
+=== PDF PAGE 6 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (UNAUDITED)
+
+For the period ended 30 June 2026
+
+                   HKD - hedged     HKD - hedged                                             CNH - hedged                   HKD Class I -
+                                 Class A            Class A     USD Class A     USD Class A      USD Class B              Class I      USD Class I           Hedged      USD Class I
+                            (accumulation)          (distribution)      (accumulation)         (distribution)        (accumulation)        (accumulation)      (accumulation)        (accumulation)          (distribution)
+                         USD           USD          USD          USD           USD           USD           USD           USD           USD
+
+
+ At 1 January 2026              4,762,785          5,841,884         12,247,911          5,278,361          80,214,610             308,072         40,282,893             132,065         30,105,128
+ Subscription of units             941,299          1,240,005          5,665,573          5,808,454              70,000                             -         35,778,937                             -                            -
+ Redemption of units            (2,523,321)          (2,163,559)         (9,591,630)         (6,332,317)                             -                             -          (7,367,006)            (130,230)                            -
+                               3,180,763          4,918,330          8,321,854          4,754,498          80,284,610             308,072         68,694,824               1,835         30,105,128
+
+ Increase/(Decrease)
+    in net assets
+    attributable to
+    unitholders                     (13,020)           (166,225)           109,724            (79,238)           1,324,930               9,394            820,910               (1,835)           (358,015)
+ At 30 June 2026                3,167,743          4,752,105          8,431,578          4,675,260          81,609,540             317,466         69,515,734                             -         29,747,113
+
+
+
+                                         Unit                  Unit                  Unit                 Unit                   Unit                   Unit                  Unit                   Unit                  Unit
+ At 1 January 2026           3,517,222.83        5,662,490.66        1,014,114.61        684,975.20         6,836,643.94          196,276.22        3,286,696.94          100,000.00        3,548,358.50
+ Subscription of units           695,735.11        1,222,848.87         466,956.22        761,224.97             5,972.95                             -        2,897,881.69                             -                            -
+ Redemption of units         (1,869,293.22)       (2,145,659.78)        (790,866.94)        (830,061.48)                             -                             -        (596,531.90)         (100,000.00)                            -
+ At 30 June 2026             2,343,664.72        4,739,679.75         690,203.89        616,138.69         6,842,616.89          196,276.22        5,588,046.73                             -        3,548,358.50
+
+
+
+
+
+                                                                                                              - 4 -
+
+=== PDF PAGE 7 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (UNAUDITED) (Continued)
+
+For the period ended 30 June 2026
+
+                              RMB Class M –
+                   RMB Class M          Hedged     USD Class M
+                            (accumulation)      (accumulation)      (accumulation)                Total
+
+                         USD           USD          USD          USD
+
+
+ At 1 January 2026            444,748,696        248,367,463                           -       872,289,868
+ Subscription of units           42,413,310        283,532,665           499,800       375,950,043
+ Redemption of units         (180,045,177)        (59,840,474)                            -      (267,993,714)
+                            307,116,829        472,059,654           499,800       980,246,197
+ Increase/(Decrease)
+    in net assets
+    attributable to
+    unitholders                  3,752,502         10,106,031              2,564        15,507,723
+
+ At 30 June 2026             310,869,331        482,165,685           502,364       995,753,920
+
+                                         Unit                  Unit                  Unit
+ At 1 January 2026         311,025,687.67      181,016,897.27                           -
+ Subscription of units        29,483,276.18      203,770,525.35          61,703.79
+ Redemption of units      (125,548,625.91)      (42,864,386.27)                           -
+ At 30 June 2026           214,960,337.94      341,923,036.35          61,703.79
+
+
+
+
+
+                                                                                                              - 5 -
+
+=== PDF PAGE 8 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (UNAUDITED) (Continued)
+
+For the period ended 30 June 2025
+
+                   HKD - hedged     HKD - hedged                                             CNH - hedged
+                                 Class A            Class A     USD Class A     USD Class A      USD Class B              Class I      USD Class I       USD Class I
+                            (accumulation)          (distribution)      (accumulation)         (distribution)        (accumulation)        (accumulation)      (accumulation)            (distribution)
+                         USD           USD          USD          USD           USD           USD           USD           USD
+
+
+ At 1 January 2025              3,504,826          4,898,836          5,561,867          3,718,786           4,514,619             275,264          7,016,935                             -
+ Subscription of units             936,563          1,056,305          1,065,595          1,797,020         120,520,245                             -          3,298,000           5,000,000
+ Redemption of units            (1,009,527)          (1,732,555)         (1,984,976)          (982,074)         (10,018,332)                             -          (1,756,500)                             -
+                               3,429,430          4,221,455          4,642,946          4,534,040         115,016,906             275,286          8,559,016           5,000,000
+ Increase in net
+   assets
+    attributable to
+    unitholders                   110,239             22,704           219,967            72,040           3,442,072              17,623           371,830                             -
+ At 30 June 2025                3,539,669          4,244,159          4,862,913          4,606,080         118,458,978             292,909          8,930,846           5,000,000
+
+
+
+                                         Unit                  Unit                  Unit                 Unit                   Unit                   Unit                  Unit                   Unit
+ At 1 January 2025           2,762,380.81        4,803,165.12         498,286.36        494,837.85          420,522.50          196,276.22         623,824.17                             -
+ Subscription of units           723,128.24        1,033,773.24          93,392.86        237,991.88        10,999,647.78                             -         286,986.22          595,947.55
+ Redemption of units          (785,403.24)       (1,699,145.76)        (174,895.46)        (130,520.84)         (916,590.28)                             -        (153,882.21)                             -
+ At 30 June 2025             2,700,105.81        4,137,792.60         416,783.76        602,308.89        10,503,580.00          196,276.22         756,928.18          595,947.55
+
+
+
+
+
+                                                                                                              - 6 -
+
+=== PDF PAGE 9 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (UNAUDITED) (Continued)
+
+For the period ended 30 June 2025
+
+                              RMB Class M –
+                   RMB Class M          Hedged
+                            (accumulation)      (accumulation)                Total
+                         USD           USD          USD
+
+
+ At 1 January 2025             20,871,362          1,100,350         51,462,845
+ Subscription of units          464,155,592        118,232,698        716,062,018
+ Redemption of units          (42,465,742)        (21,726,325)        (81,676,031)
+                            442,562,939         97,606,814        685,848,832
+ Increase in net
+   assets
+    attributable to
+    unitholders                 10,044,152          3,799,104         18,099,731
+ At 30 June 2025             452,607,091        101,405,918        703,948,563
+
+
+
+                                         Unit                  Unit
+ At 1 January 2025          15,688,804.77          891,482.81
+ Subscription of units       343,349,607.87       93,786,700.73
+ Redemption of units        (31,367,674.87)      (17,268,185.04)
+ At 30 June 2025           327,670,737.77       77,409,998.50
+
+
+
+
+
+                                                                                                              - 7 -
+
+=== PDF PAGE 10 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+NOTES TO THE FINANCIAL REPORTS (UNAUDITED)
+
+1.   Summary of significant accounting policies
+
+     These interim financial statements of GaoTeng Asian Income Fund (the “Sub-Fund”) apply the same
+      accounting policies and methods of computation as are applied in the Sub-Fund’s annual financial
+      statements.
+
+2.     Distributions to unitholders
+
+     The Manager may in its discretion make distributions to unitholders on a monthly basis as the Manager
+      considers appropriate, having regard to the net income and capital assets of the Sub-Fund.
+
+      For the period ended 30 June 2026
+                                                                   USD
+      Undistributed income as at 1 January 2026                                            29,592,012
+      Transferred to capital                                                                 (29,407,512)
+      Increase in net assets attributable to unitholders during the period                        15,507,723
+      Less: Net change in unrealised gain/loss on financial assets at fair value
+       through profit or loss                                                              14,715,055
+      Undistributed income before distribution for the period                                  30,407,278
+       Distributions to unitholders during the period                                             (1,092,788)
+      At 30 June 2026                                                                   29,314,490
+
+
+      For the period ended 30 June 2025
+                                                                   USD
+      Undistributed income as at 1 January 2025                                                                                -
+      Increase in net assets attributable to unitholders during the period                        18,099,731
+      Less: Net change in unrealised gain/loss on financial assets at fair value
+       through profit or loss                                                                 (11,575,205)
+      Undistributed income before distribution for the period                                    6,524,526
+       Distributions to unitholders during the period                                              (229,941)
+      At 30 June 2025                                                                     6,294,585
+
+
+
+
+
+                                                                      - 8 -
+
+=== PDF PAGE 11 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+NOTES TO THE FINANCIAL REPORTS (UNAUDITED) (CONTINUED)
+
+2.     Distributions to unitholders (continued)
+
+                                                                                   2026
+                                                                  USD
+     HKD Class A - Hedged (distribution)
+       HKD0.0358/unit paid on 14 January 2026                                             26,036
+       HKD0.0359/unit paid on 12 February 2026                                            25,799
+       HKD0.0359/unit paid on 12 March 2026                                               26,269
+       HKD0.0353/unit paid on 16 April 2026                                                24,176
+       HKD0.0353/unit paid on 14 May 2026                                                 22,685
+       HKD0.0353/unit paid on 11 June 2026                                                21,477
+                                                                                       146,442
+
+     USD Class A (distribution)
+       USD0.0344/unit paid on 14 January 2026                                             23,981
+       USD0.0345/unit paid on 12 February 2026                                            22,118
+       USD0.0344/unit paid on 12 March 2026                                               29,988
+       USD0.0339/unit paid on 16 April 2026                                                23,781
+       USD0.0340/unit paid on 14 May 2026                                                 22,092
+       USD0.0340/unit paid on 11 June 2026                                                21,392
+                                                                                       143,352
+
+     USD Class I (distribution)
+       USD0.0379/unit paid on 14 January 2026                                            134,483
+       USD0.0380/unit paid on 12 February 2026                                           134,838
+       USD0.0380/unit paid on 12 March 2026                                             134,838
+       USD0.0373/unit paid on 16 April 2026                                               132,354
+       USD0.0375/unit paid on 14 May 2026                                               133,063
+       USD0.0376/unit paid on 11 June 2026                                               133,418
+                                                                                       802,994
+
+
+        Total                                                                            1,092,788
+
+
+
+
+
+                                                                      - 9 -
+
+=== PDF PAGE 12 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+NOTES TO THE FINANCIAL REPORTS (UNAUDITED) (CONTINUED)
+
+2.     Distributions to unitholders (continued)
+
+                                                                                   2025
+                                                                  USD
+     HKD Class A - Hedged (distribution)
+       HKD0.0350/unit paid on 14 January 2025                                              21,644
+       HKD0.0350/unit paid on 13 February 2025                                             20,846
+       HKD0.0358/unit paid on 13 March 2025                                               18,296
+       HKD0.0358/unit paid on 14 April 2025                                                 17,985
+       HKD0.0357/unit paid on 15 May 2025                                                 17,287
+       HKD0.0357/unit paid on 12 June 2025                                                17,326
+                                                                                       113,384
+     USD Class A (distribution)
+       USD0.0336/unit paid on 14 January 2025                                              16,628
+       USD0.0336/unit paid on 13 February 2025                                             17,978
+       USD0.0340/unit paid on 13 March 2025                                               20,817
+       USD0.0339/unit paid on 14 April 2025                                                 20,930
+       USD0.0339/unit paid on 15 May 2025                                                 20,483
+       USD0.0339/unit paid on 12 June 2025                                                19,721
+                                                                                       116,557
+
+
+        Total                                                                           229,941
+
+
+
+
+
+                                                                     - 10 -
+
+=== PDF PAGE 13 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+NOTES TO THE FINANCIAL REPORTS (UNAUDITED) (CONTINUED)
+
+3.    Net assets attributable to unitholders
+
+     The consideration received or paid for units issued or re-purchased respectively is based on the value of
+      the Sub-Fund's net asset value per unit at the date of the transaction. In accordance with the provisions
+       of the Trust Deed, Sub-Fund investment positions are valued based on the last traded market price or
+      closing price for the purpose of determining the trading net asset value per unit for subscriptions and
+      redemptions. The Sub-Fund's net asset value per unit is calculated by dividing the Sub-Fund's net assets
+      with the total number of outstanding units.
+
+     Redeemable units can be issued and redeemed on each valuation day, i.e. every business day of the
+      calendar year. The holders of redeemable units may subscribe or redeem the redeemable units on any
+      business day by no later than 4:00p.m. (Hong Kong time) on the relevant business day. Both subscription
+     and redemption prices are calculated by reference to the net asset value per unit of the relevant class as
+       at the valuation day.
+
+      With a view to protecting the interests of all unit holders, the Manager may limit the number of units of any
+     Sub-Fund redeemed on any redemption day to 10% of the total number of units of the relevant Sub-Fund
+       in issue. In this event, the limitation will apply pro rata so that all unit holders of the relevant Sub-Fund who
+     have validly requested to redeem units of the Sub-Fund on that redemption day will redeem the same
+      proportion of such units of the Sub-Fund.
+
+     The calculation of net asset value per unit is as follows:
+
+                                                                 30 June       31 December
+                                                                   2026              2025
+       Net assets attributable to unitholders (USD)
+     HKD Class A - Hedged (accumulation)                              3,167,743           4,762,785
+     HKD Class A - Hedged (distribution)                                4,752,105           5,841,884
+     USD Class A (accumulation)                                      8,431,578          12,247,911
+     USD Class A (distribution)                                         4,675,260           5,278,361
+     USD Class B (accumulation)                                     81,609,540          80,214,610
+     CNH Class I - Hedged (accumulation)                               317,466            308,072
+     USD Class I (accumulation)                                      69,515,734          40,282,893
+     HKD Class I - Hedged (accumulation)                                                          -            132,065
+     USD Class I (distribution)                                        29,747,113          30,105,128
+     RMB Class M (accumulation)                                   310,869,332        444,748,696
+     RMB Class M - Hedged (accumulation)                          482,165,685        248,367,463
+     USD Class M (accumulation)                                      502,364                             -
+
+      Number of units in issue (units)
+     HKD Class A - Hedged (accumulation)                           2,343,664.72        3,420,080.41
+     HKD Class A - Hedged (distribution)                             4,739,679.75        5,558,497.73
+     USD Class A (accumulation)                                     690,203.89        1,007,017.36
+     USD Class A (distribution)                                       616,138.69          679,095.09
+     USD Class B (accumulation)                                    6,842,616.89        6,836,643.94
+     CNH Class I - Hedged (accumulation)                             196,276.22          196,276.22
+     USD Class I (accumulation)                                     5,588,046.73        3,196,235.02
+     HKD Class I - Hedged (accumulation)                                                          -          100,000.00
+     USD Class I (distribution)                                       3,548,358.50        3,548,358.50
+     RMB Class M (accumulation)                                 214,960,337.94      323,058,634.16
+     RMB Class M - Hedged (accumulation)                        341,923,036.35      208,098,314.66
+     USD Class M (accumulation)                                      61,703.79                             -
+
+
+
+
+                                                                     - 11 -
+
+=== PDF PAGE 14 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+NOTES TO THE FINANCIAL REPORTS (UNAUDITED) (CONTINUED)
+
+3.    Net assets attributable to unitholders (continued)
+
+                                                               30 June       31 December
+                                                                 2026             2025
+       Net asset value per unit
+     HKD Class A - Hedged (accumulation)                 HKD 10.5996       HKD 10.53
+     HKD Class A - Hedged (distribution)                   HKD 7.8627       HKD 8.03
+     USD Class A (accumulation)                       USD 12.2160       USD 12.07
+     USD Class A (distribution)                          USD 7.5879       USD 7.70
+     USD Class B (accumulation)                       USD 11.9266       USD 11.73
+     CNH Class I - Hedged (accumulation)                 CNH 10.9811       CNH 10.95
+     USD Class I (accumulation)                        USD 12.4400       USD 12.25
+     HKD Class I - Hedged (accumulation)                                                      -       HKD 10.27
+     USD Class I (distribution)                          USD 8.3833       USD 8.48
+     RMB Class M (accumulation)                       CNH 9.8183       CNH 9.98
+     RMB Class M - Hedged (accumulation)                 CNH 9.5738       CNH 9.57
+     USD Class M (accumulation)                        USD 8.1415                            -
+
+
+
+
+
+                                                                     - 12 -
+
+=== PDF PAGE 15 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+
+
+INVESTMENT PORTFOLIO (UNAUDITED)
+
+As at 30 June 2026
+                                                            Holdings/                Accrued     % of
+                                                      Nominal    Fair value      interest         Net
+DEBT SECURITIES                                           value      USD     USD       Assets
+(Quoted Price)
+Australia
+Airservices Australia 5.45% 15052035                     1,000,000     695,938       4,819      0.07%
+AngloGold Ashanti Holdings PLC 6.5% 15042040           1,000,000    1,053,650      13,722      0.11%
+APA Infrastructure Ltd 5.125% 16092034                  2,000,000    1,974,060      29,896       0.2%
+Aurizon Holdings Ltd 6.3% 16052055                      5,400,000    3,731,893      87,123      0.37%
+AusNet Services Holdings Pty Ltd 6.187% 12022055        1,500,000    1,041,446      24,677       0.1%
+AusNet Services Holdings Pty Ltd F% 12022055            1,500,000    1,061,969       9,511      0.11%
+Australia Pacific Airports Melbourne Pty Ltd 5.95%          1,500,000    1,021,951      17,968       0.1%
+ 16062055
+Australia Pacific Airports Melbourne Pty Ltd F%             1,000,000     703,215       1,856      0.07%
+ 16062055
+CIMIC Finance USA Pty Ltd 7% 25032034                10,700,000   11,349,811    199,733      1.14%
+NBN Co Ltd 5.35% 06032035                             1,500,000    1,024,600      17,667       0.1%
+NBN Co Ltd 6% 06102033                               2,300,000    2,452,559      32,583      0.25%
+Newcastle Coal Infrastructure Group Pty Ltd 4.7%           3,500,000    3,257,319      21,577      0.33%
+ 12052031
+NSW Electricity Networks Finance Pty Ltd F% 11032055     1,000,000     702,218       2,479      0.07%
+QBE Insurance Group Ltd 5.802% 21052036               3,500,000    2,415,936      15,655      0.24%
+QBE Insurance Group Ltd 5.834% 03102035               1,400,000    1,426,880      19,965      0.14%
+QBE Insurance Group Ltd 6.3025% 11092039              1,300,000     910,003      17,264      0.09%
+QPH Finance Co Pty Ltd 5.302% 05032032                2,000,000    1,364,360      23,542      0.14%
+QPH Finance Co Pty Ltd 5.695% 05032035                 500,000     339,608       6,322      0.03%
+Sydney Airport Finance Co Pty Ltd 5.5% 23042032          1,500,000    1,034,684      10,770       0.1%
+Westpac Banking Corp 2.668% 15112035                   500,000     450,105       1,705      0.05%
+AGI Finance Pty Ltd 4.832% 25092031                    2,000,000    1,345,125      17,822      0.14%
+AGL Energy Ltd 5.345% 30092032                        1,000,000     675,976       9,354      0.07%
+AGL Energy Ltd 5.77% 30092035                          500,000     337,320       5,048      0.03%
+APA Infrastructure Ltd F% 28042056                      1,000,000     698,188       7,720      0.07%
+Airservices Australia 5.35% 15112037                     2,000,000    1,361,106       9,458      0.14%
+Ampol Ltd 5.85% 30102055                              5,500,000    3,661,965      93,529      0.37%
+Aurizon Holdings Ltd F% 16052055                        1,500,000    1,072,863       9,070      0.11%
+AusNet Services Holdings Pty Ltd 6.4956% 04022056        500,000     343,967       9,133      0.03%
+AusNet Services Holdings Pty Ltd F% 04022056            2,000,000    1,370,287      13,557      0.14%
+Ausgrid Finance Pty Ltd 5.946% 10122035                 3,000,000    2,071,675       7,083      0.21%
+Cdc Data Centres Australia Pty Ltd 7.332% 12062056        500,000     354,900       1,321      0.04%
+Cdc Data Centres Australia Pty Ltd F% 12062056           2,000,000    1,397,928       4,947      0.14%
+Commonwealth Bank of Australia F% 05032036            1,200,000     833,414       3,404      0.08%
+Dyno Nobel Ltd 5.4% 08112032                           500,000     338,047       2,742      0.03%
+Dyno Nobel Ltd 5.817% 08082035                         500,000     338,113       7,956      0.03%
+Lonsdale Finance Pty Ltd 5.1% 07102032                  2,000,000    1,343,270      16,396      0.13%
+Macquarie Bank Ltd 5.75% 20082036                     1,000,000     691,001      14,423      0.07%
+Macquarie Bank Ltd F% 20082036                        2,000,000    1,383,249       9,195      0.14%
+National Australia Bank Ltd 6.558% 12052041              2,000,000    1,428,560      12,440      0.14%
+
+
+
+                                                                     - 13 -
+
+=== PDF PAGE 16 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+As at 30 June 2026
+                                                            Holdings/                Accrued    % of
+                                                      Nominal    Fair value      interest        Net
+DEBT SECURITIES (continued)                                value      USD     USD      Assets
+(Quoted Price)
+Australia (continued)
+Tabcorp Finance Pty Ltd 5.991% 28052031                 2,000,000    1,362,408       7,672     0.14%
+Westpac Banking Corp 6.085% 12022041                  5,000,000    3,452,376      80,907     0.35%
+QBE Insurance Group Ltd 4.293% 17062037               1,000,000    1,153,470       1,882     0.12%
+Australian Metcoal Financing Pty Ltd 6.25% 22102031       3,500,000    3,553,620     41,927     0.36%
+Australian Metcoal Financing Pty Ltd 6.75% 22042034       4,500,000    4,635,765      58,219     0.47%
+Glencore Funding LLC 5.7% 08052033                    2,000,000    2,065,820      16,783     0.21%
+Macquarie Bank Ltd 5.819% 10062037                     4,000,000    3,990,400      13,578      0.4%
+Newcastle Coal Infrastructure Group Pty Ltd 4.4%
+ 29092027                                              2,000,000    1,908,205      21,651     0.19%
+Northern Star Resources Ltd 6.125% 11042033             3,400,000    3,518,422     46,278     0.35%
+Port of Newcastle Investments Financing Pty Ltd 5.9%
+ 24112031                                              1,541,000    1,570,187       9,344     0.16%
+QBE Insurance Group Ltd 5.239% 03112037               1,400,000    1,383,536      10,391     0.14%
+Santos Finance Ltd 5.75% 13112035                      6,500,000    6,542,835      49,833     0.66%
+Sydney Airport Finance Co Pty Ltd 5.248% 26032036        6,900,000    6,809,679      95,557     0.68%
+Westpac Banking Corp 3.02% 18112036                   2,000,000    1,782,560       7,214     0.18%
+
+Austria
+BAWAG Group AG 7.25% 31122199                       2,000,000    2,436,762      47,289     0.24%
+Erste Group Bank AG 6.375% PERP                      3,000,000    3,619,310      45,989     0.36%
+
+Belgium
+Ageas SA/NV 5.875% PERP                              1,000,000    1,168,157      36,243     0.12%
+KBC Group NV 6.25%                                    2,000,000    2,407,935     41,154     0.24%
+
+Bermuda
+Convex Group Ltd 6.5% 21012046                        1,000,000     980,310      28,889      0.1%
+
+Brazil
+Samarco Mineracao SA 9.5% 30062031                    512,578     515,771         57     0.05%
+Yinson Bergenia Production BV 8.498% 31012045          1,000,000    1,058,157      35,170     0.11%
+
+Canada
+TransCanada PipeLines Ltd 7% 01062065                 2,500,000    2,589,100      14,583     0.26%
+
+Chile
+Corp Nacional del Cobre de Chile 5.529% 30012037        1,800,000    1,776,942      41,744     0.18%
+Engie Energia Chile SA 6.375% 17042034                 3,500,000    3,666,985      45,865     0.37%
+Sociedad Quimica y Minera de Chile SA 5.5%              2,000,000    2,005,060      33,917      0.2%
+ 10092034
+
+
+
+
+
+                                                                     - 14 -
+
+=== PDF PAGE 17 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+As at 30 June 2026
+                                                            Holdings/                Accrued    % of
+                                                      Nominal     Fair value      interest        Net
+DEBT SECURITIES (continued)                                value      USD     USD      Assets
+(Quoted Price)
+China
+AAC Technologies Holdings Inc 3.75% 02062031           1,000,000      939,380      3,021     0.09%
+CDBL Funding 1 4.75% 27052030                         4,800,000    4,812,912     21,533     0.48%
+China Cinda 2020 I Management Ltd 5.5% 23012030        3,900,000    3,993,561     94,142      0.4%
+CNAC HK Finbridge Co Ltd 3% 22092030                  5,700,000    5,337,480     47,025     0.54%
+DaFa Properties Group Ltd 12.5% 30062022*              1,336,000                   -                -                 -
+Easy Tactic Ltd 6.5% 11072025*                          386,023                   -                -                 -
+Easy Tactic Ltd 6.5% 11072027*                             51                   -                -                 -
+Far East Horizon Ltd 6% 01102028                        1,550,000    1,563,903     23,250     0.16%
+Fortune Star BVI Ltd 8.5% 19052028                       800,000      822,152      7,933     0.08%
+Hongkong International Qingdao Co Ltd 5.4%
+ 09042028                                              4,500,000    4,539,960     55,350     0.46%
+Huarong Finance 2017 Co Ltd 4.25% 07112027             400,000      396,976      2,550     0.04%
+Huarong Finance 2019 Co Ltd 3.375% 24022030           2,700,000    2,559,546     32,147     0.26%
+Jiayuan International Group Ltd 11.375% 02052022*         700,000                   -                -                 -
+Jiayuan International Group Ltd 12% 30102022*            1,000,000                   -                -                 -
+Lenovo Group Ltd 3.421% 02112030                      4,000,000    3,766,040     22,427     0.38%
+Lenovo Group Ltd 6.536% 27072032                      2,000,000    2,151,180     55,919     0.22%
+Modern Land China Co Ltd 8% 30122024*                  600,421                   -                -                 -
+Modern Land China Co Ltd 9% 28122024*                  227,828                   -                -                 -
+Modern Land China Co Ltd 9% 30122025*                  702,736                   -                -                 -
+Modern Land China Co Ltd 9% 30122026*                  936,985                   -                -                 -
+Redco Properties Group Ltd 10.5% 06012023*            17,000,000                   -                -                 -
+Redco Properties Group Ltd 11% 06082023*                611,366                   -                -                 -
+Science City Guangzhou Investment Group Co Ltd
+ 5.75% 22042027                                       7,500,000    7,559,250     82,656     0.76%
+Shinsun Holdings Group Co Ltd 10.5% 07062022*           700,000                   -                -                 -
+Weibo Corp 3.375% 08072030                            4,800,000    4,498,272     77,850     0.45%
+Yango Justice International Ltd 10.25% 15092022*           500,000                   -                -                 -
+Yango Justice International Ltd 9.25% 15042023*            800,000                   -                -                 -
+Zhenro Properties Group Ltd 7.1% 10092024*               500,000                   -                -                 -
+Zhenro Properties Group Ltd 9.15% 06052023*              600,000                   -                -                 -
+China Cinda 2020 I Management Ltd 2.6% 13112030      20,000,000    2,975,579     10,282      0.3%
+China Three Gorges International Ltd 2.875%
+ 01122030                                              4,000,000    4,510,004     76,346     0.45%
+Prosus NV 4.343% 15072035                             2,000,000    2,277,428     95,473     0.23%
+Bright Galaxy International Ltd 6.3% 20042029             1,800,000    1,835,604     22,365     0.18%
+Chang Development International Ltd 4.9% 06032029       4,000,000    3,991,240     62,611      0.4%
+Chang Development International Ltd 6.25% 26032028      1,700,000    1,736,074     28,038     0.17%
+China Modern Dairy Holdings Ltd 4.875% 10072030         4,500,000    4,427,370    104,203     0.44%
+China Oil & Gas Group Ltd 7% 04022029                  2,000,000    1,954,100     57,167      0.2%
+Far East Horizon Ltd 5.25% 13012029                     4,500,000    4,456,845    110,250     0.45%
+Far East Horizon Ltd 5.875% 05032028                    2,000,000    2,011,320     37,861      0.2%
+Joy Treasure Assets Holdings Inc 4.3% 04122028          4,400,000    4,365,284     14,190     0.44%
+Kuaishou Technology 4.75% 22012036 REGS              4,000,000    3,835,160     83,917     0.39%
+Meituan 4.5% 05052031                                 4,600,000    4,488,358     32,200     0.45%
+Meituan 5.125% 05112035                               9,500,000    9,164,745     75,736     0.92%
+                                                                     - 15 -
+
+=== PDF PAGE 18 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+As at 30 June 2026
+                                                            Holdings/                Accrued    % of
+                                                      Nominal    Fair value      interest        Net
+DEBT SECURITIES (continued)                                value      USD     USD      Assets
+(Quoted Price)
+China (continued)
+Minmetals Capitals & Securities Inc 4.35% PERP           4,000,000    3,952,120       7,733      0.4%
+Science City Guangzhou Investment Group Co Ltd
+ 4.39% 13032028                                       4,000,000    3,971,440      52,680      0.4%
+Soar Wise Ltd 4.625% 28032028                          1,000,000     991,980      11,948      0.1%
+
+Colombia
+Colombia Government International Bond 5.75%
+ 26112034                                              3,000,000    3,492,471    117,220     0.35%
+
+France
+BNP Paribas SA 7% PERP                               400,000     408,232      10,500     0.04%
+BNP Paribas SA 8% PERP                               3,000,000    3,212,250      86,000     0.32%
+BNP Paribas SA 8.5% PERP                             3,300,000    3,483,150    106,746     0.35%
+BNP Paribas SA 4.625% PERP                           2,000,000    1,848,280      32,375     0.19%
+BNP Paribas SA 6.875% PERP                           1,000,000     997,730       3,056      0.1%
+Societe Generale SA 9.375% PERP                       2,000,000    2,099,660     20,313     0.21%
+Credit Agricole SA 6.447% 13022041                       800,000     550,020      13,615     0.06%
+Electricite de France SA 5.636% 28082035                 1,000,000     678,351      13,259     0.07%
+Electricite de France SA 6.627% 28082045                 1,000,000     698,929      15,593     0.07%
+Alstom SA 5.25%                                        2,000,000    2,322,667       4,932     0.23%
+BNP Paribas Cardif SA 6.125%                           1,000,000    1,168,477       2,334     0.12%
+Roquette Freres SA 6%                                  1,000,000    1,153,916      13,340     0.12%
+BNP Paribas SA 7.2%                                   2,000,000    2,016,500      29,600      0.2%
+
+Germany
+Volkswagen International Finance NV 5.994%
+ PERP                                                 2,000,000    2,353,711      86,020     0.24%
+EnBW Energie Baden-Wuerttemberg AG 4.5%
+ 28072055                                             600,000     688,125      28,578     0.07%
+Allianz SE 6.5%                                         7,400,000    7,430,488      81,503     0.75%
+
+Greece
+Eurobank Ergasias Services and Holdings SA
+ 6.25% PERP                                           1,000,000    1,165,906     10,094     0.12%
+
+Hong Kong
+AIA Group Ltd 3.58% 11062035                           1,000,000     808,790       1,517     0.08%
+Airport Authority 5.125% 15012035                        2,000,000    2,081,560      47,264     0.21%
+China CITIC Bank International Ltd 6% 05122033            200,000     205,342        867     0.02%
+CLP Power HK Finance Ltd 5.45% PERP                  2,000,000    2,046,700      20,589     0.21%
+FWD Group Holdings Ltd 7.635% 02072031                2,500,000    2,720,475      94,907     0.27%
+HPHT Finance 25 Ltd 5% 21022030                       1,700,000    1,702,771     30,694     0.17%
+MTR Corp CI Ltd 4.875% PERP                           1,800,000    1,806,858       1,706     0.18%
+MTR Corp CI Ltd 5.625% PERP                           6,500,000    6,707,675       7,109     0.67%
+Nanyang Commercial Bank Ltd 6% 06082034              3,500,000    3,573,990      84,583     0.36%
+MTR Corp Ltd 4.886% 29012031                          300,000     208,169       4,289     0.02%
+MTR Corp Ltd 5.582% 29012038                          5,000,000    3,460,096      81,669     0.35%
+MTR Corp Ltd 3.25% 10062034                           3,000,000    3,417,239       6,412     0.34%
+
+
+                                                                     - 18 -
+
+=== PDF PAGE 19 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+As at 30 June 2026
+                                                            Holdings/                Accrued    % of
+                                                      Nominal    Fair value      interest        Net
+DEBT SECURITIES (continued)                                value      USD     USD      Assets
+(Quoted Price)
+Hong Kong (continued)
+Bank of East Asia Ltd/The 5.375% 13052032               4,200,000    4,198,110      30,100     0.42%
+Cas Capital No 2 Ltd 6.25% PERP                         4,800,000    4,827,360    140,000     0.48%
+FWD Group Holdings Ltd 5.252% 22092030                3,000,000    2,985,690      43,329      0.3%
+FWD Group Holdings Ltd 5.836% 22092035                5,000,000    4,993,800     80,245      0.5%
+HKT Capital Ltd 5.125% 10062036                        4,300,000    4,239,327      12,855     0.43%
+Hongkong Electric Finance Ltd 4.75% 03022036            3,000,000    2,983,680      58,583      0.3%
+Peak RE Bvi Holding Ltd 5.625% PERP                    2,000,000    2,002,160      73,750      0.2%
+Hong Kong Government International Bond 2.5%
+ 11112029                                              2,000,000    2,260,008       7,920     0.23%
+MTR Corp Ltd 3.3% 28042036                           10,000,000    1,243,006       7,378     0.12%
+MTR Corp Ltd 4% 28042056                            10,000,000    1,236,528       8,944     0.12%
+Airport Authority 2.4% PERP                              3,000,000    2,894,100       4,600     0.29%
+
+India
+Export-Import Bank of India 2.25% 13012031               2,000,000    1,780,400      21,000     0.18%
+Power Finance Corp Ltd 3.95% 23042030                  2,000,000    1,917,580      34,672     0.19%
+Power Finance Corp Ltd 4.5% 18062029                   1,450,000    1,426,670       2,356     0.14%
+REC Ltd 4.75% 27092029                                2,500,000    2,474,750     31,007     0.25%
+Reliance Industries Ltd 2.875% 12012032                   250,000     223,968       3,374     0.02%
+Sael Ltd Group 7.8% 31072031                           1,500,000    1,385,511      44,477     0.14%
+Tata Capital Ltd 5.389% 21072028                        4,500,000    4,523,940    107,780     0.45%
+Varanasi Aurangabad Nh-2 Tollway Pvt Ltd 5.9%
+ 28022034                                              2,000,000    2,031,989      37,832      0.2%
+Adani Ports & Special Economic Zone Ltd 5%
+ 02082041                                              4,000,000    3,513,520      82,778     0.35%
+Adani Renewable Energy RJ Ltd/Kodangal Solar Parks
+ Pvt Ltd/Wardha Solar Maharash 4.625% 15102039         2,000,000    1,371,038      15,769     0.14%
+Adani Transmission Ltd 4.25% 21052036 (63.5%)           4,000,000    2,299,614     11,994     0.23%
+Axis Bank Ltd/Gandhinagar 6.875%                        2,000,000    2,009,920        382      0.2%
+IIFL Finance Ltd 7.6% 10092029                           500,000     503,785       2,217     0.05%
+Power Finance Corp Ltd 5.32% 30062031                  2,600,000    2,609,906        384     0.26%
+Vedanta Resources Finance II PLC 7.375% 13072034       4,000,000    3,984,600                 -      0.4%
+Vedanta Resources Finance II PLC 7.75% 13072037        4,000,000    3,984,440                 -      0.4%
+
+Indonesia
+Bank Mandiri Persero Tbk PT 4.9% 24032028              2,000,000    1,997,320     26,406      0.2%
+Freeport Indonesia PT 5.315% 14042032                  5,000,000    4,978,100      56,841      0.5%
+Indika Energy Tbk PT 8.75% 07052029                    2,000,000    2,024,280      26,250      0.2%
+Indonesia Asahan Aluminium Persero PT 5.45%
+ 15052030                                              1,500,000    1,513,440      10,446     0.15%
+Krakatau Posco PT 6.375% 11062029                     4,000,000    4,016,080      14,167      0.4%
+Pertamina Hulu Energi PT 5.25% 21052030                2,600,000    2,604,758     15,167     0.26%
+Indonesia Government International Bond 4.1%
+ 04032034                                              3,000,000    3,371,461      45,836     0.34%
+Indonesia Government International Bond 4.46%
+ 04032038                                              1,000,000    1,112,699     16,620     0.11%
+Bank Mandiri Persero Tbk PT 5.25% 10042031             2,600,000    2,592,876      30,713     0.26%
+Bank Negara Indonesia Persero Tbk PT 7.15%             9,000,000    8,996,130    123,337      0.9%
+
+
+                                                                     - 19 -
+
+=== PDF PAGE 20 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+As at 30 June 2026
+                                                            Holdings/                Accrued    % of
+                                                      Nominal    Fair value      interest        Net
+DEBT SECURITIES (continued)                                value      USD     USD      Assets
+(Quoted Price)
+Indonesia (continued)
+Danantara Investment Management PT 5.95%
+ 18062036                                              5,000,000    5,001,750     10,743      0.5%
+Indonesia Government International Bond 5.69%
+ 29052036                                              5,000,000    5,110,050      25,289     0.51%
+Nickel Industries Ltd 9% 30092030                        1,500,000    1,540,755      34,125     0.15%
+Perusahaan Perseroan Persero PT Perusahaan Listrik
+ Negara 4.75% 03022031                                2,400,000    2,349,816      46,867     0.24%
+Perusahaan Perseroan Persero PT Perusahaan Listrik
+ Negara 5.45% 03022036                                7,000,000    6,730,290    156,839     0.68%
+Sarana Multi Infrastruktur PT 5% 13052031                 2,000,000    1,974,640      13,333      0.2%
+
+Ireland
+Bank of Ireland Group PLC 6.375% PERP                  2,000,000    2,415,913      44,749     0.24%
+Zurich Finance Ireland II DAC 6.25% 22112055              550,000     567,435      20,911     0.06%
+
+Israel
+Bank Hapoalim BM 4.722% 14072029                     1,300,000    1,284,504      28,476     0.13%
+
+Italy
+Eni SpA 4.125% PERP                                   2,000,000    2,265,197     18,860     0.23%
+Unipol Assicurazioni SpA 6% PERP                        500,000     582,730      15,253     0.06%
+
+Japan
+Nomura Holdings Inc 7% PERP                           5,000,000    5,135,050    161,389     0.52%
+Sumitomo Mitsui Financial Group Inc 6.45% PERP          1,600,000    1,592,448       7,453     0.16%
+Sumitomo Mitsui Financial Group Inc 6.6% PERP           2,100,000    2,121,000      10,010     0.21%
+Asahi Mutual Life Insurance Co 4.1% PERP               11,200,000   10,523,520    196,436     1.06%
+Asahi Mutual Life Insurance Co 6.9% PERP                5,500,000    5,647,125    163,396     0.57%
+Chugoku Electric Power Co Inc 5.742% 14012035           4,000,000    4,091,120    106,546     0.41%
+Dai-ichi Life Insurance Co Ltd 6.2% PERP                10,000,000   10,198,300    284,167     1.02%
+Kansai Electric Power Co Inc 5.037% 26022030            7,000,000    7,039,760    122,427     0.71%
+Kubota Credit Corp USA 4.791% 28052028                1,800,000    1,802,178       7,905     0.18%
+Meiji Yasuda Life Insurance Co 6.1% 11062055            11,000,000   11,138,270      37,278     1.12%
+Mizuho Financial Group Inc 2.564% 13092031              3,000,000    2,652,120      23,076     0.27%
+Nippon Life Insurance Co 6.5% 30042055                  4,000,000    4,185,000      44,056     0.42%
+Rakuten Group Inc 4.25% PERP                          1,500,000    1,700,458     13,974     0.17%
+Rakuten Group Inc 8.125% PERP                          700,000     718,515       2,528     0.07%
+Rakuten Group Inc 9.75% 15042029                       200,000     217,312       4,117     0.02%
+RLGH Finance Bermuda Ltd 6.75% 02072035             12,000,000   12,442,920    402,750     1.25%
+Sumitomo Mitsui Finance & Leasing Co Ltd 5.236%
+ 01052030                                              3,600,000    3,637,476      31,416     0.37%
+Nomura Holdings Inc 6.17% 16042031                     1,000,000     704,870       8,871     0.07%
+ORIX Australia Corp Ltd 4.479% 29102028                 1,500,000    1,021,598       8,008      0.1%
+JT International Financial Services BV 3.87% 04092055     2,000,000    2,255,550      28,843     0.23%
+SoftBank Group Corp 5.875% 10072031                   1,500,000    1,722,712      47,845     0.17%
+SoftBank Group Corp 6.5% 29102062                     1,150,000    1,212,843      14,715     0.12%
+Fukoku Mutual Life Insurance Co 5.75% 02092055          2,000,000    1,981,800      38,014      0.2%
+Fukoku Mutual Life Insurance Co 6.8% PERP               3,690,000    3,890,736      32,759     0.39%
+
+
+                                                                     - 20 -
+
+=== PDF PAGE 21 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+As at 30 June 2026
+                                                            Holdings/                Accrued    % of
+                                                      Nominal    Fair value      interest        Net
+DEBT SECURITIES (continued)                                value      USD     USD      Assets
+(Quoted Price)
+Japan (continued)
+Hikari Tsushin Inc 6.13% 18092035                        4,000,000    4,009,880      70,154     0.40%
+JERA Co Inc 4.544% 02092030                           4,600,000    4,524,698      69,094     0.45%
+Kioxia Holdings Corp 6.625% 24072033                    2,000,000    2,095,060      57,785     0.21%
+Kyushu Electric Power Co Inc 5.246% 09092035            1,200,000    1,188,492     19,585     0.12%
+Mitsubishi UFJ Financial Group Inc F% 21042032           2,600,000    2,628,028      24,607     0.26%
+Mizuho Financial Group Inc F% 13072030                  2,000,000    2,002,000                 -     0.20%
+Mizuho Financial Group Inc F% 13072032                  1,500,000    1,501,470                 -     0.15%
+Nippon Life Insurance Co 3.4% 23012050                  3,000,000    2,825,430      44,767     0.28%
+Nomura Holdings Inc 5.043% 10062036                    7,800,000    7,599,852      22,946     0.76%
+Nomura Holdings Inc 5.166% 14072031                    1,300,000    1,303,263        187     0.13%
+Nomura Holdings Inc 5.545% 14072036                    2,000,000    2,002,920        308     0.20%
+Nomura Holdings Inc F% 14072031                       1,000,000    1,003,650        133     0.10%
+Nomura Holdings Inc F% 29062029                       2,000,000    1,999,660        255     0.20%
+Norinchukin Bank/The 5.356% 10032036                   4,000,000    3,959,080      66,057     0.40%
+RLGH Finance Bermuda Ltd 6.875% PERP                 1,800,000    1,803,456      14,438     0.18%
+SoftBank Corp 4.699% 09072030                         4,000,000    3,949,000      89,803     0.40%
+SoftBank Corp 5.332% 09072035                         7,000,000    6,895,210    178,326     0.69%
+SoftBank Group Corp 8.25% 22102031                    2,000,000    2,062,360      31,625     0.21%
+Sony Group Corp 4.657% 30062031                       2,000,000    2,001,800        259     0.20%
+Sumitomo Life Insurance Co 5.875% 10092055             3,000,000    2,992,500     54,344     0.30%
+Sumitomo Mitsui Financial Group Inc 5.334% 03032041     6,600,000    6,425,562    115,392     0.65%
+Sumitomo Mitsui Financial Group Inc F% 07072032         2,000,000    2,000,680                 -     0.20%
+Terumo Corp 4.488% 28042031                           3,000,000    2,951,700      23,562     0.30%
+Tohoku Electric Power Co Inc 4.324% 04032031            2,800,000    2,726,696      39,348     0.27%
+
+Macau
+Sands China Ltd 3.75% 08082031                         4,000,000    3,635,240      51,639     0.37%
+Sands China Ltd 4.625% 18062030                        5,000,000    4,846,200       7,899     0.49%
+Studio City Finance Ltd 5% 15012029                      1,500,000    1,435,470      34,583     0.14%
+Studio City Finance Ltd 6.5% 15012028                    1,890,000    1,888,412      56,648     0.19%
+SJM International Ltd 6.5% 15012031                      2,000,000    1,898,500      59,944     0.19%
+
+Malaysia
+AFFIN Bank Bhd 5.112% 04062030                       2,500,000    2,508,725       9,585     0.25%
+Petronas Capital Ltd 4.95% 03012031                     1,000,000    1,012,070      12,100     0.10%
+Petronas Capital Ltd 5.34% 03042035                     1,500,000    1,534,500     19,580     0.15%
+Gohl Capital Holdings Ltd 7.625%                         3,000,000    2,905,590      39,396     0.29%
+
+Mexico
+BBVA Mexico SA Institucion De Banca Multiple Grupo
+ Financiero BBVA Mexico/TX 7.625% 11022035            4,000,000    4,139,120    118,611     0.42%
+Mexico Government International Bond 5.125%
+ 19032038                                              2,000,000    2,277,908      33,195     0.23%
+
+Moldova
+Aragvi Finance International DAC 11.125% 20112029       1,200,000     904,200      15,204     0.09%
+
+
+
+                                                                     - 21 -
+
+=== PDF PAGE 22 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+As at 30 June 2026
+                                                           Holdings/                Accrued    % of
+                                                     Nominal    Fair value      interest        Net
+DEBT SECURITIES (continued)                               value      USD     USD      Assets
+(Quoted Price)
+Mongolia
+Mongolian Mining Corp 8.44% 03042030                  1,500,000    1,532,955     30,947     0.15%
+
+Morocco
+OCP SA 6.1% 30042030                                 2,000,000    2,050,840     20,672     0.21%
+
+Netherlands
+ING Groep NV 7% PERP                                6,000,000    6,176,400     52,500     0.62%
+NN Group NV 6.375% PERP                             1,500,000    1,817,370     32,968     0.18%
+
+New Zealand
+Air New Zealand Ltd 5.179% 30092032                    2,000,000    1,328,480     18,127     0.13%
+Watercare Services Ltd 5.203% 20082031                 1,000,000     693,134     13,038     0.07%
+
+Peru
+Marcobre SAC 5.75% 22012036                          1,800,000    1,777,356     45,713     0.18%
+
+Philippines
+San Miguel Global Power Holdings Corp 8.125% PERP     1,800,000    1,793,700     11,781     0.18%
+San Miguel Global Power Holdings Corp 8.375%           2,000,000    1,991,660     74,910     0.20%
+Philippine Government International Bond 5%                                               0.20%
+ 27012036                                             2,000,000    1,964,920     42,778
+
+Poland
+ORLEN SA 6% 30012035                                5,500,000    5,701,630    138,417     0.57%
+
+Portugal
+EDP SA 4.375% 02122055                               500,000     565,774       8,289     0.06%
+
+Romania
+Romanian Government International Bond 6.625%
+ 16052036                                             2,000,000    2,045,700     16,563     0.21%
+
+Saudi Arabia
+Saudi Electricity Sukuk Programme Co 5.225%
+ 18022030                                             4,000,000    4,041,560     77,214     0.41%
+SNB Funding Ltd 6% 24062035                           2,000,000    2,017,380       2,333     0.20%
+Alinma Sukuk Ltd 5.792% 10112035                      1,000,000     992,880       8,205     0.10%
+Gulf International Bank Saudi Arabia 6.625% PERP         3,500,000    3,497,515     31,561     0.35%
+Ma'aden Sukuk Ltd 5.25% 29012036                      2,400,000    2,366,400     53,200     0.24%
+Riyad Bank 5.805% 14012036                            9,300,000    9,154,176    250,437     0.92%
+Saudi Awwal Bank 5.947% 04092035                     6,150,000    6,118,082    118,866     0.61%
+
+Singapore
+ST Engineering RHQ Ltd 4.25% 08052030                 2,000,000    1,983,240     12,514     0.20%
+Avation Group S Pte Ltd 8.5% 15052031                   700,000     662,816       7,603     0.07%
+JAPFA Pte Ltd 7.95% 12052031                          2,000,000    2,003,000     21,642     0.20%
+Trafigura Funding SA 5.625% 01072031                   1,000,000     987,220                 -     0.10%
+Trafigura Funding SA 6.25% 16072030                    2,000,000    2,042,260    119,792     0.21%
+
+                                                                     - 22 -
+
+=== PDF PAGE 23 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+As at 30 June 2026
+                                                           Holdings/                Accrued    % of
+                                                     Nominal    Fair value      interest        Net
+DEBT SECURITIES (continued)                               value      USD     USD      Assets
+(Quoted Price)
+South Africa
+Anglo American Capital PLC 5.25% 19032036             4,000,000    3,951,680     59,500     0.40%
+
+South Korea
+Hana Securities Co Ltd 5% 30042028                     2,800,000    2,804,340     23,722     0.28%
+Hanwha Life Insurance Co Ltd 6.3% 24062055             7,550,000    7,780,275       9,249     0.78%
+Korea National Oil Corp 4.625% 31032028                 1,500,000    1,501,560     17,536     0.15%
+Korea Ocean Business Corp 4.625% 09052230            3,600,000    3,601,116     24,050     0.36%
+Korea Railroad Corp 4.375% 27052028                    2,000,000    1,990,240       8,264     0.20%
+KT Corp 4.375% 03012029                              3,000,000    2,980,080     64,896     0.30%
+KT&G Corp 5% 02052028                                3,800,000    3,820,444     31,139     0.38%
+Kyobo Life Insurance Co Ltd 5.9% 15062052               2,300,000    2,324,679       6,031     0.23%
+Woori Bank 6.375% PERP                               2,000,000    2,072,500     55,604     0.21%
+GS Caltex Corp 4.25% 28102030                         2,900,000    2,831,560     21,569     0.28%
+Hana Securities Co Ltd 4.875% 02062031                 3,500,000    3,462,375     13,745     0.35%
+Korea Mine Rehabilitation & Mineral Resources Corp
+ 4.875% 13042031                                      2,600,000    2,609,906     27,463     0.26%
+Korea National Oil Corp 4% 29092028                     3,000,000    2,965,230     30,667     0.30%
+Korea National Oil Corp 4.125% 29092030                 1,700,000    1,667,020     17,921     0.17%
+LG Energy Solution Ltd 5.25% 02042031                  8,000,000    7,987,280    103,833     0.80%
+LG Energy Solution Ltd 5.875% 02042036                 8,400,000    8,451,492    122,004     0.85%
+Mirae Asset Securities Co Ltd 4.25% 11032029            4,400,000    4,309,316     57,139     0.43%
+Mirae Asset Securities Co Ltd 4.375% 11032031           8,000,000    7,710,960    106,944     0.77%
+Mirae Asset Securities Co Ltd 5.125% 06072029           3,300,000    3,295,710                -     0.33%
+Mirae Asset Securities Co Ltd 5.25% 06072031            4,500,000    4,480,695                -     0.45%
+Momentive Performance Materials Inc 4.125%
+ 22102028                                             1,900,000    1,877,447     15,022     0.19%
+Posco International Corp 5.125% 29062031                2,800,000    2,784,012       797     0.28%
+
+Spain
+Banco de Sabadell SA 6.5% PERP                       2,600,000    3,137,002     22,046     0.32%
+Banco Santander SA 7% PERP                          2,000,000    2,462,754     18,263     0.25%
+Banco Bilbao Vizcaya Argentaria SA 6.875% PERP         1,000,000    1,233,366       3,844     0.12%
+Banco Bilbao Vizcaya Argentaria SA 7.125%               1,000,000    1,012,450     10,490     0.10%
+
+Switzerland
+UBS Group AG 4.375% PERP                            7,200,000    6,594,192    123,375     0.66%
+UBS Group AG 9.25% PERP                             400,000     430,928       4,933     0.04%
+UBS Group AG 7% PERP                                2,500,000    2,527,700     84,097     0.25%
+
+Taiwan, China
+Evergreen Marine Asia Pte Ltd 5.25% 23042029            2,800,000    2,789,752     27,767     0.28%
+Nanshan Life Pte Ltd 5.875% 17032041                  10,200,000    9,934,698    173,117     1.00%
+
+
+
+
+
+                                                                     - 23 -
+
+=== PDF PAGE 24 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+As at 30 June 2026
+                                                            Holdings/                  Accrued    % of
+                                                      Nominal       Fair value      interest        Net
+DEBT SECURITIES (continued)                                value       USD     USD      Assets
+(Quoted Price)
+Thailand
+Bangkok Bank PCL/Hong Kong 3.733% 25092034          5,500,000      5,233,305      54,751     0.53%
+Bangkok Bank PCL/Hong Kong 5.65% 05072034             100,000       102,639       2,762     0.01%
+Bangkok Bank PCL/Hong Kong 6.056% 25032040          2,000,000      2,030,200      32,299     0.20%
+Muangthai Capital PCL 6.875% 30092028                   400,000       402,432       6,951     0.04%
+Advanced Info Service PCL 4.26% 04032031               2,800,000      2,728,908      38,766     0.27%
+Bangkok Bank PCL/Hong Kong 3.466% 23092036          5,000,000      4,534,000      47,176     0.46%
+GC Treasury Center Co Ltd 4.4% 30032032                3,000,000      2,855,160      33,367     0.29%
+GC Treasury Center Co Ltd 6.5% PERP                    3,500,000      3,476,130      13,271     0.35%
+GC Treasury Center Co Ltd 7.125% PERP                 5,000,000      4,972,900    109,844     0.50%
+Kasikornbank PCL/Hong Kong 4% PERP                  1,000,000       989,190      15,667     0.10%
+Thaioil Treasury Center Co Ltd 6.1% PERP                 5,800,000      5,717,698    163,141     0.57%
+
+United Arab Emirates
+First Abu Dhabi Bank PJSC 5.701% 30122036              2,000,000      2,005,580        312     0.20%
+
+United Kingdom
+Barclays PLC 8.375% PERP                              7,000,000      9,904,857      34,573     0.99%
+Standard Chartered PLC 7.75% PERP                     5,000,000      5,138,450    146,389     0.52%
+Swiss RE Subordinated Finance PLC 3.75% 26032031      1,500,000      1,211,817      11,557     0.12%
+Barclays PLC 6.174% 29072036                          1,500,000      2,020,404      11,110     0.20%
+NatWest Group PLC 7.5% PERP                          7,000,000      9,573,079       1,893     0.96%
+British American Tobacco PLC 4.75% PERP                1,000,000      1,150,898      36,294     0.12%
+HSBC Holdings PLC 6.75%                               6,800,000      6,868,000    123,675     0.69%
+Kistos Holdings PLC 9.875% 18052030                    2,250,000      2,229,885      27,156     0.22%
+NatWest Group PLC 5.908% 03032047                    1,500,000      1,459,425      29,048     0.15%
+Standard Chartered PLC 7%                              3,750,000      3,775,613      16,771     0.38%
+United Kingdom Gilt 4.125% 07032031                     3,000,000      3,951,641                 -     0.40%
+
+United States
+General Motors Co 6.25% 15042035                       4,000,000      4,189,360      52,778     0.42%
+Hyundai Capital America 5.7% 26062030                  4,000,000      4,101,040       3,167     0.41%
+Resorts World Las Vegas LLC / RWLV Capital Inc           1,500,000      1,480,860      54,221     0.15%
+ 8.45% 27072030
+NextEra Energy Capital Holdings Inc 4.496% 15052056      5,000,000      5,637,848      33,086     0.57%
+American Electric Power Co Inc 5.8% 15032056            2,000,000      1,988,340      34,156     0.20%
+CMS Energy Corp 6.5% 02062055                        4,000,000      4,094,480      21,667     0.41%
+Constellation Energy Generation LLC 5% 01022031         2,000,000      1,999,360      41,667     0.20%
+Duke Energy Corp 3.25% 15012082                       1,305,000      1,286,782      19,557     0.13%
+JH North America Holdings Inc 5.875% 31012031           3,400,000      3,414,416      83,784     0.34%
+ORCL 5.35 05/04/33                                     1,000,000       971,110      21,846     0.10%
+Sempra 6.875% 01102054                               2,000,000      2,041,920      34,375     0.21%
+Sierra Pacific Power Co 6.2% 15122055                   2,000,000      1,982,640       5,511     0.20%
+Solventum Corp 5.6% 23032034                          1,000,000      1,022,180      15,244     0.10%
+Southern Co Gas Capital Corp 6.05% 15092056            1,800,000      1,803,780      11,798     0.18%
+Space Exploration Technologies Corp 6.6% 15072046       3,000,000      2,928,450       2,750     0.29%
+Space Exploration Technologies Corp 6.65% 15072056      1,000,000       976,030        924     0.10%
+Vistra Operations Co LLC 4.375% 01052029               1,500,000      1,472,040      10,938     0.15%
+United States Treasury Bill 0% 25082026                   7,000,000      6,960,919                 -     0.70%
+
+                                                                     - 24 -
+
+=== PDF PAGE 25 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+As at 30 June 2026
+                                                                                Accrued    % of
+                                                           Holdings/        Fair value        interest       Net
+DEBT SECURITIES (continued)                     Nominal value        USD      USD    Assets
+(Quoted Price)
+United States (continued)
+Fannie Mae Pool MA5735                               4,109,978       4,127,478       18,837    0.41%
+Ginnie Mae II Pool MB0147                              3,537,285       3,567,684       16,213    0.36%
+Fannie Mae Pool MA5879                               6,324,123       6,351,297       28,986    0.64%
+Ginnie Mae II Pool MB0092                              5,904,872       5,956,309       27,064    0.60%
+Ginnie Mae II Pool MB0814                              5,194,100       5,225,347       23,806    0.52%
+Ginnie Mae II Pool MB1069                            12,950,738      12,446,874       48,565    1.25%
+United States Treasury Bill 0% 09072026                10,000,000       9,991,970                  -    1.00%
+United States Treasury Note/Bond 3.875%                4,000,000       3,939,375       26,114    0.40%
+ 30042031
+                                                                  990,392,716               99.43%
+FOREIGN CURRENCY FORWARD CONTRACTS
+ Buy CNH/USD - Goldman Sachs                     3,274,650,000       (479,848)                (0.05%)
+ Buy GBP/USD - Goldman Sachs                         4,420,000         (18,456)                                  -
+ Buy HKD/USD - Goldman Sachs                       63,700,000         (21,216)                                  -
+ Sell AUD/USD - Goldman Sachs                       73,510,000        569,942                0.06%
+ Sell CNH/USD - Goldman Sachs                       38,000,000           9,996                                  -
+ Sell EUR/USD - Goldman Sachs                       66,522,000       1,852,358                0.19%
+ Sell GBP/USD - Goldman Sachs                       20,120,000        335,751                0.03%
+ Sell HKD/USD - Goldman Sachs                       21,930,000           1,093                                  -
+ Sell SGD/USD - Goldman Sachs                         2,450,000         26,184                                  -
+                                                                       2,275,804                0.23%
+
+Total investments                                                   992,668,520               99.66%
+
+Other net assets                                                        3,085,400                0.34%
+
+Net assets attributable to unitholders                                  995,753,920              100.00%
+
+Total investments, at cost                                            1,000,683,058
+
+
+
+
+
+                                                                     - 25 -
+
+=== PDF PAGE 26 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+STATEMENT OF MOVEMENTS IN PORTFOLIO HOLDINGS (UNAUDITED)
+
+For the period ended 30 June 2026
+                               % of Net Assets      % of Net Assets
+                                            As at 30 June 2026   As at 31 December 2025
+
+ Debt Securities
+ (By Country of Risk)
+
+  Australia                                              10.33%                10.50%
+  Austria                                                 0.60%                 0.29%
+  Belgium                                                0.36%                 0.14%
+  Bermuda                                               0.10%                                     -
+  Brazil                                                  0.16%                 0.12%
+  Canada                                                0.26%                 0.11%
+  Chile                                                  0.75%                 0.25%
+  China                                                10.44%                11.81%
+  Colombia                                               0.35%                 0.40%
+  Cyprus                                                                                          -                 0.15%
+  France                                                 2.08%                 1.29%
+  Germany                                               1.06%                 0.91%
+  Greece                                                0.12%                 0.13%
+  Hong Kong                                             6.27%                 6.05%
+  India                                                  3.60%                 2.92%
+  Indonesia                                              5.60%                 4.11%
+  Ireland                                                 0.30%                 0.44%
+  Israel                                                  0.13%                 0.18%
+  Italy                                                   0.29%                 0.27%
+ Japan                                                 17.07%                15.73%
+ Macau                                                 1.38%                 1.03%
+ Malaysia                                               0.79%                 0.94%
+ Mexico                                                 0.65%                 0.27%
+ Moldova                                                0.09%                 0.11%
+ Mongolia                                               0.15%                 0.17%
+ Morocco                                                0.21%                 0.24%
+ Netherlands                                             0.80%                 1.00%
+ New Zealand                                            0.20%                 0.28%
+ Norway                                                                                          -                 0.12%
+ Peru                                                   0.18%                                     -
+ Philippines                                              0.58%                 1.32%
+ Poland                                                 0.57%                 0.67%
+ Portugal                                                0.06%                 0.21%
+ Qatar                                                                                             -                 0.17%
+ Romania                                                0.21%                 0.55%
+ Saudi Arabia                                            2.83%                 3.60%
+ Singapore                                               0.78%                 0.41%
+ South Africa                                             0.40%                                     -
+ South Korea                                             8.35%                12.45%
+ Spain                                                  0.79%                 1.02%
+
+
+
+
+
+                                                                     - 26 -
+
+=== PDF PAGE 27 ===
+GAOTENG ASIAN INCOME FUND
+(A sub-fund of GaoTeng WeFund)
+
+STATEMENT OF MOVEMENTS IN PORTFOLIO HOLDINGS (UNAUDITED)
+
+For the period ended 30 June 2026
+                               % of Net Assets      % of Net Assets
+                                            As at 30 June 2026   As at 31 December 2025
+
+ Debt Securities (continued)
+ (By Country of Risk)
+
+  Switzerland                                             0.95%                 0.27%
+  Taiwan, China                                           1.28%                 1.29%
+  Thailand                                               3.32%                 2.11%
+  Turkey                                                                                          -                 0.47%
+  United Arab Emirates                                     0.20%                 0.70%
+  United Kingdom                                         4.75%                 5.80%
+  United States                                          10.04%                 7.67%
+  Foreign Currency Forward Contracts                         0.23%                 0.16%
+  Total investments                                       99.66%                98.83%
+  Other Assets                                            0.34%                 1.17%
+                                                      100.00%               100.00%
+
+
+
+
+
+                                                                     - 27 -

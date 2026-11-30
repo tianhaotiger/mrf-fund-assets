@@ -1,0 +1,47 @@
+0.0807	0.1006	E FUND (HK) SELECT BOND FUND
+0.0938	0.0985	(A sub-fund of E Fund Selection Investment Series)
+0.1205	0.1006	NOTES TO THE FINANCIAL STATEMENTS
+0.1477	0.1006	31 December 2025
+0.1890	0.1006	1.
+0.1896	0.1581	THE FUND AND THE SUB-FUND
+0.2182	0.1581	E Fund Selection Investment Series (the &Fund") was constituted as an open-ended unit trust
+0.2311	0.1581	established as an umbrella fund under the laws of Hong Kong pursuant to a trust deed dated 14
+0.2446	0.1581	August 2014 and as amended and supplemented from time to time. E Fund (HK) Select Bond Fund
+0.2587	0.1581	(the "Sub-Fund") is a Sub-Fund under the Fund. The Sub-Fund has changed its name from E Fund
+0.2712	0.1580	Select Bond Fund to E Fund (HK) Select Bond Fund with effect from 1 August 2018.
+0.3000	0.1561	The manager of the Fund is E Fund Management (Hong Kong) Co., Limited (the "Manager") and the
+0.3125	0.1561	trustee is ICBC (Asia) Trustee Company Limited (the "Trustee"). The custodian is Industrial and
+0.3271	0.1581	Commercial Bank of China (Asia) Limited (the "Custodian") and the Qualified Foreign Investors (the
+0.3401	0.1540	"QFI") custodian is China Construction Bank Corporation (the "QFI Custodian").
+0.3673	0.1560	The Fund and the Sub-Fund have been authorised by the Securities and Futures Commission of Hong
+0.3802	0.1581	Kong (the "SFC") under section 104(1) of the Hong Kong Securities and Futures Ordinance and are
+0.3939	0.1561	required to comply with the SFC Code. Authorisation by the SFC does not imply official approval or
+0.4070	0.1560	recommendation. The Sub-Fund was launched on 16 December 2016. As at 31 December 2025,
+0.4212	0.1560	the Fund has two Sub-Funds namely E Fund (HK) Select Bond Fund and E Fund (HK) China Equity
+0.4357	0.1560	Dividend Fund (the "Sub-Funds"), in respect of which separate class of unit was issued.
+0.4629	0.1561	The investment objective of the Sub-Fund is to achieve long term capital growth through investing
+0.4759	0.1561	globally in a portfolio consisting primarily of investment grade debt securities denominated in offshore
+0.4913	0.1540	Renminbi ("RMB"), United States dollars ("USD"), Euro dollars or Hong Kong dollars ("HKD") which
+0.5038	0.1561	aim to generate a steady flow of income in addition to capital appreciation for the Sub-Fund.
+0.5318	0.1560	The Manager has made an application with the China Securities Regulatory Commission (the "CSRC")
+0.5457	0.1540	for offering the Sub-Fund to investors in Mainland China under the Mainland-Hong Kong Mutual
+0.5611	0.1540	Recognition of Funds regime. The Manager may issue Class M (RMB), Class M (hedged RMB) and
+0.5734	0.1561	Class M (USD) Units in due course subject to applicable laws and regulations. Class M (RMB), Class
+0.5870	0.1540	M (hedged RMB) and Class M (USD) Units will be available to investors in Mainland China (will be
+0.6016	0.1520	temporarily not offered to individual investors) only and will not be offered in Hong Kong.
+0.6424	0.0924	2.1
+0.6424	0.1520	BASIS OF PREPARATION
+0.6700	0.1520	The financial statements have been prepared in accordance with HKFRS Accounting Standards which
+0.6840	0.1520	include all Hong Kong Financial Reporting Standards, Hong Kong Accounting Standards (HKASs®)
+0.6974	0.1519	and Interpretations issued by the Hong Kong Institute of Certified Public Accountants ("HKICPA).
+0.7238	0.1540	The financial statements of the Sub-Fund have been prepared in accordance with HKFRS Accounting
+0.7372	0.1540	Standards as issued by the HKICPA and the relevant disclosure provisions of the Trust Deeds and
+0.7512	0.1519	the relevant disclosure provisions specified in Appendix E to the SFC Code.
+0.7783	0.1540	The financial statements have been prepared on a historical basis, except for financial assets and
+0.7922	0.1478	liabilities at fair value through profit or loss ("FVPL) that have been measured at fair value. The
+0.8051	0.1519	financial statements are presented in USD and all values are rounded to the nearest USD except
+0.8190	0.1520	where otherwise indicated.
+0.8467	0.1520	Certain prior year balances are adjusted to conform with current year presentation. This change in
+0.8606	0.1520	presentation does not affect previously reported net asset attributable to the unitholders as at 31
+0.8737	0.1494	December 2024.
+0.9368	0.4660	- 13 -
