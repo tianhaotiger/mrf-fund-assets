@@ -1,0 +1,283 @@
+{
+  "purpose": "Find one fixed 0/1 share-class subset that tracks a monthly reference series, with at least one chosen class per in-scope fund.",
+  "available_solver": {
+    "library": "scipy.optimize.milp",
+    "scipy_version": "1.17.1",
+    "engine": "HiGHS",
+    "helper_script": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_fit/fit_binary.py"
+  },
+  "current_snapshot_feasibility": {
+    "active_funds": 49,
+    "active_classes": 180,
+    "classes_with_share_assets": 116,
+    "funds_without_any_share_assets": [
+      {
+        "fund_id": "FS00009SFB",
+        "fund_name": "东亚联丰环球股票基金",
+        "share_count": 2,
+        "sec_ids": [
+          "F00001MFTQ",
+          "F00001MFTR"
+        ]
+      },
+      {
+        "fund_id": "FS0000HK4V",
+        "fund_name": "华夏精选人民币投资级别收益基金",
+        "share_count": 4,
+        "sec_ids": [
+          "F0000288VG",
+          "F0000288VH",
+          "F0000288VA",
+          "F0000288VF"
+        ]
+      },
+      {
+        "fund_id": "FS0000E6PF",
+        "fund_name": "华夏精选固定收益配置基金",
+        "share_count": 3,
+        "sec_ids": [
+          "F00001CRM9",
+          "F00001CRM6",
+          "F00001CRM7"
+        ]
+      },
+      {
+        "fund_id": "FS0000DHNC",
+        "fund_name": "惠理亚洲股债收益基金",
+        "share_count": 4,
+        "sec_ids": [
+          "F00002KFL5",
+          "F00002KFL6",
+          "F00002KFL4",
+          "F00002KFL3"
+        ]
+      },
+      {
+        "fund_id": "FS0000CMDU",
+        "fund_name": "中银香港全天候亚洲债券基金",
+        "share_count": 3,
+        "sec_ids": [
+          "F00000XG23",
+          "F00001N8YS",
+          "F00001N8YT"
+        ]
+      },
+      {
+        "fund_id": "FS0000CGXP",
+        "fund_name": "南方东英精选美元债券基金",
+        "share_count": 1,
+        "sec_ids": [
+          "F00001LWDH"
+        ]
+      },
+      {
+        "fund_id": "FSHKG05HDB",
+        "fund_name": "中银香港环球股票基金",
+        "share_count": 2,
+        "sec_ids": [
+          "F00001CKG1",
+          "F00001T8JH"
+        ]
+      },
+      {
+        "fund_id": "FS0000D18L",
+        "fund_name": "东亚联丰亚洲策略债券基金",
+        "share_count": 2,
+        "sec_ids": [
+          "F00001MFGI",
+          "F00001CWQS"
+        ]
+      },
+      {
+        "fund_id": "FSHKG05HDE",
+        "fund_name": "中银香港香港股票基金",
+        "share_count": 1,
+        "sec_ids": [
+          "F00001CKG2"
+        ]
+      },
+      {
+        "fund_id": "FSUSA0BBON",
+        "fund_name": "东方汇理香港灵活配置均衡基金",
+        "share_count": 4,
+        "sec_ids": [
+          "F00001SKRI",
+          "F00001SKRH",
+          "F00001SKRK",
+          "F00001SKRJ"
+        ]
+      },
+      {
+        "fund_id": "FS0000H77Z",
+        "fund_name": "富达环球投资基金香港债券基金",
+        "share_count": 2,
+        "sec_ids": [
+          "F00001SZG7",
+          "F00001SZG8"
+        ]
+      },
+      {
+        "fund_id": "FS00009JKU",
+        "fund_name": "东亚联丰亚太区多元收益基金",
+        "share_count": 1,
+        "sec_ids": [
+          "F000011G0E"
+        ]
+      },
+      {
+        "fund_id": "FS0000DUNA",
+        "fund_name": "弘收高收益波幅管理债券基金",
+        "share_count": 7,
+        "sec_ids": [
+          "F00001AD2C",
+          "F00001A1ZY",
+          "F00001AD2E",
+          "F00001AD2D",
+          "F00001A1ZZ",
+          "F00001A1ZW",
+          "F00001AD2B"
+        ]
+      },
+      {
+        "fund_id": "FSUSA0BBOM",
+        "fund_name": "东方汇理香港灵活配置平稳基金",
+        "share_count": 4,
+        "sec_ids": [
+          "F00001SKRF",
+          "F00001SKRD",
+          "F00001SKRG",
+          "F00001SKRE"
+        ]
+      },
+      {
+        "fund_id": "FS0000D6WK",
+        "fund_name": "易方达（香港）中国股票股息基金",
+        "share_count": 1,
+        "sec_ids": [
+          "F00002KKYJ"
+        ]
+      },
+      {
+        "fund_id": "FS0000IR58",
+        "fund_name": "太平大中华新动力股票基金",
+        "share_count": 1,
+        "sec_ids": [
+          "F00002K40W"
+        ]
+      },
+      {
+        "fund_id": "FS0000FHCG",
+        "fund_name": "兴证国际中国核心资产基金",
+        "share_count": 1,
+        "sec_ids": [
+          "F00001D4FK"
+        ]
+      },
+      {
+        "fund_id": "FS0000ABUL",
+        "fund_name": "中银香港全天候香港股票基金",
+        "share_count": 1,
+        "sec_ids": [
+          "F00000UEIM"
+        ]
+      },
+      {
+        "fund_id": "FS0000CR48",
+        "fund_name": "博时精选新兴市场债券基金",
+        "share_count": 4,
+        "sec_ids": [
+          "F0000152XW",
+          "F0000152XU",
+          "F0000152XX",
+          "F0000152XV"
+        ]
+      },
+      {
+        "fund_id": "FS0000CFSJ",
+        "fund_name": "东亚联丰中国债券精选基金",
+        "share_count": 1,
+        "sec_ids": [
+          "F00001CWQT"
+        ]
+      },
+      {
+        "fund_id": "FSUSA09OW3",
+        "fund_name": "建银国际国策主导基金",
+        "share_count": 1,
+        "sec_ids": [
+          "F00001ML2J"
+        ]
+      }
+    ],
+    "fully_computable_all_fund_subset_possible_from_snapshot": false
+  },
+  "data_gate": [
+    "Use only Net Assets - Share Class or the website fundClassSizes sequence as the asset amount for a class. fundSizes is the entire portfolio and cannot replace missing class assets.",
+    "Choose the analysis time window before optimizing. Require actual month-end data for every selected class in every included month, except documented structural pre-inception/pre-MRF-eligibility zeros.",
+    "An empty or missing value is unknown, not zero. A class with a missing post-inception month cannot enter a complete-case fit over that window.",
+    "A zero before confirmed share-class inception is structural and valid. If using mainland-eligible assets, the MRF registration/sale start date also matters. Inception alone does not prove the class was eligible for MRF at that time.",
+    "Convert every class using month-end exchange rates appropriate to the actual asset reporting currency and month. Retain native amount, native currency, rate, rate date and RMB result. Share denomination and statement asset currency can differ.",
+    "Deduplicate by true SecID/share class. Exclude virtual currency-quotation duplicates unless proved to be separately issued assets.",
+    "Preserve currently inactive/pending website MRF records separately. Use 49 confirmed Active funds for the requested current universe unless parent chooses a separately labeled historical universe.",
+    "Current MRF labels can create survivorship and point-in-time universe bias in historical fits. Do not describe a current-survivor reconstruction as the full historical registered universe."
+  ],
+  "objective": {
+    "decision_variables": "x_i in {0,1}, fixed for all months",
+    "coverage_constraint": "For every in-scope fund g, sum(x_i for i in g) >= 1",
+    "fitted_total": "a_t = sum_i A_ti * x_i",
+    "primary_objective": "minimize mean_t(abs(a_t - SAFE_t) / abs(SAFE_t)) for positive nonzero SAFE targets",
+    "implementation": "Introduce nonnegative u_t and constrain -u_t <= sum_i(A_ti/SAFE_t)*x_i - 1 <= u_t. Minimize mean(u_t).",
+    "why_relative": "Gives comparable weight to months with different target levels instead of allowing the largest recent target to dominate.",
+    "not_allowed": [
+      "arbitrary continuous allocation weights",
+      "month-by-month changes in share selection",
+      "using a single current AUM snapshot for multiple historical months",
+      "filling missing class assets with zero",
+      "scaling the selected total by an unrequested fitted multiplier or intercept"
+    ],
+    "zero_or_negative_target_rule": "If any target is zero/nonpositive, define and disclose a consistent scale (e.g. median positive target) before relative-error optimization. Do not silently divide by a tiny floor."
+  },
+  "coverage_failure_policy": [
+    "If even one fund has no fully observed eligible class in the chosen window, the fully observed all-fund problem is infeasible. State which funds fail and why.",
+    "Do not make it apparently feasible by assigning zero to uncovered classes, by omitting the fund constraint, or by substituting whole-fund AUM.",
+    "A separately labeled partial observed-subset diagnostic can still be fitted, with missing-fund names/counts and residual coverage disclosed. Its sum is an observed subtotal, not a completed all-fund estimate.",
+    "If only quarterly/common report-date observations cover enough funds, fit SAFE at those exact month ends and describe the result as a multi-period quarterly/common-date comparison.",
+    "Unknown-class contribution bounds of zero to whole-fund AUM may give a feasibility envelope. They do not identify missing share assets or establish a fitted complete sum."
+  ],
+  "validation": {
+    "temporal": "Train on earlier months, freeze x, and evaluate later holdout months. Prefer at least 12 training months plus 3-6 holdout months if coverage permits.",
+    "selection_after_validation": "If refitting all months for the final closest-fit subset, disclose that its displayed full-sample fit is in-sample. Keep the training-only frozen-subset validation separate.",
+    "metrics": [
+      "mean absolute relative error",
+      "RMSE in RMB hundred-million units",
+      "maximum absolute monthly relative error",
+      "monthly signed residual",
+      "mean signed relative error",
+      "number of covered months, funds and classes"
+    ],
+    "solver": "Retain status, time limit, optimality gap and dual bound. A time-limited incumbent should be described as best found, not certified globally optimal.",
+    "near_optimal_alternatives": "Constrain mean relative L1 error to primary optimum plus a disclosed tolerance. Then maximize Hamming distance from the selected subset, or force individual class inclusion/exclusion, to find materially different nearly equivalent subsets.",
+    "stability_interpretation": "Class inclusion across a small alternative set is a consistency diagnostic, not a probability or proof of actual mainland ownership.",
+    "identifiability": "With more eligible classes than observed months, correlated classes can create many equivalent combinations. One low-error integer solution cannot establish unique share-class attribution."
+  },
+  "interpretation": {
+    "SAFE_scope": "Cumulative net outward remittance is a cumulative cross-border net flow. Fund net assets include investment returns, distributions, fees and FX effects. Treat the fitted subset as an asset-scale proxy tracking that flow reference.",
+    "do_not_claim": [
+      "recovered actual mainland investor holdings",
+      "statistically unique true MRF share-class mapping",
+      "out-of-sample evidence for a subset optimized using all shown months",
+      "current AUM when the latest available class amount is old"
+    ]
+  },
+  "toy_checks": {
+    "exact_known_subset": [
+      1,
+      0,
+      1
+    ],
+    "zero_error_recovered": true,
+    "missing_values_rejected": true,
+    "uncovered_expected_fund_rejected": true,
+    "near_optimal_budget_enforced": true
+  }
+}

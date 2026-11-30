@@ -1,0 +1,156 @@
+===PAGE 16===
+                        VALUE PARTNERS CLASSIC FUND
+                                                                                (A Hong Kong Unit Trust)
+
+STATEMENT OF FINANCIAL POSITION
+ASAT31DECEMBER2025
+
+                                                          2025          2024
+                                             Note(s)        US$        US$
+
+Assets
+Current assets
+Financial assets at fair value through profit or
+   loss                                        4(d)    1,067,354,842     815,023,655
+Amounts receivable on sales of investments                    4,630,929      13,604,207
+Amounts receivable on issue of units                           2,292,120        421,644
+Dividends, interest receivables and other
+   receivables                                                 1,269,326        266,028
+Margin deposits                                              21            20
+Cash and cash equivalents                       7(g)       24,849,727      11,322,475
+
+Total assets                                              1,100,396,965     840,638,029
+
+Liabilities
+Current liabilities
+Financial liabilities at fair value through profit or
+   loss                                        4(d)           61,955        389,341
+Amounts payable on purchase of investments                    63,514      12,523,739
+Amounts payable on redemption of units                      3,343,444       2,574,468
+Management fees payable                                    1,112,630        815,008
+Distributions payable to unitholders                             98,078        132,545
+Performance fees payable                       7(g)           95,289               –
+Accruals and other payables                                   238,135        178,568
+
+Total liabilities (excluding net assets
+  attributable to unitholders)                               5,013,045      16,613,669
+
+Net assets attributable to unitholders      6      1,095,383,920     824,024,360
+
+
+
+Signed by:
+Value Partners Hong Kong Limited, Manager
+
+
+HSBC Institutional Trust Services (Asia) Limited, Trustee
+
+
+
+
+The notes on pages 22 to 59 are an integral part of these financial statements.
+
+
+                             ANNUAL REPORT 2025
+                                                               For the year ended 31 December 2025                              15
+===PAGE 49===
+ VALUE PARTNERS CLASSIC FUND
+  (A Hong Kong Unit Trust)
+
+ NOTES TO THE FINANCIAL STATEMENTS (Continued)
+
+ 6   REDEEMABLE UNITS (Continued)
+
+ Number of units in issue
+
+ Number of units and the net asset value per unit at the reporting date was as follows:
+
+                                                           2025          2024
+
+ Number of units
+ A Units                                                     537,854        549,174
+ B Units                                                     794,643        901,667
+ C Units AUD Hedged                                          2,007,810       2,543,306
+ C Units CAD Hedged                                          625,495        576,315
+ C Units HKD Hedged                                          2,797,974       4,136,232
+ C Units MDis HKD                                           16,399,238      24,800,613
+ C Units MDis RMB                                            207,074        347,091
+ C Units MDis RMB Hedged                                    6,310,076      10,205,652
+ C Units MDis USD                                             2,374,160       3,103,194
+ C Units NZD Hedged                                         490,468        558,453
+ C Units RMB                                                 466,644        526,529
+ C Units RMB Hedged                                          3,406,178       4,718,710
+ C Units USD                                                14,203,395      16,417,790
+ D Units USD                                                 235,802               –
+ D Units AUD Hedged                                         125,581               –
+ D Units CAD Hedged                                             9,261               –
+ D Units HKD                                                 591,396               –
+ D Units MDis HKD                                            516,994               –
+ D Units MDis RMB Hedged                                      79,262               –
+ D Units MDis USD                                            106,195               –
+ D Units NZD Hedged                                         153               –
+ D Units RMB Hedged                                         187,785               –
+ P Units RMB Hedged                                        55,277,851      26,640,857
+ P Units RMB Unhedged                                      11,978,977       1,678,130
+ P Units HKD                                                   83,005               –
+ P Units USD                                                 913,327          61,612
+  X Units                                                     704           3,975
+  Z Units                                                     212,020        106,000
+
+
+
+
+
+    ANNUAL REPORT 2025
+         For the year ended 31 December 202548
+===PAGE 50===
+                        VALUE PARTNERS CLASSIC FUND
+                                                                                (A Hong Kong Unit Trust)
+
+NOTES TO THE FINANCIAL STATEMENTS (Continued)
+
+6   REDEEMABLE UNITS (Continued)
+
+Number of units in issue (Continued)
+
+Number of units and the net asset value per unit at the reporting date was as follows:
+(Continued)
+
+                                                         2025          2024
+
+Net asset value per unit
+A Units                                               USD507.30     USD368.77
+B Units                                               USD218.86     USD159.89
+C Units AUD Hedged                                    AUD18.95      AUD14.17
+C Units CAD Hedged                                     CAD19.75      CAD14.77
+C Units HKD Hedged                                    HKD17.29      HKD12.84
+C Units MDis HKD                                      HKD10.41       HKD7.78
+C Units MDis RMB                                     RMB10.90       RMB8.58
+C Units MDis RMB Hedged                               RMB9.65       RMB7.33
+C Units MDis USD                                       USD10.45       USD7.83
+C Units NZD Hedged                                    NZD20.26      NZD15.23
+C Units RMB                                          CNH19.67      RMB15.14
+C Units RMB Hedged                                   RMB17.48      RMB13.17
+C Units USD                                            USD27.38      USD20.00
+D Units USD                                           USD12.04               –
+D Units AUD Hedged                                    AUD11.90               –
+D Units CAD Hedged                                     CAD11.86               –
+D Units HKD                                          HKD12.06               –
+D Units MDis HKD                                      HKD11.81               –
+D Units MDis RMB Hedged                               CNH11.62               –
+D Units MDis USD                                       USD11.78               –
+D Units NZD Hedged                                    NZD11.86               –
+D Units RMB Hedged                                   RMB11.71               –
+P Units RMB Hedged                                 RMB12.9312     RMB9.7482
+P Units RMB Unhedged                               RMB14.4144    RMB11.1076
+P Units HKD                                         HKD10.0046               –
+P Units USD                                          USD11.0104     USD8.1294
+X Units                                                USD16.63      USD11.99
+Z Units                                                USD15.01      USD10.91
+
+
+
+
+
+                            ANNUAL REPORT 2025
+                                                               For the year ended 31 December 2025                             49

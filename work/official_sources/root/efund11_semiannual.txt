@@ -1,0 +1,993 @@
+
+---PDF PAGE 1---
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(A sub-fund of E Fund Selection Investment Series, an open-ended unit
+    trust established as an umbrella fund under the laws of Hong Kong)
+
+SEMI-ANNUAL REPORT (UNAUDITED)
+
+For the six months ended 30 June 2026
+
+---PDF PAGE 2---
+                                                                        Semi-Annual Report (Unaudited)
+                                                                     For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+
+CONTENTS
+                                                               Pages
+
+ADMINISTRATION AND MANAGEMENT                                 1
+
+STATEMENT OF FINANCIAL POSITION (UNAUDITED)                     2
+
+STATEMENT OF PROFIT OR LOSS AND OTHER COMPREHENSIVE
+ INCOME (UNAUDITED)                                              3
+
+STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO
+ UNITHOLDERS (UNAUDITED)                                       4 - 7
+
+STATEMENT OF CASH FLOWS (UNAUDITED)                            8
+
+NOTES TO THE FINANCIAL REPORTS (UNAUDITED)                    9 - 11
+
+INVESTMENT PORTFOLIO (UNAUDITED)                             12 - 13
+
+STATEMENT OF MOVEMENTS IN PORTFOLIO HOLDINGS (UNAUDITED)   14 - 18
+
+---PDF PAGE 3---
+                                                                        Semi-Annual Report (Unaudited)
+                                                                     For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+
+ADMINISTRATION AND MANAGEMENT
+
+
+MANAGER AND QFI HOLDER          TRUSTEE
+E Fund Management (Hong Kong) Co., Limited   ICBC (Asia) Trustee Company Limited
+Suites 3501-02, 35/F                              33/F, ICBC Tower
+Two International Finance Centre               3 Garden Road
+8 Finance Street                                    Central, Hong Kong
+Central, Hong Kong
+
+DIRECTORS OF THE MANAGER         CUSTODIAN
+MA Jun (resigned on 02 Mar 2026)                  Industrial and Commercial Bank of China
+LOU Lizhou                                        (Asia) Limited
+WU Xinrong                                      33/F, ICBC Tower
+HUANG Gaohui                            3 Garden Road
+FAN Yue                                           Central, Hong Kong
+WANG Xue
+QIU Yihua
+WU Di
+LIU Shuoling
+
+RQFII CUSTODIAN                   REGISTRAR AND TRANSFER AGENT
+China Construction Bank Corporation           ICBC (Asia) Trustee Company Limited
+No. 25, Financial Street                           33/F, ICBC Tower
+Xicheng District                             3 Garden Road
+Beijing, China                                      Central, Hong Kong
+
+SOLICITORS TO THE MANAGER        AUDITOR
+Deacons                                         Ernst & Young
+5/F, Alexandra House                             27/F, One Taikoo Place
+18 Chater Road                            979 King’s Road
+Central, Hong Kong                            Quarry Bay, Hong Kong
+
+
+
+
+
+                                                             - 1 -
+
+---PDF PAGE 4---
+                                                                       Semi-Annual Report (Unaudited)
+                                                                   For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+
+STATEMENT OF FINANCIAL POSITION (UNAUDITED)
+
+As at 30 June 2026
+
+                                                                    (Unaudited)         (Audited)
+                                                             30 June    31 December
+                                                                2026           2025
+                                                  HKD         HKD
+
+ASSETS
+Financial assets at fair value through profit or loss                    404,925,051     407,765,234
+Dividend and interest receivable                                      3,710,947         460,046
+Amounts due from brokers                                          11,416,762        1,143,219
+Amounts due from the Manager                                       276,947         206,079
+Subscription receivable                                              551,796       11,416,937
+Cash at banks                                                      7,601,796        1,992,907
+Spot foreign exchange receivables                                    2,196,460                        -
+TOTAL ASSETS                                                 430,679,759     422,984,422
+
+LIABILITIES
+Amounts due to brokers                                              4,672,069        2,479,868
+Management fees payable                                           646,666         648,583
+Trustee fees payable                                                  91,158          83,741
+Redemption payable                                                 2,818,145        3,633,071
+Other payables                                                     1,259,164         837,368
+Spot foreign exchange payables                                      2,201,334                        -
+TOTAL LIABILITIES EXCLUDING NET ASSETS
+ ATTRIBUTABLE TO UNITHOLDERS                              11,688,536        7,682,631
+
+NET ASSETS ATTRIBUTABLE TO UNITHOLDERS                  418,991,223     415,301,791
+
+NUMBER OF UNITS IN ISSUE
+Class A (distribution) (HKD)                                         329,572.51       228,823.42
+Class A (accumulation) (HKD)                                       908,993.03       979,221.58
+Class A (accumulation) (USD)                                      1,663,360.04     1,650,450.91
+Class A (accumulation) (RMB)                                      225,503.52       135,045.57
+Class A (distribution) (RMB)                                          16,679.21         4,459.52
+Class I (distribution) (HKD)                                           39,552.72        10,440.59
+Class X (accumulation) (HKD)                                        17,250.91                        -
+Class X (accumulation) (USD)                                       398,759.00       398,759.00
+
+NET ASSETS VALUE PER UNIT
+- Class A (distribution) (HKD)                                  HKD128.37     HKD137.91
+- Class A (accumulation) (HKD)                                HKD141.91     HKD148.83
+- Class A (accumulation) (USD)                                 USD12.58      USD13.29
+- Class A (accumulation) (RMB)                               RMB116.79     RMB126.46
+- Class A (distribution) (RMB)                                 RMB109.36     RMB121.33
+- Class I (distribution) (HKD)                                   HKD131.64     HKD141.22
+- Class X (accumulation) (HKD)                                 HKD85.25                        -
+- Class X (accumulation) (USD)                                 USD14.19      USD14.86
+
+
+
+
+
+                                      2
+
+---PDF PAGE 5---
+                                                                       Semi-Annual Report (Unaudited)
+                                                                   For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+STATEMENT OF PROFIT OR LOSS AND OTHER COMPREHENSIVE INCOME (UNAUDITED)
+
+For the period ended 30 June 2026
+                                                               30 June          30 June
+                                                                  2026             2025
+                                                    HKD          HKD
+
+ INCOME
+ Dividend income                                                    12,796,437          8,499,082
+ Interest income on bank deposits                                       705            10,353
+ Net gains on financial assets at fair value through profit or loss           (32,061,102)        52,848,403
+ Foreign exchange differences                                           37,822            76,842
+ Other income                                                       548,966           131,173
+                                                                      (18,677,172)        61,565,853
+
+ EXPENSES
+ Management fees                                                      (3,932,139)         (2,207,238)
+ Administration expenses                                                   (73,032)            (71,219)
+ Trustee fees                                                            (267,795)          (154,229)
+ Custodian fees                                                            (65,952)            (43,014)
+ Accounting fees                                                           (31,258)            (31,235)
+ Auditor’s remuneration                                                  (285,822)          (193,883)
+ Brokerage fees                                                         (2,143,050)          (999,771)
+ Transaction costs                                                      (1,738,839)          (787,221)
+ Bank charges                                                           (178,860)            (77,220)
+ Professional fees                                                       (285,534)          (396,712)
+ Other expenses                                                         (318,390)          (191,589)
+                                                                        (9,320,671)         (5,153,331)
+
+ OPERATING (LOSS)/PROFIT                                        (27,997,843)        56,412,522
+
+ Distributions to unitholders                                              (1,115,518)          (802,624)
+
+ (LOSS)/PROFIT BEFORE TAX                                       (29,113,361)        55,609,898
+
+ Withholding taxes                                                       (382,578)          (393,366)
+
+ (DECREASE)/INCREASE IN NET ASSETS ATTRIBUTABLE TO
+  UNITHOLDERS                                                    (29,495,939)        55,216,532
+
+
+
+
+
+                                      3
+
+---PDF PAGE 6---
+                                                                                                                                   Semi-Annual Report (Unaudited)
+                                                                                                                                  For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+
+STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (UNAUDITED)
+
+For the period ended 30 June 2026
+
+
+                                                                  Class A                 Class A                Class A             Class A           Class A
+                                                                              (distribution)           (accumulation)          (accumulation)       (accumulation)        (distribution)
+                                                            (HKD)                (HKD)               (USD)            (RMB)          (RMB)
+                                                HKD              HKD             HKD           HKD         HKD
+         At 1 January 2026                                      31,557,813            145,741,047           170,755,853          19,044,362          603,370
+         Subscription of units                                    23,173,250             66,965,208             94,702,471          29,015,755         4,752,746
+        Redemption of units                                       (8,205,049)             (76,526,996)            (89,246,415)         (14,184,264)        (2,886,335)
+        Net Subscription/(Redemption)                           14,968,201              (9,561,788)              5,456,056          14,831,491         1,866,411
+
+        Decrease in net assets attributable to unitholders
+           during the period                                       (4,216,909)              (7,175,358)            (12,116,080)           (3,453,083)         (362,686)
+
+
+         At 30 June 2026                                       42,309,105            129,003,901           164,095,829          30,422,770         2,107,095
+
+
+                                                                             Unit                      Unit                     Unit                  Unit               Unit
+         At 1 January 2026                                      228,823.42             979,221.58           1,650,450.91          135,045.57          4,459.52
+         Subscription of units                                    158,463.52             417,362.26             837,505.57          185,493.28         33,269.29
+        Redemption of units                                       (57,714.43)             (487,590.81)            (824,596.44)           (95,035.33)        (21,049.60)
+
+         At 30 June 2026                                       329,572.51             908,993.03           1,663,360.04          225,503.52         16,679.21
+
+
+
+
+
+                                                             4
+
+---PDF PAGE 7---
+                                                                                                                                   Semi-Annual Report (Unaudited)
+                                                                                                                                  For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+
+STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (UNAUDITED) (continued)
+
+For the period ended 30 June 2026
+
+                                                                    Class I                Class X                 Class X
+                                                                               (distribution)         (accumulation)           (accumulation)
+                                                             (HKD)             (HKD)                (USD)                 Total
+                                                 HKD           HKD              HKD           HKD
+       At 1 January 2026                                           1,474,453                                -             46,124,893         415,301,791
+       Subscription of units                                         3,915,000             1,710,000                                  -         224,234,430
+      Redemption of units                                                                         -                                -                                  -        (191,049,059)
+                                                                                                                                                                                -      Net Subscription                                            3,915,000             1,710,000                                 33,185,371
+
+      Decrease in net assets attributable to unitholders
+       during the period                                              (182,424)              (239,326)              (1,750,073)         (29,495,939)
+
+
+       At 30 June 2026                                            5,207,029             1,470,674             44,374,820         418,991,223
+
+
+                                                                              Unit                     Unit                      Unit
+       At 1 January 2026                                           10,440.59                                -             398,759.00
+       Subscription of units                                         29,112.13             17,250.91                                  -
+      Redemption of units                                                                         -                                -                                  -
+      Net Subscription/(Redemption)                               29,112.13             17,250.91                                  -
+
+
+       At 30 June 2026                                            39,552.72             17,250.91             398,759.00
+
+
+
+
+
+                                                             5
+
+---PDF PAGE 8---
+                                                                                                                                   Semi-Annual Report (Unaudited)
+                                                                                                                                  For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+
+STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (UNAUDITED)
+
+For the period ended 30 June 2025
+
+
+                                                                  Class A                 Class A                Class A             Class A           Class A
+                                                                              (distribution)           (accumulation)          (accumulation)       (accumulation)        (distribution)
+                                                            (HKD)                (HKD)               (USD)            (RMB)          (RMB)
+                                                HKD              HKD             HKD           HKD         HKD
+         At 1 January 2025                                      32,587,890             99,091,020           115,382,322                             -                         -
+         Subscription of units                                     3,910,697             11,906,364              6,626,513               3,263            3,263
+        Redemption of units                                       (6,705,403)             (25,211,401)            (21,829,343)                             -                         -
+        Net (Redemption)/Subscription                           (2,794,706 )             (13,305,037)            (15,202,830)               3,263            3,263
+
+         Increase in net assets attributable to unitholders
+           during the period                                      5,361,249             18,778,719             22,626,935               333             333
+
+
+         At 30 June 2025                                       35,154,433            104,564,702           122,806,427               3,596            3,596
+
+
+                                                                             Unit                      Unit                     Unit                  Unit               Unit
+         At 1 January 2025                                      320,814.51             944,040.77           1,580,241.44                             -                         -
+         Subscription of units                                     35,558.64             100,972.39              79,723.43               30.00            30.00
+        Redemption of units                                       (64,365.27)             (224,509.13)            (274,644.09)                             -                         -
+
+         At 30 June 2025                                       292,007.88             820,504.03           1,385,320.78               30.00            30.00
+
+
+
+
+
+                                                             6
+
+---PDF PAGE 9---
+                                                                                                                                   Semi-Annual Report (Unaudited)
+                                                                                                                                  For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+
+STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (UNAUDITED) (continued)
+
+For the period ended 30 June 2025
+
+                                                                    Class I                                       Class I             Class X
+                                                                               (distribution)      Class I (distribution)         (accumulation)       (accumulation)
+                                                             (HKD)                (USD)               (USD)             (USD)               Total
+                                                 HKD              HKD             HKD           HKD          HKD
+       At 1 January 2025                                           1,082,749               1,296,724             4,258,389          31,953,139       285,652,233
+       Subscription of units                                                                        -                                  -                                -                             -        22,450,100
+      Redemption of units                                                                         -              (1,019,620)             (5,166,254)                             -       (59,932,021)
+      Net Redemption                                                                              -              (1,019,620)             (5,166,254)                             -       (37,481,921)
+
+      Increase in net assets attributable to unitholders
+       during the period                                            202,440                149,119              907,865           7,189,539        55,216,532
+
+
+       At 30 June 2025                                            1,285,189                426,223                                -          39,142,678       303,386,844
+
+
+                                                                              Unit                      Unit                     Unit                  Unit
+       At 1 January 2025                                           10,440.59               22,350.86            111,358.57          398,759.00
+       Subscription of units                                                                        -                                  -                                -                             -
+      Redemption of units                                                                         -              (16,175.43)           (111,358.57)                             -
+
+
+       At 30 June 2025                                            10,440.59                6,175.43                                -          398,759.00
+
+
+
+
+
+                                                             7
+
+---PDF PAGE 10---
+                                                                          Semi-Annual Report (Unaudited)
+                                                                       For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+STATEMENT OF CASH FLOWS (UNAUDITED)
+
+For the period ended 30 June 2026
+                                                                30 June         30 June
+                                                                  2026            2025
+                                                    HKD         HKD
+
+ CASH FLOWS FROM OPERATING ACTIVITIES
+
+  (Loss)/profit before tax                                                (29,113,361)       55,609,898
+ Adjustments for:
+  Dividend income                                                    (12,796,437)        (8,499,082)
+   Interest income on bank deposits                                             (705)           (10,353)
+  Dividend distribution                                                 1,115,518          802,624
+ Working capital adjustments:
+  Decrease/(increase) in financial assets at fair value through profit
+  or loss                                                              2,840,183       (13,584,703)
+  Increase in amounts due from brokers                                 (10,273,543)        (8,410,698)
+  Increase in amounts due from the Manager                                 (70,868)          (131,173)
+  Increase in spot foreign exchange receivables                           (2,196,460)                         -
+  Increase/(decrease) in amounts due to brokers                          2,192,201        (6,818,783)
+  (Decrease)/increase in management fees payable                            (1,917)             6,379
+  Increase in trustee fees payable                                           7,417             1,181
+  Increase in other payables                                            421,796          319,082
+  Increase in spot foreign exchange payables                             2,201,334                         -
+ Cash flows (used in)/ generated from operations                        (45,674,842)        19,284,372
+ Dividend, net of tax                                                   9,162,846         4,088,414
+ Interest received                                                     817           10,824
+ Net cash flows (used in)/generated from operating activities              (36,511,179)        23,383,610
+
+ CASH FLOWS FROM FINANCING ACTIVITIES
+ Proceeds from issuance of units                                     235,099,571        21,052,098
+ Payments from redemption of units                                   (191,863,985)       (50,380,659)
+ Dividend distribution                                                    (1,115,518)          (802,624)
+ Net cash flows generated from/(used in) financing activities               42,120,068       (30,131,185)
+
+ NET INCREASE/(DECREASE) IN CASH AND CASH
+  EQUIVALENTS                                                     5,608,889        (6,747,575)
+ Cash and cash equivalents at beginning of the period                     1,992,907         8,826,082
+
+ CASH AND CASH EQUIVALENTS AT PERIOD END                     7,601,796         2,078,507
+
+ ANALYSIS OF BALANCE OF CASH AND CASH EQUIVALENTS
+ Cash at banks                                                        7,601,796         2,078,507
+                                                                      7,601,796         2,078,507
+
+
+
+
+
+                                                               - 8 -
+
+---PDF PAGE 11---
+                                                                             Semi-Annual Report (Unaudited)
+                                                                         For the six months ended 30 June 2026
+
+    E FUND (HK) CHINA EQUITY DIVIDEND FUND
+      (a sub-fund of E Fund Selection Investment Series)
+
+    NOTES TO THE FINANCIAL REPORTS (UNAUDITED)
+
+1.   Summary of significant accounting policies
+
+     The principal accounting policies applied in the preparation of these financial statements are set out below.
+     These policies have been consistently applied to the period presented, unless otherwise stated.
+
+       (a)   Basis of preparation
+
+     These unaudited condensed interim financial statements for the six months ended 30 June 2026 have been
+     prepared in accordance with Hong Kong Accounting Standard 34, “Interim financial reporting”. The unaudited
+     condensed interim financial statements should be read in conjunction with the annual financial statements
+       for the year ended 31 December 2025, which have been prepared in accordance with Hong Kong Financial
+      Reporting Standards (“HKFRSs”).
+
+    New and amended standards and interpretations issued but not yet effective
+
+     There are no new standards and amendments to existing standards that are issued, but not yet effective that
+     would be expected to have a significant impact on the Sub-Fund’s financial statements.
+
+
+2.    Net asset value per unit
+
+    A reconciliation of the net assets attributable to unitholders as reported in the statement of financial position
+      to the net assets attributable to unitholders determined for the purposes of processing unit subscriptions
+     and redemptions is provided below:
+
+
+                                                                  30 June     31 December
+                                                                    2026           2025
+                                                      HKD         HKD
+
+       Net assets attributable to unitholders                              418,933,335      415,209,266
+          (calculated in accordance with Sub-Fund’s Trust Deeds)
+       Adjustment for unsettled capital transactions                            57,887           92,525
+       Net asset attributable to unitholders (calculated in accordance        418,991,223      415,301,791
+         with HKFRSs)
+
+
+
+
+
+                                          9
+
+---PDF PAGE 12---
+                                                                             Semi-Annual Report (Unaudited)
+                                                                         For the six months ended 30 June 2026
+
+    E FUND (HK) CHINA EQUITY DIVIDEND FUND
+      (a sub-fund of E Fund Selection Investment Series)
+
+    NOTES TO THE FINANCIAL REPORTS (UNAUDITED) (continued)
+
+2.    Net asset value per unit (continued)
+                                                             30 June 2026
+                                                                         Unit price
+                                                                      (per financial               Published
+                                                                   statements)                   unit price
+      Class A (distribution) (HKD) units
+      Net assets attributable to unitholders per unit               HKD128.37           HKD128.37
+
+      Class A (accumulation) (HKD) units
+      Net assets attributable to unitholders per unit               HKD141.91           HKD141.91
+
+      Class A (accumulation) (USD) units
+      Net assets attributable to unitholders per unit                USD12.58            USD12.58
+
+      Class A (accumulation) (RMB) units
+      Net assets attributable to unitholders per unit               RMB116.79           RMB116.79
+
+      Class A (distribution) (RMB) units
+      Net assets attributable to unitholders per unit               RMB109.36           RMB109.36
+
+      Class I (distribution) (HKD) units
+      Net assets attributable to unitholders per unit               HKD131.64           HKD131.64
+
+      Class X (accumulation) (HKD) units
+      Net assets attributable to unitholders per unit                HKD85.25            HKD85.25
+
+      Class X (accumulation) (USD) units
+      Net assets attributable to unitholders per unit                USD14.19            USD14.19
+
+
+
+
+
+                                         10
+
+---PDF PAGE 13---
+                                                                             Semi-Annual Report (Unaudited)
+                                                                         For the six months ended 30 June 2026
+
+    E FUND (HK) CHINA EQUITY DIVIDEND FUND
+      (a sub-fund of E Fund Selection Investment Series)
+
+    NOTES TO THE FINANCIAL REPORTS (UNAUDITED) (continued)
+
+3.    Net asset value per unit (continued)
+                                                              31 Dec 2025
+                                                                         Unit price
+                                                                      (per financial               Published
+                                                                   statements)                   unit price
+      Class A (distribution) (HKD) units
+      Net assets attributable to unitholders per unit            HKD 137.91         HKD 137.91
+
+      Class A (accumulation) (HKD) units
+      Net assets attributable to unitholders per unit            HKD 148.83         HKD 148.83
+
+      Class A (accumulation) (USD) units
+      Net assets attributable to unitholders per unit             USD 13.29          USD 13.29
+
+      Class A (accumulation) (RMB) units
+      Net assets attributable to unitholders per unit           RMB 126.46        RMB 126.46
+
+      Class A (distribution) (RMB) units
+      Net assets attributable to unitholders per unit           RMB 121.33        RMB 121.33
+
+      Class I (distribution) (HKD) units
+      Net assets attributable to unitholders per unit            HKD 141.22         HKD 141.22
+
+
+      Class X (accumulation) (USD) units
+      Net assets attributable to unitholders per unit             USD 14.86          USD 14.86
+
+
+
+
+
+                                         11
+
+---PDF PAGE 14---
+                                                                       Semi-Annual Report (Unaudited)
+                                                                   For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED)
+
+As at 30 June 2026
+
+                                                 % of net
+                                                                                             assets
+                                                                   Holding/        Fair value     on fair
+                                                      Nominal value        HKD      value
+ LISTED EQUITY SECURITIES
+ Hong Kong
+ Pacific Basin Shipping Ltd                                     1,473,000       3,977,100      0.95
+ COSCO SHIPPING International Hong Kong Co Ltd             2,728,000      14,540,240      3.47
+ Sinopec Kantons Holdings Ltd                                 654,000       2,295,540      0.55
+ China BlueChemical Ltd - H                                 15,730,000      31,617,300      7.55
+ China Communications Services Corp Ltd - H                   2,442,000       9,572,640      2.28
+ Xinhua Winshare Publishing and Media Co Ltd - H                484,000       4,114,000      0.98
+ Sinopec Engineering Group Co Ltd - H                         2,036,500      10,039,945      2.40
+ China Dongxiang Group Co Ltd                              28,605,000       8,724,525      2.08
+ China Yongda Automobiles Services Holdings Ltd              12,432,000       8,702,400      2.08
+ Linklogis Inc - Class B                                        2,310,500       4,274,425      1.02
+ Lonking Holdings Ltd                                         4,038,000      10,498,800      2.51
+ Sany Heavy Equipment International Holdings Co Ltd             303,000       2,011,920      0.48
+ 361 Degrees International Ltd                                 1,022,000       4,108,440      0.98
+ TK Group Holdings Ltd                                       2,210,000       4,375,800      1.04
+ Tongdao Liepin Group                                        4,069,000       8,463,520      2.02
+ Weibo Corp - Class A                                         146,360       8,269,340      1.97
+ China XLX Fertiliser Ltd                                       744,000       6,792,720      1.62
+ Alebund Pharmaceuticals Jiangsu Ltd                           121,300       5,570,096      1.33
+ Anton Oilfield Services Group                                20,132,000      16,709,560      3.99
+ Aux Electric Co Ltd                                           618,600       6,167,442      1.47
+ Busy Ming Group Co Ltd - H                                    25,000       7,790,000      1.86
+ C&D Property Management Group Co Ltd                      2,989,000       7,890,960      1.88
+ CM Energy Tech Co Ltd                                     11,744,000       3,170,880      0.76
+ Chaoju Eye Care Holdings Ltd                                 1,703,500       4,173,575      1.00
+ Cheerwin Group Ltd                                          2,031,000       4,021,380      0.96
+ China East Education Holdings Ltd                             1,738,000       6,361,080      1.52
+ China Lilang Ltd                                             1,193,000       4,056,200      0.97
+ China Oriental Group Co Ltd                                 13,074,000      14,642,880      3.49
+ China Petroleum & Chemical Corp - H                          1,010,000       4,040,000      0.96
+ China Shineway Pharmaceutical Group Ltd                      290,000       2,140,200      0.51
+ Crealights Technology Co Ltd - H                                51,550       9,887,290      2.36
+ Dekon Food And Agriculture Group                             150,100       6,166,108      1.47
+ EEKA Fashion Holdings Ltd                                   404,500       1,953,735      0.47
+ Gpixel Changchun Microelectronics Inc - H                        98,200      10,900,200      2.60
+ Guangshen Railway Co Ltd - H                                3,850,000       7,892,500      1.88
+ Hangzhou Qiandaohu Xunlong Sci-Tech Co Ltd - H                 400          45,600      0.01
+ Hangzhou Tongshifu Cultural & Creative Group Co Ltd - H         119,000       1,995,630      0.48
+ Health & Happiness H&H International Holdings Ltd               368,000       3,746,240      0.89
+ Inkeverse Group Ltd                                          316,000        442,400      0.11
+ Lee & Man Chemical Co Ltd                                   1,020,000       4,284,000      1.02
+ Qingling Motors Co Ltd                                      17,284,000      11,753,120      2.81
+ Shanghai Industrial Holdings Ltd                               336,000       4,126,080      0.98
+ SmarTone Telecommunications Holdings Ltd                    898,000       4,166,720      0.99
+ Stella International Holdings Ltd                                306,000       3,788,280      0.90
+ Texhong International Group Ltd                               2,549,000      15,217,530      3.63
+ Tsaker Chemical Group Ltd                                   4,714,500       4,101,615      0.98
+ Xingda International Holdings Ltd                              2,025,000       2,308,500      0.55
+ Zhejiang Laifual Drive Co Ltd                                    45,800       3,343,400      0.80
+
+                                     12
+
+---PDF PAGE 15---
+                                                                       Semi-Annual Report (Unaudited)
+                                                                   For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (continued)
+
+As at 30 June 2026
+                                                            Holding/
+                                                    Nominal         Fair value  % of net assets
+                                                            value         HKD     on fair value
+ LISTED EQUITY SECURITIES (continued)
+ People's Republic of China
+ Changhong Meiling Co Ltd - B                           1,487,029       4,238,033              1.01
+ Jiangling Motors corp Ltd-B                              491,600       4,675,116              1.12
+ Shandong Chenming Paper Holdings Ltd - B              3,967,589       2,182,174              0.52
+ Shenzhen Cereals Holdings Co Ltd                      1,359,548       4,282,576              1.02
+
+ Singapore
+ China Sunsine Chemical Holdings Ltd                    3,500,800      14,542,438              3.47
+ PC Partner Group Ltd                                  227,700       3,990,619              0.95
+ Zheneng Jinjiang Environment Holding Co Ltd            1,391,100       4,724,172              1.13
+
+ United States
+ Autohome Inc                                           27,871       4,159,231              0.99
+ Hello Group Inc                                         92,825       4,221,965              1.01
+ Sohu.com Ltd                                         104,522       9,934,180              2.37
+ Yalla Group Ltd                                         96,323       4,146,905              0.99
+ Zhihu Inc                                             508,019      12,469,412              2.98
+ Qudian Inc                                            305,170       6,126,374              1.47
+                                                                   404,925,051            96.64
+
+ Total investments (Cost: HKD450,525,531)                             404,925,051            96.64
+
+ Other net assets                                                     14,066,172              3.36
+
+ Total net assets                                                     418,991,223           100.00
+
+
+Source: Bloomberg, E Fund HK
+
+
+
+
+
+                                     13
+
+---PDF PAGE 16---
+                                                                       Semi-Annual Report (Unaudited)
+                                                                    For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+
+STATEMENT OF MOVEMENTS IN PORTFOLIO HOLDINGS (UNAUDITED)
+
+For the period ended 30 June 2026
+                                                  Movements in holdings
+                                            At 1 January                                 At 30 June
+LISTED EQUITY SECURITIES (continued)         2026      Additions       Disposals       2026
+
+Beijing Enterprises Water Group Ltd            1,656,000                   -     (1,656,000)                 -
+China Everbright Water Ltd                                          -     1,626,000     (1,626,000)                 -
+Johnson Electric Holdings Ltd                                       -      309,000       (309,000)                 -
+Pacific Basin Shipping Ltd                     4,453,000      892,000     (3,872,000)   1,473,000
+COSCO SHIPPING International Hong Kong    3,906,000     1,792,000     (2,970,000)   2,728,000
+ Co Ltd
+Sinopec Kantons Holdings Ltd                  742,000      272,000       (360,000)     654,000
+SmarTone Telecommunications Holdings Ltd                  -     1,005,500       (107,500)     898,000
+Sinofert Holdings Ltd                          4,890,000                   -     (4,890,000)                 -
+Shenzhen Cereals Holdings Co Ltd                               -     1,539,148       (179,600)   1,359,548
+Jiangling Motors corp Ltd-B                     413,100      504,700       (426,200)     491,600
+Guangdong      Provincial     Expressway      481,743                   -       (481,743)                 -
+ Development Co Ltd - B
+Angang Steel Co Ltd - H                       1,942,000                   -     (1,942,000)                 -
+China BlueChemical Ltd - H                  11,988,000     6,840,000     (3,098,000)
+                                                                                    15,730,000
+China Communications Services Corp Ltd - H      912,000     2,088,000       (558,000)   2,442,000
+Hainan Meilan International Airport Co Ltd - H      379,000                   -       (379,000)                 -
+Sichuan Expressway Co Ltd - H                 756,000                   -       (756,000)                 -
+Xinhua Winshare Publishing and Media Co                  -      509,000        (25,000)     484,000
+ Ltd - H
+Sinopec Shanghai Petrochemical Co Ltd - H     3,098,000      102,000     (3,200,000)                 -
+Tianjin Pharmaceutical Da Re Tang Group      121,100       72,200       (193,300)                 -
+ Corp Ltd
+China Longyuan Power Group Corp Ltd - H                     -      716,000       (716,000)                 -
+China Datang Corp Renewable Power Co Ltd                  -      259,000       (259,000)                 -
+ - H
+Beijing Jingneng Clean Energy Co Ltd - H       6,576,000                   -     (6,576,000)                 -
+Sinopec Engineering Group Co Ltd - H           549,500     1,823,000       (336,000)   2,036,500
+Dynagreen Environmental Protection Group      786,000      190,000       (976,000)                 -
+ Co Ltd
+Shiyue Daotian Group Co Ltd                   275,100      430,200       (705,300)                 -
+TransThera Sciences Nanjing Inc                                  -       82,000        (82,000)                 -
+China Unicom Hong Kong Ltd                                      -      936,000       (936,000)                 -
+Singamas Container Holdings Ltd              5,878,000     1,914,000     (7,792,000)                 -
+Cheerwin Group Ltd                          1,864,000     1,065,500       (898,500)   2,031,000
+China Mengniu Dairy Co Ltd                    269,000      228,000       (497,000)                 -
+China Shineway Pharmaceutical Group Ltd                     -      587,000       (297,000)     290,000
+China Dongxiang Group Co Ltd                8,763,000   20,134,000       (292,000)
+                                                                                    28,605,000
+China Lilang Ltd                                                        -     1,473,000       (280,000)   1,193,000
+China Modern Dairy Holdings Ltd               3,386,000     2,640,000     (6,026,000)                 -
+China   Yongda   Automobiles   Services    4,532,500     9,371,000     (1,471,500)  12,432,000
+ Holdings Ltd
+
+
+
+
+
+                                     14
+
+---PDF PAGE 17---
+                                                                       Semi-Annual Report (Unaudited)
+                                                                    For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+
+STATEMENT OF MOVEMENTS IN PORTFOLIO HOLDINGS (UNAUDITED) (continued)
+
+For the period ended 30 June 2026
+                                                  Movements in holdings
+                                            At 1 January                                 At 30 June
+LISTED EQUITY SECURITIES (continued)         2026      Additions       Disposals       2026
+
+China Youran Dairy Group Ltd                                      -     1,660,000     (1,660,000)                 -
+Lee & Man Paper Manufacturing Ltd            1,451,000     3,948,000     (5,399,000)                 -
+Linklogis Inc - Class B                                                 -     4,746,000     (2,435,500)   2,310,500
+Lonking Holdings Ltd                          988,000     4,779,000     (1,729,000)   4,038,000
+PC Partner Group Ltd                          967,300      427,600     (1,167,200)     227,700
+Sany   Heavy   Equipment    International      582,000      392,000       (671,000)     303,000
+ Holdings Co Ltd
+Stella International Holdings Ltd                                    -      368,000        (62,000)     306,000
+Texhong International Group Ltd               1,669,500     1,643,000       (763,500)   2,549,000
+361 Degrees International Ltd                                      -     1,022,000                      -   1,022,000
+TK Group Holdings Ltd                        1,514,000      806,000       (110,000)   2,210,000
+Tongdao Liepin Group                        2,429,400     2,686,000     (1,046,400)   4,069,000
+Weibo Corp - Class A                           45,840      134,920        (34,400)     146,360
+China XLX Fertiliser Ltd                       1,164,000      780,000     (1,200,000)     744,000
+Autohome Inc                                  45,882       46,573        (64,584)      27,871
+Cheetah Mobile Inc                                                    -       29,360        (29,360)                 -
+Hello Group Inc                               119,327      128,582       (155,084)      92,825
+HUYA Inc                                                                 -       68,524        (68,524)                 -
+JOYY Inc                                       8,117        1,195          (9,312)                 -
+Qudian Inc                                   305,391      272,835       (273,056)     305,170
+Sohu.com Ltd                                121,766       19,811        (37,055)     104,522
+Yalla Group Ltd                                                          -       96,323                       -     96,323
+Zhihu Inc                                     518,275      252,252        (262,508)    508,019
+C&D Property Management Group Co Ltd                       -    2,989,000                       -   2,989,000
+Kingboard Holdings Ltd                                                -      201,500        (201,500)                -
+China Sanjiang Fine Chemicals Co Ltd            930,000      649,000      (1,579,000)                -
+Knowledge Atlas Technology JSC Ltd - H                        -        4,200           (4,200)                -
+Shenzhen Edge Medical Co Ltd - H                                -        9,200           (9,200)                -
+Hua Medicine                                                            -      925,500        (925,500)                -
+Nine Dragons Paper Holdings Ltd                                  -    2,602,000      (2,602,000)                -
+GigaDevice Semiconductor Inc - H                                 -        1,400           (1,400)                -
+Brilliance China Automotive Holdings Ltd         3,602,000    1,660,000      (5,262,000)                -
+Qingling Motors Co Ltd                       13,534,000    7,446,000      (3,696,000)  17,284,000
+Tiangong International Co Ltd                  1,364,000    2,616,000      (3,980,000)                -
+CIMC Enric Holdings Ltd                                              -      542,000        (542,000)                -
+Shanghai Longcheer Technology Co Ltd                         -       19,700         (19,700)                -
+Sinotruk Hong Kong Ltd                                               -      182,500        (182,500)                -
+China Aircraft Leasing Group Holdings Ltd                       -      471,500        (471,500)                -
+JNBY Design Ltd                                                        -      150,500        (150,500)                -
+
+
+
+
+
+                                     15
+
+---PDF PAGE 18---
+                                                                       Semi-Annual Report (Unaudited)
+                                                                    For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+
+STATEMENT OF MOVEMENTS IN PORTFOLIO HOLDINGS (UNAUDITED) (continued)
+
+For the period ended 30 June 2026
+
+                                                  Movements in holdings
+                                            At 1 January                                 At 30 June
+LISTED EQUITY SECURITIES (continued)         2026      Additions       Disposals       2026
+
+China National Building Material Co Ltd - H                      -    3,750,000      (3,750,000)                -
+Huitongda Network Co Ltd - H                   569,200      379,500        (948,700)                -
+CM Energy Tech Co Ltd                                               -   12,334,000        (590,000)
+                                                                                    11,744,000
+Busy Ming Group Co Ltd - H                                         -       25,000                       -     25,000
+Shanghai Conant Optical Co Ltd - H                               -       15,900         (15,900)                -
+Xingda International Holdings Ltd                                   -    4,201,000      (2,176,000)   2,025,000
+China Oriental Group Co Ltd                  14,908,000    1,036,000      (2,870,000)
+                                                                                    13,074,000
+Eastroc Beverage Group Co Ltd - H                               -        6,600           (6,600)                -
+Qingdao Gon Technology Co Ltd                                   -       40,200         (40,200)                -
+Shenzhen Han's CNC Technology Co Ltd - H                   -        2,500           (2,500)                -
+Montage Technology Co Ltd - H                                    -        1,800           (1,800)                -
+Tsaker Chemical Group Ltd                                          -    7,825,000      (3,110,500)   4,714,500
+COFCO Meat Holdings Ltd                     2,641,000    1,824,000      (4,465,000)                -
+Shandong Chenming Paper Holdings Ltd - B                    -   10,403,948      (6,436,359)   3,967,589
+Shandong Chenming Paper Holdings Ltd - H                    -   10,319,500     (10,319,500)                -
+Anton Oilfield Services Group                                        -   21,992,000      (1,860,000)
+                                                                                    20,132,000
+Liaoning Port Co Ltd - H                                               -    2,762,000      (2,762,000)                -
+SSY Group Ltd                               1,406,000      434,000      (1,840,000)                -
+Lenovo Group Ltd                                                       -      806,000        (806,000)                -
+Viva Goods Company Ltd                                             -    7,296,000      (7,296,000)                -
+Shanghai Industrial Holdings Ltd                 280,000       86,000         (30,000)    336,000
+Legend Holdings Corp - H                                            -      592,100        (592,100)                -
+Shenzhen Zhaowei Machinery & Electronic                   -       68,100         (68,100)                -
+ Co Ltd
+NetDragon Websoft Holdings Ltd                                   -      618,500        (618,500)                -
+Lee & Man Chemical Co Ltd                     400,000      938,000        (318,000)   1,020,000
+EEKA Fashion Holdings Ltd                                          -      420,500         (16,000)    404,500
+Weifu High-Technology Group Co Ltd                             -      372,784        (372,784)                -
+BAIC Motor Corp Ltd - H                                              -      345,500        (345,500)                -
+Chow Sang Sang Holdings International Ltd                     -      190,000        (190,000)                -
+Delton Technology Guangzhou Inc - H                            -        3,800           (3,800)                -
+FS Com Ltd/China - H                                                 -        5,000           (5,000)                -
+Guangdong Huayan Robotics Co Ltd - H                         -       21,000         (21,000)                -
+China National Accord Medicines Corp Ltd -                   -      174,396        (174,396)                -
+ B
+Inkeverse Group Ltd                                                    -    7,648,000      (7,332,000)    316,000
+Hangzhou  Tongshifu  Cultural &  Creative                   -      135,700         (16,700)    119,000
+ Group Co Ltd - H
+Changchai Co Ltd - B                                                  -    1,948,716      (1,948,716)                -
+
+
+
+
+
+                                     16
+
+---PDF PAGE 19---
+                                                                       Semi-Annual Report (Unaudited)
+                                                                    For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+
+STATEMENT OF MOVEMENTS IN PORTFOLIO HOLDINGS (UNAUDITED) (continued)
+
+For the period ended 30 June 2026
+
+                                                  Movements in holdings
+                                            At 1 January                                At 30 June
+LISTED EQUITY SECURITIES (continued)         2026      Additions       Disposals       2026
+
+Sigenergy Technology Co Ltd - H                                   -        4,500           (4,500)                -
+Chongqing Machinery & Electric Co Ltd          2,354,000    2,308,000      (4,662,000)                -
+Manycore Tech Inc                                                     -       10,000         (10,000)                -
+Gpixel Changchun Microelectronics Inc - H                      -      166,900         (68,700)     98,200
+Victory Giant Technology Huizhou Co Ltd - H                   -        6,200           (6,200)                -
+Wasion Holdings Ltd                                                   -      206,000        (206,000)                -
+China Qinfa Group Ltd                                                 -      916,000        (916,000)                -
+Chaoju Eye Care Holdings Ltd                   754,500    1,917,000        (968,000)  1,703,500
+Shanghai Xizhi Technology Co Ltd - H                            -         645            (645)                -
+Star Sports Medicine Co Ltd - H                                     -         150            (150)                -
+Hong Kong Ferry Holdings Co Ltd                                  -      597,000        (597,000)                -
+Changhong Meiling Co Ltd - B                                       -    1,677,729        (190,700)  1,487,029
+Aux Electric Co Ltd                                                     -      683,600         (65,000)    618,600
+IMPACT Therapeutics Inc - H                                        -      103,800        (103,800)                -
+Metis TechBio Co Ltd - H                                             -       49,500         (49,500)                -
+Time Interconnect Technology Ltd                                  -      335,000        (335,000)                -
+Guangzhou   Baiyunshan   Pharmaceutical                   -       92,000         (92,000)                -
+ Holdings Co Ltd - H
+Yancoal Australia Ltd                                                  -      138,900        (138,900)                -
+Shanghai Top Numerical Control Technology                   -         600            (600)                -
+ Co Ltd - H
+UISEE Technologies Beijing Co Ltd - H                           -        1,650           (1,650)                -
+TenNor Therapeutics Suzhou Ltd - H                              -         300            (300)                -
+Impro Precision Industries Ltd                                       -      625,000        (625,000)                -
+Shenzhen Creality 3D Technology Co Ltd - H                   -        3,000           (3,000)                -
+CIG Shanghai Co Ltd - H                                             -       42,600         (42,600)                -
+Guangshen Railway Co Ltd - H                                      -    3,942,000         (92,000)  3,850,000
+Health  &  Happiness H&H  International                   -      437,000         (69,000)    368,000
+ Holdings Ltd
+LongBio Pharma Suzhou Co Ltd - H                               -        3,650           (3,650)                -
+Dajin Heavy Industry Co Ltd - H                                     -       37,700         (37,700)                -
+Dongyue Group Ltd                                                     -      294,000        (294,000)                -
+Kingboard Laminates Holdings Ltd                                 -       16,500         (16,500)                -
+China Petroleum & Chemical Corp - H                            -    1,062,000         (52,000)  1,010,000
+China East Education Holdings Ltd                                 -    1,738,000                       -  1,738,000
+Shenzhen HQVT Technology Co Ltd - H                         -        5,000           (5,000)                -
+Dekon Food And Agriculture Group                                -      150,100                       -    150,100
+Shenzhen Senior Technology Material Co Ltd                   -        3,500           (3,500)                -
+HJ Science Co Ltd - H                                                 -       37,300         (37,300)                -
+Shanghai Seer Intelligent Technology Co Ltd
+ - H                                                                         -        1,650           (1,650)                -
+
+SG Micro Corp - H                                                      -        4,800           (4,800)                -
+Circuit Fabology Microelectronics Equipment
+ Co Ltd - H                                                                -         250            (250)                -
+
+
+
+
+
+                                     17
+
+---PDF PAGE 20---
+                                                                       Semi-Annual Report (Unaudited)
+                                                                    For the six months ended 30 June 2026
+
+E FUND (HK) CHINA EQUITY DIVIDEND FUND
+(a sub-fund of E Fund Selection Investment Series)
+
+STATEMENT OF MOVEMENTS IN PORTFOLIO HOLDINGS (UNAUDITED) (continued)
+
+For the period ended 30 June 2026
+
+                                                  Movements in holdings
+                                            At 1 January                                At 30 June
+LISTED EQUITY SECURITIES (continued)         2026      Additions       Disposals       2026
+
+Beijing  Zhongke  WengeAI  Science  &                   -         800            (800)                -
+ Technology Co Ltd - H
+Lingyi iTech Guangdong Co - H                                     -        5,280           (5,280)                -
+Crealights Technology Co Ltd - H                                   -       51,550                       -     51,550
+Alebund Pharmaceuticals Jiangsu Ltd                             -      121,300                       -    121,300
+Hangzhou Qiandaohu Xunlong Sci-Tech Co                   -         400                       -       400
+ Ltd - H
+Zhejiang Laifual Drive Co Ltd                                        -       45,800                       -     45,800
+Kioxia Holdings Corp                                                   -        1,200           (1,200)                -
+Yangzijiang Shipbuilding Holdings Ltd                             -      218,900        (218,900)                -
+Zheneng Jinjiang Environment Holding Co                   -    1,391,100                       -  1,391,100
+ Ltd
+China Sunsine Chemical Holdings Ltd                             -    3,870,500        (369,700)  3,500,800
+PDD Holdings Inc                                                       -        5,351           (5,351)                -
+Safe Bulkers Inc                                55,106       53,546        (108,652)                -
+Mosaic Co                                                                 -       16,451         (16,451)                -
+Agora Inc                                      68,931      263,887        (332,818)                -
+Inner Mongolia Yitai Coal Co Ltd - B                               -      494,345        (494,345)                -
+Shanghai Jinjiang International Hotels Co Ltd      196,363      256,430        (452,793)                -
+Shanghai   New   Power    Automotive                   -    1,906,079      (1,906,079)                -
+ Technology Co Ltd - B
+Fervo Energy Co - A                                                   -        6,465           (6,465)                -
+GMR Solutions Inc - A                                                 -       11,574         (11,574)                -
+Shanghai Bailian Group Co Ltd                  481,057      742,214      (1,223,271)                -
+Cerebras Systems Inc - A                                             -         261            (261)                -
+Innio NV                                                                   -        2,356           (2,356)                -
+Shanghai Biren Technology Co Ltd - H             13,800                  -         (13,800)                -
+Sichuan Energy Investment Development Co     1,022,000                  -      (1,022,000)                -
+ Ltd
+Xinte Energy Co Ltd - H                        446,800                  -        (446,800)                -
+Guangzhou Automobile Group Co Ltd - H         698,000                  -        (698,000)                -
+BOE Varitronix Ltd                             403,000                  -        (403,000)                -
+China Jinmao Holdings Group Ltd               3,350,000                  -      (3,350,000)                -
+Leoch International Technology Ltd             1,961,000                  -      (1,961,000)                -
+Nanjing Leads Biolabs Co Ltd                   161,100                  -        (161,100)                -
+Tianjin Development Holdings Ltd               1,334,000                  -      (1,334,000)                -
+Softcare Ltd                                  296,400                  -        (296,400)                -
+Diana Shipping Inc                             633,551                  -        (633,551)                -
+
+ Source: Bloomberg, E Fund HK
+
+
+
+
+
+                                     18

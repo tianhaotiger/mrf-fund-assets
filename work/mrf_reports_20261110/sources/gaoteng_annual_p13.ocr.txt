@@ -1,0 +1,52 @@
+0.0823	0.0985	GAOTENG ASIAN INCOME FUND
+0.0972	0.0964	(A sub-fund of GaoTeng WeFund)
+0.1380	0.0985	STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (CONTINUED)
+0.1654	0.0964	Year ended 31 December 2025
+0.2329	0.2956	Note
+0.2203	0.3606	USD Class M
+0.2329	0.3480	(accumulation)
+0.2448	0.4151	USD
+0.2723	0.1006	At 1 January 2024
+0.2871	0.1006	Subscription of units
+0.3019	0.1006	Redemption of units
+0.2329	0.5577	Total
+0.2448	0.5597	USD
+0.2715	0.5157	39,506,264
+0.2841	0.5157	31,546,274
+0.2997	0.5052	(21,827,893)
+0.3131	0.5136	49,224,645
+0.3435	0.1006	Increase in net assets
+0.3561	0.1174	attributable to
+0.3697	0.1151	unitholders for the year
+0.3961	0.0985	At 31 December 2024 and
+0.4088	0.1153	1 January 2025
+0.4236	0.0985	Subscription of units
+0.4362	0.1006	Redemption of units
+0.4206	0.3920	999,900
+0.4355	0.3689	(1,008,627)
+0.4503	0.3983	(8,727)
+0.3687	0.5220	2.238.200
+0.4088	0.5136	51,462,845
+0.4206	0.4926	1,049,217,950
+0.4357	0.4944	(276,866,970)
+0.4488	0.4989	823,813,825
+0.4770	0.0985	Increase in net assets
+0.4896	0.1153	attributable to
+0.5012	0.1172	unitholders for the year
+0.5297	0.0964	At 31 December 2025
+0.5015	0.4088	8,727
+0.5289	0.3040	9
+0.5015	0.5115	48,476,043
+0.5267	0.4989	872,289,868
+0.5994	0.0964	At 1 January 2024
+0.6150	0.0985	Subscription of units
+0.6298	0.0964	Redemption of units
+0.6550	0.0985	At 31 December 2024 and
+0.6684	0.1111	1 January 2025
+0.6825	0.0964	Subscription of units
+0.6966	0.0943	Redemption of units
+0.7248	0.0964	At 31 December 2025
+0.6803	0.3669	124,675.81
+0.6944	0.3585	(124,675.81)
+0.9065	0.0881	The accompanying notes are an integral part of these financial statements.
+0.9414	0.4654	- 11 -

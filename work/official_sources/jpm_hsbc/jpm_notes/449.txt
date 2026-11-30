@@ -1,0 +1,75 @@
+                                                                         Semi-annual report for the
+JPMorgan Pacific Technology Fund                             period ended 31 March 2026
+
+
+         Structured entities
+
+       The Fund considers all of its investments in other funds (“Investee Funds”) to be investments in unconsolidated structured
+          entities. The Fund invests in Investee Funds whose objectives range from achieving medium to long-term capital growth.
+
+     (c) Foreign currency translation
+
+         Functional and presentation currency
+
+       The Fund has adopted United States dollar as its functional and presentation currency.
+
+        Transactions and balances
+
+        Foreign currency transactions are translated into the functional currency using the exchange rates prevailing at the dates
+          of the transactions.
+
+        Foreign exchange gains and losses resulting from the settlement of such transactions and from the translation of assets
+       and liabilities denominated in foreign currencies at period/year end exchange rates are recognized in the Statement of
+       Comprehensive Income.
+
+        Foreign exchange gains and losses relating to cash and cash equivalents are presented in the Statement of Comprehensive
+       Income within “Net foreign currency exchange gains/losses”. Foreign exchange gains and losses relating to the financial
+        assets and liabilities carried at fair value through profit or loss are presented in the Statement of Comprehensive Income
+         within “Net gains/losses on investments and derivatives”.
+
+     (d) Proceeds and payments on allotment and redemption of units
+
+       The net asset value per unit is computed for each dealing day. The price at which units are allotted or redeemed is
+         calculated by reference to the net asset value per unit as at the close of business on the relevant dealing day in accordance
+         with the provisions of the Trust Deed which may be different from the accounting policies stated in the financial statements.
+
+         Units of the Fund are redeemable at the option of the holders of redeemable units and are classified as a financial liability
+          in the Statement of Financial Position which represents the net assets attributable to holders of redeemable units (or “net
+        asset value” or “net assets” or “NAV”) and is carried at the redemption amount that would be payable at the Statement of
+         Financial Position date if the holders of redeemable units exercised the right to redeem units of the Fund.
+
+3  Number of units in issue and net assets attributable to holders of redeemable units (per unit)
+
+    1.10.2025 to 31.3.2026
+                        AUD Hedged               PRC RMB Class PRC RMB Hedged  PRC USD Class
+                                   Class (acc)  HKD Class (acc)               (acc)        Class (acc)               (acc)
+                                             Units              Units              Units              Units              Units
+
+   Number of units in issue:
+
+    At the beginning of the
+       period                      277,537.083    12,441,952.088    15,361,921.960    57,044,943.150     3,295,421.210
+
+    Total allotments                266,483.040    18,466,149.790    14,378,134.930    19,936,554.720     1,588,577.100
+    Total redemptions              (356,335.962)   (12,221,563.039)  (12,299,944.380)   (18,691,012.850)    (1,206,707.820)
+                          ņņņņņņņņņņņņ   ņņņņņņņņņņņņ   ņņņņņņņņņņņņ   ņņņņņņņņņņņņ   ņņņņņņņņņņņņ
+    At the end of the period         187,684.161    18,686,538.839    17,440,112.510    58,290,485.020     3,677,290.490
+                          őőőőőőőőőőőő   őőőőőőőőőőőő   őőőőőőőőőőőő   őőőőőőőőőőőő   őőőőőőőőőőőő
+
+                       SGD Hedged                 USD Class C USD Class Digital
+                                   Class (acc)  USD Class (acc)               (acc)               (acc)
+                                             Units              Units              Units              Units
+
+   Number of units in issue:
+
+    At the beginning of the
+       period                     2,517,959.163     3,481,197.532     8,148,163.755      212,621.905
+
+     Total allotments                240,971.415     1,851,715.710    13,981,341.620        97,063.598
+    Total redemptions              (481,608.486)    (1,918,564.679)    (1,616,071.778)       (45,590.390)
+                          ņņņņņņņņņņņņ   ņņņņņņņņņņņņ   ņņņņņņņņņņņņ   ņņņņņņņņņņņņ
+    At the end of the period        2,277,322.092     3,414,348.563    20,513,433.597      264,095.113
+                          őőőőőőőőőőőő   őőőőőőőőőőőő   őőőőőőőőőőőő   őőőőőőőőőőőő
+
+
+                                                                                   - 446 -

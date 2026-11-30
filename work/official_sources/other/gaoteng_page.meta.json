@@ -1,0 +1,34 @@
+{
+  "key": "gaoteng_page",
+  "url": "https://www.gaotengasset.com/en-US/product-services",
+  "final_url": "https://www.gaotengasset.com/en-US/product-services",
+  "status": 200,
+  "links": [
+    {
+      "text": "View Investment Strategies",
+      "url": "https://www.gaotengasset.com/themes#3"
+    },
+    {
+      "text": "Wonnie Chu",
+      "url": "https://www.gaotengasset.com/about-us?current=1#Wonnie Chu"
+    },
+    {
+      "text": "View Investment Strategies",
+      "url": "https://www.gaotengasset.com/themes#3"
+    },
+    {
+      "text": "Vincent LU",
+      "url": "https://www.gaotengasset.com/about-us?current=1#Vincent LU"
+    },
+    {
+      "text": "Explore more investment themes",
+      "url": "https://www.gaotengasset.com/themes"
+    }
+  ],
+  "scripts": [
+    "https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js",
+    "https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js",
+    "https://res.wx.qq.com/open/js/jweixin-1.4.0.js",
+    "https://www.gaotengasset.com/bundle.js"
+  ]
+}
