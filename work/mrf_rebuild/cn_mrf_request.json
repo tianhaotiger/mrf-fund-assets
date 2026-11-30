@@ -1,0 +1,10 @@
+{
+  "method": "POST",
+  "url": "https://www.morningstar.cn/cn-api/es/global-fund?size=10000",
+  "request_body": {
+    "categoryTypes": "mrf"
+  },
+  "status_code": 200,
+  "content_type": "application/json",
+  "time_utc": "2026-11-09T08:10:25Z"
+}
