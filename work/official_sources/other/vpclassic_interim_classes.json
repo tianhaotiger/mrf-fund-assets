@@ -1,0 +1,198 @@
+[
+  {
+    "name": "A Units",
+    "units": 520448,
+    "currency": "USD",
+    "nav": 588.66,
+    "pdf_page": 9
+  },
+  {
+    "name": "B Units",
+    "units": 751067,
+    "currency": "USD",
+    "nav": 253.24,
+    "pdf_page": 9
+  },
+  {
+    "name": "C Units AUD Hedged",
+    "units": 1762995,
+    "currency": "AUD",
+    "nav": 22.25,
+    "pdf_page": 9
+  },
+  {
+    "name": "C Units CAD Hedged",
+    "units": 439924,
+    "currency": "CAD",
+    "nav": 23.01,
+    "pdf_page": 9
+  },
+  {
+    "name": "C Units HKD Hedged",
+    "units": 4429884,
+    "currency": "HKD",
+    "nav": 20.05,
+    "pdf_page": 9
+  },
+  {
+    "name": "C Units MDis HKD",
+    "units": 14155717,
+    "currency": "HKD",
+    "nav": 12.09,
+    "pdf_page": 9
+  },
+  {
+    "name": "C Units MDis RMB",
+    "units": 289756,
+    "currency": "RMB",
+    "nav": 12.14,
+    "pdf_page": 9
+  },
+  {
+    "name": "C Units MDis RMB Hedged",
+    "units": 5104906,
+    "currency": "RMB",
+    "nav": 11.2,
+    "pdf_page": 9
+  },
+  {
+    "name": "C Units MDis USD",
+    "units": 2092713,
+    "currency": "USD",
+    "nav": 12.09,
+    "pdf_page": 9
+  },
+  {
+    "name": "C Units NZD Hedged",
+    "units": 335686,
+    "currency": "NZD",
+    "nav": 23.59,
+    "pdf_page": 9
+  },
+  {
+    "name": "C Units RMB",
+    "units": 316481,
+    "currency": "RMB",
+    "nav": 22.13,
+    "pdf_page": 9
+  },
+  {
+    "name": "C Units RMB Hedged",
+    "units": 3002469,
+    "currency": "RMB",
+    "nav": 20.3,
+    "pdf_page": 9
+  },
+  {
+    "name": "C Units USD",
+    "units": 12836449,
+    "currency": "USD",
+    "nav": 31.81,
+    "pdf_page": 9
+  },
+  {
+    "name": "D Units USD",
+    "units": 574176,
+    "currency": "USD",
+    "nav": 14.22,
+    "pdf_page": 9
+  },
+  {
+    "name": "D Units AUD Hedged",
+    "units": 71175,
+    "currency": "AUD",
+    "nav": 13.96,
+    "pdf_page": 9
+  },
+  {
+    "name": "D Units CAD Hedged",
+    "units": 60187,
+    "currency": "CAD",
+    "nav": 13.87,
+    "pdf_page": 9
+  },
+  {
+    "name": "D Units HKD",
+    "units": 655387,
+    "currency": "HKD",
+    "nav": 14.35,
+    "pdf_page": 9
+  },
+  {
+    "name": "D Units MDis HKD",
+    "units": 167543,
+    "currency": "HKD",
+    "nav": 13.9,
+    "pdf_page": 9
+  },
+  {
+    "name": "D Units MDis RMB Hedged",
+    "units": 62927,
+    "currency": "RMB",
+    "nav": 13.47,
+    "pdf_page": 9
+  },
+  {
+    "name": "D Units MDis USD",
+    "units": 54560,
+    "currency": "USD",
+    "nav": 13.77,
+    "pdf_page": 10
+  },
+  {
+    "name": "D Units NZD Hedged",
+    "units": 18813,
+    "currency": "NZD",
+    "nav": 13.83,
+    "pdf_page": 10
+  },
+  {
+    "name": "D Units RMB Hedged",
+    "units": 516754,
+    "currency": "RMB",
+    "nav": 13.63,
+    "pdf_page": 10
+  },
+  {
+    "name": "P Units RMB Hedged",
+    "units": 35647082,
+    "currency": "RMB",
+    "nav": 14.9949,
+    "pdf_page": 10
+  },
+  {
+    "name": "P Units RMB Unhedged",
+    "units": 15521105,
+    "currency": "RMB",
+    "nav": 16.2204,
+    "pdf_page": 10
+  },
+  {
+    "name": "P Units HKD",
+    "units": 484799,
+    "currency": "HKD",
+    "nav": 11.5982,
+    "pdf_page": 10
+  },
+  {
+    "name": "P Units USD",
+    "units": 983263,
+    "currency": "USD",
+    "nav": 12.7002,
+    "pdf_page": 10
+  },
+  {
+    "name": "X Units",
+    "units": 0,
+    "currency": null,
+    "nav": null,
+    "pdf_page": 10
+  },
+  {
+    "name": "Z Units",
+    "units": 208020,
+    "currency": "USD",
+    "nav": 17.41,
+    "pdf_page": 10
+  }
+]
