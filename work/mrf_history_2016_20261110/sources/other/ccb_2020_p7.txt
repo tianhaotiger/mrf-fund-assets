@@ -1,0 +1,55 @@
+CCB INTERNATIONAL FUND SERIES
+  - CCB INTERNATIONAL - CHINA POLICY DRIVEN FUND
+
+STATEMENT OF NET ASSETS
+
+AS AT 31 DECEMBER 2020
+
+
+                                                     Notes            2020            2019
+                                                   HK$          HK$
+
+ASSETS
+CURRENT ASSETS
+  Financial assets at fair value through profit or loss          6        234,608,684       193,088,440
+  Amount due from brokers                                            7,984,005                       -
+  Amount due from unitholders on subscription of units                    291,101            39,176
+   Interest receivables                                                                              -             1,551
+  Prepaid expense                                                    131,932          155,904
+  Other receivables                                                                                -            29,300
+  Cash and cash equivalents                                 7(b)     ___________5,415,580     ___________18,849,055
+
+Total assets                                                  ______________________248,431,302     ______________________212,163,426
+
+LIABILITIES
+CURRENT LIABILITIES
+  Amount due to brokers                                               5,014,393                       -
+  Amounts due to unitholders on redemption of units                       436,639          749,632
+  Management fee payable                                   7(a)           337,034          315,019
+  Trustee fee payable                                         7(c)            83,394            91,757
+  Transaction fee payable                                     7(c)             6,590             2,726
+  Other payables                                             ___________185,367     ___________59,118
+
+Total liabilities                                               ______________________6,063,417     ______________________1,218,252
+
+
+NET ASSETS ATTRIBUTABLE TO UNITHOLDERS       9       ______________________242,367,885     ______________________210,945,174
+
+
+
+
+
+Approved by the Trustee and the Manager on 27 April 2021.
+
+
+
+
+
+.................................................................................           .................................................................................
+For and on behalf of                                For and on behalf of
+HSBC Institutional Trust Services (Asia) Limited     CCB International Asset Management Limited
+
+
+The accompanying notes on pages 9 to 33 are an integral part of these financial statements.
+
+                                        5
