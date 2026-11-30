@@ -1,0 +1,41 @@
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+STATEMENT OF FINANCIAL POSITION
+
+31 December 2025
+
+
+                                                                   2025             2024
+                                                       Notes         USD          USD
+
+ASSETS
+ Financial assets at fair value through profit or loss                6, 7    1,818,734,630       512,286,240
+ Interest receivables                                                   20,212,752          4,883,286
+ Subscription receivables                                              53,039,281           711,704
+Amount due from the Manager                                  3(h)          233,642           207,755
+Amount due from brokers                                9         2,025,467                           -
+ Time Deposit                                          8            10,563                           -
+Cash and cash equivalents                               8        45,174,495         21,097,829
+TOTAL ASSETS                                                   1,939,430,830       539,186,814
+
+ LIABILITIES
+ Financial liabilities at fair value through profit or loss              6, 7          459,973          2,739,780
+Management fee payable                                       3(a)        3,330,413           610,857
+ Trustee fee payable                                             3(b)          168,755            51,721
+ Accrued expenses and other payables                                     23,861            35,473
+ Redemption payables                                                 66,106,376           408,344
+Amount due to brokers                                   9                          -             4,688
+ Tax payable                                                                                                    -              373
+TOTAL LIABILITIES EXCLUDING NET ASSETS
+  ATTRIBUTABLE TO UNITHOLDERS                                 70,089,378          3,851,236
+
+NET ASSETS ATTRIBUTABLE TO UNITHOLDERS           10     1,869,341,452       535,335,578
+
+TOTAL LIABILITIES                                                1,939,430,830       539,186,814
+
+
+
+
+
+                                                                      - 8 -
