@@ -1,0 +1,315 @@
+<!DOCTYPE html ><html xmlns="http://www.w3.org/1999/xhtml"><head> 
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"> 
+  <meta http-equiv="X-UA-Compatible" content="IE=EmulateIE11" />
+  <meta name="renderer" content="webkit"> 
+  <meta name="SiteName" content="å½å®¶å¤æ±ç®¡çå±é¨æ·ç½ç«" >
+  <meta name="SiteDomain" content="www.safe.gov.cn" >
+  <meta name="SiteIDCode" content="bm74000001" >
+  <meta name="ColumnName" content="ç»è®¡æ°æ®">
+  <meta name="ColumnDescription" content="äººæ°å¸æ±çä¸­é´ä»·">
+  <meta name="ColumnKeywords" content="äººæ°å¸æ±çä¸­é´ä»·">
+  <meta name="ColumnType" content="äººæ°å¸æ±çä¸­é´ä»·">
+  <title>äººæ°å¸æ±çä¸­é´ä»·_å½å®¶å¤æ±ç®¡çå±é¨æ·ç½ç«</title> 
+  <link rel="shortcut icon" type="image/x-icon" href="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/images/safe.ico" media="screen" />
+  <link rel="stylesheet" type="text/css" href="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/css/basic.css"> 
+  <link rel="stylesheet" type="text/css" href="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/css/style.css">
+
+<!--[if lt IE 9]>
+<script type="text/javascript" src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/js/polyfill.js"></script>
+<script type="text/javascript" src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/js/polyfills.js"></script>
+<![endif]-->
+<!--[if gte IE 9]><!-->
+<script type="text/javascript" src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/js/jquery1.42.min.js"></script>
+<!--<![endif]-->
+<!--[if lt IE 9]>
+<script type="text/javascript" src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/js/jquery-3.5.0.4ie8.min.js"></script>
+<![endif]-->
+
+  <script type="text/javascript" src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/js/jquery-migrate-3.5.0.min.js"></script>
+  <!-- <script src="Scripts/swfobject_modified.js" type="text/javascript" th:src="@{/templateresource/372b1dfdab204181b9b4f943a8e926a6/Scripts/swfobject_modified.js}"></script> --> 
+  <script type="text/javascript" src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/js/common.js"></script>
+
+  <script type="text/javascript">
+   $(function() {
+	$(".sidebar-menu").has("ul").children("li").children("a").children(
+			"i").addClass("fa_jt");
+
+	$(".on").parent("li").parent("ul").parent("li").addClass(
+			"treeview active");
+	})
+</script>
+
+<!--[if lt IE 9]>
+<script type="text/javascript" src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/js/post.js"></script>
+<script type="text/javascript">
+</script>
+<![endif]-->
+
+    <!--[if IE 6]>
+<style>
+body { behavior:url(csshover.htc); } 
+</style>
+<script type="text/javascript" src="js/png.js"></script>
+<script>
+  DD_belatedPNG.fix('#tm_1,.tm_2,.tm_3,.tm_4,.dl,.nav_top,.nav_xia,.search_in,.bg_left,.bg_right,.li_png,.mm,.main-sidebar,.right_list_link,.detail_link,.detail_conbg,.right_list_conbg,.js_btn,.logo');
+</script>
+<![endif]-->
+ <style type="text/css" media="screen">#FlashID {visibility:hidden}</style><style type="text/css" media="screen">#FlashID2 {visibility:hidden}</style></head> 
+ <body> 
+  <div class="top">
+		<script type="text/javascript" src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/js/banner.js"></script>
+		<script type="text/javascript" src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/js/grayscale.js"></script>
+		<script type="text/javascript" src="/aidao.js"></script>
+		<link rel="stylesheet" type="text/css" href="/aidao.css">
+		<div class="top_c">
+			<span><a href="/" noconvert>ç®ä½ä¸­æ</a>ï½<a href="/big5/" noconvert>ç¹ä½ä¸­æ</a>ï½<a href="/en/" noconvert>English</a></span> <span
+				objid="32"> <a id="m" onmouseover="shows()" onmouseout="closed()"> å¾®ä¿¡
+					<div id="f">
+						<div class="btn">
+							<img src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/images/weixin.jpg">
+						</div>
+					</div>
+			</a> <a id="m1" onmouseover="show()" onmouseout="clos()"> å¾®å
+					<div id="f1">
+						<div class="btn">
+							<img src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/images/xlweb.png"
+								objid="41">
+						</div>
+					</div>
+			</a> <a href="/wza/" target="_blank" noconvert>æ éç¢</a> <a basehref="/www/login/loginForm" href="#" id="asone" noconvert>ç¨æ·ç»å½</a><!-- placeholder1 --></span>
+			<span style="float: right;"><a href="javascript:void(0)" class="swsy noprint" style="float: left;color:#fff;" onClick="SetHome(window.location,document.title)">è®¾ä¸ºé¦é¡µ</a><span
+				class="sxx noprint" style="float: left;color:#fff;margin:0 5px;">ï½</span><a href="javascript:void(0)" class="scc noprint" style="float: left;color:#fff;"
+				onclick="AddFavorite(window.location,document.title)">å å¥æ¶è</a>
+				<!-- placeholder2 -->
+			</span>
+			<div style="clear: both;"></div>
+		</div>
+		<img src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/images/bg_blue_02.jpg" class="img" />
+	</div> 
+  <div class="banner">
+		<img src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/images/cloud.png" class="cloud1" alt="">
+        <img src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/images/cloud.png" class="cloud2" alt="">
+		<div class="banner_swf">
+			<!-- <object id="FlashID" classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" style="visibility: inherit;" width="1108" height="217">
+				<param name="movie" value="cloud.swf" th:value="@{/templateresource/372b1dfdab204181b9b4f943a8e926a6/cloud.swf}">
+				<param name="quality" value="high">
+				<param name="wmode" value="transparent">
+				<param name="swfversion" value="6.0.35.0">
+				<param name="expressinstall" value="Scripts/expressInstall.swf">
+				<object type="application/x-shockwave-flash" data="cloud.swf" th:data="@{/templateresource/372b1dfdab204181b9b4f943a8e926a6/cloud.swf}" width="1108"
+					height="217">
+					<param name="quality" value="high">
+					<param name="wmode" value="transparent">
+					<param name="swfversion" value="6.0.35.0">
+					<param name="expressinstall" value="Scripts/expressInstall.swf" th:value="@{/templateresource/372b1dfdab204181b9b4f943a8e926a6/Scripts/expressInstall.swf}">
+				</object>
+			</object> -->
+		</div>
+		<div class="logo">
+			<!-- <img src="star.png" class="star" alt="" th:src="@{/templateresource/372b1dfdab204181b9b4f943a8e926a6/images/star.png}"> -->
+			
+		</div>
+		<div class="search noprint">
+			<script type="text/javascript">
+		      $(function(){
+		    	  var siteid="safe";
+		    	  $("#siteid").val(siteid);
+		      })
+	      	</script>
+			<div class="search_in">
+				<form action="/safe/search/index.html" method="get"
+					onsubmit="if(document.getElementById('title').value==''){return true;}">
+					<input name="q" placeholder="è¯·è¾å¥å³é®å­" id="title">
+					<input id="siteid" type="hidden" name="siteid" value="" />
+					<input type="hidden" name="order" id="order" value="releasetime"/>
+					<input class="btn" title="ç¹å»æé®è¿è¡æç´¢" value="" type="submit">
+				</form>
+			</div>
+			<div class="search_word">
+				<span style="color: #fff; font-weight: bold;">ç­é¨æç´¢ï¼</span> <span class="hot" id="hotword"><!--  <a href="">æç¥æ§å³ç­</a> <a href=""
+					objid="90">è§èæ§æä»¶</a> <a href="">äººæ°å¸æ±çä¸­é´ä»·</a> -->
+				</span>
+			</div>
+		</div>
+	</div> 
+  <div class="main_m" style="padding-bottom:81px;"> 
+   <div class="main"> 
+    <div class="list_left"> 
+     <div class="list_lefttit">
+      <span>ç»è®¡æ°æ®</span>
+     </div> 
+     <div class="main-sidebar"> 
+      <div class="sidebar" id="bar"> 
+       <ul class="sidebar-menu"> 
+       <li class="treeview"> <a href="/safe/tjsjkbcx/index.html"> <i class="fa_jt"></i> <span>ç»è®¡æ°æ®è·¨è¡¨æ¥è¯¢</span> </a> 
+          </li> 
+         
+         
+         
+         
+         
+         
+       </ul> 
+       <ul class="sidebar-menu"> 
+       <li class="treeview"> <a href="/safe/zggjszphb/index.html"> <i class="fa_jt"></i> <span>ç»è®¡æ°æ®åè¡¨</span> </a> 
+         <ul class="treeview-menu"> 
+         <li><a href="/safe/zggjszphb/index.html"><span>ä¸­å½å½éæ¶æ¯å¹³è¡¡è¡¨</span></a></li> 
+         <li><a href="/safe/zggjtztcb/index.html"><span>ä¸­å½å½éæèµå¤´å¯¸è¡¨</span></a></li> 
+         <li><a href="/safe/zghyhfwmy/index.html"><span>ä¸­å½è´§ç©åæå¡è´¸æ</span></a></li> 
+         <li><a href="/safe/zgdwzqtzzcfgjdq/index.html"><span>ä¸­å½å¯¹å¤è¯å¸æèµèµäº§</span></a></li> 
+         <li><a href="/safe/zgyhydwjrzcfz/index.html"><span>ä¸­å½é¶è¡ä¸å¯¹å¤éèèµäº§è´åº</span></a></li> 
+         <li><a href="/safe/yhjsh/index.html"><span>é¶è¡ç»å®æ±</span></a></li> 
+         <li><a href="/safe/yhdkswsfk/index.html"><span>é¶è¡ä»£å®¢æ¶å¤æ¶ä»æ¬¾</span></a></li> 
+         <li><a href="/safe/jrjgzjtz/index.html"><span>éèæºæç´æ¥æèµ</span></a></li> 
+         <li><a href="/safe/whcb/index.html"><span>å¤æ±å¨å¤</span></a></li> 
+         <li><a href="/safe/gzhbdmyzslb/index.html"><span>åç§è´§å¸å¯¹ç¾åæç®çè¡¨</span></a></li> 
+         <li><a href="/safe/rmbhlzjj/index.html" class="on"><span>äººæ°å¸æ±çä¸­é´ä»·</span></a></li> 
+         <li><a href="/safe/zgwhscjygk/index.html"><span>ä¸­å½å¤æ±å¸åºäº¤ææ¦åµæ°æ®</span></a></li> 
+         <li><a href="/safe/zgwz/index.html"><span>ä¸­å½å¤åº</span></a></li> 
+         <li><a href="/safe/zgcqydqwzdjghzz/index.html"><span>ä¸­å½é¿æä¸ç­æå¤åºçç»æåå¢é¿</span></a></li> 
+         <li><a href="/safe/zgwzygmjjwhsr/index.html"><span>ä¸­å½å¤åºä¸å½æ°ç»æµãå¤æ±æ¶å¥</span></a></li> 
+         <li><a href="/safe/zgwzldygmjjwhsr/index.html"><span>ä¸­å½å¤åºæµå¨ä¸å½æ°ç»æµãå¤æ±æ¶å¥</span></a></li> 
+          
+           
+           
+         </ul> </li> 
+         
+         
+         
+         
+         
+         
+       </ul> 
+       <ul class="sidebar-menu"> 
+       <li class="treeview"> <a href="/safe/sjbz/index.html"> <i class="fa_jt"></i> <span>æ°æ®æ å</span> </a> 
+          </li> 
+         
+         
+         
+         
+         
+         
+       </ul> 
+      </div> 
+     </div> 
+     
+     <script src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/js/sidebar-menu.js"></script> 
+     <script>
+$.sidebarMenu($('.sidebar-menu'))
+</script> 
+    </div> 
+    <div class="right_list"> 
+     <div class="right_list_top"> 
+      <div class="dqwz">
+      <div>
+<a href='/safe/index.html'>ä¸»é¡µ</a> >
+  <a href='/safe/tjsj1/index.html'>ç»è®¡æ°æ®</a> >
+  <a href='/safe/zggjszphb/index.html'>ç»è®¡æ°æ®åè¡¨</a> >
+<a href='/safe/rmbhlzjj/index.html'>äººæ°å¸æ±çä¸­é´ä»·</a></div>
+      </div> 
+      <div class="return"> 
+       <a href="/safe/index.html"><span class="return1"></span><span class="return2" wzaignore>è¿åé¦é¡µ</span><span class="return3"></span></a> 
+      </div> 
+     </div> 
+     <div class="right_list_link"></div> 
+     <div class="right_list_con"> 
+      <div class="list_mtit"> 
+       <span>äººæ°å¸æ±çä¸­é´ä»·</span> 
+      </div> 
+      <div class="rmbhl_main">
+       <iframe style="display:inline-block;" src="/AppStructured/hlw/RMBQuery.do" width="100%" height="570px" frameBorder=0 noconvert></iframe>
+      </div> 
+      <div class="rmbhl_bz"> 
+       <h5> <p><b>å¤æ³¨ï¼</b></p> <p>1ãæ°æ®æ¥æºäºä¸­å½å¤æ±äº¤æä¸­å¿ã</p> <p>2ãäººæ°å¸å¯¹æ¾³é¨åãé©¬æ¥è¥¿äºæåç¹ãä¿ç½æ¯å¢å¸ãåéå°ç¹ãé©åãé¿èéè¿ªæå§ãæ²ç¹éäºå°ãåçå©ç¦æãæ³¢å°å¹ç½æãä¸¹éº¦åæãçå¸åæãæªå¨åæãåè³å¶éæãå¢¨è¥¿å¥æ¯ç´¢ãæ³°é¢æ±çä¸­é´ä»·éåé´æ¥æ ä»·æ³ï¼å³100äººæ°å¸æåå¤å°å¤å¸ãäººæ°å¸å¯¹å¶å®10ç§è´§å¸æ±çä¸­é´ä»·ä»éåç´æ¥æ ä»·æ³ï¼å³100å¤å¸æåå¤å°äººæ°å¸ã</p><p><a href="/safe/2020/1218/17833.html" target="_blank">3ãå½å¹´ä»¥ååå²æ°æ®ç¹æ­¤ä¸è½½</a></p> </h5> 
+      </div> 
+      <div class="right_list_conbg"></div> 
+      <div style="clear:both;"></div> 
+     </div> 
+    </div> 
+    <div style="clear:both;"></div> 
+   </div> 
+  </div> 
+  <div class="foot">
+		<p>
+			<a href="/safe/lxwm/index.html" target="_blank">èç³»æä»¬</a> | <a href="/safe/flsm/index.html" target="_blank">æ³å¾å£°æ</a> | <a href="/safe/wzdt/index.html">ç½ç«å°å¾</a> | <a href="javascript:void(0)" class="swsy" onClick="SetHome(window.location,document.title)">è®¾ä¸ºé¦é¡µ</a>
+			| <a href="javascript:void(0)" class="scc" onclick="AddFavorite(window.location,document.title)">å å¥æ¶è</a>
+			<!-- console -->
+		</p>
+		<p>å½å®¶å¤æ±ç®¡çå±ä¸»å çæææ ææè½¬è½½ æä½³åè¾¨ç:1280*768</p>
+		<p>ç½ç«æ è¯ç bm74000001Â Â Â <a target="_blank" href="http://beian.miit.gov.cn">äº¬ICPå¤06017241å·</a>Â Â Â <img src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/images/guohui.png"><a href="https://beian.mps.gov.cn/#/query/webSearch?code=11040102700061" rel="noreferrer" target="_blank">äº¬å¬ç½å®å¤11040102700061</a></p>
+		<p style="vertical-align: middle; height: 73px;">
+			<a href="http://bszs.conac.cn/sitename?method=show&id=0726C5D78EF743C3E053012819AC29BA" target="_blank"><img src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/images/foot_13.jpg" style="vertical-align: middle;"
+				objid="1131"></a><a
+				href="https://zfwzgl.www.gov.cn/exposure/jiucuo.html?site_code=bm74000001&url=http%3A%2F%2Fwww.safe.gov.cn%2F" target="_blank"><img
+				src="/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/images/foot_16.jpg" style="vertical-align: middle;"></a>
+		</p>
+		<script>
+/*<![CDATA[*/  
+	var CONSTSITEID = "safe";
+	var COLUMNID = "rmbhlzjj";
+	var TID = "4a80a5b5fd7c412cb0e11e6df1726efb";
+	var TYPE="content";
+	var RELEASENAME= "\u51AF\u4E00\u6C9B";
+	var RELEASEID= "fengyipei";
+	var TITLE= "\u5404\u79CD\u8D27\u5E01\u5BF9\u7F8E\u5143\u6298\u7B97\u7387\uFF082026\u5E745\u670829\u65E5\uFF09";
+	var RELEASETIME= "2026-05-29 11:15:06";
+	var CATEGORYID= 0;
+/*]]>*/
+</script>
+		<SCRIPT type=text/javascript>
+			var _maq = _maq || [];
+			_maq.push([ '_setAccount', 'whj' ]);
+			var __type = '3';
+			__type = (TYPE == 'list' ? '2' : __type);
+			__type = (TYPE == 'index' ? '1' : __type);
+			_maq.push([ 'type', __type ]);
+			_maq.push([ 'site', CONSTSITEID ]);
+			_maq.push([ 'catalog', CONSTSITEID ]);
+			_maq.push([ 'info', TID ]);
+			_maq.push([ 'editor', RELEASEID ]);
+			_maq.push([ 'pubtime', RELEASETIME ]);
+			(function() {
+				var ma = document.createElement('script');
+				ma.type = 'text/javascript';
+				ma.async = true;
+				ma.src = '/stat/s.js';
+				var s = document.getElementsByTagName('script')[0];
+				s.parentNode.insertBefore(ma, s);
+			})();
+			
+		if (JudgeBrowser() == "IE55" || JudgeBrowser() == "IE6" ) {
+			location.href="/safe/jc/index.html";	
+		}
+		
+		/*
+		var flash;
+		try {
+			flash = new ActiveXObject("ShockwaveFlash.ShockwaveFlash");
+		} catch (e) {
+			flash = "undefined";
+		}*/
+		
+		if ((JudgeBrowser() == "IE55" || JudgeBrowser() == "IE6" || JudgeBrowser() == "IE7" || JudgeBrowser() == "IE8")) {
+			$(".cloud1").attr("style","display:none");	
+			$(".cloud2").attr("style","display:none");
+			
+		}
+		if ( JudgeBrowser() == "IE55" || JudgeBrowser() == "IE6" || JudgeBrowser() == "IE7" || JudgeBrowser() == "IE8" ) {
+			$(".cloud1").attr("style","display:none");	
+			$(".cloud2").attr("style","display:none");
+			$(".logo").attr("style","background:url(/safe/templateresource/372b1dfdab204181b9b4f943a8e926a6/images/logo_06_small_ie.png) no-repeat left center");
+			
+		}
+		if (JudgeBrowser() == "IE9" || JudgeBrowser() == "IE10" || JudgeBrowser() == "IE11") {
+			$(".cloud1").attr("style","display:none");	
+			$(".cloud2").attr("style","display:none");
+		}
+		</SCRIPT>
+		<!-- <script type="text/javascript" th:src="${tongjiURL}"></script> -->
+	</div> 
+  <script type="text/javascript">
+	//swfobject.registerObject("FlashID");
+	//swfobject.registerObject("FlashID2");
+  </script>   
+ 
+</body></html>

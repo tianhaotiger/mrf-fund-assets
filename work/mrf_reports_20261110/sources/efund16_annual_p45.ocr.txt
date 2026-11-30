@@ -1,0 +1,67 @@
+0.0822	0.0963	E FUND (HK) SELECT BOND FUND
+0.0972	0.0964	(A sub-fund of E Fund Selection Investment Series)
+0.1232	0.0963	NOTES TO THE FINANCIAL STATEMENTS
+0.1506	0.0985	31 December 2025
+0.1929	0.0985	11.
+0.1914	0.1551	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES (continued)
+0.2201	0.1550	Credit and counterparty risk (continued)
+0.2337	0.1572	Credit risk (continued)
+0.2463	0.1551	Financial assets subject to HKFRS 9's impairment requirements (continued)
+0.2600	0.1550	Maximum exposure and year-end staging as at 31 December 2024
+0.2734	0.1551	The table below shows the credit quality and the maximum exposure to credit risk based on the Sub-
+0.2879	0.1551	Fund's credit policy, which is mainly based on past due information unless other information is
+0.3012	0.1551	available without undue cost or effort, and year-end staging classification as at 31 December 2024.
+0.3494	0.4256	12-month
+0.3774	0.4293	expected
+0.3932	0.4423	credit
+0.4095	0.4382	losses
+0.4396	0.4461	Stage 1
+0.4540	0.4360	USD'000
+0.3769	0.5744	Lifetime
+0.3924	0.5702	Expected
+0.4080	0.5597	credit losses
+0.4392	0.5388	Stage 2
+0.4540	0.5304	USD'000
+0.4392	0.6331	Stage 3
+0.4540	0.6246	USD'000
+0.4236	0.7127	Simplified
+0.4392	0.7127	Approach
+0.4533	0.7190	USD'000
+0.4377	0.8491	Total
+0.4533	0.8197	USD'000
+0.4717	0.1507	Financial assets
+0.4859	0.1509	Interest receivable on financial
+0.5007	0.1761	assets on FVPTL
+0.5163	0.1803	- Not yet past due
+0.5312	0.1530	Subscription receivables
+0.5471	0.1780	- Not yet past due
+0.5623	0.1509	Other receivables
+0.5791	0.1946	Not yet past due
+0.5935	0.1509	Amounts due from brokers
+0.6088	0.1780	- Not yet past due
+0.6246	0.1509	Cash at bank
+0.6409	0.1950	Not yet past due
+0.6573	0.1509	Total
+0.5171	0.4507	21,441
+0.5460	0.4737	831
+0.5772	0.4738	36
+0.6091	0.4486	21,256
+0.6409	0.4485	22,802
+0.6573	0.4507	66,366
+0.5156	0.8364	21,441
+0.5453	0.8595	831
+0.5757	0.8658	36
+0.6083	0.8343	21,256
+0.6387	0.8385	22,802
+0.6558	0.8343	66,366
+0.6869	0.1509	Financial assets not subject to HKFRS 9's impairment requirements
+0.6996	0.1551	The Sub-Fund is exposed to credit risk on certain financial assets at FVPL. These classes of financial
+0.7144	0.1488	assets are not subject to HKFRS 9's impairment requirements as they are measured at FVPL. The
+0.7264	0.1529	carrying value of these assets, under HKFRS 9 represents the Sub-Fund's maximum exposure to
+0.7409	0.1530	credit risk on financial instruments not subject to the HKFRS 9 impairment requirements on the
+0.7826	0.1530	Counterparty risk
+0.7953	0.1509	The Sub-Fund's financial assets which are potentially subject to concentrations of counterparty risk
+0.8087	0.1509	consist principally of bank deposits and assets held with the Custodian and QFI Custodian. The table
+0.8214	0.1530	below summarises the credit rating of custodian and brokers with which the Sub-Funds' assets are
+0.8368	0.1509	held.
+0.9384	0.4675	- 43 -
