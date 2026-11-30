@@ -1,0 +1,51 @@
+0.0939	0.0965	E FUND (HK) SELECT BOND FUND
+0.1076	0.0965	(A Sub-Fund of E Fund Selection Investment Series)
+0.1344	0.0965	ADMINISTRATION AND MANAGEMENT
+0.1773	0.0986	MANAGER AND QFI HOLDER
+0.1925	0.0986	E Fund Management (Hong Kong) Co., Limited
+0.2064	0.0965	Suites 3501-02, 35/F
+0.2217	0.0986	Two International Finance Centre
+0.2363	0.0965	8 Finance Street
+0.2538	0.0965	Centrai, Hong Kong
+0.2818	0.0965	DIRECTORS OF THE MANAGER
+0.2986	0.0965	MA Jun (Resigned on 02 Mar 2026)
+0.3140	0.0943	LOU Lizhou
+0.3286	0.0941	WU Xinrong
+0.3432	0.0965	HUANG Gaohui
+0.3590	0.0944	FAN Yue
+0.3722	0.0943	WANG Xue
+0.3872	0.0964	CHEN Liyuan (Resigned on 15 Jul 2025)
+0.3997	0.0944	QIU Yihua
+0.4128	0.0945	WU Di
+0.4288	0.0945	LIU Shuoling(Appointed on 15 Jul 2025)
+0.4578	0.0945	QFI CUSTODIAN
+0.4738	0.0965	China Construction Bank Corporation
+0.4899	0.0945	No. 25, Financial Street
+0.5047	0.0921	Xicheng District
+0.5203	0.0923	Beijing, China
+0.5492	0.0922	SOLICITORS TO THE MANAGER
+0.5632	0.0944	Deacons
+0.5807	0.0924	5/F, Alexandra House
+0.5946	0.0924	18 Chater Road
+0.6106	0.0924	Central, Hong Kong
+0.1773	0.4989	TRUSTEE
+0.1918	0.4969	ICBC (Asia) Trustee Company Limited
+0.2078	0.4969	33/F, ICBC Tower
+0.2231	0.4968	3 Garden Road
+0.2392	0.4990	Central, Hong Kong
+0.2820	0.4969	CUSTODIAN
+0.2993	0.4949	Industrial and Commercial Bank of China (Asia) Limited
+0.3146	0.4969	33/F, ICBC Tower
+0.3300	0.4949	3 Garden Road
+0.3446	0.4969	Central, Hong Kong
+0.4738	0.4949	REGISTRAR AND TRANSFER AGENT
+0.4893	0.4927	ICBC (Asia) Trustee Company Limited
+0.5052	0.4928	33/F, ICBC Tower
+0.5182	0.4926	3 Garden Road
+0.5336	0.4946	Central, Hong Kong
+0.5632	0.4927	AUDITOR
+0.5787	0.4926	Ernst & Young
+0.5939	0.4928	27/F, One Taikoo Place
+0.6090	0.4927	979 King's Road
+0.6241	0.4928	Quarry Bay, Hong Kong
+0.9368	0.4723	- 1 -

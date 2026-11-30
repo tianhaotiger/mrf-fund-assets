@@ -1,0 +1,77 @@
+{
+  "stats": {
+    "funds": 50,
+    "share_classes": 185,
+    "report_slots": 300,
+    "class_slots": 1110,
+    "class_statuses": {
+      "报告期未发行": 306,
+      "直接披露": 316,
+      "近似测算": 380,
+      "单类规模缺失": 73,
+      "明确零余额": 30,
+      "母基金尚未成立": 4,
+      "基金终止，不适用": 1
+    },
+    "by_year": {
+      "2021": {
+        "total_available": 45,
+        "mrf_selected": 47,
+        "mrf_positive": 35,
+        "partial": 2,
+        "not_issued": 11,
+        "fund_not_applicable": 1
+      },
+      "2022": {
+        "total_available": 49,
+        "mrf_selected": 48,
+        "mrf_positive": 35,
+        "partial": 2,
+        "not_issued": 12,
+        "fund_not_applicable": 0
+      },
+      "2023": {
+        "total_available": 50,
+        "mrf_selected": 48,
+        "mrf_positive": 36,
+        "partial": 2,
+        "not_issued": 11,
+        "fund_not_applicable": 0
+      },
+      "2024": {
+        "total_available": 50,
+        "mrf_selected": 47,
+        "mrf_positive": 37,
+        "partial": 2,
+        "not_issued": 9,
+        "fund_not_applicable": 0
+      },
+      "2025": {
+        "total_available": 50,
+        "mrf_selected": 48,
+        "mrf_positive": 39,
+        "partial": 2,
+        "not_issued": 6,
+        "fund_not_applicable": 0
+      },
+      "2026": {
+        "total_available": 49,
+        "mrf_selected": 47,
+        "mrf_positive": 41,
+        "partial": 5,
+        "not_issued": 5,
+        "fund_not_applicable": 1
+      }
+    }
+  },
+  "verifiedReports": 300,
+  "verifiedShareRows": 1110,
+  "inputTests": [
+    "zero",
+    "blank exposes partial subtotal",
+    "blank FX exposes unavailable",
+    "FX change"
+  ],
+  "outputPath": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/outputs/MRF历史规模统计_20261110/MRF基金2021年以来规模统计.xlsx",
+  "formulaScan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+}

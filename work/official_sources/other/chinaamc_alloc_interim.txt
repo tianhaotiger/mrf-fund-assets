@@ -1,0 +1,2918 @@
+=== PDF PAGE 1 ===
+    ChinaAMC Select Fund
+
+ChinaAMC Select Fixed Income
+       Allocation Fund
+
+  Unaudited Semi-Annual Report
+
+               For the period from
+         1 January 2026 to 30 June 2026
+
+=== PDF PAGE 2 ===
+UNAUDITED SEMI-ANNUAL REPORT
+
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund, an open-ended unit
+trust established as an umbrella fund under the laws of Hong
+Kong)
+
+For the period from 1 January 2026 to 30 June 2026
+
+=== PDF PAGE 3 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+CONTENTS
+
+
+                                                                                 Pages
+
+
+ADMINISTRATION AND MANAGEMENT                                                    1
+
+REPORT OF THE MANAGER TO THE UNITHOLDERS                                        2
+
+UNAUDITED FINANCIAL STATEMENTS
+
+  STATEMENT OF PROFIT OR LOSS AND OTHER COMPREHENSIVE INCOME                  3
+
+  STATEMENT OF FINANCIAL POSITION                                               4 - 5
+
+  STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE
+    TO UNITHOLDERS                                                              6 - 7
+
+  STATEMENT OF CASH FLOWS                                                        8
+
+PERFORMANCE TABLE (UNAUDITED)                                                9 – 12
+
+MOVEMENTS IN PORTFOLIO (UNAUDITED)                                               13
+
+DETAILS IN RESPECT OF FINANCIAL DERIVATIVE INSTRUMENTS (UNAUDITED)                14
+
+INVESTMENT PORTFOLIO (UNAUDITED)                                             15 – 41
+
+DISTRIBUTION DISCLOSURE (UNAUDITED)                                           42 - 43
+
+
+
+
+
+IMPORTANT:
+Any opinion expressed herein reflects the Manager’s view only and is subject to change. For more information
+about the fund, please refer to the explanatory memorandum of the fund which is available at our website:
+https://www.chinaamc.com.hk/product/chinaamc-select-fixed-income-allocation-fund/
+
+Investors should not rely on the information contained in this report for their investment decisions.
+
+=== PDF PAGE 4 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+ADMINISTRATION AND MANAGEMENT
+
+
+ MANAGER                                   TRUSTEE, ADMINISTRATOR AND REGISTRAR
+ China Asset Management (Hong Kong) Limited            BOCI-Prudential Trustee Limited
+ 37/F, Bank of China Tower                                Suites 1501-1507 & 1513-1516
+ 1 Garden Road                                            15/F, 1111 King’s Road
+ Central, Hong Kong                                    Taikoo Shing, Hong Kong
+
+ DIRECTORS OF THE MANAGER                  AUDITOR
+ Gan Tian                                                 Ernst & Young
+ Li Fung Ming                                               27/F, One Taikoo Place
+ Li Yimei                                          979 King’s Road
+ Sun Liqiang                                          Quarry Bay, Hong Kong
+ Yang Kun
+
+
+ LEGAL ADVISER TO THE MANAGER               CUSTODIAN
+ Deacons                                         Bank of China (Hong Kong) Limited
+ 5/F, Alexandra House                                      14/F, Bank of China Tower
+ 18 Chater Road                                    1 Garden Road
+ Central, Hong Kong                                         Central, Hong Kong
+
+
+ PRC LOCAL CUSTODIAN
+ Bank of China Limited
+ 1 Fuxingmen Nei Dajie Beijing
+ China
+
+
+
+
+
+                                            1
+
+=== PDF PAGE 5 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+REPORT OF THE MANAGER TO THE UNITHOLDERS
+
+
+In H1 2026, US-Iran geopolitical tensions boosted global energy prices and reversed market rate expectations. Markets
+initially priced broad central bank rate cuts, yet Q2 energy inflation revived hiking fears. Yields in the US, Germany,
+UK and  Australia  rose  with  bear-flattened  curves,  while  cross-market  divergences emerged from  varying
+fundamentals, inflation and fiscal supply.
+
+The US economy posted strong performance in H1, with labour market and inflation data consistently beating market
+consensus. Rate cut priced in earlier were fully unwound, and markets began pricing Fed rate hikes by year-end. The
+Federal Reserve has stepped back from explicit forward guidance, leaving subsequent policymaker remarks and
+economic data as key signals for policy direction. Looking ahead, the 2- and 10-year US Treasury yield is expected
+for a range-bound trading, while we maintain a cautious stance on the 30-year segment due to heavy debt supply.
+In Europe, imported inflation forced the ECB to raise policy rates by 25 basis points, with policymakers retaining the
+option of additional hikes. Nevertheless, Germany’s prolonged economic stagnation will cap the scope for tightening,
+and we expect the terminal policy rate to settle in the 2.5%–2.75% range. Going forward, we expect the 10-year Bund
+yield will fluctuate within a 2.65%–3% band and be looking for relative value opportunities from widening US-German
+yield spreads.
+
+For Australia, it seems that inflation has peaked and labour data weakened, drawing the RBA’s hiking cycle to a close.
+External tightening exerted mild upward pressure though Aussie yields are poised to trend down, offering superior
+cross-market relative value. Investors can focus on building positions in medium-to-long-dated 10-year bonds while
+retaining flexibility for swing trading.
+
+The UK gilt curve saw far greater volatility in 1H, with inflation fears lifting rates and pushing the 10-year yield to a
+peak of 5.17%. Yet domestic demand remains weak, and underlying inflation is on a clear cooling path. In the near
+term, the 10-year gilt yield is expected to trade between 4.5% and 5%, and we may consider longing duration as yield
+proceed higher in the range.
+
+Overall, global bond markets are unlikely to deliver a sustained bull run in near term. Rates in the US, Germany and
+the UK will stay elevated in the short run, with room to decline over the medium term as inflation cools and economic
+momentum fades. Australian bonds offer top allocation value from both range-bound swing trades and cross-market
+relative value strategies. We would continuously monitor of Middle Eastern geopolitical developments, essential
+inflation and labour prints, and central bank policy signals.
+
+
+China Asset Management (Hong Kong) Limited
+31 August 2026
+
+
+
+
+
+                                            2
+
+=== PDF PAGE 6 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+STATEMENT OF PROFIT OR LOSS AND OTHER COMPREHENSIVE INCOME (UNAUDITED)
+
+ For the period from 1 January 2026 to 30 June 2026
+
+                                                                  For the period        For the period
+                                                                             from                 from
+                                                          1 January 2026      1 January 2025
+                                                                                               to                       to
+                                                            30 June 2026        30 June 2025
+                                                                         (Unaudited)           (Unaudited)
+                                                      USD            USD
+
+ INCOME
+ Interest income on financial assets at fair value
+   through profit or loss                                                35,231,014           32,757,890
+ Interest income on bank deposits                                         42,775              49,703
+ Sundry Income                                                           2,639              17,648
+                                                                    35,276,428          32,825,241
+
+ EXPENSES
+ Management fee                                                                   (        6,359,542)       (      6,196,254)
+ Trustee fee                                                                          (          865,526)       (        872,151)
+ Custodian fee and bank charges                                               (          263,905)       (        262,784)
+ Auditor’s remuneration                                                            (            7,606)       (           7,256)
+ Transaction handling fee                                                         (           10,840)       (         20,340)
+ Transaction costs                                                                  (           10,275)                              -
+ Legal and professional fees                                                     (            1,102)       (           5,064)
+ Other expenses                                                                    (           29,224)       (         60,701)
+                                                                                           (        7,548,020)       (      7,424,550)
+
+ Less: Management fee rebate                                          805,766             314,692
+                                                                                           (        6,742,254)        (      7,109,858)
+
+ FINANCE COSTS
+ Distribution to unitholders
+  - Class I DIST USD                                                               (          1,287,357)                              -
+  - Class A DIST USD                                                              (            8,845)                              -
+  - Class A DIST HKD                                                              (           12,795)                              -
+  - Class A DIST RMB                                                              (               43)                              -
+  - Class A DIST RMB (Hedged)                                                (               43)                              -
+                                                                                           (        1,309,083)                              -
+
+
+ PROFIT BEFORE INVESTMENT AND EXCHANGE
+  DIFFERENCES                                                   27,225,091          25,715,383
+
+ INVESTMENT GAINS AND EXCHANGE
+  DIFFERENCES
+ Net gains on financial assets and liabilities at fair value
+   through profit or loss                                                14,243,965           25,993,946
+ Exchange differences                                                    (7,464,279)             238,873
+ NET INVESTMENT GAINS AND EXCHANGE
+  DIFFERENCES                                                     6,779,686           26,232,819
+
+ PROFIT BEFORE TAX                                               34,004,777           51,948,202
+ Withholding tax                                                                                               -      (         12,554)
+
+ INCREASE IN NET ASSETS
+  ATTRIBUTABLE TO UNITHOLDERS                                 34,004,777           51,935,648
+
+
+                                            3
+
+=== PDF PAGE 7 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+STATEMENT OF FINANCIAL POSITION (UNAUDITED)
+
+As at 30 June 2026
+
+                                                                 30 June      31 December
+                                                                     2026              2025
+                                                                          (Unaudited)            (Audited)
+                                                       USD           USD
+
+ ASSETS
+ Financial assets at fair value through profit or loss                      1,731,559,306      1,818,734,630
+ Interest receivable                                                    19,083,751         20,212,752
+ Subscription receivable                                                36,884,406         53,039,281
+ Amount due from the Manager                                           234,382           233,642
+ Amount due from brokers                                              67,826,078          2,025,467
+ Time deposits                                                                                                  -             10,563
+ Cash and cash equivalents                                              3,445,996         45,174,495
+ TOTAL ASSETS                                                   1,859,033,919      1,939,430,830
+
+
+ LIABILITIES
+ Financial liabilities at fair value through profit or loss                         3,795,625           459,973
+ Management fee payable                                                3,140,646          3,330,413
+ Trustee fee payable                                                    139,731           168,755
+ Accrued expenses and other payables                                      35,155             23,861
+ Redemption payables                                                   1,583,117         66,106,376
+ Amount due to brokers                                                77,371,790                            -
+ TOTAL LIABILITIES EXCLUDING NET ASSETS
+  ATTRIBUTABLE TO UNITHOLDERS                                 86,066,064         70,089,378
+
+ NET ASSETS ATTRIBUTABLE TO UNITHOLDERS                    1,772,967,855      1,869,341,452
+
+ TOTAL LIABILITIES                                                1,859,033,919      1,939,430,830
+
+
+
+
+
+                                            4
+
+=== PDF PAGE 8 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+STATEMENT OF FINANCIAL POSITION (UNAUDITED) (CONTINUED)
+
+As at 30 June 2026
+
+                                                                 30 June       31 December
+                                                                    2026              2025
+                                                                           (Unaudited)              (Audited)
+
+ NUMBER OF UNITS IN ISSUE
+    - Class A USD                                                    1,673,880.26         2,004,452.96
+    - Class A DIST USD                                                399,818.13             1,992.89
+    - Class A RMB                                                    1,722,174.93         3,508,840.63
+    - Class A DIST RMB                                                   1,998.15             2,003.14
+    - Class A DIST RMB (Hedged)                                          1,998.15             1,998.15
+    - Class A HKD                                                   16,355,701.25        15,814,731.33
+    - Class A DIST HKD                                                966,427.02             1,994.42
+    - Class C USD                                                   12,229,345.03         7,376,090.17
+    - Class C RMB                                                        6,817.84                              -
+    - Class C RMB (Hedged)                                               6,807.87                              -
+    - Class I USD                                                    19,107,939.33        18,752,106.09
+    - Class I DIST USD                                                3,450,905.57         5,004,258.96
+    - Class I RMB                                                                                              -         3,061,388.51
+    - Class I HKD                                                     3,371,686.54         3,127,372.94
+    - Class R USD                                                   22,446,537.32        32,524,349.03
+    - Class R RMB                                                2,427,074,289.05     5,054,855,068.12
+    - Class R RMB (Hedged)                                       5,414,551,644.36     3,333,813,790.38
+                                                                 7,923,367,970.80     8,479,850,437.72
+
+ NET ASSET VALUE PER UNIT
+     - Class A USD                                USD      12.3086   USD    12.1544
+     - Class A DIST USD                            USD      10.2630   USD    10.3914
+     - Class A RMB                              RMB      12.0254   RMB    12.2112
+     - Class A DIST RMB                          RMB        9.6779   RMB     9.9763
+     - Class A DIST RMB (Hedged)                    RMB        9.6778   RMB     9.9762
+     - Class A HKD                                HKD      12.3379   HKD    12.0928
+     - Class A DIST HKD                            HKD      10.3308   HKD    10.3825
+     - Class C USD                                USD      10.8065   USD    10.6390
+     - Class C RMB                              RMB      10.0584                             -
+     - Class C RMB (Hedged)                        RMB      10.0585                             -
+     - Class I USD                                USD      13.2079   USD    13.0157
+     - Class I DIST USD                             USD      12.0858   USD    12.2129
+     - Class I RMB                              RMB                    -   RMB    10.2367
+     - Class I HKD                                HKD      12.3831   HKD    12.1133
+     - Class R USD                                USD        1.0075   USD     0.9948
+     - Class R RMB                              RMB        1.2136   RMB     1.2322
+     - Class R RMB (Hedged)                        RMB        1.0412   RMB     1.0406
+
+Note: The unaudited interim financial statements have been prepared in accordance with International Financial
+Reporting Standards (“IFRSs”) issued by the International Accounting Standards Board and the relevant
+disclosure provisions specified in Appendix E of the Code on Unit Trusts and Mutual Funds of the Securities and
+Futures Commission of Hong Kong (“SFC”).
+
+The accounting policies applied are consistent with those of the annual financial statements for the year ended
+31 December 2025, as described in Note 2 of the annual financial statements.
+
+
+
+
+                                            5
+
+=== PDF PAGE 9 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (UNAUDITED)
+
+For the period from 1 January 2026 to 30 June 2026
+
+                                                         Number of Units            USD
+
+ At 1 January 2025                                                 1,588,052,781.03           535,335,578
+
+ Subscription of units
+    - Class A USD                                                       665,784.58            7,768,081
+    - Class A DIST USD                                                      1,992.89              20,000
+    - Class A RMB                                                       3,049,819.52            5,065,089
+    - Class A DIST RMB                                                      1,998.15                2,743
+    - Class A RMB (Hedged)                                                  1,998.15                2,743
+    - Class A HKD                                                       4,980,357.20            7,457,493
+    - Class A DIST HKD                                                      1,994.42                2,570
+    - Class C USD                                                     10,943,705.53          109,500,000
+    - Class I USD                                                      28,162,864.28          345,238,432
+    - Class I DIST USD                                                   515,978.12            6,000,000
+    - Class I RMB                                                        8,037,479.06           11,201,714
+    - Class R USD                                                     11,874,323.32           11,186,800
+    - Class R RMB                                                   7,414,279,616.26        1,239,841,434
+    - Class R RMB (Hedged)                                          2,068,547,671.03          288,296,581
+                                                                   9,551,065,582.51        2,031,583,680
+
+ Redemption of units
+    - Class A USD                                                                        (      418,645.51)     (        4,856,241)
+    - Class A RMB                                                                         (    3,416,992.88)     (        5,700,650)
+    - Class A HKD                                                                         (    2,369,258.77)     (        3,517,580)
+    - Class C USD                                                                         (    2,095,925.88)     (       21,084,743)
+    - Class C RMB                                                                        (        1,000.00)     (            1,376)
+    - Class C RMB (Hedged)                                                            (        1,000.00)     (            1,376)
+    - Class I USD                                                                          (   25,770,125.04)     (      316,773,399)
+    - Class I DIST USD                                                                   (      516,022.50)     (        6,000,000)
+    - Class I RMB                                                                          (    4,976,090.55)     (        6,951,655)
+    - Class R RMB                                                   (1,893,104,244.00)     (      319,414,351)
+    - Class R RMB (Hedged)                                                           (  594,570,226.13)     (       82,090,521)
+                                                                    (2,527,239,531.26)     (      766,391,892)
+
+ Increase in net assets attributable to unitholders                                                       -              51,935,648
+
+ At 30 June 2025                                                  8,611,878,832.28         1,852,463,014
+
+
+
+
+
+                                            6
+
+=== PDF PAGE 10 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (UNAUDITED) (CONTINUED)
+
+For the period from 1 January 2026 to 30 June 2026
+
+                                                         Number of Units            USD
+
+ At 1 January 2026                                                  8,479,850,437.72         1,869,341,452
+
+ Subscription of units
+    - Class A USD                                                       610,337.05             7,460,958
+    - Class A DIST USD                                                  397,825.24             4,082,329
+    - Class A RMB                                                         24,538.42               43,061
+    - Class A HKD                                                     20,989,004.73           32,786,755
+    - Class A DIST HKD                                                  964,432.60             1,276,888
+    - Class C USD                                                       6,548,049.75           70,000,000
+    - Class C RMB                                                           6,817.84               10,036
+    - Class C RMB (Hedged)                                                  6,807.87               10,022
+    - Class I USD                                                        733,780.77             9,601,994
+    - Class I DIST USD                                                     20,760.94              252,000
+    - Class I HKD                                                        244,313.60              383,145
+    - Class R USD                                                       5,032,206.12             5,000,000
+    - Class R RMB                                                   768,312,294.96          136,708,327
+    - Class R RMB (Hedged)                                          2,918,843,550.92          439,974,266
+                                                                   3,722,734,720.81          707,589,781
+
+
+ Redemption of units
+     - Class A USD                                                                   (          940,909.75)      (      11,489,414)
+     - Class A RMB                                                                   (         1,811,204.12)      (       3,179,515)
+     - Class A DIST RMB                                                           (                  4.99)      (                 7)
+     - Class A HKD                                                                   (       20,448,034.81)      (      31,912,943)
+     - Class C USD                                                                   (         1,694,794.89)      (      18,017,026)
+     - Class I USD                                                                    (          377,947.53)      (       4,926,935)
+     - Class I DIST USD                                                             (         1,574,114.33)      (      19,140,758)
+     - Class I RMB                                                                    (         3,061,388.51)      (       4,506,025)
+     - Class R USD                                                                   (       15,110,017.83)      (      15,182,032)
+     - Class R RMB                                                                   (    3,396,093,074.03)      (     601,785,617)
+     - Class R RMB (Hedged)                                                     (      838,105,696.94)      (     127,827,883)
+                                                                                           (    4,279,217,187.73)      (     837,968,155)
+
+ Increase in net assets attributable to unitholders                                                         -            34,004,777
+
+ At 30 June 2026                                                    7,923,367,970.80         1,772,967,855
+
+
+
+
+
+                                            7
+
+=== PDF PAGE 11 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+STATEMENT OF CASH FLOWS (UNAUDITED)
+
+For the period from 1 January 2026 to 30 June 2026
+
+                                                                      For the period        For the period
+                                                                                 from                 from
+                                                              1 January 2026      1 January 2025
+                                                                                                    to                       to
+                                                               30 June 2026       30 June 2025
+                                                                            (Unaudited)          (Unaudited)
+                                                         USD           USD
+
+ CASH FLOWS FROM OPERATING ACTIVITIES
+ Profit before tax                                                         34,004,777          51,948,202
+   Decrease/(increase) in financial assets at fair value
+    through profit or loss                                                  87,175,324     (  1,291,378,895)
+   Decrease/(increase) in time deposits                                        10,563     (         10,563)
+   Decrease in interest receivable                                            1,129,001           2,490,824
+   (Increase)/decrease in amount due from the Manager                         (           740)                1
+   Increase in amounts due from brokers                                             (     65,800,611)                            -
+   Increase/(decrease) in financial liabilities at
+      fair value through profit or loss                                           3,335,652     (      2,681,391)
+   (Decrease)/increase in management fee payable                               (        189,767)          2,542,529
+   (Decrease)/increase in trustee fee payable                                       (         29,024)            102,691
+   Increase/(decrease) in accrued expenses
+    and other payables                                                      11,294     (          4,573)
+   Increase/(decrease) in amount due to brokers                             77,371,790     (          4,688)
+ Cash generated from/(used in) operations                                  137,018,259     (  1,236,995,863)
+   Tax paid                                                                                                 -     (         12,927)
+ Net cash flows generated from/(used in) operating activities
+                                                                      137,018,259     (  1,237,008,790)
+
+ CASH FLOWS FROM FINANCING ACTIVITIES
+ Proceeds from issue of units                                             723,744,656       2,023,484,488
+ Payments on redemption of units                                                    (     902,491,414)      (    766,143,803)
+ Net cash flows (used in)/generated from financing activities                   (     178,746,758)       1,257,340,685
+
+ NET (DECREASE)/INCREASE IN CASH AND CASH
+ EQUIVALENTS                                                                            (      41,728,499)         20,331,895
+
+ Cash and cash equivalents at the beginning of the period                     45,174,495         21,097,829
+
+ CASH AND CASH EQUIVALENTS AT THE END OF
+  THE PERIOD                                                           3,445,996         41,429,724
+
+ ANALYSIS OF CASH AND CASH EQUIVALENTS
+ Bank balance                                                             3,445,996         41,429,724
+
+ NET CASH FLOWS FROM OPERATING ACTIVITIES INCLUDE:
+
+ Interest income on bank deposits                                             42,775             49,703
+
+
+
+
+
+                                            8
+
+=== PDF PAGE 12 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+ (a sub-fund of ChinaAMC Select Fund)
+
+PERFORMANCE TABLE (UNAUDITED)
+
+Net assets attributable to unitholders
+(Calculated in accordance with International Financial Reporting Standards)
+
+                                                                                            Net asset
+                                                            Net asset value                    attributable to
+                                                                        per unit                     unitholders
+As at 30 June 2026 (Unaudited)
+  - Class A USD                                  USD   12.3086       USD    20,603,150
+  - Class A DIST USD                              USD   10.2630       USD     4,103,328
+  - Class A RMB                                RMB   12.0254       USD     3,049,910
+  - Class A DIST RMB                            RMB    9.6779       USD         2,848
+  - Class A DIST RMB (Hedged)                      RMB    9.6778       USD         2,848
+  - Class A HKD                                  HKD   12.3379       USD    25,735,883
+  - Class A DIST HKD                              HKD   10.3308       USD     1,273,304
+  - Class C USD                                  USD   10.8065       USD   132,156,698
+  - Class C RMB                                RMB   10.0584       USD        10,099
+  - Class C RMB (Hedged)                         RMB   10.0585       USD        10,084
+  - Class I USD                                  USD   13.2079       USD   252,375,727
+  - Class I DIST USD                               USD   12.0858       USD    41,706,921
+  - Class I HKD                                  HKD   12.3831       USD     5,324,834
+  - Class R USD                                 USD    1.0075       USD    22,613,764
+  - Class R RMB                               RMB    1.2136       USD   433,782,760
+  - Class R RMB (Hedged)                         RMB    1.0412       USD   830,215,697
+
+
+As at 31 December 2025 (Audited)
+  - Class A USD                                  USD   12.1544       USD     24,362,915
+  - Class A DIST USD                              USD   10.3914       USD        20,709
+  - Class A RMB                                RMB   12.2112       USD     6,136,171
+  - Class A DIST RMB                            RMB    9.9763       USD         2,862
+  - Class A DIST RMB (Hedged)                      RMB    9.9762       USD         2,855
+  - Class A HKD                                  HKD   12.0928       USD    24,572,851
+  - Class A DIST HKD                              HKD   10.3825       USD         2,661
+  - Class C USD                                  USD   10.6390       USD     78,474,570
+  - Class I USD                                  USD   13.0157       USD    244,072,569
+  - Class I DIST USD                               USD   12.2129       USD     61,116,488
+  - Class I RMB                                RMB   10.2367       USD      4,488,043
+  - Class I HKD                                  HKD   12.1133       USD      4,867,531
+  - Class R USD                                 USD    0.9948       USD     32,356,002
+  - Class R RMB                               RMB    1.2322       USD    892,034,407
+  - Class R RMB (Hedged)                         RMB    1.0406       USD    496,830,818
+
+
+
+
+
+                                                   9
+
+=== PDF PAGE 13 ===
+ CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+  (a sub-fund of ChinaAMC Select Fund)
+
+ PERFORMANCE TABLE (UNAUDITED) (CONTINUED)
+
+ Net assets attributable to unitholders
+ (Calculated in accordance with International Financial Reporting Standards)
+                                                                                             Net asset
+                                                         Net asset value                        attributable to
+                                                                     per unit                        unitholders
+ As at 31 December 2024 (Audited)
+   - Class A USD                               USD   11.5057         USD     13,920,187
+   - Class A RMB                             RMB   12.1474         USD      8,533,777
+   - Class A HKD                                HKD   11.4224         USD      6,817,227
+   - Class C USD                                USD   10.0080         USD         10,008
+   - Class C RMB                              RMB   10.0534         USD          1,370
+   - Class C RMB (Hedged)                        RMB   10.0534         USD          1,370
+   - Class I USD                                USD   12.2671         USD    199,108,109
+   - Class I DIST USD                             USD   11.6588         USD     58,344,155
+   - Class I HKD                                HKD   11.3961         USD      3,182,005
+   - Class R USD                                USD    0.9417         USD      9,958,116
+   - Class R RMB                              RMB    1.2252         USD    134,800,964
+   - Class R RMB (Hedged)                        RMB    1.0039         USD    100,658,290
+
+As at 31 December 2023 (Audited)*
+   - Class A USD                               USD   10.9689         USD      5,378,770
+   - Class A RMB                             RMB    11.2375         USD       374,111
+   - Class A HKD                                HKD   10.9512         USD      6,418,663
+   - Class I USD                                USD   11.6583         USD     37,198,207
+   - Class I DIST USD                             USD   11.0809         USD      8,237,377
+   - Class I HKD                                HKD   10.8935         USD      3,024,360
+   - Class R RMB                             RMB     1.1335         USD      7,851,173
+   - Class R RMB (Hedged)                        RMB     0.9901         USD     43,704,144
+
+
+
+* 31 December 2023 is not business days, all published net asset value per unit data is on 29 December 2023.
+
+
+
+
+
+                                                   10
+
+=== PDF PAGE 14 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+PERFORMANCE TABLE (UNAUDITED) (CONTINUED)
+
+Highest issue price and lowest redemption price per unit1
+
+                                                                                        Highest             Lowest
+                                                                                        issue price     redemption price
+                                                                                        per unit              per unit
+For the period from 1 January 2026 to 30 June 2026 (Unaudited)
+     - Class A USD                                        USD      12.3104      USD 12.1119
+     - Class A DIST USD                                     USD      10.4125      USD 10.2225
+     - Class A RMB                                      RMB       12.2327      RMB 11.9407
+     - Class A DIST RMB                                   RMB        9.9939      RMB  9.6185
+     - Class A RMB (Hedged)                                RMB        9.9938      RMB  9.6184
+     - Class A HKD                                        HKD      12.3414      HKD 12.1036
+     - Class A DIST HKD                                     HKD      10.4528      HKD 10.2778
+     - Class C USD                                        USD      10.8079      USD 10.6172
+     - Class C RMB                                      RMB       10.0819      RMB  9.9835
+     - Class C RMB (Hedged)                                RMB       10.0820      RMB  9.9836
+     - Class I USD                                         USD      13.2097      USD 12.9832
+     - Class I DIST USD                                     USD      12.2434      USD 12.0300
+     - Class I RMB                                       RMB       10.2554      RMB 10.1996
+     - Class I HKD                                         HKD      12.3865      HKD 12.1246
+     - Class R USD                                        USD        1.0076      USD  0.9913
+     - Class R RMB                                      RMB        1.2344      RMB  1.2051
+     - Class R RMB (Hedged)                                RMB        1.0477      RMB  1.0315
+
+For the year ended 31 December 2025 (Audited)
+    - Class A USD                                          USD      12.1580      USD 11.4728
+    - Class A DIST USD                                      USD      10.4650      USD  9.9920
+    - Class A RMB                                       RMB      12.4170      RMB 12.0067
+    - Class A DIST RMB                                    RMB      10.2203      RMB 9.9285
+    - Class A DIST RMB (Hedged)                              RMB      10.2202      RMB 9.9285
+    - Class A HKD                                          HKD      12.0968      HKD 11.4183
+    - Class A DIST HKD                                      HKD      10.4414      HKD  9.9520
+    - Class C USD                                         USD      10.6420       USD 9.9829
+    - Class C RMB                                       RMB      10.0919      RMB 9.9398
+    - Class C RMB (Hedged)                                 RMB      10.0919      RMB 9.9398
+    - Class I HKD                                          HKD      12.1171      HKD 11.3937
+    - Class I USD                                          USD      13.0194      USD 12.2342
+    - Class I DIST USD                                      USD      12.2891      USD 11.6274
+    - Class I RMB                                        RMB      10.4004      RMB 10.0000
+    - Class R USD                                         USD       0.9951       USD 0.9390
+    - Class R RMB                                       RMB       1.2529      RMB 1.2111
+    - Class R RMB (Hedged)                                 RMB       1.0422      RMB 1.0016
+
+For the year ended 31 December 2024 (Audited)
+    - Class I HKD                                          HKD      11.5037      HKD 10.8762
+    - Class I USD                                          USD      12.3556      USD 11.6435
+    - Class I DIST USD                                       USD      11.7434      USD 11.0699
+    - Class A USD                                          USD      11.5992      USD 10.9544
+    - Class A HKD                                          HKD      11.5400      HKD 10.9329
+    - Class A RMB                                       RMB      12.1474      RMB 11.2678
+    - Class R USD                                          USD       0.9458      USD  0.9393
+    - Class R RMB                                       RMB       1.2252      RMB 1.1366
+    - Class R RMB (Hedged)                                 RMB       1.0241      RMB 0.9870
+    - Class C USD                                          USD      10.0080       USD 9.9981
+    - Class C RMB                                       RMB      10.0534      RMB 9.9904
+    - Class C RMB (Hedged)                                 RMB      10.0534      RMB 9.9904
+
+                                                  11
+
+=== PDF PAGE 15 ===
+ CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+  (a sub-fund of ChinaAMC Select Fund)
+
+ PERFORMANCE TABLE (UNAUDITED) (CONTINUED)
+            b   bl
+  Highest issue price and lowest redemption price per unit1
+
+                                                                                        Highest               Lowest
+                                                                                       issue price       redemption price
+                                                                                       per unit                per unit
+   For the year ended 31 December 2023 (Audited)
+          - Class I HKD                                                     HKD10.8972       HKD 10.1823
+          - Class I USD                                                     USD11.6591       USD 10.8917
+          - Class I DIST USD                                                 USD11.0817       USD 10.7616
+          - Class A USD                                                     USD10.9699       USD 10.2658
+          - Class A HKD                                                     HKD10.9553       HKD 10.2527
+          - Class A RMB                                                   RMB11.3486       RMB 10.0240
+          - Class R RMB                                         RMB 1.1447      RMB  1.0184
+          - Class R RMB (Hedged)                                   RMB 0.9907      RMB  0.9529
+
+
+   For the year ended 31 December 2022 (Audited)
+       - Class I HKD                                            HKD 10.6607        HKD 10.0145
+       - Class I USD                                            USD 11.4286        USD 10.6637
+       - Class A USD                                           USD 10.7852        USD 10.0508
+       - Class A HKD                                           HKD 10.7502        HKD 10.0856
+       - Class A RMB                                        RMB 10.7177       RMB  9.5746
+       - Class R RMB (Hedged)                                  RMB  0.9944       RMB  0.9363
+
+   For the year ended 31 December 2021 (Audited)
+       - Class I HKD                                            HKD 10.8334       HKD 10.4553
+       - Class I USD                                            USD 11.6339       USD 11.2183
+       - Class I DIST USD                                         USD 10.7771       USD 10.7616
+       - Class A USD                                            USD 10.9927       USD 10.5932
+       - Class A HKD                                            HKD 10.9395       HKD 10.5495
+       - Class A RMB                                         RMB 10.2688       RMB  9.7483
+       - Class R USD                                            USD  1.0048       USD  0.9683
+       - Class R RMB (Hedged)                                   RMB  1.0000       RMB  0.9721
+
+
+   For the year ended 31 December 2020 (Audited)
+       - Class I HKD                                            HKD 10.6071       HKD 10.5553
+       - Class I USD                                            USD 11.4111       USD 10.3474
+       - Class I DIST USD                                         USD 10.7733       USD  9.7690
+       - Class A USD                                            USD 10.8126       USD  9.8351
+       - Class A HKD                                            HKD 10.7171       HKD  9.7517
+
+   For the year ended 31 December 2019 (Audited)
+       - Class I HKD                                            HKD 10.6213       HKD 10.0892
+       - Class I USD                                            USD 10.6506       USD 10.1111
+       - Class I DIST USD                                         USD 10.0953       USD 10.0000
+       - Class A USD                                            USD 10.1357       USD  9.9875
+       - Class A HKD                                            HKD 10.1447       HKD 10.0000
+
+   For the period from 28 August 2018 (date of inception) to 31 December 2018
+       - Class I HKD                                            HKD 10.0840        HKD 9.9521
+       - Class I USD                                            USD 10.1075        USD 9.9533
+
+
+1 Past performance figures shown are not indicative of the future performance of the Sub-Fund
+
+
+
+
+                                                12
+
+=== PDF PAGE 16 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+ (a sub-fund of ChinaAMC Select Fund)
+
+MOVEMENTS IN PORTFOLIO (UNAUDITED)
+
+ For the period from 1 January 2026 to 30 June 2026
+
+                                                 % of net assets of
+                                                                                             At 30 June 2026
+
+Listed bonds                                                                                    51.81%
+
+Unlisted bonds                                                                                   22.62%
+
+
+Unlisted funds                                                                                   23.21%
+
+Other net assets                                                                                  2.36%
+
+
+Total net assets                                                                                 100.00%
+
+
+
+
+
+                                                  13
+
+=== PDF PAGE 17 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+DETAILS IN RESPECT OF FINANCIAL DERIVATIVE INSTRUMENTS (UNAUDITED)
+
+The details of financial derivatives instruments held by the Sub-Fund as at 30 June 2026 are as follows:
+
+Forward foreign currency contracts
+
+ Contract to deliver      In exchange for          Settlement date         Counterparty                      Fair value
+                                                                               USD
+
+ Financial assets
+                                                                                 Citibank N.A. Hong
+ USD 690          AUD 1,000                   26/08/2026         Kong Branch                          1
+
+ USD 415,475        AUD 599,000                 26/08/2026        JPM Chase Bank                     3,207
+
+ USD 1,893,823      RMB 12,800,000              15/07/2026        JPM Chase Bank                     6,827
+
+                                                                                 Citibank N.A. Hong
+ USD 495,804        AUD 706,000                 13/07/2026         Kong Branch                         9,491
+
+ USD 423,466        AUD 597,000                 26/10/2026        JPM Chase Bank                    12,987
+                                                                Bank of China (Hong
+ RMB 50,000,000     USD 7,397,872               30/09/2026          Kong) Limited                       15,759
+
+ USD 1,186,576      AUD 1,690,000               13/07/2026        JPM Chase Bank                    22,456
+                                                                Bank of China (Hong
+ USD 13,440,316     RMB 91,000,000              15/07/2026          Kong) Limited                       24,953
+
+                                                                Bank of China (Hong
+ USD 1,501,094      AUD 2,120,000               13/07/2026          Kong) Limited                       40,777
+
+ USD 2,036,513      AUD 2,892,000               26/08/2026        JPM Chase Bank                    46,067
+
+                                                                                 Citibank N.A. Hong
+ USD 1,348,558      AUD 1,890,000               26/10/2026         Kong Branch                        49,053
+
+ USD 2,040,255      AUD 2,891,000               26/08/2026        JPM Chase Bank                    50,497
+
+ USD 1,776,561      EUR 1,500,000               26/10/2026        JPM Chase Bank                    57,201
+
+ USD 4,055,040      AUD 5,797,000               26/08/2026        JPM Chase Bank                    65,200
+
+ USD 2,154,164      EUR 1,825,000               13/07/2026        JPM Chase Bank                    72,082
+
+ USD 63,465,169     RMB 430,000,000             15/07/2026        JPM Chase Bank                    73,892
+
+ USD 2,166,478      AUD 3,000,000               14/07/2026        JPM Chase Bank                   100,035
+
+ USD 4,114,569      AUD 5,745,000               26/08/2026        JPM Chase Bank                   160,518
+
+                                                                                                          811,003
+
+ Financial liabilities
+                                                                Bank of China (Hong
+ USD 831,690,695     RMB 5,584,553,512           30/09/2026          Kong) Limited                     (3,653,489)
+
+ USD 1,342,180      AUD 1,890,000               26/10/2026        JPM Chase Bank                     (42,675)
+
+ RMB 200,000,000     USD 29,425,742              02/07/2026        JPM Chase Bank                     (32,109)
+
+ USD 5,922,168      RMB 40,000,000              15/07/2026        JPM Chase Bank                     (25,312)
+
+ USD 10,334,463     RMB 70,000,000              15/07/2026        JPM Chase Bank                     (14,964)
+
+ USD 572,585        EUR 490,800                 26/08/2026        JPM Chase Bank                     (11,586)
+
+ USD 705,571        EUR 612,000                 15/07/2026        JPM Chase Bank                      (7,302)
+
+ USD 1,094,934      RMB 7,400,000               15/07/2026        JPM Chase Bank                      (4,015)
+
+ USD 739,528       RMB 5,000,000               15/07/2026        JPM Chase Bank                      (2,421)
+
+ USD 443,363       RMB 3,000,000               15/07/2026        JPM Chase Bank                      (1,098)
+
+ USD 295,497       RMB 2,000,000               15/07/2026        JPM Chase Bank                       (654)
+
+                                                                                                                (3,795,625)
+                                             14
+
+=== PDF PAGE 18 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+
+  Debt Securities
+
+
+  AUSTRALIA
+  AUSTRALIA & NEW ZEALAND BANK GROUP LTD 5.731%
+    S/A 18SEP2034                                               1,200,000            1,223,076        0.07%
+  AUSTRALIA & NEW ZEALAND BANKING GROUP LTD
+    2.57% S/A 25NOV2035 REGS                                  2,000,000            1,795,040        0.10%
+  AUSTRALIAN GOVERNMENT BOND 4.25% S/A
+   21MAR2036                                                18,000,000           11,949,291        0.67%
+  AUSTRALIAN METCOAL FINANCING PTY LTD 6.25% S/A
+   22OCT2031                                                  200,000             203,838        0.01%
+  AUSTRALIAN METCOAL FINANCING PTY LTD 6.75% S/A
+    22APR2034                                                  200,000             206,984        0.01%
+
+  CIMIC FINANCE LTD 6% S/A 22APR2036 REGS                  1,200,000            1,189,356        0.07%
+  COMMONWEALTH BANK OF AUSTRALIA/NEW YORK
+    4.423% S/A 14MAR2028                                       500,000             500,850        0.03%
+
+  MACQUARIE BK 5.819% S/A 10JUN2037 REGS                   800,000             803,624        0.05%
+
+  NBN CO LTD 4.15% S/A 16SEP2030 REGS                       1,500,000            1,476,690        0.08%
+
+  QBE INSURANCE GROUP LTD 5.239% S/A 10NOV2037           2,600,000            2,578,862        0.15%
+
+  SANTOS FINANCE LTD 4.125% S/A 14SEP2027                  2,000,000            1,983,580        0.11%
+
+  SANTOS FINANCE LTD 5.25% S/A 13MAR2029                   1,000,000            1,007,180        0.06%
+  SYDNEY AIRPORT FINANCE CO PTY LTD 5.248% S/A
+   26MAR2036                                                  1,100,000            1,093,983        0.06%
+
+  WESTPAC BANKING CORP/NEW ZEALAND 5% S/A PERP        4,750,000            4,747,102        0.27%
+
+                                                                                    30,759,456        1.74%
+
+  BERMUDA
+
+  RLGH FINANCE BERMUDA LTD 6.75% S/A 02JUL2035            2,500,000            2,594,925        0.15%
+
+  RLGH FINANCE BERMUDA LTD 6.875% S/A PERP               5,000,000            5,014,200        0.28%
+
+  RLGH FINANCE BERMUDA LTD 8.25% S/A 17JUL2031            1,800,000            1,991,502        0.11%
+
+                                                                                      9,600,627        0.54%
+
+  CANADA
+
+  BANK OF MONTREAL 4.8% S/A PERP                           1,000,000            1,000,050        0.06%
+
+  BK OF NOVA SCOTIA 3.625% Q 27OCT2081                    13,100,000           12,934,940        0.73%
+  ENBRIDGE INC 4.9% S/A 20 JUN 2030                           200,000             200,626        0.01%
+
+  ENBRIDGE INC 5.55% S/A 20 JUN 2035                          300,000             305,208        0.02%
+
+  ENBRIDGE INC 5.95% S/A 05APR2054                           500,000             501,155        0.03%
+
+  ENBRIDGE INC 6% S/A 15NOV2028                             2,000,000            2,061,020        0.12%
+
+  TORONTO-DOMINION BANK 5.146% S/A 10SEP2034             1,000,000            1,001,900        0.06%
+
+  TORONTO-DOMINION BANK 8.125% Q 31OCT2082               9,639,000            9,990,824        0.56%
+
+                                                                                    27,995,723        1.59%
+                                             15
+
+=== PDF PAGE 19 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  CAYMAN ISLANDS
+
+  AAC TECHNOLOGIES HLDGS INC 3.75% S/A 02JUN2031         2,500,000            2,348,375        0.13%
+
+  ABQ FINANCE LTD 2% S/A 25MAR2030                          2,700,000            2,707,128        0.15%
+
+  AL RAJHI TIER 1 SUKUK LTD 6.15% S/A PERPETUAL             1,000,000            1,005,100        0.06%
+
+  BSF FINANCE 5.761% 03SEP2035                               1,600,000            1,574,528        0.09%
+
+  CDBL FUNDING 1 4.75% S/A 27MAY2030                        1,000,000            1,003,030        0.06%
+
+  CHAMPION MTN LTD 2.95% S/A 15JUN2030                     1,000,000             889,770        0.05%
+
+  CHINA HONGQIAO GROUP LTD 6.925% S/A 29NOV2028          1,000,000            1,033,170        0.06%
+
+  CHINA HONGQIAO GROUP LTD 7.05% S/A 10JAN2028           2,400,000            2,456,280        0.14%
+
+  CHINA MENGNIU DAIRY CO LTD 2.3% S/A 30JUL2035            1,600,000             230,326        0.01%
+  CHINA MODERN DAIRY HLDGS LTD 2.125% S/A
+    14JUL2026                                                   7,200,000            7,193,016        0.41%
+  CHINA MODERN DAIRY HLDGS LTD 4.875% S/A
+    10JUL2030                                                   1,500,000            1,476,285        0.08%
+
+  CHINA RESOURCES LAND LTD 4.125% S/A 20NOV2028          4,600,000            4,529,666        0.26%
+
+  CK HUTCHISON INTL 25 LTD 4.25% S/A 26SEP2030              2,000,000            1,974,580        0.11%
+
+  ENN ENERGY HLDGS LTD 4.625% S/A 17MAY2027 REGS        1,847,000            1,842,789        0.10%
+
+  FWD GROUP HOLDINGS LTD 5.836% S/A 22SEP2035            2,000,000            1,998,040        0.11%
+
+  FWD GROUP LTD 5.252% S/A 22SEP2030                       4,000,000            3,981,080        0.22%
+
+  FWD GROUP LTD 7.635% S/A 02JUL2031                        2,500,000            2,722,775        0.15%
+
+  GACI FIRST INVESTMENT CO 4.875% S/A 14MAY2029           1,600,000            1,593,872        0.09%
+
+  HPHT FINANCE 21 II LTD 1.5% S/A 17SEP2026                   3,875,000            3,849,115        0.22%
+
+  JD.COM INC 2.75% S/A 10APR2036                             7,400,000            1,108,578        0.06%
+
+  JD.COM INC 3.375% S/A 14JAN2030                             1,000,000             965,090        0.05%
+
+  KUAISH0U TECHNOLOGY 4.125% S/A 22JAN2031                1,000,000             982,040        0.06%
+
+  KUAISHOU TECHNOLOGY 2.45% S/A 22JAN2031               10,000,000            1,495,678        0.08%
+
+  MEITUAN 3.1% S/A 05NOV2035                                 7,800,000            1,144,574        0.06%
+
+  MEITUAN 4.5% S/A 2APR2028 REGS                            4,400,000            4,375,668        0.25%
+
+  MEITUAN DIANPING 3.05% S/A 28OCT2030 REGS               2,800,000            2,588,768        0.15%
+
+  MEITUAN DIANPING 4.625% S/A 02OCT2029 REGS              4,000,000            3,957,040        0.22%
+
+  MEITUAN DIANPING 4.75% S/A 05NOV2032 REGS                400,000             387,452        0.02%
+  MELCO RESORTS FINANCE LTD 5.375% S/A 04DEC2029
+   REGS                                                       1,000,000             975,020        0.05%
+
+  MGM CHINA HLDGS LTD 6.25% S/A 15MAY2033                  500,000             490,910        0.03%
+
+  MGM CHINA HLDGS LTD 7.125% S/A 01FEB2027 REGS            250,000             258,687        0.01%
+
+  PHOENIX GROUP HLDGS 5.375% S/A 06JUL2027                4,000,000            4,009,720        0.23%
+
+  RIYAD BANK 5.805% S/A 14JAN2036                             500,000             492,330        0.03%
+
+  SANDS CHINA LTD 2.3% S/A 08MAR2027                        7,134,000            7,025,135        0.40%
+
+                                             16
+
+=== PDF PAGE 20 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+  Debt Securities (Continued)
+
+
+  CAYMAN ISLANDS (Continued)
+  SANDS CHINA LTD 2.85% S/A 08MAR2029                       500,000             473,560        0.03%
+  SAUDI ELECTRICITY SUKUK PROGRAMME CO 5.225%
+    S/A 18FEB2030                                               2,000,000            2,020,700        0.11%
+  SAUDI ELECTRICITY SUKUK PROGRAMME CO 5.489%
+    S/A 18FEB2035 REGS                                        2,000,000            2,038,340        0.11%
+
+  SNB FUNDING LTD 6% S/A 24JUN2035                          1,900,000            1,916,359        0.11%
+
+  SRC SUKUK LTD 5% S/A 27FEB2028                            2,350,000            2,355,311        0.13%
+
+  SRC SUKUK LTD 5.375% S/A 27FEB2035                        1,100,000            1,116,918        0.06%
+  SUNNY OPTICAL TECHNOLOGY GROUP CO LTD 5.95%
+    S/A 17JUL2026                                             10,109,000           10,113,650        0.57%
+
+  TENCENT HLDGS LTD 3.595% S/A 19JAN2028 REGS             2,000,000            1,976,200        0.11%
+
+  TENCENT HLDGS LTD 5% S/A 16JUN2036                       1,800,000            1,798,938        0.10%
+
+  TENCENT HLDGS LTD 5.6% S/A 16JUN2046 REGS                600,000             599,388        0.03%
+  TENCENT MUSIC ENTERTAINMENT GROUP 2% S/A
+    03SEP2030                                                  2,000,000            1,799,380        0.10%
+
+  WEIBO CORP 3.375% S/A 08JUL2030                            8,000,000            7,501,760        0.42%
+
+                                                                                  108,376,119        6.08%
+
+
+  CHILE
+
+  CCODELCO INC 5.529% S/A 30JAN2037                          400,000             394,968        0.02%
+  CORP NACIONAL DEL COBRE DE CHILE 6.33% S/A
+    13JAN2035 REGS                                            250,000             263,002        0.01%
+
+  INVERSIONES CMPC SA 6.125% S/A 26FEB2034 REGS            700,000             694,939        0.04%
+
+  REP OF CHILE 5.65% S/A 13JAN2037                            200,000             207,898        0.01%
+
+                                                                                      1,560,807        0.08%
+
+  CHINA
+  CHENGDU INLAND PORT HUB 4.9% S/A 20AUG2028
+  REGS                                                         4,000,000             590,307        0.03%
+
+  CHINA GOVERNMENT INTL BOND 2.375% A 25NOV2029          500,000             567,750        0.03%
+
+  CHINA GOVERNMENT INTL BOND 2.625% A 25NOV2032          500,000             565,823        0.03%
+  GANSU PROVINCIAL HIGHWAY AVIATION TOURISM
+   INVESTMENT GROUP CO LTD 3.9% S/A 27SEP2026            2,000,000             296,670        0.02%
+  GANZHOU TOURISM INVESTMENT GROUP CO LTD
+    2.85% S/A 19 AUG2028                                       5,000,000             737,736        0.04%
+  GANZHOU URBAN INVESTMENT HLDG GROUP CO LTD
+    3.15% S/A 29JAN2029                                         5,000,000             741,867        0.04%
+  GUANGZHOU DEVELOPMENT DISTRICT HLDG GROUP
+   CO LTD 2.85% S/A 19JAN2027                                 400,000             395,420        0.02%
+  JIUJIANG MUNICIPAL DEVELOPMENT GROUP CO LTD
+    2.9% S/A 25JUL2028                                          2,500,000             369,597        0.02%
+  JIUJIANG MUNICIPAL DEVELOPMENT GROUP CO LTD
+    6.55% S/A 8MAY2027                                         300,000             304,935        0.02%
+  NANNING COMMUNICATIONS INVESTMENT GROUP CO
+   LTD 7.3% S/A 30APR2027                                     2,400,000            2,447,448        0.14%
+
+                                             17
+
+=== PDF PAGE 21 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  CHINA (Continued)
+  NANYANG URBAN INVESTMENT HOLDINGS CO LTD
+    5.4% S/A 29SEP2028                                         5,000,000             742,994        0.04%
+  SUZHOU CITY CONSTRUCTION INVESTMENT GROUP
+    (HOLDING) CO LTD 5% S/A 15JUL2028                        1,500,000            1,507,080        0.09%
+
+  SX FENGXI DEVELOPMENT GR 4.95% S/A 28SEP2026           2,000,000             297,545        0.02%
+  SZ YINTONG AM INV S/A 4.5% 30JUL2028                       2,000,000             301,816        0.02%
+
+  WUHAN METRO GROUP CO LTD 4.45% S/A 22OCT2027          1,000,000             998,310        0.06%
+  WUHAN OPTICAL VALLEY FINANCIAL HOLDING GROUP
+   CO LTD 3.5% S/A 03JUL2028                                20,000,000            2,970,001        0.17%
+  ZHANGZHOU TRANSPORTATION DEVELOPMENT
+   GROUP CO LTD 5.1% 09APR2028                             1,700,000            1,713,413        0.10%
+  ZHENGZHOU REAL ESTATE GROUP CO LTD 2.7% S/A
+    22JUL2028                                                 10,000,000            1,478,388        0.08%
+  ZHUZHOU CITY CONSTRUCTION DEVELOPMENT
+   GROUP CO LTD 5.3% S/A 18 MAR 2028                        1,000,000            1,006,720        0.06%
+
+                                                                                    18,033,820        1.03%
+
+  ESTONIA
+
+  BANCO SANTANDER SA 5.365% S/A 15JUL2028                 1,000,000            1,008,380        0.06%
+
+  BANCO SANTANDER SA 5.439% S/A 15JUL2031                 1,000,000            1,026,150        0.06%
+
+                                                                                      2,034,530        0.12%
+
+  FRANCE
+
+  BNP PARIBAS SA 3.6% A 17AUG2031                         100,000,000           14,752,073        0.83%
+
+  BNP PARIBAS SA 4.625% S/A PERP REGS                       200,000             199,368        0.01%
+
+  BNP PARIBAS SA 7.45% S/A PERPETUAL REGS                  900,000             929,898        0.05%
+
+  BNP PARIBAS SA 8.5% S/A PERP REGS                         1,000,000            1,054,260        0.06%
+
+  CREDIT AGRICOLE SA 7.125% S/A PERPETUAL                 3,750,000            3,866,212        0.22%
+
+  L'OREAL SA 5% S/A 20MAY2035 REGS                          1,750,000            1,767,850        0.10%
+
+                                                                                    22,569,661        1.27%
+
+  GERMANY
+
+  ALLIANZ SE 3.2% A PERP                                     10,000,000            9,591,100        0.55%
+
+  ALLIANZ SE 6.55% A PERP                                     4,000,000            4,060,760        0.23%
+  DEUTSCHE BANK AG/NEW YORK 5.414% S/A
+   10MAY2029                                                  500,000             511,375        0.03%
+  DEUTSCHE BANK AG/NEW YORK 6.819% S/A
+   20NOV2029                                                  1,000,000            1,046,050        0.06%
+
+                                                                                    15,209,285        0.87%
+
+  HONG KONG
+
+  AIA GROUP LTD 2.88% S/A 30APR2036                          4,000,000             590,271        0.03%
+
+  AIRPORT AUTHORITY HONG KONG 2.85% Q 14JAN2035         3,300,000             510,156        0.03%
+  AIRPORT AUTHORITY HONG KONG 3.4% S/A 14JAN2055
+   REGS                                                       2,500,000             404,717        0.02%
+
+                                             18
+
+=== PDF PAGE 22 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  HONG KONG (Continued)
+  AIRPORT AUTHORITY HONG KONG 4.75% S/A
+    15JUL2028                                                   3,000,000            3,023,220        0.17%
+  AIRPORT AUTHORITY HONG KONG 4.875% S/A
+    15JUL2030 REGS                                             1,200,000            1,226,784        0.07%
+  AIRPORT AUTHORITY HONG KONG 5.125% S/A 15JAN
+    2035 REGS                                                  500,000             523,675        0.03%
+
+  BANK OF EAST ASIA LTD 4.875% S/A 22APR2032                8,642,000            8,622,122        0.49%
+
+  BANK OF EAST ASIA LTD 5.375% S/A 13MAY2032                2,200,000            2,204,840        0.12%
+
+  BANK OF EAST ASIA LTD 6.75% S/A 27JUN2034                10,200,000           10,572,096        0.60%
+
+  BLOSSOM JOY LTD 2.2% S/A 21OCT2030                       1,000,000             910,400        0.05%
+  CHINA CITIC BANK INTL LTD 6% S/A 05DEC2033                6,330,000            6,506,734        0.37%
+  CHINA PING AN INSURANCE OVERSEAS HLDGS LTD 5%
+    S/A 08OCT2035                                              3,000,000            2,959,560        0.17%
+  CHINA PING AN INSURANCE OVERSEAS HLDGS LTD
+    6.125% S/A 16MAY2034                                       484,000             514,066        0.03%
+  CHINA TAIPING INSURANCE HLDGS CO LTD 6.4% S/A
+   PERP                                                        1,500,000            1,544,550        0.09%
+
+  CHIYU BANKING CORP LTD 5.75% S/A 07APR2032                250,000             250,287        0.01%
+
+  CHIYU BANKING CORP LTD 8% S/A PERP                       500,000             520,460        0.03%
+
+  CNAC HK FINBRIDGE CO LTD 3.875% S/A 19JUN2029            3,000,000            2,940,840        0.17%
+
+  CNAC HK FINBRIDGE CO LTD 4.125% S/A 19JUL2027            1,100,000            1,095,215        0.06%
+
+  CNAC HK FINBRIDGE CO LTD 5.125% S/A 14MAR2028           3,000,000            3,029,970        0.17%
+
+  DAH SING BANK LTD 3% S/A 02NOV2031                        4,460,000            4,424,766        0.25%
+
+  DAH SING BANK LTD 7.375% S/A 15NOV2033                  11,950,000           12,486,197        0.70%
+
+  FAR EAST HORIZON LTD 4.25% S/A 14FEB2028                30,000,000            4,490,567        0.25%
+
+  FAR EAST HORIZON LTD 4.25% S/A 26OCT2026                13,871,000           13,837,155        0.78%
+
+  FAR EAST HORIZON LTD 5.25% S/A 13JAN2029                  500,000             495,620        0.03%
+
+  FAR EAST HORIZON LTD 5.875% S/A 5MAR2028                 7,127,000            7,176,960        0.43%
+
+  FAR EAST HORIZON LTD 6% S/A 01OCT2028                    5,835,000            5,894,809        0.33%
+
+  FAR EAST HORIZON LTD 6.625% S/A 16APR2027               13,349,000           13,506,785        0.79%
+
+  HPHT FINANCE LTD 5% S/A 21FEB2030                         2,454,000            2,457,951        0.14%
+
+  LENOVO GROUP LTD 3.421% S/A 02NOV2030 REGS              500,000             472,590        0.03%
+
+  LENOVO GROUP LTD 6.536% S/A 27JUL2032 REGS              1,300,000            1,401,426        0.08%
+
+  NANYANG COMMERCIAL BANK LTD 6% S/A 6AUG2034           250,000             255,475        0.01%
+
+  NANYANG COMMERCIAL BANK LTD 6.5% S/A PERP            10,000,000           10,141,200        0.57%
+  SHANGHAI COMMERCIAL BANK LTD 6.375% S/A
+    28FEB2033                                                  1,000,000            1,014,290        0.06%
+  SHANGRAO INVESTMENT HLDGS INTL CO LTD 4.4% S/A
+   30OCT2028                                                  1,000,000             994,890        0.06%
+  SWIRE PROPERTIES MTN FINANCING LTD 3.4% S/A
+    03SEP2029                                                  2,000,000             306,749        0.02%
+
+
+                                             19
+
+=== PDF PAGE 23 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  HONG KONG (Continued)
+  SWIRE PROPERTIES MTN FINANCING LTD 3.45% S/A
+    22JUL2035                                                   1,000,000             152,255        0.01%
+
+  WELL LINK LIFE INSURANCE 7.875% S/A 23JUN2036              900,000             868,230        0.05%
+  XIAOMI BEST TIME INTL LTD 2.875% S/A 14JUL2031
+   REGS                                                       1,000,000             915,370        0.05%
+
+                                                                                  129,243,248        7.35%
+
+  INDIA
+
+  AXIS BANK LTD 6.875% S/A PERP                               670,000             673,484        0.04%
+
+  AXIS BANK LTD/GANDHINAGAR 5.348% S/A 30JUN2031          3,300,000            3,324,057        0.19%
+
+  AXIS BANK LTD/GIFT CITY 4.1% S/A PERP REGS                2,000,000            1,993,200        0.11%
+
+  HDFC BANK LTD 3.7% S/A PERP                                1,000,000             995,510        0.06%
+
+  MUTHOOT FINANCE LTD 5.75% S/A 04AUG2030 REGS            200,000             195,904        0.01%
+
+  MUTHOOT FINANCE LTD 6.375% S/A 02MAR2030 REGS           500,000             499,870        0.03%
+  MUTHOOT FINANCE LTD 6.375% S/A 23APR2029 REGS           400,000             401,108        0.02%
+
+  POWER FINANCE CORP LTD 5.32% S/A 30JUN2031               800,000             805,336        0.05%
+
+  REC LTD 4.75% S/A 27SEP2029                                 1,000,000             991,420        0.06%
+
+  TATA CAPITAL LTD 5.389% S/A 21JUL2028                      1,500,000            1,508,940        0.09%
+
+                                                                                    11,388,829        0.66%
+
+  INDONESIA
+
+  BANK MANDIRI PERSERO TBK PT 5.25% S/A 10APR2031         1,000,000             998,100        0.06%
+  BANK NEGARA INDONESIA PERSERO TBK 7.15% S/A
+   PERP                                                       700,000             699,272        0.04%
+  INDONESIA GOVERNMENT INTL BOND 2.45% S/A
+   04MAR2029                                                  2,800,000             412,790        0.02%
+  INDONESIA GOVERNMENT INTL BOND 2.5% S/A
+   31OCT2030                                                  7,000,000            1,027,717        0.06%
+  INDONESIA GOVERNMENT INTL BOND 3.05% S/A
+   04MAR2036                                                  2,000,000             293,442        0.02%
+  INDONESIA GOVERNMENT INTL BOND 3.5% S/A
+    11JAN2028                                                   3,000,000            2,967,630        0.17%
+  INDONESIA GOVERNMENT INTL BOND 5.25% S/A
+    15JAN2030                                                  500,000             507,325        0.03%
+
+  KRAKATAU POSCO PT 6.375% S/A 11JUN2027                   500,000             502,585        0.03%
+
+  PERTAMINA HUTU ENERGI PT 5.25% S/A 21MAY2030            1,500,000            1,502,325        0.08%
+  PERUSAHAAN LISTRIK NEGARA 4.75% S/A 03FEB2031
+   REGS                                                       1,500,000            1,468,785        0.08%
+  PERUSAHAAN LISTRIK NEGARA 5.45% S/A 03FEB2036
+   REGS                                                       1,500,000            1,441,800        0.08%
+  PT SARANA MULTI INFRASTRUKTUR PERUSAHAAN
+   PERSEROAN 5% S/A 13MAY2031                              200,000             197,450        0.01%
+
+  REPUBLIC OF INDONESIA 5.6% S/A 15JAN2035                  1,300,000            1,324,570        0.07%
+
+                                                                                    13,343,791        0.75%
+
+
+                                             20
+
+=== PDF PAGE 24 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  IRELAND
+  SANTANDER INTERNATIONAL PRODUCTS PLC 5.7% A
+   11NOV2034                                                  5,000,000            5,000,000        0.28%
+  SANTANDER INTERNATIONAL PRODUCTS PLC 5.75% A
+   12NOV2034                                                  7,000,000            7,000,000        0.39%
+
+                                                                                    12,000,000        0.67%
+
+  JAPAN
+
+  ASAHI MUTUAL LIFE INSURANCE CO 6.9% S/A PERP             800,000             821,480        0.05%
+  CHUGOKU ELECTRIC POWER CO INC 5.742% S/A
+    14JAN2035                                                  700,000             721,077        0.04%
+
+   DAI-ICHI LIFE INSURANCE CO LTD 4% S/A PERP REGS         17,506,000           17,499,348        0.99%
+
+  DENSO CORP 4.864% S/A 29JUN2031 REGS                     200,000             201,630        0.01%
+  KANSAI ELECTRIC POWER CO INC 5.037% S/A
+    26FEB2030                                                  500,000             504,515        0.03%
+
+  MARUBENI CORP 5.383% S/A 01APR2035                        300,000             306,696        0.02%
+  MITSUBISHI HC FINANCE AMERICA LLC 4.558% S/A
+    14JAN2031 REGS                                            500,000             492,970        0.03%
+  MITSUBISHI UFJ FINANCIAL GROUP INC 5.159% S/A
+    24APR2031                                                  900,000             911,520        0.05%
+  MITSUBISHI UFJ FINANCIAL GROUP INC 5.197% S/A
+    16JAN2031                                                   1,300,000            1,318,811        0.07%
+  MITSUBISHI UFJ FINANCIAL GROUP INC 5.574% S/A
+    16JAN2036                                                   2,000,000            2,057,140        0.12%
+
+  MITSUBISHI UFJ FINANCIAL GROUP INC 8.2% S/A PERP         1,000,000            1,077,020        0.06%
+  MITSUBISHI UFJ FINANCIAL GROUP INC S+1.02% Q
+    14JAN2032                                                   3,400,000            3,410,336        0.19%
+  MITSUBISHI UFJ FINANCIAL GROUP INC S+1.13% Q
+    12SEP2031                                                  5,000,000            5,039,600        0.28%
+  MITSUBISHI UFJ FINANCIAL GROUP INC S+1.48% Q
+    24APR2031                                                  1,600,000            1,632,272        0.09%
+
+  MIZUHO BANK LTD 4.395% S/A 16APR2029                      3,000,000            2,995,800        0.17%
+
+  MIZUHO BANK LTD S+0.8% Q 16APR2029                        750,000             754,627        0.04%
+
+  MIZUHO BANK LTD S+1.05% Q 16APR2031                      2,800,000            2,848,440        0.16%
+
+  MIZUHO CORP BANK LTD 4.695% S/A 16APR2031 REGS          500,000             502,650        0.03%
+
+  MIZUHO FINANCIAL GROUP INC 5.098% S/A 13MAY2031          500,000             505,525        0.03%
+
+  MIZUHO FINANCIAL GROUP INC S+1.08% Q 13JUL2032           400,000             400,392        0.02%
+
+  MIZUHO FINANCIAL GROUP INC S+1.08% Q 13MAY2031         1,500,000            1,508,130        0.09%
+
+  MIZUHO FINANCIAL GROUP INC S+1.25% Q 08JUL2031           900,000             910,575        0.05%
+
+  NIPPON LIFE INSURANCE CO 4% S/A 19SEP2047 REGS        10,000,000            9,908,100        0.56%
+
+  NIPPON LIFE INSURANCE CO 4.114% A 23JAN2055               300,000             314,868        0.02%
+
+  NOMURA HLDGS INC 1.653% S/A 14JUL2026                     300,000             299,685        0.02%
+
+  NOMURA HLDGS INC 2.329% S/A 22JAN2027                    4,000,000            3,953,120        0.22%
+
+  NOMURA HLDGS INC 3.103% S/A 16JAN2030                    1,500,000            1,413,615        0.08%
+
+  NOMURA HLDGS INC 4.904% S/A 01JUL2030                     800,000             800,400        0.05%
+
+                                             21
+
+=== PDF PAGE 25 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  JAPAN (Continued)
+
+  NOMURA HLDGS INC 5.043% S/A 10JUN2036                    4,200,000            4,113,690        0.23%
+
+  NOMURA HLDGS INC 5.166% S/A 14JUL2031                    2,000,000            2,012,440        0.11%
+
+  NOMURA HLDGS INC 5.491% S/A 29JUN2035                     400,000             408,264        0.02%
+
+  NOMURA HLDGS INC 7% S/A PERPETUAL                      3,800,000            3,902,980        0.22%
+
+  NOMURA HOLDINGS INC 6.17% S/A 16APR2031                 2,400,000            1,684,916        0.10%
+  NOMURA INTERNATIONAL FUNDING PTE LTD 5.545%
+    S/A 14JUL2036                                               1,300,000            1,312,051        0.07%
+
+  NORINCHUKIN BANK 5.094% S/A 16OCT2029 REGS              200,000             201,554        0.01%
+
+  NTT FINANCE CORP 4.091% A 16JUL2037 REGS                 250,000             287,276        0.02%
+
+  NTT FINANCE CORP 4.567% S/A 16JUL2027 REGS               1,900,000            1,901,311        0.11%
+
+  NTT FINANCE CORP 4.876% S/A 16JUL2030 REGS               2,200,000            2,202,728        0.12%
+
+  NTT FINANCE CORP 5.171% S/A 16JUL2032 REGS               4,000,000            4,015,000        0.23%
+
+  NTT FINANCE CORP 5.502% S/A 16JUL2035 REGS               1,500,000            1,518,030        0.09%
+
+  NTT FINANCE CORP S+1.08% Q 16JUL2028 REGS               2,900,000            2,921,257        0.16%
+
+  NTT FINANCE CORP S+1.31% Q 16JUL2030 REGS               3,500,000            3,562,755        0.20%
+
+  OLYMPUS CORP 2.143% S/A 08DEC2026 REGS                 3,345,000            3,309,710        0.19%
+
+  RESONA BANK LTD 4.983% S/A 22JAN2028                      250,000             250,847        0.01%
+
+  SEKISUI HOUSE LTD 4.7% S/A 23FEB2030                      1,000,000            1,002,870        0.06%
+  SUMITOMO MITSUI FINANCE & LEASING CO LTD 5.236%
+    S/A 01MAY2030                                              500,000             506,590        0.03%
+  SUMITOMO MITSUI FINANCIAL GROUP INC 5.334% S/A
+   03MAR2041                                                  2,500,000            2,449,425        0.14%
+  SUMITOMO MITSUI FINANCIAL GROUP INC 6.45% S/A
+   PERP REGS                                                 1,200,000            1,194,408        0.07%
+  SUMITOMO MITSUI FINANCIAL GROUP INC S+1.02% Q
+    15JAN2032                                                  300,000             300,825        0.02%
+  SUMITOMO MITSUI FINANCIAL GROUP INC S+1.05% Q
+    07JUL2032                                                  700,000             700,231        0.04%
+  SUMITOMO MITSUI FINANCIAL GROUP INC S+1.05% Q
+    15APR2030                                                  1,000,000            1,005,000        0.06%
+  SUMITOMO MITSUI TRUST BANK LTD 4.45% S/A
+    10SEP2027                                                  900,000             900,000        0.05%
+  SUMITOMO MITSUI TRUST BANK LTD 4.5% S/A
+   13MAR2028 REGS                                           700,000             699,608        0.04%
+  SUMITOMO MITSUI TRUST BANK LTD S+0.75% Q
+    11SEP2028                                                  2,900,000            2,909,860        0.16%
+  SUMITOMO MITSUI TRUST BANK LTD S+0.99% Q
+   13MAR2030                                                  2,700,000            2,731,806        0.15%
+  SUMITOMO MITSUI TRUST GROUP INC 5.416% S/A
+    11SEP2036 REGS                                            900,000             890,226        0.05%
+
+                                                                                  112,006,000        6.33%
+
+  Kazakhstan
+  DEVELOPMENT BANK OF KAZAKHSTAN JSC 3.35% A
+    01SEP2028                                                  4,000,000             601,004        0.03%
+
+                                             22
+
+=== PDF PAGE 26 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  Kazakhstan (Continued)
+
+  KAZMUNAVGAS NATIONAL CO 2.95% S/A 30OCT2030           6,300,000             941,637        0.05%
+
+                                                                                      1,542,641        0.08%
+
+  KOREA
+
+  HANA BANK 3.5% S/A PERP REGS                              6,834,000            6,805,707        0.38%
+
+  HANA BANK 5.75% S/A 24OCT2028 REGS                        500,000             513,715        0.03%
+
+  HANA SECURITIES CO LTD 4.875% S/A 02JUN2031              1,000,000             992,730        0.06%
+  HANA SECURITIES CO LTD 5% S/A 30APR2028                  1,900,000            1,905,282        0.11%
+  HANWHA LIFE INSURANCE CO LTD 3.379% S/A
+    04FEB2032 REGS                                            1,000,000             991,360        0.06%
+
+  HANWHA LIFE INSURANCE CO LTD 6.3% S/A 24JUN2055        4,100,000            4,229,724        0.24%
+
+  KB CAPITAL CO LTD 4.25% S/A 01OCT2030                      500,000             487,215        0.03%
+
+  KEB HANBA BANK S+0.6% Q 21OCT2028                        250,000             250,767        0.01%
+
+  KODIT GLOBAL 2024-1 LTD 5.357 S/A 29MAY2027                 750,000             755,602        0.04%
+
+  KOOKMIN BANK 4.375% S/A 08MAY2028 REGS                   750,000             748,770        0.04%
+
+  KOOKMIN BANK 4.625% S/A 08MAY2030 REGS                   650,000             654,063        0.04%
+
+  KOREA DEVELOPMENT BANK S+0.76% Q 03FEB2030             750,000             757,928        0.04%
+  KOREA ELECTRIC POWER CORP 4.75% S/A 13FEB2028
+   REGS                                                       250,000             251,045        0.01%
+
+  KOREA ELECTRIC POWER CORP S+0.62% Q 12NOV2028         400,000             400,732        0.02%
+  KOREA HOUSING FINANCE CORP 5.125% S/A
+    21JAN2030 REGS                                            1,200,000            1,227,684        0.07%
+  KOREA HOUSING FINANCE CORP S+0.9% Q 21JAN2030
+   REGS                                                       1,200,000            1,212,324        0.07%
+  KOREA INVESTMENT & SECURITITES CO LTD 6.875%
+    S/A 06NOV2026                                              1,900,000            1,913,281        0.11%
+  KOREA MINE REHABILITATION & MINERAL RESOURCES
+   CORP 4.875% S/A 13APR2031                                 1,700,000            1,711,016        0.10%
+
+  KOREA NATIONAL OIL CORP 3M S+0.83% Q 03APR2027          750,000             751,838        0.04%
+
+  KOREA NATIONAL OIL CORP 3M S+0.9% Q 30SEP2027           500,000             502,245        0.03%
+  KOREA NATIONAL OIL CORP 4.5% S/A 30MAR2029
+   REGS                                                       400,000             399,532        0.02%
+  KOREA NATIONAL OIL CORP 4.625% S/A 30MAR2031
+   REGS                                                       300,000             300,426        0.02%
+
+  KOREA NATIONAL OIL CORP S+0.67% Q 29SEP2028              500,000             500,905        0.03%
+
+  KOREA OCEAN BUSINESS CORP 4.625% S/A 09MAY2030        1,300,000            1,303,276        0.07%
+
+  KOREA TOBACCO & GINSENG CORP 5% S/A 02MAY2028         250,000             251,660        0.01%
+  KOREA WATER RESOURCES CORP 4.375% S/A
+   21MAY2027                                                  500,000             499,670        0.03%
+
+  KYOBO LIFE INSURANCE CO 5.9% S/A PERP REGS            10,710,000           10,820,527        0.61%
+
+  LG ENERGY SOLUTION 5% S/A 02APR2029 REGS               2,200,000            2,201,650        0.12%
+
+  LG ENERGY SOLUTION 5.25% S/A 02APR2028 REGS            1,250,000            1,257,875        0.07%
+
+  LG ENERGY SOLUTION 5.25% S/A 02APR2031 REGS             500,000             500,460        0.03%
+                                             23
+
+=== PDF PAGE 27 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  KOREA (Continued)
+
+  LG ENERGY SOLUTION 5.375% S/A 02APR2030 REGS           4,250,000            4,292,500        0.24%
+
+  LG ENERGY SOLUTION 5.375% S/A 02JUL2027 REGS             500,000             503,210        0.03%
+  LG ENERGY SOLUTION 5.875% S/A 02APR2035 REGS           2,250,000            2,295,675        0.13%
+  LOTTE PROPERTY & DEVELOPMENT CO LTD 4.375%
+    S/A 14JUL2028                                               1,000,000             994,220        0.06%
+  MIRAE ASSET SECURITIES CO LTD 4.375% S/A
+   14OCT2028                                                  1,000,000             987,000        0.06%
+  MIRAE ASSET SECURITIES CO LTD 5.5% S/A 31UL2027           500,000             503,910        0.03%
+  MIRAE ASSET SECURITIES CO LTD 5.875% S/A
+    26JAN2027                                                  200,000             201,274        0.01%
+  MIRAE ASSET SECURITIES CO LTD 6% S/A 26JAN2029           700,000             716,408        0.04%
+  MIRAE ASSET SECURITIES CO LTD 6.875% S/A
+    26JUL2026                                                   1,500,000            1,502,115        0.08%
+  NAVER CORP 4.375% S/A 21APR2031                           700,000             691,894        0.04%
+  NH INVESTMENT & SECS 4.625% S/A 10JUL2028                 250,000             249,168        0.01%
+  NH INVESTMENT & SECS 5% S/A 29JUN2031                    1,250,000            1,247,275        0.07%
+  POSCO HOLDINGS INC 5.125% S/A 07MAY2030 REGS            500,000             504,215        0.03%
+  POSCO INTERNATIONAL CORP 5.125% S/A 29JUN2031           820,000             818,229        0.05%
+  SHINHAN BANK CO LTD 5.75% S/A 15APR2034 REGS            1,000,000            1,036,030        0.06%
+  SK HYNIX INC 6.375% S/A 17JAN2028 REGS                     800,000             821,312        0.05%
+  SK ON CO LTD 4.375% S/A 07MAY2029                          600,000             595,638        0.03%
+  TONGYANG LIFE INSURANCE CO LTD 6.25% S/A
+   07MAY2035                                                  4,500,000            4,642,155        0.26%
+  WOORI BANK 6.375% S/A PERP REGS                           200,000             207,068        0.01%
+
+                                                                                    67,908,305        3.83%
+  LUXEMBOURG
+  ARGENTUM NETHERLANDS BV FOR SWISS RE LTD
+    5.524% A PERP                                              4,930,000            4,951,199        0.28%
+  NEXA RESOURCES SA 6.6% S/A 08APR2037 REGS              1,300,000            1,350,752        0.08%
+
+                                                                                      6,301,951        0.36%
+  MALAYSIA
+  AFFIN BANK BHD 5.112% S/A 04JUN2030                        1,000,000            1,006,530        0.06%
+  PETRONAS CAPITAL LTD 4.95% S/A 03JAN2031 REGS           1,500,000            1,521,810        0.09%
+  PETRONAS CAPITAL LTD 5.34% S/A 03APR2035                 1,000,000            1,028,850        0.06%
+
+                                                                                      3,557,190        0.21%
+  MAURITIUS
+  GREENKO WIND PROJECTS MAURITIUS LTD 7.25% S/A
+    27SEP2028 REGS                                            1,100,000            1,092,926        0.06%
+
+                                                                                      1,092,926        0.06%
+  MEXICO
+  BBVA BANCOMER SA/TEXAS 7.625% S/A 11FEB2035
+   REGS                                                       200,000             206,858        0.01%
+
+                                             24
+
+=== PDF PAGE 28 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  MEXICO (Continued)
+  MEXICO GOVERNMENT INTL BOND 6% S/A 13MAY2030           500,000             514,940        0.03%
+  MEXICO GOVERNMENT INTL BOND 6.875% S/A
+   13MAY2037                                                  1,000,000            1,050,560        0.06%
+
+                                                                                      1,772,358        0.10%
+  NETHERLANDS
+  DEMETER INVESTMENTS BV FOR SWISS RE LTD
+    5.625% A 15AUG2052                                         7,100,000            7,139,618        0.40%
+  ING GROEP NV 5.75% S/A PERP                                8,600,000            8,624,596        0.49%
+  ING GROEP NV 7.25% S/A PERP                                1,000,000            1,050,540        0.06%
+  ING GROEP NV S+1.01% Q 25MAR2029                         1,500,000            1,507,710        0.09%
+  MERRILL LYNCH BV 2.7% A 25JUL2035                         3,000,000             441,807        0.02%
+  PROSUS NV 3.68% S/A 21JAN2030 REGS                        800,000             765,416        0.04%
+
+                                                                                    19,529,687        1.10%
+  PHILIPPINES
+  PHILIPPINE GOVERNMENT INTL BOND 5.25% S/A
+    24JUN2036                                                  800,000             804,376        0.05%
+
+                                                                                    804,376        0.05%
+  QATAR
+   QIIB TIER 1 SUKUK LLC 5.45% S/A PERP                         500,000             496,950        0.03%
+
+                                                                                    496,950        0.03%
+  SAUDI ARABIA
+  SAUDI GOVERNMENT INTL BOND 5.625% S/A 13JAN2035
+   REGS                                                       1,600,000            1,660,080        0.09%
+
+                                                                                      1,660,080        0.09%
+  SINGAPORE
+  BOC AVIATION LTD 4.375% S/A 12JAN2033 REGS               2,000,000            1,973,340        0.11%
+  CATHAYLIFE SINGAPORE PTE LTD 5.5% S/A 29APR2041        2,000,000            1,979,580        0.11%
+  CATHAYLIFE SINGAPORE PTE LTD 5.95% S/A 05JUL2034         900,000             941,472        0.05%
+  EVERGREEN MARINE ASIA PTE LTD 5.25% S/A
+    23APR2029                                                  1,200,000            1,197,384        0.07%
+  JOLLIBEE WORLDWIDE PTE LTD 5.332% S/A 02APR2030          700,000             713,069        0.04%
+  MEDCO CYPRESS TREE PTE LTD 8.625% S/A
+   19MAY2030                                                  250,000             261,058        0.01%
+  NANSHAN LIFE PTE LTD 5.45% S/A 11SEP2034                   200,000             194,856        0.01%
+  NANSHAN LIFE PTE LTD 5.875% S/A 17MAR2041                 400,000             391,932        0.02%
+  OVERSEA-CHINESE BANKING CORP LTD 5.52% S/A
+   21MAY2034                                                  200,000             203,840        0.01%
+  SHIN KONG LIFE SG PTE 6.95% S/A 26JUN2035                 1,000,000            1,048,380        0.06%
+  SINGAPORE AIRLINES LTD 5.25% S/A 21MAR2034                800,000             817,520        0.05%
+  TEMASEK FINANCIAL I LTD 2.05% S/A 30JUL2035              10,000,000            1,460,421        0.08%
+  TEMASEK FINANCIAL I LTD 2.55% S/A 30JUL2055 REGS        13,000,000            1,808,605        0.10%
+
+                                             25
+
+=== PDF PAGE 29 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  SINGAPORE (Continued)
+  TEMASEK FINANCIAL I LTD 3.1% S/A 28AUG2054                3,000,000             464,918        0.03%
+
+                                                                                    13,456,375        0.75%
+  SPAIN
+  BANCO SANTANDER SA 4.75% Q PERP                       12,000,000           11,991,240        0.68%
+  BANCO SANTANDER SA 5.565% S/A 17JAN2030                 3,400,000            3,486,054        0.20%
+  BANCO SANTANDER SA 5.8% S/A 05APR2029                    200,000             200,498        0.01%
+  CAIXABANK SA 4.818% S/A 22APR2032                          400,000             397,336        0.02%
+
+                                                                                    16,075,128        0.91%
+  SWEDEN
+  SKANDINAVISKA ENSKILDA BANKEN AB 6.75% S/A
+   PERP                                                        1,000,000            1,029,750        0.06%
+
+                                                                                      1,029,750        0.06%
+  SWITZERLAND
+  JULIUS BAER GROUP LTD 7.5% S/A PERP                       400,000             416,244        0.02%
+  UBS GROUP AG 4.875% S/A PERP REGS                        2,000,000            1,995,060        0.11%
+  UBS GROUP AG 5.125% A PERP                                8,500,000            8,507,055        0.48%
+  UBS GROUP AG 7% S/A PERP REGS                            1,000,000            1,017,350        0.06%
+  UBS GROUP AG 9.25% S/A PERP                               400,000             430,840        0.02%
+  UBS GROUP AG S+1.06% Q 23SEP2031                         3,000,000            3,014,640        0.17%
+  UBS GROUP FUNDING SWITZERLAND AG 6.6% S/A
+   PERP                                                        1,750,000            1,766,555        0.10%
+  UBS GROUP FUNDING SWITZERLAND AG 6.875% S/A
+   PERP                                                       400,000             461,360        0.03%
+
+                                                                                    17,609,104        0.99%
+  THAILAND
+  BANGKOK BANK PCL 3.466% S/A 23SEP2036 REGS              500,000             455,245        0.03%
+  BANGKOK BANK PCL/HONG KONG 3.733% S/A
+    25SEP2034 REGS                                            3,159,000            3,010,022        0.17%
+
+                                                                                      3,465,267        0.20%
+  UAE
+  EMIRATES NBD BANK PJSC 5.141% S/A 26NOV2029              900,000             904,734        0.05%
+
+                                                                                    904,734        0.05%
+  UNITED KINGDOM
+  ANGLO AMERICAN CAPITAL PLC 4.625% S/A 19MAR2031
+   REGS                                                       640,000             631,853        0.04%
+  AZULE ENERGY FINANCE PLC 8.25% S/A 22JAN2031             750,000             751,553        0.04%
+  AZULE ENERGY FINANCE PLC 8.625% S/A 22JAN2033            750,000             753,503        0.04%
+  BARCLAYS PLC 4.375% Q PERP                                3,000,000            2,912,190        0.16%
+  BARCLAYS PLC S+1.01% Q 11NOV2029                         800,000             805,256        0.05%
+  CSL FINANCE PLC 4.25% S/A 27APR2032                       1,000,000             962,540        0.05%
+
+                                             26
+
+=== PDF PAGE 30 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  UNITED KINGDOM (Continued)
+  CSL FINANCE PLC 4.75% S/A 27APR2052                       1,280,000            1,100,250        0.06%
+  HSBC HLDGS PLC 3M S+1.03% Q 03MAR2029                   1,600,000            1,608,592        0.09%
+  HSBC HLDGS PLC 3M S+1.04% Q 19NOV2028                   1,000,000            1,004,680        0.06%
+  HSBC HLDGS PLC 3M S+1.19% Q 06NOV2031                   1,300,000            1,310,192        0.07%
+  HSBC HLDGS PLC 3M S+1.29% Q 03MAR2031                   1,200,000            1,213,620        0.07%
+  HSBC HLDGS PLC 3M S+1.57% Q 13MAY2031                   1,400,000            1,430,282        0.08%
+  HSBC HLDGS PLC 5.741% S/A 10SEP2036                       1,400,000            1,415,022        0.08%
+  HSBC HLDGS PLC 6.875% S/A PERP                            800,000             820,384        0.05%
+  HSBC HLDGS PLC 6.95% S/A PERP                             500,000             509,655        0.03%
+  HSBC USA INC 4.65% S/A 06JUN2028                           2,000,000            2,005,460        0.11%
+  MITSUBISHI HC CAPITAL UK PLC 5.302% S/A 23JAN2028          550,000             554,103        0.03%
+  NATWEST GROUP PLC 4.983% S/A 18JUN2032                  1,500,000            1,501,380        0.08%
+  NATWEST GROUP PLC 5.115% S/A 23MAY2031                  3,800,000            3,832,528        0.22%
+  ROTHESAY LIFE PLC 4.875% S/A PERP                         2,000,000            1,987,480        0.11%
+  SANTANDER UK GROUP HLDGS PLC 6.534% S/A
+    10JAN2029                                                   3,000,000            3,081,300        0.17%
+  STANDARD CHARTERED PLC 5.005% S/A 15OCT2030
+   REGS                                                       1,000,000            1,004,820        0.06%
+  STANDARD CHARTERED PLC 5.545% S/A 21JAN2029            1,000,000            1,012,180        0.06%
+  STANDARD CHARTERED PLC 7.625% S/A PERP REGS          1,500,000            1,579,785        0.09%
+  STANDARD CHARTERED PLC 7.75% S/A PERP REGS             350,000             359,839        0.02%
+  STANDARD CHARTERED PLC L+1.51% Q PERP                 1,000,000             978,910        0.06%
+  STANDARD CHARTERED PLC S+1.24% Q 21JAN2029
+   REGS                                                       3,000,000            3,022,320        0.17%
+  STANDARD CHARTERED PLC S+1.93% Q 06JUL2027
+   REGS (CALLED)                                              1,000,000            1,000,200        0.06%
+
+                                                                                    39,149,877        2.21%
+  UNITED STATES
+  BANK OF NEW YORK MELLON 4.729% S/A 20APR2029           1,000,000            1,004,100        0.06%
+  BOC AVIATION USA CORP 4.75% S/A 14JAN2028                2,500,000            2,507,225        0.14%
+  BRIGHT FOOD SINGAPORE HLDGS PTE CO LTD 3.25% A
+    09JUL2030                                                   1,000,000            1,134,304        0.06%
+  CHUBB INA HOLDINGS LLC 2.4% S/A 14MAY2031                5,000,000             740,770        0.04%
+  CHUBB INA HOLDINGS LLC 2.5% S/A 06AUG2030                6,000,000             892,776        0.05%
+  CHUBB INA HOLDINGS LLC 2.75% S/A 06AUG2035             12,000,000            1,766,396        0.10%
+  CHUBB INA HOLDINGS LLC 2.85% S/A 14MAY2036               8,000,000            1,185,161        0.07%
+  CHUBB INA HOLDINGS LLC 3.05% S/A 06AUG2055               4,000,000             568,051        0.03%
+  GENERAL MOTORS CO 5.625% S/A 15APR2030                  500,000             512,100        0.03%
+  GENERAL MOTORS FINANCIAL CO INC 5% S/A
+    15JUL2027                                                   1,500,000            1,507,560        0.09%
+  GENERAL MOTORS FINANCIAL CO INC 5.45% S/A
+    15JUL2030                                                   2,250,000            2,293,875        0.13%
+                                             27
+
+=== PDF PAGE 31 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  UNITED STATES (Continued)
+  GENERAL MOTORS FINANCIAL CO INC 5.8% S/A
+    07JAN2029                                                   1,500,000            1,535,100        0.09%
+  HCA INC 5% S/A 01MAR2028                                   1,000,000            1,005,580        0.06%
+  HCA INC 5.25% S/A 01MAR2030                                 1,000,000            1,013,200        0.06%
+  JOHNSON & JOHNSON S/A 3.4% 15JAN2038                    1,700,000            1,469,463        0.08%
+  JPMORGAN CHASE BANK NA 5.2% A 19MAR2036              10,000,000           10,000,000        0.56%
+  JPMORGAN CHASE BANK NA 5.6% A 11FEB2046               10,000,000           10,000,000        0.56%
+  KIMCO REALTY OP LLC 5.3% S/A 01FEB2036                     400,000             403,804        0.02%
+  KUBOTA CREDIT CORP USA 4.737% S/A 27MAY2029             500,000             499,745        0.03%
+  KUBOTA CREDIT CORP USA 4.791% S/A 28MAY2028             500,000             500,435        0.03%
+  MORGAN STANLEY BANK NA S+1.165% Q 30OCT2026           1,200,000            1,202,064        0.07%
+  PROLOGIS LP 3.25% S/A 11SEP2029                            5,000,000             753,295        0.04%
+  PRUDENTIAL FINANCIAL INC 5.7% S/A 15SEP2048               1,000,000            1,001,570        0.06%
+  RESORTS WORLD LAS VEGAS LLC/RWLV CAPITAL INC
+    4.625% S/A 16APR2029 REGS                                 1,000,000             898,230        0.05%
+  SHELL FINANCE US INC S+0.78% S/A 06NOV2030               2,000,000            2,019,260        0.11%
+  SK BATTERY AMERICA INC 4.25% S/A 22JAN2029               1,800,000            1,782,540        0.10%
+  WELLS FARGO FINANCE LLC 5.55% A 14NOV2034               5,000,000            5,000,000        0.28%
+  WELLS FARGO FINANCE LLC 5.6% A 18NOV2034                5,000,000            5,000,000        0.28%
+
+                                                                                    58,196,604        3.28%
+  Uzbekistan
+  NAVOI MINING & METALLURGICAL COMBINAT 6.7% S/A
+   17OCT2028 REGS                                            400,000             423,152        0.02%
+
+                                                                                    423,152        0.02%
+  VIRGIN ISL, BT
+  AMIPEACE LTD 1.88% S/A 29APR2029                          3,000,000             442,624        0.02%
+  AMIPEACE LTD 2.02% S/A 29APR2031                          4,000,000             590,866        0.03%
+  CELESTIAL DYNASTY LTD 6.375% S/A 22AUG2029               2,520,000            2,508,912        0.14%
+  CENTRAL INTL DEVELOPMENT BVI LTD 5.1% S/A
+   19AUG2027                                                  500,000             502,780        0.03%
+  CENTRAL PLAZA DEVELOPMENT LTD 7.15% S/A
+   21MAR2028                                                 550,000             554,587        0.03%
+  CFAMC II CO LTD 4.875% S/A 22NOV2026                      11,798,000           11,806,849        0.67%
+  CFAMC III CO LTD 4.25% S/A 07NOV2027                      13,500,000           13,390,650        0.76%
+  CHANG DEVELOPMENT INTL LTD 4.9% S/A 06MAR2029           700,000             699,097        0.04%
+  CHANG DEVELOPMENT INTL LTD 6.25% S/A 26MAR2028        3,200,000            3,269,472        0.18%
+  CHANG DEVELOPMENT INTL LTD 6.8% S/A 25JUN2027          5,000,000            5,099,050        0.29%
+  CHARMING LIGHT INVESTMENTS LTD 4.375% S/A
+   21DEC2027                                                  5,700,000            5,677,086        0.32%
+  CHINA CINDA 2020 I MANAGEMENT LTD 2.58% S/A
+    25JUN2028                                                 20,000,000            2,970,649        0.17%
+
+                                             28
+
+=== PDF PAGE 32 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  VIRGIN ISL, BT (Continued)
+  CHINA CINDA 2020 I MANAGEMENT LTD 3.25% S/A
+    28JAN2027                                                 10,000,000            9,923,800        0.56%
+  CHINA CINDA 2020 I MANAGEMENT LTD 4.375% S/A
+   13NOV2028                                                  900,000             894,384        0.05%
+  CHINA CINDA 2020 I MANAGEMENT LTD 5.75% S/A
+   28MAY2029                                                  1,000,000            1,026,090        0.06%
+  CHINA CINDA 2020 I MANAGEMENT LTD S+1% Q
+   13NOV2030                                                  600,000             604,848        0.03%
+  CHINA CINDA FINANCE 2017 I LTD 4.75% S/A 21FEB2029        1,000,000            1,001,370        0.06%
+  CHINA GREAT WALL INTL HLDGS III LTD 3.875% S/A
+   31AUG2027                                                  2,000,000            1,980,100        0.11%
+  CHINA GREAT WALL INTL HLDGS VI LTD 6.375% S/A
+    02JAN2028                                                   3,100,000            3,165,286        0.18%
+  CHINA GREAT WALL INTL HLDGS VI LTD 7.15% S/A
+   PERP                                                       600,000             615,030        0.03%
+  CHINA RESOURCES LAND LTD 2.4% S/A 20NOV2030            9,900,000            1,452,553        0.08%
+  CHOUZHOU INTL INVESTMENT LTD 4.8% S/A 15JAN2028         600,000             601,980        0.03%
+  COASTAL EMERALD LTD 6.5% S/A PERP                        2,000,000            2,036,800        0.11%
+  CONTEMPORARY RUIDING DEVELOPMENT LTD 2.625%
+    S/A 17SEP2030                                              910,000             842,214        0.05%
+  FORTUNE STAR BVI LTD 5.05% S/A 27JAN2027                  2,750,000            2,727,890        0.15%
+  FORTUNE STAR BVI LTD 6.8% S/A 09SEP2029                   1,300,000            1,287,013        0.07%
+  FORTUNE STAR BVI LTD 8.5% S/A 19MAY2028                  1,000,000            1,027,890        0.06%
+  HONGKONG ELECTRIC FINANCE LTD 4.75% S/A
+    03FEB2036                                                  3,550,000            3,529,836        0.20%
+  HUARONG FINANCE 2017 CO LTD 4.75% S/A 27APR2027       15,128,000           15,124,521        0.85%
+  HUARONG FINANCE 2019 CO LTD 3.375% S/A
+    24FEB2030                                                 13,641,000           12,932,623        0.73%
+  HUARONG FINANCE 2019 CO LTD 3.625% S/A
+    30SEP2030                                                  3,800,000            3,610,494        0.20%
+  HUARONG FINANCE 2019 CO LTD 3.875% S/A
+   13NOV2029                                                  4,100,000            3,974,663        0.22%
+  HUARONG FINANCE 2019 CO LTD 4.5% S/A 29MAY2029         8,180,000            8,097,300        0.46%
+  JOY DELIGHT INTERNATIONAL LTD 3.3% S/A
+   03NOV2028                                                10,000,000            1,457,903        0.08%
+  JOY TREASURE ASSETS HLDGS INC 4.3% S/A
+   04DEC2028                                                  1,600,000            1,587,088        0.09%
+  JOY TREASURE ASSETS HLDGS INC 5.5% S/A 1FEB2027        5,700,000            5,716,188        0.32%
+  JUNFENG INTERNATIONAL CO LTD 5.6% S/A 21OCT2027        1,500,000            1,514,835        0.09%
+  NAN FUNG TREASURY LTD 5.75% S/A 21MAY2036                600,000             594,624        0.03%
+  PEAK RE BVI HLDG LTD 5.625% S/A PERP                      4,850,000            4,857,809        0.27%
+  SF HLDG INVESTMENT 2021 LTD 3.125% S/A 17NOV2031         500,000             467,345        0.03%
+  SJM INTL LTD 6.5% S/A 15JAN2031                             1,100,000            1,044,582        0.06%
+  STUDIO CITY CO LTD 6.125% S/A 15MAY2031 REGS              200,000             198,228        0.01%
+  TENCENT HOLDINGS LTD 3.1% S/A 23SEP2055                 2,000,000             297,153        0.02%
+  VERTEX CAPITAL INVESTMENT LTD 2.8% S/A
+   11MAR2029                                                  3,000,000             442,871        0.02%
+                                             29
+
+=== PDF PAGE 33 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Listed/Quoted Investments                                Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  VIRGIN ISL, BT (Continued)
+  YIELDKING INVESTMENT LTD 2.8% S/A 18AUG2026             5,000,000            4,984,900        0.28%
+  YUEXIU REIT MTN CO LTD 6.5% S/A 12FEB2029                  600,000             612,000        0.03%
+  ZHONGYUAN ZHICHENG CO LTD 2.35% S/A 29JUN2029         5,600,000             825,093        0.05%
+
+                                                                                  148,569,926        8.35%
+
+
+
+
+
+                                             30
+
+=== PDF PAGE 34 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Unlisted/Quoted Investments                               Nominal Qty           USD       net asset
+
+
+  Debt Securities
+
+
+  AUSTRALIA
+  APA INFRASTRUCTURE LTD 5.125% S/A 16SEP2034
+   REGS                                                       1,000,000             993,690        0.06%
+  AUSTRALIA & NEW ZEALAND BANKING GROUP LTD
+    S+0.59% Q 08DEC2028 REGS                                 2,000,000            2,004,980        0.11%
+  AUSTRALIA & NEW ZEALAND BANKING GROUP LTD
+    S+0.68% Q 08DEC2030 REGS                                 4,000,000            4,016,200        0.23%
+  AUSTRALIA & NEW ZEALAND BANKING GROUP LTD
+    S+0.85% Q 16DEC2029 REGS                                 1,000,000            1,009,990        0.06%
+  COMMONWEALTH BANK OF AUSTRALIA 5.929% S/A
+   14MAR2046                                                  1,000,000            1,016,450        0.06%
+  COMMONWEALTH BANK OF AUSTRALIA S+0.78% Q
+   01OCT2030 REGS                                            2,000,000            2,015,660        0.11%
+  COMMONWEALTH BANK OF AUSTRALIA S+0.81% Q
+   14MAR2030 REGS                                           600,000             605,088        0.03%
+
+  MACQUARIE BANK LTD S+0.74% Q 12JUN2028 REGS             500,000             502,485        0.03%
+
+  MACQUARIE BANK LTD S+1.2% Q 07DEC2026 REGS              500,000             501,800        0.03%
+  MACQUARIE BANK LTD/LONDON 6.125% S/A PERP
+   REGS                                                       8,000,000            8,059,600        0.45%
+  NATIONAL AUSTRALIA BANK LTD 5.902% S/A 14JAN2036
+   REGS                                                       2,000,000            2,061,080        0.12%
+
+  NATIONAL AUSTRALIA BANK LTD S+0.79% Q 14JAN2030        1,350,000            1,359,612        0.08%
+
+  NATL AUST BK/NY 4.901% S/A 14JAN2030                       2,400,000            2,439,240        0.14%
+
+  QANTAS AIRWAYS 6.659% S/A 19MAY2036                      3,000,000            2,108,336        0.12%
+
+  SANTOS FINANCE LTD 5.75% S/A 13NOV2035 REGS             3,400,000            3,448,076        0.19%
+
+  WESTPAC BANKING CORP S+0.71% Q 12JUN2031                600,000             601,404        0.03%
+
+  WOODSIDE FINANCE LTD 5.4% S/A 19MAY2030                  600,000             611,484        0.03%
+
+  WOODSIDE FINANCE LTD 6% S/A 19MAY2035                   1,500,000            1,568,610        0.09%
+
+                                                                                    34,923,785        1.97%
+
+  CANADA
+
+  BANK OF MONTREAL 6.875 Q 26NOV2085                       6,000,000            6,107,940        0.34%
+
+  BANK OF NOVA SCOTIA 3M TS+2.90961% Q PERP                900,000             897,192        0.05%
+  CANADIAN IMPERIAL BANK OF COMMERCE 4.862% S/A
+    13JAN2028                                                   2,000,000            2,004,420        0.11%
+  CANADIAN IMPERIAL BANK OF COMMERCE 5.245% S/A
+    13JAN2031                                                   2,000,000            2,028,360        0.11%
+  CANADIAN IMPERIAL BANK OF COMMERCE 6.5% Q
+    28JUL2086                                                   1,800,000            1,802,232        0.10%
+
+  ENBRIDGE INC 4.6% S/A 20JUN2028                            300,000             300,204        0.02%
+
+  FAIRFAX FINANCIAL HLDGS LTD 5.75% S/A 20MAY2035         3,300,000            3,370,488        0.19%
+
+                                                                                    16,510,836        0.92%
+
+  CAYMAN ISLANDS
+
+  GACI FIRST INVESTMENT CO 5.25% S/A 14MAY2033             1,000,000             999,350        0.06%
+
+  MA'ADEN SUKUK LTD 5.25% S/A 13FEB2030                     600,000             604,044        0.03%
+                                             31
+
+=== PDF PAGE 35 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Unlisted/Quoted Investments                               Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  CAYMAN ISLANDS (Continued)
+  MELCO RESORTS FINANCE LTD 7.625% S/A 17APR2032
+   REGS                                                       2,000,000            2,050,460        0.12%
+
+                                                                                      3,653,854        0.21%
+
+  CHILE
+
+  AES ANDES SA 6.25% S/A 14MAR2032                           500,000             517,355        0.03%
+  CORP NACIONAL DEL COBRE DE CHILE 6.44% S/A
+    26JAN2036 REGS                                            750,000             797,235        0.04%
+
+                                                                                      1,314,590        0.07%
+
+  FINLAND
+
+  NORDEA BANK ABP 6.75% S/A PERP                           1,900,000            1,919,950        0.11%
+
+                                                                                      1,919,950        0.11%
+
+  FRANCE
+
+  BNP PARIBAS SA 5.786% S/A 13JAN2033 REGS                 7,000,000            7,235,690        0.41%
+
+  BNP PARIBAS SA 5.8% A 22MAY2036                           2,000,000            2,000,000        0.11%
+
+  BNP PARIBAS SA 6% A 04JUN2036                             3,000,000            3,000,000        0.17%
+
+  CREDIT AGRICOLE SA 4.656% S/A 12JAN2032                   1,500,000            1,478,370        0.08%
+
+  CREDIT AGRICOLE SA 4.75% Q PERP REGS                    2,850,000            2,766,638        0.16%
+
+  CREDIT AGRICOLE SA 5.222% S/A 27MAY2031                  1,500,000            1,514,700        0.09%
+
+  CREDIT AGRICOLE SA 5.23% S/A 09JAN2029                    2,100,000            2,117,514        0.12%
+
+  CREDIT AGRICOLE SA 5.862% S/A 09JAN2036                   2,000,000            2,066,360        0.12%
+
+  CREDIT AGRICOLE SA S+1.13% Q 09JAN2029 REGS             2,100,000            2,111,487        0.12%
+
+  ELECTRICITE DE FRANCE SA 5.75% S/A 13JAN2035             1,500,000            1,551,450        0.09%
+
+  SOCIETE GENERALE SA %BW+1.4 Q 30JUN2032                 600,000             413,527        0.02%
+
+  SOCIETE GENERALE SA 5.249% S/A 22MAY2029 REGS          1,500,000            1,511,625        0.09%
+
+  SOCIETE GENERALE SA 5.439% S/A 03OCT2036 REGS          2,000,000            1,978,380        0.11%
+
+  SOCIETE GENERALE SA 5.5% S/A 13APR2029 REGS            7,000,000            7,081,550        0.40%
+
+  SOCIETE GENERALE SA 5.512% S/A 22MAY2031 REGS          1,300,000            1,321,827        0.07%
+
+  SOCIETE GENERALE SA 6.1% S/A 13APR2033 REGS            2,800,000            2,914,408        0.16%
+
+  SOCIETE GENERALE SA 8.125% S/A PERP                      950,000             998,165        0.06%
+
+                                                                                    42,061,691        2.38%
+
+  GERMANY
+
+  ALLIANZ SE 5.6% S/A 3SEP2054 REGS                          3,000,000            3,000,540        0.17%
+
+  DEUTSCHE BANK AG/NEW YORK 5.353% S/A 10JAN2029        3,900,000            3,937,791        0.22%
+
+                                                                                      6,938,331        0.39%
+
+  HONG KONG
+
+  MTR CORP LTD 4.886% S/A 29JAN2031                          300,000             207,144        0.01%
+
+
+                                             32
+
+=== PDF PAGE 36 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Unlisted/Quoted Investments                               Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  HONG KONG (Continued)
+
+  MTR CORP LTD 5.582% S/A 29JAN2038                          300,000             206,538        0.01%
+
+                                                                                    413,682        0.02%
+
+  INDONESIA
+  INDONESIA GOVERNMENT INTL BOND 4.4% S/A
+   14AUG2030                                                  1,000,000             674,109        0.04%
+
+  REPUBLIC OF INDONESIA 5.3% S/A 14AUG2035                 1,200,000             816,976        0.05%
+
+                                                                                      1,491,085        0.09%
+
+  IRELAND
+
+  CRH SMW FINANCE DAC 5.125% S/A 09JAN2030                 500,000             507,325        0.03%
+  SMBC AVIATION CAPITAL FINANCE DAC 5.1% S/A
+    01APR2030 REGS                                            750,000             754,283        0.04%
+
+                                                                                      1,261,608        0.07%
+
+  ITALY
+
+  INTESA SANPAOLO SPA 5% S/A 29JUN2030                     350,000             350,819        0.02%
+
+  INTESA SANPAOLO SPA 6.005% S/A 29JUN2037 REGS            250,000             252,485        0.01%
+
+  SNAM SPA 5.75% S/A 28MAY2035                               900,000             928,134        0.05%
+
+                                                                                      1,531,438        0.08%
+
+  JAPAN
+  MITSUBISHI UFJ FINANCIAL GROUP INC 6.35% S/A
+   PERP                                                        5,000,000            4,997,350        0.28%
+
+  RAKUTEN GROUP INC 11.25% S/A 15FEB2027                    500,000             517,395        0.03%
+  SUMITOMO LIFE INSURANCE CO 4% S/A 14SEP2077
+   REGS                                                       3,604,000            3,571,816        0.20%
+
+                                                                                      9,086,561        0.51%
+
+  KOREA
+
+  LG ENERGY SOLUTION S+1.7% Q 02APR2030                    400,000             406,100        0.02%
+
+                                                                                    406,100        0.02%
+
+  LUXEMBOURG
+
+  CHILE ELECTRICITY LUX 5.672% S/A 20OCT2035 REGS          500,000             494,591        0.03%
+
+  NESTLE FINANCE INTL LTD 2.8% A 29MAY2035 REGS          14,000,000            2,103,309        0.12%
+
+                                                                                      2,597,900        0.15%
+
+  MEXICO
+  BANCO SANTANDER MEXICO SA 5.621% S/A 10DEC2029
+   REGS                                                       900,000             918,351        0.05%
+  COMISION FEDERAL DE ELECTRICIDAD 6.45% S/A
+    24JAN2035                                                  900,000             901,386        0.05%
+
+                                                                                      1,819,737        0.10%
+
+  NETHERLANDS
+
+  ING GROEP NV 7% S/A PERP                                   1,200,000            1,235,400        0.07%
+
+                                             33
+
+=== PDF PAGE 37 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Unlisted/Quoted Investments                               Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  NETHERLANDS (Continued)
+
+  JBS NV/USA FOODS/FOOD CO 5.95% S/A 20APR2035            1,500,000            1,551,615        0.09%
+  SIEMENS FUNDING BV 4.9% S/A 28MAY2032                     700,000             709,562        0.04%
+
+  SYNGENTA FINANCE NV 5.182% S/A 24APR2028 REGS           300,000             301,257        0.02%
+
+                                                                                      3,797,834        0.22%
+
+  NEW ZEALAND
+
+  BANK OF NEW ZEALAND 2.87% S/A 27JAN2032 REGS            500,000             455,730        0.03%
+
+  BANK OF NEW ZEALAND 5.698% S/A 28JAN2035 REGS          3,000,000            3,054,390        0.17%
+  WESTPAC NEW ZEALAND LTD 4.938% S/A 27FEB2030
+   REGS                                                       1,000,000            1,010,280        0.06%
+
+                                                                                      4,520,400        0.26%
+
+  PERU
+  BANCO DE CREDITO DEL PERU 6.45% S/A 30JUL2035
+   REGS                                                       1,800,000            1,856,142        0.10%
+
+                                                                                      1,856,142        0.10%
+  SAUDI ARABIA
+  SAUDI GOVERNMENT INTL BOND 5.125% S/A 13JAN2028
+   REGS                                                       3,400,000            3,422,814        0.19%
+  SAUDI GOVERNMENT INTL BOND 5.375% S/A 13JAN2031
+   REGS                                                       2,000,000            2,040,340        0.12%
+
+                                                                                      5,463,154        0.31%
+
+  SINGAPORE
+  NOMURA INTERNATIONAL FUNDING PTE LTD 2.82% A
+    28JUL2035                                                 20,000,000            2,945,378        0.17%
+  NOMURA INTERNATIONAL FUNDING PTE LTD 5.12% A
+    21JAN2036                                                   5,000,000            5,000,000        0.28%
+  NOMURA INTERNATIONAL FUNDING PTE LTD 5.17% A
+    23JAN2036                                                   5,000,000            5,000,000        0.28%
+  NOMURA INTERNATIONAL FUNDING PTE LTD 5.33% A
+    28APR2036                                                  5,000,000            5,000,000        0.28%
+  NOMURA INTERNATIONAL FUNDING PTE LTD 5.4% A
+   11DEC2034                                                  6,000,000            6,000,000        0.34%
+  NOMURA INTERNATIONAL FUNDING PTE LTD 5.8% A
+    10FEB2035                                                  5,000,000            5,000,000        0.28%
+
+                                                                                    28,945,378        1.63%
+
+  SPAIN
+
+  BANCO SANTANDER SA S+1.38% Q 14MAR2028                 1,000,000            1,004,980        0.06%
+
+                                                                                      1,004,980        0.06%
+
+  SUPRA-NATL
+  INTL BANK FOR RECONSTRUCTION & DEVELOPMENT
+    4.75% A 21AUG2035                                          5,000,000            4,946,700        0.28%
+
+                                                                                      4,946,700        0.28%
+
+  UAE
+
+  EMIRATES NBD BANK PJSC 2.98% A 11JUL2035               10,000,000            1,459,361        0.08%
+
+                                                                                      1,459,361        0.08%
+
+                                             34
+
+=== PDF PAGE 38 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Unlisted/Quoted Investments                               Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  UNITED KINGDOM
+
+  HSBC BANK PLC 5.5% A 14NOV2034                            5,000,000            5,000,000        0.28%
+
+  HSBC BANK PLC 5.5% A 18NOV2034                            5,000,000            5,000,000        0.28%
+
+  HSBC BANK PLC 5.5% A 21NOV2034                            5,000,000            5,000,000        0.28%
+
+  HSBC BANK PLC 5.75% A 22NOV2034                           5,000,000            5,000,000        0.28%
+
+  HSBC HLDGS PLC 3M S+1.21% Q 10MAR2032                   2,400,000            2,418,000        0.14%
+
+  HSBC HLDGS PLC 5.24% S/A 13MAY2031                        900,000             910,854        0.05%
+
+  HSBC HLDGS PLC 5.79% S/A 13MAY2036                       1,000,000            1,033,500        0.06%
+
+  HSBC HLDGS PLC 7.05% S/A PERP                             3,350,000            3,438,976        0.19%
+
+  RIO TINTO FINANCE USA PLC 4.875% S/A 14MAR2030           1,000,000            1,010,110        0.06%
+
+  RIO TINTO FINANCE USD PLC S+0.84% Q 14MAR2028           2,500,000            2,514,875        0.14%
+
+                                                                                    31,326,315        1.76%
+
+  UNITED STATES
+
+  ABBVIE INC 4.65% S/A 15MAR2028                              3,500,000            3,514,280        0.20%
+
+  ABBVIE INC 4.875% S/A 15MAR2030                            2,500,000            2,526,275        0.14%
+
+  ARES CAPITAL CORP 7% S/A 15JAN2027                        800,000             808,768        0.05%
+
+  ARROW ELECTRONICS INC 5.15% S/A 21AUG2029               350,000             352,716        0.02%
+
+  ATHENE GLOBAL FUNDING 4.95% S/A 07JAN2027 REGS         3,000,000            3,004,890        0.17%
+
+  ATHENE GLOBAL FUNDING 5.133% S/A 01JUN2029              1,300,000            1,303,289        0.07%
+
+  ATHENE GLOBAL FUNDING 5.526% S/A 07JAN2030              2,500,000            2,512,325        0.14%
+
+  ATMOS ENERGY CORP 5.2% S/A 15AUG2035                   1,800,000            1,821,960        0.10%
+  BANK OF NEW YORK MELLON CORP 5.316% S/A
+    06JUN2036                                                  600,000             606,486        0.03%
+
+  BAT CAPITAL CORP 5.834% S/A 20FEB2031                      300,000             312,084        0.02%
+
+  BOSTON GAS CO 5.843% S/A 10JAN2035                        300,000             311,949        0.02%
+
+  BROADCOM INC 5.2% S/A 15APR2032                           700,000             712,544        0.04%
+
+  BROADCOM INC 5.2% S/A 15JUL2035                           1,500,000            1,503,960        0.08%
+  CATERPILLAR FINANCIAL SERVICES CORP 5% S/A
+   14MAY2027                                                  500,000             503,295        0.03%
+
+  CATERPILLAR INC 5.2% S/A 15MAY2035                        1,000,000            1,019,280        0.06%
+
+  CBRE SERVICES INC 4.8% S/A 15JUN2030                      1,500,000            1,498,875        0.08%
+
+  CENCORA INC 4.625% S/A 15DEC2027                          500,000             500,700        0.03%
+  CENTERPOINT ENERGY HOUSTON ELECTRIC LLC 4.8%
+    S/A 15MAR2030                                             500,000             502,985        0.03%
+  CHENIERE ENERGY PARTNERS LP 5.55% S/A
+   30OCT2035                                                  250,000             253,808        0.01%
+
+  CHPE LLC 5.35% S/A 30JUN2036                                950,000             947,264        0.05%
+
+  CITADEL LP 6% S/A 23JAN2030 REGS                           350,000             359,310        0.02%
+
+  CITIBANK NA 4.838% S/A 06AUG2029                           1,000,000            1,007,680        0.06%
+
+                                             35
+
+=== PDF PAGE 39 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Unlisted/Quoted Investments                               Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  UNITED STATES (Continued)
+
+  CITIBANK NA 4.929% S/A 06AUG2026 (CALLED)                 1,000,000            1,000,540        0.06%
+
+  CITIBANK NA 5.57% S/A 30APR2034                             1,000,000            1,035,310        0.06%
+
+  CITIGROUP INC S+0.87% Q 04MAR2029                         738,000             739,875        0.04%
+
+  CITIGROUP INC S+1.171% Q 11SEP2031                        2,900,000            2,923,113        0.16%
+
+  CVS HEALTH CORP 5.45% S/A 15SEP2035                      1,000,000            1,012,160        0.06%
+
+  CVS HEALTH CORP 7% S/A 10MAR2055                         500,000             518,945        0.03%
+  DAIMLER FINANCE NORTH AMERICA LLC 4.95% S/A
+    13JAN2028                                                   1,800,000            1,809,324        0.10%
+  DAIMLER FINANCE NORTH AMERICA LLC 5.25% S/A
+    13JAN2030                                                   6,000,000            6,071,100        0.34%
+  DAIMLER FINANCE NORTH AMERICA LLC S+0.96% Q
+    25SEP2027                                                  550,000             551,260        0.03%
+  DAIMLER TRUCK FINANCE NORTH AMERICA LLC
+    5.375% S/A 13JAN2032                                       5,500,000            5,568,915        0.31%
+
+  DEERE & CO 5.45% S/A 16JAN2035                             700,000             723,513        0.04%
+
+  DTE ENERGY CO 5.2% S/A 01APR2030                          3,500,000            3,549,000        0.20%
+
+  DUKE ENERGY CORP 6.45% S/A 01SEP2054                     300,000             311,199        0.02%
+
+  EIDP INC 5.125% S/A 15MAY2032                               900,000             908,829        0.05%
+
+   ELI LILLY & CO 4.75% S/A 12FEB2030                           1,600,000            1,616,656        0.09%
+
+   ELI LILLY & CO 4.9% S/A 12FEB2032                            1,500,000            1,519,515        0.09%
+
+   ELI LILLY & CO 5.1% S/A 12FEB2035                            1,000,000            1,014,730        0.06%
+
+  ENERGY TRANSFER LP 5.2% S/A 01APR2030                    500,000             507,610        0.03%
+
+  ENERGY TRANSFER LP 6.5% S/A 15FEB2056                    900,000             907,875        0.05%
+  ENTERPRISE PRODUCTS OPERATING LLC 5.2% S/A
+    15JAN2036                                                  500,000             501,085        0.03%
+
+  EOG RESOURCES INC 5% S/A 15JUL2032                       1,800,000            1,811,376        0.10%
+
+  FORD MOTOR CREDIT CO LLC 5.875% S/A 07NOV2029          2,000,000            2,022,840        0.11%
+
+  GENERAL MOTORS CO 5.35% S/A 15APR2028                   1,100,000            1,110,956        0.06%
+  GENERAL MOTORS FINANCIAL CO INC 4.9% S/A
+   06OCT2029                                                  500,000             500,945        0.03%
+  GENERAL MOTORS FINANCIAL CO INC 5.35% S/A
+    07JAN2030                                                   1,000,000            1,015,450        0.06%
+
+  GLENCORE FUNDING LLC 4.907% S/A 01APR2028 REGS          500,000             502,310        0.03%
+
+  GLENCORE FUNDING LLC 5.186% S/A 01APR2030 REGS          250,000             252,518        0.01%
+
+  GLENCORE FUNDING LLC 5.673% S/A 01APR2035 REGS        1,500,000            1,536,135        0.09%
+
+  GOLDMAN SACHS GROUP INC 5.207% S/A 28JAN2031           1,500,000            1,514,895        0.09%
+
+  GOLDMAN SACHS GROUP INC 5.536% S/A 28JAN2036           2,400,000            2,434,920        0.14%
+  GOODMAN US FINANCE FIVE LLC 4.625% S/A
+   04MAY2032 REGS                                            1,000,000             972,230        0.05%
+  GOODMAN US FINANCE SEVEN LLC 5.25% S/A
+    28APR2036                                                  600,000             588,636        0.03%
+
+                                             36
+
+=== PDF PAGE 40 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Unlisted/Quoted Investments                               Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  UNITED STATES (Continued)
+  GOODMAN US FINANCE SIX LLC 5.125% S/A 07OCT2034
+   REGS                                                       2,500,000            2,460,325        0.14%
+
+  HERSHEY CO 4.55% S/A 24FEB2028                            1,000,000            1,003,390        0.06%
+
+  HERSHEY CO 4.75% S/A 24FEB2030                            1,000,000            1,008,520        0.06%
+
+  HP INC 5.4% S/A 25APR2030                                    2,000,000            2,036,480        0.11%
+
+  HP INC 6.1% S/A 25APR2035                                    1,300,000            1,361,009        0.08%
+
+  HSBC USA INC 3M S+0.97% Q 03JUN2028                       1,500,000            1,510,170        0.09%
+  HYATT HOTELS CORP 5.05% S/A 30MAR2028                   1,000,000            1,006,000        0.06%
+
+  HYATT HOTELS CORP 5.75% S/A 30MAR2032                   1,000,000            1,029,770        0.06%
+  HYUNDAI CAPITAL AMERICA 4.9% S/A 23 JUN 2028
+   REGS                                                       2,000,000            2,006,280        0.11%
+
+  HYUNDAI CAPITAL AMERICA 5.1% S/A 24JUN2030 REGS        1,500,000            1,505,940        0.08%
+  HYUNDAI CAPITAL AMERICA 5.4% S/A 23JUN2032 REGS        1,000,000            1,014,220        0.06%
+
+  HYUNDAI CAPITAL AMERICA S+0.89% Q 08JAN2029              800,000             800,056        0.05%
+
+  HYUNDAI CAPITAL AMERICA S+1.07% Q 08JAN2031              800,000             800,016        0.05%
+
+  HYUNDAI CAPITAL AMERICA S+1.30% Q 18SEP2030             5,300,000            5,360,473        0.30%
+  JACKSON NATIONAL LIFE GLOBAL FUNDING 5.35% S/A
+    13JAN2030                                                   5,000,000            5,044,750        0.28%
+
+  JOHN DEERE CAPITAL CORP 4.65% S/A 07JAN2028             2,000,000            2,010,840        0.11%
+
+  JOHNSON & JOHNSON S/A 4.5% 01MAR2027                    1,000,000            1,002,710        0.06%
+
+  JOHNSON & JOHNSON S/A 4.55% 01MAR2028                   2,000,000            2,011,120        0.11%
+
+  JPMORGAN CHASE & CO 4.505% S/A 22OCTFEB2028            1,000,000             999,330        0.06%
+
+  JPMORGAN CHASE & CO 4.979% S/A 22JUL2028                 500,000             501,970        0.03%
+  JPMORGAN CHASE & CO 5.012% S/A 23JAN2030                 400,000             402,400        0.02%
+
+  JPMORGAN CHASE & CO 5.103% S/A 22APR2031                 800,000             808,768        0.05%
+
+  JPMORGAN CHASE & CO 5.14% S/A 24JAN2031                 1,000,000            1,010,960        0.06%
+
+  JPMORGAN CHASE & CO 5.502% S/A 24JAN2036                2,000,000            2,042,080        0.12%
+
+  JPMORGAN CHASE & CO 5.572% S/A 22APR2036                 800,000             821,272        0.05%
+
+  JPMORGAN CHASE & CO S+0.8% Q 24JAN2029                 1,000,000            1,002,980        0.06%
+  JPMORGAN CHASE & CO S+0.86% Q 22OCT2028                2,000,000            2,007,800        0.11%
+
+  JPMORGAN CHASE BANK 5.8% A 23JAN2035                    5,000,000            5,000,000        0.28%
+
+  JPMORGAN CHASE BK NA 5.7% A 20FEB2035                   5,000,000            5,000,000        0.28%
+
+  JPMORGAN CHASE BK NA 5.8% A 20FEB2035                   5,000,000            5,000,000        0.28%
+
+  KINDER MORGAN INC 5.15% S/A 01JUN2030                     500,000             508,020        0.03%
+
+  KINDER MORGAN INC 5.85% S/A 01JUN2035                     250,000             260,798        0.01%
+  KRAFT HEINZ FOODS CO 5.2% S/A 15MAR2032                  500,000             506,035        0.03%
+
+  MCKESSON CORP 4.95% S/A 30MAY2032                       1,700,000            1,710,315        0.10%
+
+  MCKESSON CORP 5.25% S/A 30MAY2035                       2,100,000            2,132,529        0.12%
+
+  MERCK & CO INC 4.95% S/A 22MAY2033                         400,000             402,240        0.02%
+
+                                             37
+
+=== PDF PAGE 41 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Unlisted/Quoted Investments                               Nominal Qty           USD       net asset
+
+  Debt Securities (Continued)
+
+
+  UNITED STATES (Continued)
+
+  MERRILL LYNCH BV 5.55% A 12MAY2036                        5,000,000            5,000,000        0.28%
+
+  MERRILL LYNCH BV 5.6% A 26JUN2035                         5,000,000            5,000,000        0.28%
+  METLIFE INC 6.35% S/A 15MAR2055                            1,500,000            1,537,365        0.09%
+
+  MICRON TECHNOLOGY INC 5.8% S/A 15JAN2035                 300,000             313,902        0.02%
+
+  MORGAN STANLEY 4.994% S/A 12APR2029                      800,000             804,072        0.05%
+
+  MORGAN STANLEY BANK NA 4.788% S/A 10MAY2030            3,000,000            2,999,970        0.17%
+  NEXTERA ENERGY CAPITAL HLDGS INC 4.8% S/A
+   01DEC2077                                                  4,000,000            3,951,640        0.22%
+
+  O'REILLY AUTOMOTIVE INC 5.75% S/A 20NOV2026               200,000             200,772        0.01%
+
+  PACIFICORP 7.375% S/A 15SEP2055                            500,000             505,035        0.03%
+
+  PAYCHEX INC 5.35% S/A 15APR2032                            400,000             404,416        0.02%
+
+  QUALCOMM INC 4.5% S/A 20MAY2030                          2,000,000            1,997,940        0.11%
+
+  QUALCOMM INC 5% S/A 20MAY2035                            1,000,000             995,080        0.06%
+  RALPH LAUREN CORP 5% S/A 15JUN2032                      1,000,000            1,009,590        0.06%
+
+  RANDE PROPERTY 6.65% S/A 01JUN2055                       600,000             614,322        0.03%
+  REINSURANCE GROUP OF AMERICA INC 5.25% S/A
+    09JAN2030                                                   1,500,000            1,519,290        0.09%
+  REINSURANCE GROUP OF AMERICA INC 6.65% S/A
+    15SEP2055                                                  400,000             405,928        0.02%
+
+  RYDER SYSTEM INC 4.85% S/A 15JUN2030                      250,000             250,818        0.01%
+
+  SYSCO CORP 5.1% S/A 23SEP2030                             750,000             756,518        0.04%
+
+  T-MOBILE USA INC 5.125% S/A 15MAY2032                      1,800,000            1,816,830        0.10%
+
+  TOYOTA MOTOR CREDIT CORP 4.5% S/A 14MAY2027           2,000,000            2,004,640        0.11%
+  TOYOTA MOTOR CREDIT CORP 4.8% S/A 15MAY2030            500,000             502,770        0.03%
+
+  UNITED PARCEL SERVICE INC 5.25% S/A 14MAY2035           1,000,000            1,019,150        0.06%
+
+  UNITEDHEALTH GROUP INC 5.3% S/A 15JUN2035                250,000             254,280        0.01%
+
+  VIRGINIA ELECTRIC AND POWER CO 6% S/A 15FEB2056        1,500,000            1,505,355        0.08%
+  VOLKSWAGEN GROUP OF AMERICA FINANCE LLC 6%
+    S/A 16NOV2026 REGS                                        750,000             754,095        0.04%
+
+  WALMART INC 4.9% S/A 28APR2035                            2,500,000            2,518,700        0.14%
+
+  WASTE CONNECTIONS INC 5.25% S/A 01SEP2035                300,000             303,750        0.02%
+
+  WELLS FARGO & CO 5.244% S/A 24JAN2031                     500,000             506,565        0.03%
+
+  WELLS FARGO & CO S+0.78% Q 24JAN2028                     1,500,000            1,502,235        0.08%
+
+  WELLS FARGO FINANCE LLC 5.6% A 26JUN2035                5,000,000            5,000,000        0.28%
+  WELLS FARGO FINANCE LLC 5.7% A 22NOV2034                5,000,000            5,000,000        0.28%
+
+  WELLS FARGO FINANCE LLC 5.8% A 19FEB2035                5,000,000            5,000,000        0.28%
+  WISCONSIN POWER AND LIGHT CO 5.95% S/A
+   30MAR2029                                                 300,000             308,556        0.02%
+
+                                                                                  192,291,638       10.83%
+
+
+                                             38
+
+=== PDF PAGE 42 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+ Mutual Fund/UT                                          Nominal Qty           USD       net asset
+
+  HONG KONG
+  CHINAAMC CHOICE FUND - CHINAAMC CHOICE
+   OFFSHORE RMB BOND FUND                                1,100,000           11,072,710        0.62%
+  CHINAAMC GLOBAL INVESTMENT GRADE BOND FUND-I
+    DIS USD A                                                   7,669,101           96,661,354        5.45%
+
+  CHINAAMC SELECT ASIA BOND FUND-I ACC USD               7,408,986           73,326,737        4.14%
+  CHINAAMC SELECT OFFSHORE RMB INCOME BOND
+   FUND I USD HEDGED ACC                                    450,000            4,631,940        0.26%
+  CHINAAMC SELECT RMB INVESTMENT GRADE INCOME
+    FUND-I USD HEDGED ACC                                  18,009,128         212,334,821       11.98%
+
+                                                                                  398,027,562       22.45%
+
+  LUXEMBOURG
+
+  CHINAAMC GLOBAL SELCTED INCOME FUND-I A USD           1,105,879           13,509,414        0.76%
+
+                                                                                    13,509,414        0.76%
+
+
+
+
+
+                                             39
+
+=== PDF PAGE 43 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+As at 30 June 2026
+
+
+                                                                                              Fair value       % of
+                                                                   USD       net asset
+
+
+
+   Forward foreign currency contract
+
+   Buy RMB 5,584,553,512 Sell USD 831,690,695                                          (3,653,489)        -0.21%
+
+   Buy AUD 1,890,000 Sell USD 1,342,180                                                   (42,675)        0.00%
+
+   Buy USD 29,425,742 Sell RMB 200,000,000                                                (32,109)        0.00%
+
+   Buy RMB 40,000,000 Sell USD 5,922,168                                                  (25,312)        0.00%
+
+   Buy RMB 70,000,000 Sell USD 10,334,463                                                 (14,964)        0.00%
+
+   Buy EUR 490,800 Sell USD 572,585                                                       (11,586)        0.00%
+
+   Buy EUR 612,000 Sell USD 705,571                                                          (7,302)        0.00%
+
+   Buy RMB 7,400,000 Sell USD 1,094,934                                                      (4,015)        0.00%
+
+   Buy RMB 5,000,000 Sell USD 739,528                                                        (2,421)        0.00%
+
+   Buy RMB 3,000,000 Sell USD 443,363                                                        (1,098)        0.00%
+
+   Buy RMB 2,000,000 Sell USD 295,497                                                        (654)        0.00%
+
+   Buy USD 690 Sell AUD 1,000                                                         1        0.00%
+
+   Buy USD 415,475 Sell AUD 599,000                                                     3,207        0.00%
+
+   Buy USD 1,893,823 Sell RMB 12,800,000                                                 6,827        0.00%
+
+   Buy USD 495,804 Sell AUD 706,000                                                     9,491        0.00%
+
+   Buy USD 423,466 Sell AUD 597,000                                                    12,987        0.00%
+
+   Buy RMB 50,000,000 Sell USD 7,397,872                                               15,759        0.00%
+
+   Buy USD 1,186,576 Sell AUD 1,690,000                                                22,456        0.00%
+
+   Buy USD 13,440,316 Sell RMB 91,000,000                                              24,953        0.00%
+
+   Buy USD 1,501,094 Sell AUD 2,120,000                                                40,777        0.00%
+
+   Buy USD 2,036,513 Sell AUD 2,892,000                                                46,067        0.00%
+
+   Buy USD 1,348,558 Sell AUD 1,890,000                                                49,053        0.00%
+
+   Buy USD 2,040,255 Sell AUD 2,891,000                                                50,497        0.00%
+
+
+                                                  40
+
+=== PDF PAGE 44 ===
+CHINAAMCCHINAAMC SELECTSELECT FIXEDFIXED INCOMEINCOME ALLOCATIONALLOCATION FUNDFUND
+(a(a sub-fundsub-fund ofof ChinaAMCChinaAMC SelectSelect Fund)Fund)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+AsAs atat 3030 JuneJune 20262026
+
+
+                                                                                             Fair value       % of
+                                                                  USD       net asset
+
+  Forward foreign currency contract (Continued)
+
+   Buy USD 1,776,561 Sell EUR 1,500,000                                                57,201        0.00%
+
+   Buy USD 4,055,040 Sell AUD 5,797,000                                                65,200        0.00%
+
+   Buy USD 2,154,164 Sell EUR 1,825,000                                                72,082        0.00%
+
+   Buy USD 63,465,169 Sell RMB 430,000,000                                             73,892        0.00%
+
+   Buy USD 2,166,478 Sell AUD 3,000,000                                               100,035        0.01%
+
+   Buy USD 4,114,569 Sell AUD 5,745,000                                               160,518        0.01%
+
+
+   Total investment portfolio                                                       1,727,763,681       97.45%
+
+
+  Other assets                                                                      45,204,174        2.55%
+
+
+   Total net assets                                                                 1,772,967,855      100.00%
+
+
+   Total investment, at cost                                                        1,694,010,034
+
+
+
+
+
+                                             41
+
+=== PDF PAGE 45 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+DISTRIBUTION DISCLOSURE (UNAUDITED)
+
+For the period from 1 January 2026 to 30 June 2026
+
+
+                                                                          USD
+
+   Undistributed income at 31 December 2025                                                                                                   -
+
+   Profit and total comprehensive income for the year                                                   34,004,777
+
+   Add: Finance costs – distribution to unitholders                                                        1,309,083
+
+   Undistributed income before distribution                                                            35,313,860
+
+
+   Distribution paid on 30/01/2026 (Record date: 19/01/2026)
+                                                                                                                     (11)  HKD 0.0434 per unit for Class A DIST HKD
+                                                                                                                                 (8)  RMB 0.0249 per unit for Class A DIST RMB
+                                                                                                                                 (8)  RMB 0.0249 per unit for Class A DIST RMB (Hedged)
+                                                                                                                     (87)  USD 0.0434 per unit for Class A DIST USD
+                                                                                                        (255,217)  USD 0.051 per unit for Class I DIST USD
+
+
+   Distribution paid on 27/02/2026 (Record date: 12/02/2026)
+                                                                                                                     (11)  HKD 0.0435 per unit for Class A DIST HKD
+                                                                                                                                 (7)  RMB 0.0247 per unit for Class A DIST RMB
+                                                                                                                                 (7)  RMB 0.0247 per unit for Class A DIST RMB (Hedged)
+                                                                                                                     (86)  USD 0.0434 per unit for Class A DIST USD
+                                                                                                        (255,217)  USD 0.051 per unit for Class I DIST USD
+
+
+   Distribution paid on 31/03/2026 (Record date: 18/03/2026)
+                                                                                                                (1,069)  HKD 0.0433 per unit for Class A DIST HKD
+                                                                                                                                 (7)  RMB 0.0245 per unit for Class A DIST RMB
+                                                                                                                                 (7)  RMB 0.0245 per unit for Class A DIST RMB (Hedged)
+                                                                                                                     (86)  USD 0.043 per unit for Class A DIST USD
+                                                                                                        (253,765)  USD 0.0506 per unit for Class I DIST USD
+
+
+   Distribution paid on 30/04/2026 (Record date: 17/04/2026)
+                                                                                                                (1,069)  HKD 0.0433 per unit for Class A DIST HKD
+                                                                                                                                 (7)  RMB 0.0244 per unit for Class A DIST RMB
+                                                                                                                                 (7)  RMB 0.0244 per unit for Class A DIST RMB (Hedged)
+                                                                                                                     (86)  USD 0.0431 per unit for Class A DIST USD
+                                                                                                        (174,961)  USD 0.0507 per unit for Class I DIST USD
+
+
+   Distribution paid on 29/05/2026 (Record date: 15/05/2026)
+                                                                                                                (5,319)  HKD 0.0431 per unit for Class A DIST HKD
+                                                                                                                                 (7)  RMB 0.0242 per unit for Class A DIST RMB
+                                                                                                                                 (7)  RMB 0.0242 per unit for Class A DIST RMB (Hedged)
+                                                                                                                (4,236)  USD 0.0428 per unit for Class A DIST USD
+                                                                                                        (173,926)  USD 0.0504 per unit for Class I DIST USD
+
+
+
+                                             42
+
+=== PDF PAGE 46 ===
+CHINAAMC SELECT FIXED INCOME ALLOCATION FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+DISTRIBUTION DISCLOSURE (UNAUDITED) (CONTINUED)
+
+For the period from 1 January 2026 to 30 June 2026
+                                                                          USD
+   Distribution paid on 30/06/2026 (Record date: 16/06/2026)
+                                                                                                                 (5,316)  HKD 0.0431 per unit for Class A DIST HKD
+                                                                                                                                   (7)  RMB 0.0241 per unit for Class A DIST RMB
+                                                                                                                                   (7)  RMB 0.0241 per unit for Class A DIST RMB (Hedged)
+                                                                                                                 (4,264)  USD 0.0429 per unit for Class A DIST USD
+                                                                                                         (174,271)  USD 0.0505 per unit for Class I DIST USD
+
+
+   Transfer to Capital                                                                                   (34,004,777)
+
+
+   Undistributed income at 30 June 2026                                                                                                           -
+
+
+  The Manager may in its absolute discretion distribute income to unitholders at such time or times as it may determine in
+  each financial period or determine that no distribution shall be made in any financial period. The amount to be distributed to
+   unitholders, if any, will be derived from the capital/gross income of the Sub-Fund.
+
+  There was a total distribution of USD1,309,083 declared and paid for the period from 1 January 2026 to 30 June 2026 and
+   there was no distribution declared and paid for the period from 1 January 2025 to 30 June 2025.
+
+
+
+
+
+                                             43
+
+=== PDF PAGE 47 ===
+                                     www.ChinaAMC.com.hk
+
+
+37/F, Bank of China Tower, 1 Garden Road, Hong Kong                        Customer Service Hotline: (852) 3406 8686
