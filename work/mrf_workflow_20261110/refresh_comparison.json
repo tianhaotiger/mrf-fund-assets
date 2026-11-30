@@ -1,0 +1,14 @@
+{
+  "queried_at_utc": "2026-11-10T08:15:30.159261+00:00",
+  "screen_page": "https://www.morningstar.cn/page.html#/wmc",
+  "method": "POST",
+  "url": "https://www.morningstar.cn/cn-api/es/global-fund?size=10000",
+  "request_body": {
+    "categoryTypes": "mrf"
+  },
+  "row_count": 185,
+  "unique_secid_count": 185,
+  "definition": "晨星中国北上互认基金标签，内地首售及当前监管有效性须另行官方核实。",
+  "added": [],
+  "removed": []
+}

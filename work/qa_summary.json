@@ -1,0 +1,383 @@
+{
+  "query_date": "2026-11-09",
+  "input_rows": 195,
+  "result_rows": 195,
+  "matched_rows": 181,
+  "unique_morningstar_ids": 181,
+  "unmatched_rows": 14,
+  "share_class_net_assets_present": 116,
+  "matched_without_share_assets": 65,
+  "share_class_assets_dated_2026q3_or_later": 100,
+  "share_class_assets_before_2026q3": 16,
+  "dates": {
+    "2009-12-31": 1,
+    "2022-05-31": 1,
+    "2022-07-29": 2,
+    "2025-11-28": 9,
+    "2026-03-04": 3,
+    "2026-09-30": 1,
+    "2026-10-30": 39,
+    "2026-11-05": 25,
+    "2026-11-06": 35
+  },
+  "cny_values_compared_to_raw": 116,
+  "native_values_compared_to_raw": 116,
+  "native_and_cny_dates_agree": 116,
+  "same_date_share_and_fund_comparisons": 80,
+  "same_date_exceeds_count": 0,
+  "currency_conversion_ratios": {
+    "CNH": {
+      "count": 58,
+      "minimum": 0.9976898471745217,
+      "maximum": 1.0024002552537308
+    },
+    "USD": {
+      "count": 28,
+      "minimum": 6.6556999999999995,
+      "maximum": 7.07925
+    },
+    "HKD": {
+      "count": 10,
+      "minimum": 0.8507304692726819,
+      "maximum": 0.9092748150401276
+    },
+    "CNY": {
+      "count": 17,
+      "minimum": 1.0,
+      "maximum": 1.0
+    },
+    "AUD": {
+      "count": 3,
+      "minimum": 4.584733705849929,
+      "maximum": 4.642315294247448
+    }
+  },
+  "same_currency_date_rate_groups": {
+    "CNH 2026-10-30": {
+      "count": 27,
+      "minimum": 1.0003381704198167,
+      "maximum": 1.0003381704236132,
+      "relative_spread": 3.795186387378635e-12
+    },
+    "USD 2026-10-30": {
+      "count": 12,
+      "minimum": 6.6556999999999995,
+      "maximum": 6.6557,
+      "relative_spread": 2.220446049250313e-16
+    },
+    "CNH 2026-11-05": {
+      "count": 13,
+      "minimum": 1.0008627545123432,
+      "maximum": 1.0008627545129107,
+      "relative_spread": 5.6710192097853e-13
+    },
+    "HKD 2026-11-05": {
+      "count": 9,
+      "minimum": 0.8507304692726819,
+      "maximum": 0.8507304692755616,
+      "relative_spread": 3.3850700020821023e-12
+    },
+    "CNH 2026-09-30": {
+      "count": 1,
+      "minimum": 0.9995751500018616,
+      "maximum": 0.9995751500018616,
+      "relative_spread": 0.0
+    },
+    "CNH 2026-11-06": {
+      "count": 13,
+      "minimum": 0.9999475341027196,
+      "maximum": 0.9999475341048031,
+      "relative_spread": 2.0834445280115688e-12
+    },
+    "CNY 2026-11-05": {
+      "count": 2,
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "relative_spread": 0.0
+    },
+    "USD 2009-12-31": {
+      "count": 1,
+      "minimum": 6.827,
+      "maximum": 6.827,
+      "relative_spread": 0.0
+    },
+    "USD 2026-11-06": {
+      "count": 11,
+      "minimum": 6.670649999999999,
+      "maximum": 6.67065,
+      "relative_spread": 2.220446049250313e-16
+    },
+    "CNY 2025-11-28": {
+      "count": 6,
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "relative_spread": 0.0
+    },
+    "USD 2025-11-28": {
+      "count": 2,
+      "minimum": 7.079249999999999,
+      "maximum": 7.07925,
+      "relative_spread": 2.220446049250313e-16
+    },
+    "HKD 2025-11-28": {
+      "count": 1,
+      "minimum": 0.9092748150401276,
+      "maximum": 0.9092748150401276,
+      "relative_spread": 0.0
+    },
+    "CNY 2026-11-06": {
+      "count": 9,
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "relative_spread": 0.0
+    },
+    "AUD 2026-11-05": {
+      "count": 1,
+      "minimum": 4.642315294247448,
+      "maximum": 4.642315294247448,
+      "relative_spread": 0.0
+    },
+    "AUD 2026-11-06": {
+      "count": 2,
+      "minimum": 4.584733705849929,
+      "maximum": 4.584733705852187,
+      "relative_spread": 4.927169783286445e-13
+    },
+    "CNH 2026-03-04": {
+      "count": 2,
+      "minimum": 1.0024002552537308,
+      "maximum": 1.0024002552537308,
+      "relative_spread": 0.0
+    },
+    "USD 2026-03-04": {
+      "count": 1,
+      "minimum": 6.91165,
+      "maximum": 6.91165,
+      "relative_spread": 0.0
+    },
+    "CNH 2022-07-29": {
+      "count": 2,
+      "minimum": 0.9976898471745217,
+      "maximum": 0.9976898471749331,
+      "relative_spread": 4.1233683134578314e-13
+    },
+    "USD 2022-05-31": {
+      "count": 1,
+      "minimum": 6.656750000000001,
+      "maximum": 6.656750000000001,
+      "relative_spread": 0.0
+    }
+  },
+  "manually_resolved_name_flags": [
+    {
+      "code": "968024.OF",
+      "original": "东亚联丰亚太区多元收益基金A-RMB HDG累积",
+      "matched": "BEA Union Inv Asia Pac Mlt Inc ARMB HAcc",
+      "resolution": "Inc belongs to the fund name. 968024 ends in HAcc. HSBC BC and BCO are the matching accumulation share-class labels returned by the exact sales-code lookup."
+    },
+    {
+      "code": "968177.OF",
+      "original": "汇丰亚洲多元资产高入息基金BC-USD累积",
+      "matched": "HSBC Asia Multi-Asset High Inc BC-USD",
+      "resolution": "Inc belongs to the fund name. 968024 ends in HAcc. HSBC BC and BCO are the matching accumulation share-class labels returned by the exact sales-code lookup."
+    },
+    {
+      "code": "968179.OF",
+      "original": "汇丰亚洲多元资产高入息基金BC-CNY累积",
+      "matched": "HSBC Asia Multi-Asset High Inc BC-RMB",
+      "resolution": "Inc belongs to the fund name. 968024 ends in HAcc. HSBC BC and BCO are the matching accumulation share-class labels returned by the exact sales-code lookup."
+    },
+    {
+      "code": "968180.OF",
+      "original": "汇丰亚洲多元资产高入息基金BCO-CNY累积",
+      "matched": "HSBC Asia Multi-Asset High Inc BCO-RMB",
+      "resolution": "Inc belongs to the fund name. 968024 ends in HAcc. HSBC BC and BCO are the matching accumulation share-class labels returned by the exact sales-code lookup."
+    }
+  ],
+  "historical_rows": [
+    {
+      "code": "968019.OF",
+      "name": "东亚联丰亚洲债券及货币基金A-USD累积",
+      "morningstar_id": "F000002BUB",
+      "date": "2009-12-31",
+      "age_days": 6157,
+      "native_value": 33402242,
+      "currency": "USD",
+      "cny_value": 228037106.134,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968040.OF",
+      "name": "惠理价值基金P类人民币非对冲",
+      "morningstar_id": "F00000WC1S",
+      "date": "2025-11-28",
+      "age_days": 346,
+      "native_value": 170196720.0,
+      "currency": "CNY",
+      "cny_value": 170196720.0,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968041.OF",
+      "name": "惠理价值基金P类人民币对冲",
+      "morningstar_id": "F000013MSK",
+      "date": "2025-11-28",
+      "age_days": 346,
+      "native_value": 764138903.0,
+      "currency": "CNY",
+      "cny_value": 764138903.0,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968042.OF",
+      "name": "惠理价值基金P-USD",
+      "morningstar_id": "F000015CDH",
+      "date": "2025-11-28",
+      "age_days": 346,
+      "native_value": 8170331.0,
+      "currency": "USD",
+      "cny_value": 57839815.73175,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968043.OF",
+      "name": "惠理价值基金P-HKD",
+      "morningstar_id": "F00001MFTU",
+      "date": "2025-11-28",
+      "age_days": 346,
+      "native_value": 820259.0,
+      "currency": "HKD",
+      "cny_value": 745840.85051,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968064.OF",
+      "name": "惠理高息股票基金P-CNY累积",
+      "morningstar_id": "F0000156J0",
+      "date": "2025-11-28",
+      "age_days": 346,
+      "native_value": 305320325.0,
+      "currency": "CNY",
+      "cny_value": 305320325.0,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968065.OF",
+      "name": "惠理高息股票基金P-CNY派息",
+      "morningstar_id": "F0000156J1",
+      "date": "2025-11-28",
+      "age_days": 346,
+      "native_value": 439212936.0,
+      "currency": "CNY",
+      "cny_value": 439212936.0,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968066.OF",
+      "name": "惠理高息股票基金P-CNY HDG派息",
+      "morningstar_id": "F0000156J3",
+      "date": "2025-11-28",
+      "age_days": 346,
+      "native_value": 159983841.0,
+      "currency": "CNY",
+      "cny_value": 159983841.0,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968067.OF",
+      "name": "惠理高息股票基金P-CNY HDG累积",
+      "morningstar_id": "F0000156J2",
+      "date": "2025-11-28",
+      "age_days": 346,
+      "native_value": 144451490.0,
+      "currency": "CNY",
+      "cny_value": 144451490.0,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968068.OF",
+      "name": "惠理高息股票基金P USD累积",
+      "morningstar_id": "F000015CDG",
+      "date": "2025-11-28",
+      "age_days": 346,
+      "native_value": 10962932.0,
+      "currency": "USD",
+      "cny_value": 77609336.361,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968117.OF",
+      "name": "易方达 (香港) 精选债券基金M-CNY累积",
+      "morningstar_id": "F0000186X9",
+      "date": "2026-03-04",
+      "age_days": 250,
+      "native_value": 9114464937.0,
+      "currency": "CNH",
+      "cny_value": 9136341979.34998,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968118.OF",
+      "name": "易方达 (香港) 精选债券基金M-CNY HDG累积",
+      "morningstar_id": "F0000186XA",
+      "date": "2026-03-04",
+      "age_days": 250,
+      "native_value": 8461931167.0,
+      "currency": "CNH",
+      "cny_value": 8482241961.7403,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968119.OF",
+      "name": "易方达 (香港) 精选债券基金M-USD累积",
+      "morningstar_id": "F0000186XB",
+      "date": "2026-03-04",
+      "age_days": 250,
+      "native_value": 52347743.0,
+      "currency": "USD",
+      "cny_value": 361809277.90595,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968124.OF",
+      "name": "高腾亚洲收益基金M-CNY累积",
+      "morningstar_id": "F00001CNMJ",
+      "date": "2022-07-29",
+      "age_days": 1564,
+      "native_value": 8188709.0,
+      "currency": "CNH",
+      "cny_value": 8169791.83077,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968126.OF",
+      "name": "高腾亚洲收益基金M-CNY HDG累积",
+      "morningstar_id": "F00001CNMM",
+      "date": "2022-07-29",
+      "age_days": 1564,
+      "native_value": 34394265.0,
+      "currency": "CNH",
+      "cny_value": 34314808.99153,
+      "raw_dates_confirmed": true
+    },
+    {
+      "code": "968149.OF",
+      "name": "高腾亚洲收益基金M-USD累积",
+      "morningstar_id": "F00001CNMN",
+      "date": "2022-05-31",
+      "age_days": 1623,
+      "native_value": 1669357.0,
+      "currency": "USD",
+      "cny_value": 11112492.20975,
+      "raw_dates_confirmed": true
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "scope_notes": [
+    "All result rows compared to original input identifiers and row positions.",
+    "CNY and native OS013 values and OF00S dates compared to saved raw Morningstar responses.",
+    "No external exchange rates were substituted.",
+    "Different share-asset and total-fund dates were excluded from the same-date magnitude comparison."
+  ]
+}

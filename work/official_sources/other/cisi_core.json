@@ -1,0 +1,53 @@
+{
+  "fundId": 1711530264564,
+  "biographicalNotes": "The Fund, CISI Selection Fund Series – China Core Asset Fund is to provide investors with medium to long-term capital appreciation through investing primarily in equity securities of Core Asset Companies which are based in, derive substantial revenue or income from, or have significant business in mainland China, Hong Kong, Macau and Taiwan of the People’s Republic of China.The Fund’s investments in emerging markets, e.g. mainland China, may involve a greater risk than developed markets including sharp price movements, liquidity risk and currency risk. The Fund’s investment in a single country may be subject to a higher level of risks comparing to a fund investing in a more diversified portfolio/strategy. Under extreme market circumstances, the Fund may suffer substantial loss.The Fund will use financial derivative instruments and inverse products (i.e. exchange traded products which are structured as exchange-traded funds (“ETFs”) and employ inverse strategies) for hedging purposes only. The Fund will not invest in any structured deposits, structured products or asset backed securities for hedging or non-hedging purposes. Investors should not invest in the Fund solely based on this document and should read the relevant offering document. Investment involves risks (including but not limited to general investment risk, currency risk, equity market risk, concentration risk, Mainland China market risk, risk associated with small and mid-capitalisation companies, risk of investing in other collective investment plans, risk associated with RMB class of Units and investment in financial derivative instruments (“FDI”). Past performance is not indicative of future performance.",
+  "fundCode": "AM0015",
+  "establishmentDate": "2019-08-01 17:04:42",
+  "tradingCurrency": "HKD/RMB/USD",
+  "id": 8715,
+  "lang": "3",
+  "additionalInformationList": [
+    {
+      "additionalInformation": "Fund Manager",
+      "illustrate": "China Industrial Securities International Asset Management Limited"
+    },
+    {
+      "additionalInformation": "Custodian",
+      "illustrate": "Bank of China (Hong Kong) Limited"
+    },
+    {
+      "additionalInformation": "Trustee",
+      "illustrate": "BOCI-Prudential Trustee Limited"
+    },
+    {
+      "additionalInformation": "Fund audit",
+      "illustrate": "Ernst & Young"
+    },
+    {
+      "additionalInformation": "Legal Advisors",
+      "illustrate": "Deacons"
+    },
+    {
+      "additionalInformation": "Subsequent Subscription",
+      "illustrate": "Institutional Investor (Class I HKD): HKD 1,000,000 additional"
+    },
+    {
+      "additionalInformation": "Subscription fee",
+      "illustrate": "Up to 5%"
+    },
+    {
+      "additionalInformation": "Management Fee",
+      "illustrate": "Individual Investor 1.2%; Institutional Investor 0.6%"
+    },
+    {
+      "additionalInformation": "Redemption Fee",
+      "illustrate": "Nill"
+    },
+    {
+      "additionalInformation": "Fund Description",
+      "illustrate": "The investment objective of the Sub Fund is to provide investors with medium to long term capital appreciation through investing primarily in equity securities of Core Asset Companies."
+    }
+  ],
+  "fundName": "CISI Selection Fund Series-China Core Asset Fund",
+  "minimumSubscription": "Individual Investor (Class A HKD): HKD 5,000; Institutional Investor (Class I HKD): HKD 5,000,000"
+}

@@ -1,0 +1,79 @@
+0.0779	0.0901	E FUND (HK) CHINA EQUITY DIVIDEND FUND
+0.0920	0.0901	(A Sub-Fund of E Fund Selection Investment Series)
+0.1202	0.0881	NOTES TO THE FINANCIAL STATEMENTS
+0.1484	0.0881	31 December 2025
+0.2136	0.0881	10.
+0.2144	0.1488	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES (continued)
+0.2418	0.1468	Liquidity risk
+0.2552	0.1468	Liquidity risk is the risk that an entity will encounter difficulty in meeting obligations associated with
+0.2693	0.1468	financial liabilities that are settled by delivering cash or another financial asset.
+0.2975	0.1447	As at 31 December 2025 and 2024, the Sub-Fund's exposure to liquidity risk is considered to be
+0.3108	0.1447	relatively small as the investment portfolio was predominantly equity securities listed in stock
+0.3248	0.1466	exchanges which were considered to be highly liquid. Also, if sizable redemption requests are
+0.3375	0.1447	received, the Manager may need to liquidate the investment at a substantial discount and the Sub-
+0.3514	0.1466	Fund may suffer losses as a result.
+0.3791	0.1468	The following table summarises the maturity profile of the Sub-Fund's financial liabilities. The table
+0.3924	0.1447	also analyses the maturity profile of the Sub-Fund's financial assets (undiscounted where appropriate)
+0.4057	0.1446	in order to provide a complete view of the Sub-Fund's contractual commitments and liquidity.
+0.4318	0.1551	As at 31 December 2025
+0.4318	0.3899	On demand
+0.4607	0.4382	HKD
+0.4325	0.5219	Less than 3
+0.4466	0.5535	months
+0.4599	0.5723	HKD
+0.4325	0.7023	Others
+0.4332	0.8658	Total
+0.4599	0.7170	HKD
+0.4599	0.8657	HKD
+0.4740	0.1530	Financial Assets
+0.4881	0.1530	Financial assets at fair
+0.5015	0.1677	value through profit or
+0.5148	0.1656	loss
+0.5274	0.1551	Dividend and interest
+0.5415	0.1635	receivable
+0.5542	0.1551	Amounts due from brokers
+0.5686	0.1549	Amounts due from the
+0.5831	0.1654	Manager
+0.5957	0.1551	Subscription receivables
+0.6091	0.1551	Cash at bank
+0.6242	0.1528	Total financial assets
+0.6536	0.1530	Financial Liabilities
+0.6669	0.1551	Amounts due to brokers
+0.6825	0.1530	Management fees payable
+0.6956	0.1527	Trustee fees payable
+0.7092	0.1530	Redemption payable
+0.7233	0.1530	Other payables
+0.7366	0.1530	Net assets attributable to
+0.7493	0.1606	unitholders*
+0.7634	0.1530	Total financial liabilities
+0.6098	0.4004	1,992.907
+0.6236	0.3999	1,992.907
+0.5163	0.5157	407,765,234
+0.5423	0.5471	460,046
+0.5564	0.5324	1,143,219
+0.5823	0.5472	206,079
+0.5979	0.5240	11,416,937
+0.6239	0.5157	420,991,515
+0.5163	0.8070	407,765,234
+0.5423	0.8406	460,046
+0.5564	0.8260	1,143,219
+0.5834	0.8403	206,07șîšę
+0.5979	0.8176	11,416,937
+0.6105	0.8280	1,992,907
+0.6239	0.8092	422,984,422
+0.6691	0.5303	2,479,868
+0.6810	0.5451	648,583
+0.6944	0.5555	83,741
+0.7085	0.5303	3,633,071
+0.7226	0.5450	837,368
+0.7641	0.5303	7,682,631
+0.7366	0.6562	415,301,791
+0.7626	0.6561	415,301,791
+0.6684	0.8260	2,479,868
+0.6810	0.8384	648,583
+0.6944	0.8469	83,741
+0.7085	0.8239	3,633,071
+0.7233	0.8385	837,368
+0.7366	0.8071	415,301,791
+0.7626	0.8049	422,984,422
+0.9540	0.4591	- 35 -
