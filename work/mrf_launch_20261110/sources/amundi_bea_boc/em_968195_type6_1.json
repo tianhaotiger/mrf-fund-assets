@@ -1,0 +1,70 @@
+{
+  "Data": [
+    {
+      "FUNDCODE": "968195",
+      "TITLE": "中银香港环球股票A—人民币（对冲）：2026其他",
+      "ShortTitle": "中银香港环球股票基金A类-人民币(对冲)单位",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-08-26T00:00:00",
+      "PUBLISHDATEDesc": "2026-08-26",
+      "ATTACHTYPE": "0",
+      "ID": "AN202608261828449743"
+    },
+    {
+      "FUNDCODE": "968195",
+      "TITLE": "关于有关基金刊发年度报告的公告",
+      "ShortTitle": "中银香港环球股票基金A类-人民币(对冲)单位",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-07-30T00:00:00",
+      "PUBLISHDATEDesc": "2026-07-30",
+      "ATTACHTYPE": "0",
+      "ID": "AN202607301827473462"
+    },
+    {
+      "FUNDCODE": "968195",
+      "TITLE": "中银香港环球股票基金_关于修订招募说明书的公告",
+      "ShortTitle": "中银香港环球股票基金A类-人民币(对冲)单位",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-07-10T00:00:00",
+      "PUBLISHDATEDesc": "2026-07-10",
+      "ATTACHTYPE": "0",
+      "ID": "AN202607101826860757"
+    },
+    {
+      "FUNDCODE": "968195",
+      "TITLE": "中银香港环球股票基金关于修订法律文件的公告",
+      "ShortTitle": "中银香港环球股票基金A类-人民币(对冲)单位",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-04-28T00:00:00",
+      "PUBLISHDATEDesc": "2026-04-28",
+      "ATTACHTYPE": "0",
+      "ID": "AN202604281821659720"
+    },
+    {
+      "FUNDCODE": "968195",
+      "TITLE": "中银香港环球股票基金关于修订法律文件的公告",
+      "ShortTitle": "中银香港环球股票基金A类-人民币(对冲)单位",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-03-05T00:00:00",
+      "PUBLISHDATEDesc": "2026-03-05",
+      "ATTACHTYPE": "0",
+      "ID": "AN202603051820287501"
+    },
+    {
+      "FUNDCODE": "968195",
+      "TITLE": "中银香港环球股票基金关于修订法律文件并增加在内地销售的份额类别的公告",
+      "ShortTitle": "中银香港环球股票基金A类-人民币(对冲)单位",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2025-12-25T00:00:00",
+      "PUBLISHDATEDesc": "2025-12-25",
+      "ATTACHTYPE": "0",
+      "ID": "AN202512251807694587"
+    }
+  ],
+  "ErrCode": 0,
+  "ErrMsg": null,
+  "TotalCount": 6,
+  "Expansion": 6,
+  "PageSize": 100,
+  "PageIndex": 1
+}

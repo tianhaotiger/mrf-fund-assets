@@ -1,0 +1,274 @@
+{
+  "funds": [
+    {
+      "fund_id": "FS0000CGXP",
+      "fund_name": "南方东英精选美元债券基金",
+      "reports": [
+        {
+          "target_year": 2020,
+          "report_type": "2020年末（后续原报期初列）",
+          "report_name": "CSOP Select US Dollar Bond Fund 2022-12-31 年报（取2021比较年度期初余额，等同2020年末）",
+          "report_end": "2020-12-31",
+          "expected_report_period_end": "2020-12-31",
+          "source_report_end": "2022-12-31",
+          "report_url": "https://www.htscamc.com/htscamc/announceDetail/968153/4882/T0004",
+          "local_pdf": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/other/csop_2022.pdf",
+          "total_net_assets_native": 25131233,
+          "asset_currency": "USD",
+          "total_pdf_page": 12,
+          "total_method": "官方财报比较年度期初余额（2021年初等同2020年末）",
+          "accounting_total_net_assets_native": 25131233,
+          "accounting_asset_currency": "USD",
+          "accounting_total_pdf_page": 12,
+          "basis": "会计口径",
+          "all_share_classes": [],
+          "notes": "2022原年报PDF12《持有人应占净资产变动表》2021比较列期初25,131,233USD，等同2020-12-31。25,131,233+3,309,818−1,034,443=27,406,608，与2021期末精确勾稽。原PDF已视觉核实。",
+          "status": "已找到官方原报告比较年度期初数",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001LWDH",
+              "isin": "HK0000955333",
+              "code": "968153",
+              "name": "南方东英精选美元债券基金(M类人民币份额)",
+              "share_currency": "CNY",
+              "assets_native": null,
+              "asset_currency": null,
+              "status": "原始财报未取得，历史金额缺口",
+              "method": null,
+              "pdf_page": null,
+              "launch_date": "2023-11-22",
+              "status_evidence_url": "https://www.htscamc.com/htscamc/announceDetail/968153/4884/T0002",
+              "status_evidence_pdf_page": "2–3",
+              "launch_date_kind": "exact_mainland_launch"
+            }
+          ],
+          "mrf_subtotal_native_by_currency": {},
+          "mrf_selected_count": 1,
+          "mrf_amount_count": 0,
+          "mrf_not_applicable_count": 0,
+          "mrf_subtotal_status": "所选份额金额缺口",
+          "mrf_total_net_assets_native": null,
+          "mrf_total_asset_currency": null,
+          "source_report_type": "年报",
+          "report_date_verification_status": "原报2021比较年度年初余额回列2020年末，未将2022期末金额倒填",
+          "historical_opening_balance_reconciliation": {
+            "year": 2021,
+            "opening_net_assets": 25131233,
+            "net_subscriptions": 3309818,
+            "operating_change": -1034443,
+            "closing_net_assets": 27406608,
+            "difference": 0,
+            "currency": "USD",
+            "pdf_page": 12
+          }
+        }
+      ]
+    }
+  ],
+  "review": {
+    "review_date": "2026-11-10",
+    "scope": "富达完整英文FGIF伞基金旧年报及南方东英旧英文年报定向补取",
+    "numeric_additions": [
+      {
+        "fund_id": "FS0000CGXP",
+        "target_year": 2020,
+        "total_net_assets_native": 25131233,
+        "asset_currency": "USD",
+        "report_url": "https://www.htscamc.com/htscamc/announceDetail/968153/4882/T0004",
+        "local_pdf": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/other/csop_2022.pdf",
+        "pdf_page": 12,
+        "source_report_end": "2022-12-31",
+        "method": "官方财报比较年度期初余额（2021年初等同2020年末）",
+        "reconciliation": {
+          "year": 2021,
+          "opening_net_assets": 25131233,
+          "net_subscriptions": 3309818,
+          "operating_change": -1034443,
+          "closing_net_assets": 27406608,
+          "difference": 0,
+          "currency": "USD",
+          "pdf_page": 12
+        }
+      }
+    ],
+    "existing_verified_numeric_values_changed": 0,
+    "checks": [
+      {
+        "file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/other/targeted_english_http_results.json",
+        "results": [
+          {
+            "key": "csop_en_home",
+            "url": "https://www.csopasset.com/en/home",
+            "status": 403,
+            "bytes": 196,
+            "is_pdf": false
+          },
+          {
+            "key": "csop_en_product",
+            "url": "https://www.csopasset.com/en/products/selected-usd-bond",
+            "status": 403,
+            "bytes": 196,
+            "is_pdf": false
+          },
+          {
+            "key": "fidelity_en_report",
+            "url": "https://www.fidelityinternational.com/legal/documents/FGIF/HK-en/ar.fgif.HK-en.HK.pdf",
+            "status": 403,
+            "bytes": 468,
+            "is_pdf": false
+          },
+          {
+            "key": "fidelity_hk_reports",
+            "url": "https://www.fidelity.com.hk/en/our-funds/other-funds/fidelity-global-investment-fund",
+            "status": 403,
+            "bytes": 463,
+            "is_pdf": false
+          },
+          {
+            "key": "fidelity_en_report2",
+            "url": "https://www.fidelity.com.hk/static/hongkong/media/pdf/reports/fgif-ar-en.pdf",
+            "status": 403,
+            "bytes": 455,
+            "is_pdf": false
+          }
+        ]
+      },
+      {
+        "file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/other/targeted_archive_results.json",
+        "results": [
+          {
+            "key": "fidelity_archive_index",
+            "url": "https://web.archive.org/cdx/search/cdx?url=www.fidelityinternational.com/legal/documents/FGIF/HK-en/ar.fgif.HK-en.HK.pdf&output=json&filter=statuscode:200&collapse=timestamp:4&to=2023",
+            "status": 200,
+            "bytes": 3,
+            "excerpt": "[]\n"
+          },
+          {
+            "key": "csop_archive_index",
+            "url": "https://web.archive.org/cdx/search/cdx?url=csopasset.com/*&output=json&filter=urlkey:.*[Bb]ond.*&filter=mimetype:application/pdf&filter=statuscode:200&collapse=urlkey&to=2022",
+            "status": 200,
+            "bytes": 26165,
+            "excerpt": "[[\"urlkey\",\"timestamp\",\"original\",\"mimetype\",\"statuscode\",\"digest\",\"length\"],\n[\"com,csopasset)/asset"
+          }
+        ]
+      },
+      {
+        "file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/other/targeted_archive_round2_results.json",
+        "results": [
+          {
+            "key": "csop_annual_archive",
+            "url": "https://web.archive.org/cdx/search/cdx?url=csopasset.com/*&output=json&filter=urlkey:.*annual.*&filter=mimetype:application/pdf&filter=statuscode:200&collapse=urlkey&to=2023",
+            "status": 200,
+            "bytes": 1503,
+            "excerpt": "[[\"urlkey\",\"timestamp\",\"original\",\"mimetype\",\"statuscode\",\"digest\",\"length\"],\n[\"com,csopasset)/asset"
+          },
+          {
+            "key": "csop_usdb_archive",
+            "url": "https://web.archive.org/cdx/search/cdx?url=csopasset.com/assets/pdf/resources/us_dollar_bond/*&output=json&filter=statuscode:200&collapse=urlkey&to=2023",
+            "status": 200,
+            "bytes": 3121,
+            "excerpt": "[[\"urlkey\",\"timestamp\",\"original\",\"mimetype\",\"statuscode\",\"digest\",\"length\"],\n[\"com,csopasset)/asset"
+          },
+          {
+            "key": "fidelity_fgif_archive",
+            "url": "https://web.archive.org/cdx/search/cdx?url=*.fidelityinternational.com/legal/documents/FGIF/*&output=json&filter=statuscode:200&collapse=urlkey&to=2023",
+            "status": 200,
+            "bytes": 1305339,
+            "excerpt": "[[\"urlkey\",\"timestamp\",\"original\",\"mimetype\",\"statuscode\",\"digest\",\"length\"],\n[\"com,fidelityinternat"
+          },
+          {
+            "key": "fidelity_hk_annual_archive",
+            "url": "https://web.archive.org/cdx/search/cdx?url=*.fidelity.com.hk/*&output=json&filter=urlkey:.*fgif.*&filter=statuscode:200&collapse=urlkey&to=2023",
+            "error": "The read operation timed out"
+          }
+        ]
+      },
+      {
+        "file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/other/targeted_archive_round3_results.json",
+        "results": [
+          {
+            "key": "csop_all_pdf_archive",
+            "url": "https://web.archive.org/cdx/search/cdx?url=csopasset.com/*&output=json&filter=mimetype:application/pdf&filter=statuscode:200&collapse=urlkey&to=2023",
+            "status": 200,
+            "bytes": 155756,
+            "excerpt": "[[\"urlkey\",\"timestamp\",\"original\",\"mimetype\",\"statuscode\",\"digest\",\"length\"],\n[\"com,csopasset)/asset"
+          },
+          {
+            "key": "fidelity_hk_pdf_archive",
+            "url": "https://web.archive.org/cdx/search/cdx?url=www.fidelity.com.hk/static/hongkong/media/pdf/*&output=json&filter=urlkey:.*fgif.*&filter=statuscode:200&collapse=urlkey&to=2023",
+            "status": 504,
+            "bytes": 160,
+            "excerpt": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</"
+          },
+          {
+            "key": "fidelity_hk_static_archive",
+            "url": "https://web.archive.org/cdx/search/cdx?url=www.fidelity.com.hk/static/*&output=json&filter=urlkey:.*fgif.*&filter=statuscode:200&collapse=urlkey&to=2023",
+            "status": 504,
+            "bytes": 160,
+            "excerpt": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</"
+          }
+        ]
+      },
+      {
+        "file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/other/csop_archived_pdf_http.json",
+        "results": [
+          {
+            "key": "csop_arch_c_us_dollar_bond_2981",
+            "url": "https://web.archive.org/web/20220124141017id_/http://www.csopasset.com/assets/pdf/resources/us_dollar_bond/c_us_dollar_bond_2981.pdf",
+            "original_url": "http://www.csopasset.com/assets/pdf/resources/us_dollar_bond/c_us_dollar_bond_2981.pdf",
+            "capture_time": "20220124141017",
+            "status": 429,
+            "bytes": 620,
+            "is_pdf": false
+          },
+          {
+            "key": "csop_arch_c_us_dollar_bond_4031",
+            "url": "https://web.archive.org/web/20220121173220id_/http://www.csopasset.com/assets/pdf/resources/us_dollar_bond/c_us_dollar_bond_4031.pdf",
+            "original_url": "http://www.csopasset.com/assets/pdf/resources/us_dollar_bond/c_us_dollar_bond_4031.pdf",
+            "capture_time": "20220121173220",
+            "status": 429,
+            "bytes": 620,
+            "is_pdf": false
+          },
+          {
+            "key": "csop_arch_c_us_dollar_bond_4131",
+            "url": "https://web.archive.org/web/20220124133511id_/http://www.csopasset.com/assets/pdf/resources/us_dollar_bond/c_us_dollar_bond_4131.pdf",
+            "original_url": "http://www.csopasset.com/assets/pdf/resources/us_dollar_bond/c_us_dollar_bond_4131.pdf",
+            "capture_time": "20220124133511",
+            "status": 200,
+            "bytes": 232959,
+            "is_pdf": true
+          },
+          {
+            "key": "csop_arch_e.Notice_USDB_audited_reports_2017_20180430",
+            "url": "https://web.archive.org/web/20200110034745id_/http://www.csopasset.com:80/assets/pdf/resources/us_dollar_bond/e.Notice_USDB%20audited%20reports%202017_20180430.pdf",
+            "original_url": "http://www.csopasset.com:80/assets/pdf/resources/us_dollar_bond/e.Notice_USDB%20audited%20reports%202017_20180430.pdf",
+            "capture_time": "20200110034745",
+            "status": 200,
+            "bytes": 272467,
+            "is_pdf": true
+          },
+          {
+            "key": "csop_arch_e_us_dollar_bond_3423",
+            "url": "https://web.archive.org/web/20191206125717id_/http://www.csopasset.com:80/assets/pdf/resources/us_dollar_bond/e_us_dollar_bond_3423.pdf",
+            "original_url": "http://www.csopasset.com:80/assets/pdf/resources/us_dollar_bond/e_us_dollar_bond_3423.pdf",
+            "capture_time": "20191206125717",
+            "status": 200,
+            "bytes": 227131,
+            "is_pdf": true
+          }
+        ]
+      }
+    ],
+    "conclusions": [
+      {
+        "fund_id": "FS0000H77Z",
+        "conclusion": "完整英文FGIF现行年报及香港报告入口均403，不能判定报告正文无历史表。富达国际域名截至2023公开档案4860条未有FGIF文件，香港静态FGIF档案检索504/超时。2020/2021完整原报本轮未取得，历史母规模仍保留资料缺口。"
+      },
+      {
+        "fund_id": "FS0000CGXP",
+        "conclusion": "官网英文入口403。公开档案610个PDF，美元债目录10个文件，已取得2017审计报告通知及2019/2020策略变更通知，均非财报正文。另e_us_dollar_bond_2773文件正文因档案端429未取得，未判断其内容。最终通过已存2022完整原报的2021比较列期初数，新增2020母规模25,131,233USD。2016—2019母规模仍无可靠原值。"
+      }
+    ]
+  }
+}

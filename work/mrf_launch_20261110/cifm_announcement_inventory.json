@@ -1,0 +1,35 @@
+[
+  {
+    "code": "968213",
+    "error": "no announcement XML"
+  },
+  {
+    "code": "968223",
+    "url": "https://www.cifm.com/fund/968223/announce/data_2723.xml",
+    "documents": []
+  },
+  {
+    "code": "968000",
+    "error": "no announcement XML"
+  },
+  {
+    "code": "968163",
+    "error": "no announcement XML"
+  },
+  {
+    "code": "968048",
+    "error": "no announcement XML"
+  },
+  {
+    "code": "968052",
+    "error": "no announcement XML"
+  },
+  {
+    "code": "968010",
+    "error": "no announcement XML"
+  },
+  {
+    "code": "968159",
+    "error": "no announcement XML"
+  }
+]
