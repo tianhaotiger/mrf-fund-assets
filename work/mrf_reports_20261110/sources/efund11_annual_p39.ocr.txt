@@ -1,0 +1,27 @@
+0.0786	0.0901	E FUND (HK) CHINA EQUITY DIVIDEND FUND
+0.0920	0.0922	(A Sub-Fund of E Fund Selection Investment Series)
+0.1209	0.0901	NOTES TO THE FINANCIAL STATEMENTS
+0.1476	0.0901	31 December 2025
+0.2174	0.0881	10.
+0.2174	0.1488	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES
+0.2455	0.1488	Credit and counterparty risk (continued)
+0.2582	0.1509	Credit risk (continued)
+0.2722	0.1466	Financial assets subject to HKFRS 9's impairment requirements
+0.2997	0.1488	The Sub-Fund's financial assets subject to the ECL model within HKFRS 9 are only Cash at bank,
+0.3138	0.1468	amounts due from brokers, amounts due from the Manager, subscription receivable and dividend and
+0.3280	0.1446	interest receivable. As at 31 December 2025, the total of Cash at bank, amounts due from brokers,
+0.3412	0.1488	amounts due from the Manager, subscription receivables and dividend and interest receivable was
+0.3553	0.1468	HKD15,219,188 on which no loss allowance had been provided (2024: total of HKD18,732,963 on
+0.3680	0.1488	which no loss allowance had been provided). They are not considered to be any concentration of
+0.3817	0.1488	credit risk within these assets. No assets are considered impaired and no amounts have been written
+0.3949	0.1464	off in the year.
+0.4221	0.1468	In calculating the loss allowance, the Sub-Fund measures credit risk and ECL using probability of
+0.4362	0.1468	default, exposure at default and loss given default. The Manager of the Sub-Fund consider both
+0.4503	0.1468	historical analysis and forward-looking information in determining any ECL. None of the assets is
+0.4644	0.1468	impaired nor past due but not impaired. Items have been grouped by their nature into the following
+0.4777	0.1468	categories: Cash at bank, subscription receivable, amounts due from brokers, amounts due from the
+0.4911	0.1468	Manager and dividend and interest receivable. All the Sub-Fund's cash at bank are held in major
+0.5045	0.1468	financial institutions located in Hong Kong, which the Manager believes are of high credit quality. The
+0.5178	0.1468	Manager considers the Sub-Fund is not exposed to significant credit risk and no loss allowance has
+0.5312	0.1468	been made.
+0.9533	0.4612	- 37 -
