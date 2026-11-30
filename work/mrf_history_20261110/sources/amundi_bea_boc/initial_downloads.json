@@ -1,0 +1,74 @@
+[
+  {
+    "name": "bea_series_annual2023",
+    "url": "https://www.buim.com/images/data/Fundinfo/AR/20240430_BEA_Union_Investment_Series_2023AR.pdf",
+    "status": 404,
+    "bytes": 162
+  },
+  {
+    "name": "bea_series_annual2021a",
+    "url": "https://www.buim.com/images/data/Fundinfo/AR/20220429_BEA_Union_Investment_Series_2021AR.pdf",
+    "status": 404,
+    "bytes": 162
+  },
+  {
+    "name": "bea_series_annual2021b",
+    "url": "https://www.buim.com/images/data/Fundinfo/AR/20220430_BEA_Union_Investment_Series_2021AR.pdf",
+    "status": 404,
+    "bytes": 162
+  },
+  {
+    "name": "bea_capital_annual2023",
+    "url": "https://www.buim.com/images/data/Fundinfo/AR/20240430_BEA_Union_Investment_Capital_Growth_Fund_2023AR.pdf",
+    "status": 404,
+    "bytes": 162
+  },
+  {
+    "name": "amundi_annual2023_mirror",
+    "url": "https://cms.hangseng.com/ods/0c00001sy9/odar/0c00001sy9odar1343567e_20231231.pdf",
+    "status": 200,
+    "bytes": 14755900,
+    "pages": 292,
+    "title": ""
+  },
+  {
+    "name": "em_968016",
+    "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=968016&pageIndex=1&pageSize=1000&type=3",
+    "status": 200,
+    "bytes": 27795,
+    "count": 100,
+    "total_count": 116
+  },
+  {
+    "name": "em_968156",
+    "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=968156&pageIndex=1&pageSize=1000&type=3",
+    "status": 200,
+    "bytes": 7546,
+    "count": 27,
+    "total_count": 27
+  },
+  {
+    "name": "em_968152",
+    "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=968152&pageIndex=1&pageSize=1000&type=3",
+    "status": 200,
+    "bytes": 12686,
+    "count": 48,
+    "total_count": 48
+  },
+  {
+    "name": "em_968022",
+    "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=968022&pageIndex=1&pageSize=1000&type=3",
+    "status": 200,
+    "bytes": 19232,
+    "count": 78,
+    "total_count": 78
+  },
+  {
+    "name": "em_968030",
+    "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=968030&pageIndex=1&pageSize=1000&type=3",
+    "status": 200,
+    "bytes": 18578,
+    "count": 76,
+    "total_count": 76
+  }
+]

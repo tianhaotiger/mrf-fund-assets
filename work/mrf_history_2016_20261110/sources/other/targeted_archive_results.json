@@ -1,0 +1,16 @@
+[
+  {
+    "key": "fidelity_archive_index",
+    "url": "https://web.archive.org/cdx/search/cdx?url=www.fidelityinternational.com/legal/documents/FGIF/HK-en/ar.fgif.HK-en.HK.pdf&output=json&filter=statuscode:200&collapse=timestamp:4&to=2023",
+    "status": 200,
+    "bytes": 3,
+    "excerpt": "[]\n"
+  },
+  {
+    "key": "csop_archive_index",
+    "url": "https://web.archive.org/cdx/search/cdx?url=csopasset.com/*&output=json&filter=urlkey:.*[Bb]ond.*&filter=mimetype:application/pdf&filter=statuscode:200&collapse=urlkey&to=2022",
+    "status": 200,
+    "bytes": 26165,
+    "excerpt": "[[\"urlkey\",\"timestamp\",\"original\",\"mimetype\",\"statuscode\",\"digest\",\"length\"],\n[\"com,csopasset)/asset"
+  }
+]

@@ -1,0 +1,641 @@
+=== PDF PAGE 1 ===
+CHINA CORE ASSET FUND
+
+(A SUB-FUND OF CISI SELECTION FUND SERIES)
+
+SEMI ANNUAL REPORTS AND FINANCIAL STATEMENTS
+FOR THE PERIOD ENDED 30 JUNE 2026
+
+(UNAUDITED)
+=== PDF PAGE 2 ===
+CHINA CORE ASSET FUND
+(A SUB-FUND OF CISI SELECTION FUND SERIES)
+
+SEMI ANNUAL REPORTS AND FINANCIAL STATEMENTS
+FOR THE PERIOD ENDED 30 JUNE 2026
+
+
+Contents                                                                 Pages
+
+
+
+Management and Administration.........................................................................................................   1
+
+
+Statement of Financial Position (Unaudited).......................................................................................  2
+
+
+Statement of Comprehensive Income (Unaudited)..............................................................................  3-4
+
+
+Statement of Changes in Net Assets Attributable to Unitholders (Unaudited)....................................  5
+
+
+Investment Portfolio (Unaudited) ..........................................................................................................  6 - 7
+
+
+Statement of Movements in Portfolio Holdings (Unaudited) .................................................................. 8 - 9
+
+
+Performance Table (Unaudited)............................................................................................................  10-11
+
+
+Notes to the Semi-Annual Reports and Financial Statements (Unaudited) ......................................... 12
+=== PDF PAGE 3 ===
+CHINA CORE ASSET FUND
+(A SUB-FUND OF CISI SELECTION FUND SERIES)
+
+MANAGEMENT AND ADMINISTRATION
+
+Directors of the Manager                     Trustee, Administrator and Registrar
+Cai Junzheng (Resigned on 18 January 2024)        BOCI-Prudential Trustee Limited
+Kwok Kei Chi (Resigned on 16 January 2025)         Suites 1501-1507 & 1513-1516,
+Wang Li (Appointed on 16 January 2025)             15/F, 1111 King’s Road,
+Wei Wei (Appointed on 29 October 2024)           Taikoo Shing, Hong Kong
+Zhang Chunjuan(Resigned on 7 January 2026)
+Lin Dan (Appointed on 7 January 2026)
+
+Manager                                    Legal Advisor
+China Industrial Securities International Asset       As to matters of Hong Kong law:
+Management Limited                           Deacons
+32/F, Infinitus Plaza                                5/F, Alexandra House
+199 Des Voeux Road Central                       18 Chater Road
+Sheung Wan                                        Central Road
+Hong Kong                               Hong Kong
+
+Investment Advisor                        Custodian
+Dapu Asset Management (HK) Limited            Bank of China (Hong Kong) Limited
+Room 910, Spaces 8 Queen's Road East              14/F, Bank of China Tower
+Admiralty, Hong Kong                                 1 Garden Road
+                                                    Central
+                                       Hong Kong
+
+Auditor
+Ernst & Young
+27/F, One Taikoo Place
+979 King’s Road
+Quarry Bay, Hong Kong
+
+
+
+
+
+                                                             - 1 -
+=== PDF PAGE 4 ===
+CHINA CORE ASSET FUND
+(A SUB-FUND OF CISI SELECTION FUND SERIES)
+
+STATEMENT OF FINANCIAL POSITION (UNAUDITED)
+AS AT 30 JUNE 2026
+
+
+                                                                 As at           As at
+                                                           30 June     31 December
+                                                              2026           2025
+                                                   HK$         HK$
+
+Assets
+ Financial assets at fair value through profit or loss                    194,758,694     186,078,696
+Prepayment and other receivables                                         19,102           9,378
+Cash and cash equivalents                                           20,873,071       24,744,831
+Dividend receivables                                                    1,187,346        1,061,262
+                                                      ─────────     ─────────
+Total assets                                                      216,838,213      211,894,167
+                                                                                      ---------------       ---------------
+
+Liabilities
+Accrued expenses and other liabilities                                 108,302         194,748
+Amounts due to brokers                                           988         270,240
+Management fee payable                                             199,904         216,386
+ Trustee fee and transaction fee payable                                   44,281        209,800
+Amounts payable on redemption                                      459,818         325,933
+                                                      ─────────     ─────────
+Total liabilities (excluding net assets
+ attributable to unitholders)                                       813,293         1,217,107
+                                                                                      ---------------       ---------------
+
+Net assets attributable to unitholders                          216,024,920     210,677,060
+                                                      ═════════     ═════════
+
+
+
+
+
+                                                              - 2 -
+=== PDF PAGE 5 ===
+CHINA CORE ASSET FUND
+(A SUB-FUND OF CISI SELECTION FUND SERIES)
+
+STATEMENT OF COMPREHENSIVE INCOME (UNAUDITED)
+FOR THE PERIOD FROM 1 JANUARY 2026 TO 30 JUNE 2026
+
+
+                                                             For the period    For the period
+                                                           from 1 January   from 1 January
+                                                           2026 to 30      2025 to 30
+                                                             June 2026       June 2025
+                                                  HK$         HK$
+                                                    Note
+ Income
+ Dividend income                                                        2,751,975         5,013,169
+ Interest income                                                       3,598            6,296
+ Net changes in fair value on financial assets at fair value
+   through profit or loss                                             (22,968,549)       40,374,125
+ Net foreign exchange gain/(loss)                                      1,563,870          133,089
+                                                     ──────────    ──────────
+ Total (loss)/income                                               (18,649,106)       45,526,679
+                                                                                     ----------------       ----------------
+
+ Expenses
+ Management fee                                                     1,148,482         1,427,649
+  Trustee fee and transaction fee                                     249,400         263,000
+  Custodian fee                                                      42,035          83,870
+  Auditor's fee                                                       97,286           77,025
+  Brokerage fees and other transaction costs                        1        430,241          599,126
+  Other operating expenses                               2        230,105           46,432
+                                                     ──────────    ──────────
+ Total expenses                                                      2,197,549         2,497,102
+                                                                                     ----------------       ----------------
+
+ (Loss)/profit before tax                                         (20,846,655)       43,029,577
+
+ Withholding tax on dividend income                                  218,698           375,107
+ Withholding tax on interest income                                                         -             22
+                                                     ──────────    ──────────
+ (Decrease)/increase in net assets attributable to
+   unitholders from operations                                  (21,065,353)      42,654,448
+                                                     ══════════    ══════════
+
+
+
+
+
+                                                              - 3 -
+=== PDF PAGE 6 ===
+CHINA CORE ASSET FUND
+(A SUB-FUND OF CISI SELECTION FUND SERIES)
+
+STATEMENT OF COMPREHENSIVE INCOME (UNAUDITED) (CONTINUED)
+FOR THE PERIOD FROM 1 JANUARY 2026 TO 30 JUNE 2026
+
+Note 1: During the period ended 30 JUNE 2026 and 30 JUNE 2025, the transaction costs paid to its
+Connected Person of Manager were as follows:
+
+
+                                                             For the period    For the period
+                                                           from 1 January   from 1 January
+                                                           2026 to 30      2025 to 30
+                                                             June 2026       June 2025
+                                                  HK$         HK$
+
+ China Industrial Securities International
+ Brokerage Limited                                               84,366          160,358
+
+
+
+Note 2: During the period ended 30 JUNE 2026 and 30 JUNE 2025, the other operating expenses paid to its
+Connected Person of Trustee were as follows:
+
+
+                                                             For the period    For the period
+                                                           from 1 January   from 1 January
+                                                           2026 to 30      2025 to 30
+                                                             June 2026       June 2025
+                                                  HK$         HK$
+
+ Bank of China (Hong Kong) Limited                                  3,185            5,954
+
+
+
+
+
+                                                              - 4 -
+=== PDF PAGE 7 ===
+CHINA CORE ASSET FUND
+(A SUB-FUND OF CISI SELECTION FUND SERIES)
+
+STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS
+(UNAUDITED)
+FOR THE PERIOD FROM 1 JANUARY 2026 TO 30 JUNE 2026
+
+
+                                                                 For the period     For the period
+                                                              from 1 January    from 1 January
+                                                             2026 to 30        2025 to 30
+                                                                 June 2026        June 2025
+                                                     HK$          HK$
+
+ Balance at the beginning of the period                            210,677,060        261,010,710
+                                                                                          ----------------        ----------------
+
+ Subscription of units                                                   51,588,607           30,993
+ Redemption of units                                                      (25,175,394)       (56,292,433)
+                                                        ──────────     ──────────
+ Net subscriptions                                                     26,413,213        (56,261,440)
+                                                                                          ----------------        ----------------
+
+ (Decrease)/increase in net assets attributable to
+   unitholders from operations                                      (21,065,353)       42,654,448
+                                                                                          ----------------        ----------------
+
+ Balance at the end of the period                                  216,024,920       247,403,718
+                                                        ══════════     ══════════
+
+                                              Class A          Class A          Class I          Class I         Class M
+                                   (HKD)        (USD)        (HKD)        (USD)       (RMB)
+
+ Units outstanding at 1
+ January 2025                           819,241          37,755        110,994         87,733       1,493,475
+
+ Units issued                              339                   -                    -                   -                   -
+
+ Units redeemed                           (88,722)         (1,568)        (110,994)         (36,217)       (129,524)
+                                ────────     ───────     ────────     ────────     ────────
+ Units outstanding at 30
+ June 2025                            730,858          36,187                   -           51,516       1,363,951
+                                ════════     ════════     ════════     ════════     ════════
+
+ Units outstanding at 31
+ December 2025 and 1                  575,507         24,067                   -         46,416       1,030,352
+ January 2026
+
+ Units issued                               2,709                   -        397,335                   -         116,814
+
+ Units redeemed                           (72,938)          (1,383)                   -                   -       (178,083)
+                                ────────     ───────     ────────     ────────     ────────
+ Units outstanding at 30
+ June 2026                            505,278         22,684        397,335         46,416       969,083
+                                ════════     ════════     ════════     ════════     ════════
+
+
+
+
+
+                                                              - 5 -
+=== PDF PAGE 8 ===
+CHINA CORE ASSET FUND
+(A SUB-FUND OF CISI SELECTION FUND SERIES)
+
+INVESTMENT PORTFOLIO (UNAUDITED)
+AS AT 30 JUNE 2026
+
+Listed/Quoted Investments
+
+                                                                        Holdings    Fair value  % of NAV
+                                                               HK$
+
+Listed Equities
+
+China
+CHINA CSSC HLDGS LTD                                                  215,936      8,425,972       3.89
+CONTEMPORARY AMPEREX TECHNOLOGY CO LTD                          4,100      1,860,777       0.86
+HAINAN JINPAN SMART TECHNOLOGY CO LTD                         40,000      3,909,691         1.81
+JIANGSU DINGSHENG NEW MATERIAL JOINT-STOCK CO LTD              27,920       838,615       0.39
+LUXSHARE PRECISION INDUSTRY CO LTD                              48,500     3,942,949        1.83
+NEXCHIP SEMICONDUCTOR CORP                                     104,000     7,089,456        3.27
+SMARTSENS TECHNOLOGY (SHANGHAI) CO LTD                              17,146      2,120,007       0.99
+XI'AN NOVASTAR TECH CO LTD                                          16,600     2,855,899        1.33
+                                                                   ──────────  ───────
+                                                                                     31,043,366       14.37
+                                                                                                            ----------------    -----------
+
+Hong Kong
+ALIBABA GROUP HLDG LTD                                           23,000      2,135,550       0.99
+BANK OF CHINA LTD                                               2,000,000     9,980,000       4.62
+BEONE MEDICINES LTD                                                 16,000     2,726,400        1.26
+CHINA CITIC BANK CORP LTD                                        895,000      5,951,750       2.76
+CHINA CONSTRUCTION BANK CORP                                    1,570,000    12,669,900       5.87
+CHINA LIFE INSURANCE CO LTD                                     229,000      6,105,140       2.83
+CHINA MERCHANTS BANK CO LTD                                   250,000    11,230,000       5.20
+CHINA MOBILE LTD                                                     115,000      8,757,250       4.05
+CHINA RESOURCES BEER (HLDGS) CO LTD                              136,000     2,894,080        1.34
+CHINA SHENHUA ENERGY CO LTD                                     70,000     2,808,400        1.30
+CITIC SECURITIES CO LTD                                             185,000     5,043,100       2.33
+CNOOC LTD                                                        305,000      6,197,600       2.87
+GEELY AUTOMOBILE HLDGS LTD                                      130,000      2,191,800        1.01
+HUAQIN CO LTD                                                     58,000     3,964,300        1.84
+INDUSTRIAL & COMMERCIAL BK OF CHINA                          2,008,000     12,911,440       5.98
+INNOVENT BIOLOGICS INC                                           85,000     6,766,000        3.13
+PING AN INSURANCE GROUP CO OF CHINA LTD                         195,000      9,954,750        4.61
+TENCENT HLDGS LTD                                                  34,300     14,742,140       6.82
+WANGUO GOLD GROUP LTD                                         424,000     3,298,720        1.53
+WUXI APPTEC CO LTD                                                 38,500      5,917,450       2.74
+XIAOMI CORP                                                          57,200      1,237,808       0.57
+                                                                   ──────────  ───────
+                                                                                     137,483,578      63.65
+                                                                                                            ----------------    -----------
+
+United States
+ALPHABET INC-CL A                                              800      2,241,939        1.04
+MICROSOFT CORP                                                800      2,340,119       1.08
+                                                                   ──────────  ───────
+                                                                                    4,582,058        2.12
+                                                                                                            ----------------    -----------
+
+
+
+
+                                                              - 6 -
+=== PDF PAGE 9 ===
+CHINA CORE ASSET FUND
+(A SUB-FUND OF CISI SELECTION FUND SERIES)
+
+INVESTMENT PORTFOLIO (UNAUDITED)
+AS AT 30 JUNE 2026
+
+Listed/Quoted Investments (Continued)
+
+                                                                        Holdings    Fair value  % of NAV
+Mutual Fund/UT
+
+Hong Kong
+CISI SELECTION FUND SERIES - CISI GLOBAL HKD MONEY MARKET
+  FUND                                                               102,730     10,555,788       4.89
+                                                                                                            ----------------    -----------
+
+United States
+INVESCO QQQ TRUST                                                          1,100      6,352,172       2.94
+                                                                                                            ----------------    -----------
+
+
+
+Depositary Receipts
+
+United States
+ALIBABA GROUP HLDG LTD                                              6,300      4,741,732        2.19
+                                                                                                            ----------------    -----------
+
+Total of listed / quoted investments                                              194,758,694       90.16
+                                                                   ══════════  ═══════
+
+Other Assets                                                                       21,266,226       9.84
+                                                                   ──────────  ───────
+Total Net Assets as at 30 JUNE 2026                                            216,024,920     100.00
+                                                                   ══════════  ═══════
+
+Total Investments at Cost                                                        194,702,689
+                                                                   ══════════
+
+
+
+
+
+                                                              - 7 -
+=== PDF PAGE 10 ===
+CHINA CORE ASSET FUND
+(A SUB-FUND OF CISI SELECTION FUND SERIES)
+
+STATEMENT OF MOVEMENTS IN PORTFOLIO HOLDINGS (UNAUDITED)
+FOR THE PERIOD FROM 1 JANUARY 2026 TO 30 JUNE 2026
+
+Listed/Quoted Investments
+
+                                                                       Holdings
+                                                         1 January              Bonus/                 30 June
+                                              2026     Additions Dividend     Disposals       2026
+ Listed Equities
+ CHINA CSSC HLDGS LTD                                          -       215,936           -                -      215,936
+ CONTEMPORARY AMPEREX TECHNOLOGY
+   CO LTD                                                             -        21,500           -      (17,400)        4,100
+ HAINAN JINPAN SMART TECHNOLOGY CO
+   LTD                                                                 -       40,000           -                -      40,000
+ JIANGSU DINGSHENG NEW MATERIAL
+   JOINT-STOCK CO LTD                                          -      249,920           -    (222,000)       27,920
+ JINAN SHENGQUAN GROUP SHARE HLDG
+   CO LTD                                                             -      140,000           -    (140,000)                -
+ LUXSHARE PRECISION INDUSTRY CO LTD                   -       48,500           -                -      48,500
+ NEWLAND DIGITAL TECHNOLOGY CO LTD                   -       114,000           -     (114,000)                -
+ NEXCHIP SEMICONDUCTOR CORP                             -      104,000           -                -     104,000
+ SANY HEAVY ENERGY CO LTD                                   -      167,000           -    (167,000)                -
+ SHANGHAI RUKING TECHNOLOGIES CO LTD       51,500                 -           -      (51,500)                -
+ SHANJIN INTERNATIONAL GOLD CO LTD                    -      413,300           -    (413,300)                -
+ SHENGYI TECHNOLOGY CO LTD                                -       31,000           -      (31,000)                -
+ SHENZHEN CAPCHEM TECHNOLOGY CO
+   LTD                                          47,906                 -           -      (47,906)                -
+ SMARTSENS TECHNOLOGY (SHANGHAI) CO
+   LTD                                         45,000      25,746            -     (53,600)        17,146
+ XI'AN NOVASTAR TECH CO LTD                    26,100               -            -       (9,500)       16,600
+ YTO EXPRESS GROUP CO LTD                  260,000               -            -    (260,000)                -
+ ZHUHAI COSMX BATTERY CO LTD              200,000               -            -    (200,000)                -
+ ALIBABA GROUP HLDG LTD                      23,000               -            -                -      23,000
+ BANK OF CHINA LTD                         2,000,000               -            -                -   2,000,000
+ BEONE MEDICINES LTD                          16,000               -            -                -       16,000
+ CHINA CITIC BANK CORP LTD                   895,000               -            -                -     895,000
+ CHINA CONSTRUCTION BANK CORP            2,380,000               -            -    (810,000)    1,570,000
+ CHINA EASTERN AIRLINES CORP LTD           760,000               -            -    (760,000)                -
+ CHINA LIFE INSURANCE CO LTD                                -    229,000            -                -     229,000
+ CHINA MERCHANTS BANK CO LTD              270,000               -            -     (20,000)     250,000
+ CHINA MOBILE LTD                             145,000               -            -     (30,000)      115,000
+ CHINA RESOURCES BEER (HLDGS) CO LTD       180,000               -            -     (44,000)     136,000
+ CHINA SHENHUA ENERGY CO LTD               70,000               -            -                -      70,000
+ CHINA SOUTHERN AIRLINES CO LTD            1,586,000               -            -   (1,586,000)                -
+ CITIC SECURITIES CO LTD                                         -     185,000            -                -     185,000
+ CNGR ADVANCED MATERIAL CO LTD                           -     211,000            -     (211,000)                -
+ CNOOC LTD                                   305,000               -            -                -     305,000
+ GEELY AUTOMOBILE HLDGS LTD                130,000               -            -                -     130,000
+ HAIER SMART HOME CO LTD                    149,000               -            -    (149,000)                -
+ HAINAN DRINDA NEW ENERGY
+                                                           120,000            -
+   TECHNOLOGY CO LTD                                          -                          (120,000)                -
+ HISENSE HOME APPLIANCES GROUP CO
+                                                                                             -            -
+   LTD                                        263,000                          (263,000)                -
+ HUAQIN CO LTD                                                     -     58,000            -                -      58,000
+
+
+
+
+
+                                                              - 8 -
+=== PDF PAGE 11 ===
+CHINA CORE ASSET FUND
+(A SUB-FUND OF CISI SELECTION FUND SERIES)
+
+STATEMENT OF MOVEMENTS IN PORTFOLIO HOLDINGS (UNAUDITED) (CONTINUED)
+FOR THE PERIOD FROM 1 JANUARY 2026 TO 30 JUNE 2026
+
+Listed/Quoted Investments (Continued)
+
+                                                                       Holdings
+
+                                                         1 January              Bonus/                 30 June
+                                              2026     Additions Dividend     Disposals       2026
+ Listed Equities
+ INDUSTRIAL & COMMERCIAL BK OF CHINA     2,008,000               -            -                -   2,008,000
+ INNOVENT BIOLOGICS INC                                        -     85,000            -                -      85,000
+ KINGBOARD LAMINATES HLDGS LTD                          -    340,000            -    (340,000)                -
+  LI AUTO INC-CL                                 32,000               -            -     (32,000)                -
+ PING AN INSURANCE GROUP CO OF CHINA
+                                                             195,000            -
+   LTD                                                                  -                                              -     195,000
+ SMOORE INTL HLDGS LTD                      190,000    590,000            -    (780,000)                -
+ SSY GROUP LTD                                                      -   3,615,000            -   (3,615,000)                -
+ TENCENT HLDGS LTD                            33,300      3,000            -      (2,000)      34,300
+ TRIP.COM GROUP LTD                            4,400               -            -       (4,400)                -
+ WANGUO GOLD GROUP LTD                                      -    814,000            -    (390,000)     424,000
+ WUXI APPTEC CO LTD                                              -     38,500            -                -      38,500
+ XIAOMI CORP-CLASS B SHARE                    57,200               -            -                -       57,200
+ ALPHABET INC-CL A                                                -       800            -                -        800
+ MICROSOFT CORP                                                   -       800            -                -        800
+
+ Mutual Fund/UT
+  CISI SELECTION FUND SERIES - CISI
+   GLOBAL HKD MONEY MARKET FUND           53,828     166,202            -     (117,300)      102,730
+ INVESCO QQQ TRUST                                               -        1,100            -                -         1,100
+
+ Depositary Receipts
+ ALIBABA GROUP HLDG LTD                       6,300               -            -                -       6,300
+
+
+
+
+
+                                                              - 9 -
+=== PDF PAGE 12 ===
+CHINA CORE ASSET FUND
+(A SUB-FUND OF CISI SELECTION FUND SERIES)
+
+PERFORMANCE TABLE (UNAUDITED)
+FOR THE PERIOD FROM 1 JANUARY 2026 TO 30 JUNE 2026
+
+
+1     Net asset values
+
+                                               Net asset value              Total net asset value
+                                                          per unit                   HK$
+
+ As at 30 June 2026
+
+ Class A (HKD)                                   HK$90.81                    45,885,070
+ Class A (USD)                                    US$90.62                        16,119,851
+ Class I (HKD)                                   HK$92.23                     36,648,149
+ Class I (USD)                                     US$94.45                     34,381,546
+ Class M (RMB)                                 RMB$74.15                    82,990,304
+
+ As at 31 December 2025
+
+ Class A (HKD)                                  HK$99.70                      57,381,728
+ Class A (USD)                                    US$100.24                       18,778,172
+ Class I (HKD)                                                                  -                                        -
+ Class I (USD)                                      US$104.18                     37,637,039
+ Class M (RMB)                                RMB$84.35                     96,880,121
+
+ As at 31 December 2024
+
+ Class A (HKD)                                   HK$77.98                    63,887,845
+ Class A (USD)                                      US$78.57                    23,039,949
+ Class I (HKD)                                  HK$80.56                      8,941,888
+ Class I (USD)                                        US$81.17                     55,308,577
+ Class M (RMB)                               RMB$69.48                    109,832,451
+
+ As at 31 December 2023
+
+ Class A (HKD)                                   HK$69.75                    66,630,585
+ Class A (USD)                                     US$69.87                       23,411,451
+ Class I (HKD)                                     HK$71.62                      65,138,150
+ Class I (USD)                                        US$71.75                      49,173,019
+ Class M (RMB)                                RMB$59.97                     124,198,910
+
+ As at 31 December 2022
+
+ Class A (HKD)                                   HK$85.27                    95,550,940
+ Class A (USD)                                    US$85.58                      37,209,761
+ Class I (HKD)                                   HK$87.04                      66,519,130
+ Class I (USD)                                     US$87.36                     59,756,236
+ Class M (RMB)                                 RMB$71.37                     180,717,524
+
+ As at 31 December 2021
+
+ Class A (HKD)                                     HK$118.71                    193,935,396
+ Class A (USD)                                       US$119.13                     54,390,798
+ Class I (HKD)                                   HK$120.44                      153,218,551
+ Class I (USD)                                     US$120.87                       82,691,911
+ Class M (RMB)                                RMB$91.20                   302,279,424
+
+
+                                                              - 10 -
+=== PDF PAGE 13 ===
+CHINA CORE ASSET FUND
+(A SUB-FUND OF CISI SELECTION FUND SERIES)
+
+PERFORMANCE TABLE (UNAUDITED) (CONTINUED)
+FOR THE PERIOD FROM 1 JANUARY 2026 TO 30 JUNE 2026
+
+
+2     Performance record since inception
+
+                                                Highest issue price       Lowest redemption price
+                                                           per unit                       per unit
+
+ For the period ended 30 June
+ 2026
+  Class A (HKD)                                     HK$105.11                 HK$89.90
+  Class A (USD)                                     US$105.22                    US$89.71
+  Class I (HKD)                                     HK$104.51                  HK$91.30
+  Class I (USD)                                     US$109.42                   US$93.50
+  Class M (RMB)                                RMB$87.60                RMB$73.54
+
+ For the year ended 31 December
+ 2025
+  Class A (HKD)                                  HK$105.09                  HK$73.82
+  Class A (USD)                                     US$105.83                    US$74.19
+  Class I (HKD)                                    HK$99.55                  HK$76.28
+  Class I (USD)                                     US$109.90                   US$76.66
+  Class M (RMB)                                RMB$90.54                RMB$65.79
+
+ For the year ended 31 December
+ 2024
+  Class A (HKD)                                  HK$83.06                  HK$62.38
+  Class A (USD)                                     US$83.64                    US$62.41
+  Class I (HKD)                                   HK$85.69                  HK$64.10
+  Class I (USD)                                     US$86.29                    US$64.12
+  Class M (RMB)                                  RMB$71.85                RMB$54.22
+
+ For the year ended 31 December
+ 2023
+  Class A (HKD)                                   HK$95.48                 HK$66.84
+  Class A (USD)                                     US$95.39                   US$66.97
+  Class I (HKD)                                    HK$97.49                  HK$68.62
+  Class I (USD)                                      US$97.40                    US$68.71
+  Class M (RMB)                                 RMB$77.93                 RMB$57.76
+
+ For the year ended 31 December
+ 2022
+  Class A (HKD)                                     HK$118.57                  HK$70.45
+  Class A (USD)                                        US$119.15                   US$70.23
+  Class I (HKD)                                   HK$120.34                   HK$71.84
+  Class I (USD)                                     US$120.94                     US$71.61
+  Class M (RMB)                                 RMB$91.22                RMB$61.98
+
+ For the year ended 31 December
+ 2021
+  Class A (HKD)                                     HK$176.77                  HK$116.88
+  Class A (USD)                                     US$178.40                    US$117.26
+  Class A (RMB)                                 RMB$133.50                 RMB$111.46
+  Class I (HKD)                                    HK$178.43                  HK$118.56
+  Class I (USD)                                    US$180.08                   US$118.95
+  Class M (RMB)                                RMB$102.27                RMB$90.24
+
+
+                                                              - 11 -
+=== PDF PAGE 14 ===
+CHINA CORE ASSET FUND
+(A SUB-FUND OF CISI SELECTION FUND SERIES)
+
+NOTES TO THE SEMI ANNUAL REPORTS AND FINANCIAL STATEMENT (UNAUDITED)
+FOR THE PERIOD FROM 1 JANUARY 2026 TO 30 JUNE 2026
+
+
+The unaudited interim financial statements have been prepared in accordance with IFRS Accounting
+Standards as issued by the International Accounting Standards Board and the relevant disclosure provisions
+specified in Appendix E of the Code on Unit Trusts and Mutual Funds of the Securities and Futures
+Commission of Hong Kong (“SFC”).
+
+The accounting policies applied are consistent with those of the annual financial statements for the year
+ended 31 December 2025, as described in Note 2 of the annual financial statements.
+
+
+
+
+
+                                                              - 12 -

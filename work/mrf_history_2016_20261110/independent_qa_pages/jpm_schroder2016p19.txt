@@ -1,0 +1,87 @@
+17
+Schroder Asian Asset Income Fund
+Statement of Financial Position
+財務狀況報表
+As at 31st December 2016
+截至二零一六年十二月三十一日
+31st December
+2016
+二零一六年
+十二月三十一日
+HK$
+港元
+30th June
+2016
+二零一六年
+六月三十日
+HK$
+港元
+ASSETS 資產
+Current assets流動資產
+Investments投資
+32,960,448,234
+28,536,244,167
+Derivative financial instruments衍生金融工具
+241,722,999
+40,298,876
+Amounts receivable on disposal of investments應收出售投資款項
+–
+165,743,082
+Amounts receivable on subscription of units應收認購份額款項
+178,618,436
+150,965,922
+Dividends receivable應收股息
+36,172,735
+115,748,887
+Interest receivable on bonds應收債券利息
+148,867,562
+132,469,326
+Interest receivable on bank deposits應收存款利息
+2,041
+–
+Other receivables and prepayments其他應收款項及預付款項
+1,309,418
+982,561
+Margin deposits保證金
+119,158,136
+96,889,635
+Cash and bank deposits現金及銀行存款
+1,558,676,909
+1,126,252,659
+ 
+ 
+Total assets資產總值
+35,244,976,470
+30,365,595,115
+ 
+ 
+LIABILITIES 負債
+Current liabilities 流動負債
+Derivative financial instruments衍生金融工具
+160,990,863
+117,241,352
+Amounts payable on purchase of investments應付認購投資款項
+–
+181,089,192
+Amounts payable on redemption of units應付贖回份額款項
+220,037,557
+171,138,855
+Distribution payable應付股息
+145,170,195
+125,708,701
+Other payables其他應付款項
+72,566,778
+50,158,175
+ 
+ 
+Liabilities (excluding net assets attributable to unitholders) 
+負債值（不包括歸於份額持有人淨資產）
+598,765,393
+645,336,275
+ 
+ 
+Net assets attributable to unitholders歸於份額持有人的淨資產
+34,646,211,077
+29,720,258,840
+ 
+ 
