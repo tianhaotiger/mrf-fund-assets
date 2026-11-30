@@ -1,0 +1,44 @@
+0.0804	0.1026	GAOTENG ASIAN INCOME FUND
+0.0947	0.1003	(A sub-fund of GaoTeng WeFund)
+0.1217	0.1005	NOTES TO THE FINANCIAL STATEMENTS
+0.1484	0.1006	31 December 2025
+0.1899	0.0985	2.4
+0.1914	0.1528	MATERIAL ACCOUNTING POLICIES (continued)
+0.2188	0.1613	Financial instruments (continued)
+0.2320	0.1989	Classification (continued)
+0.2463	0.1989	Financial liabilities
+0.2628	0.1969	Financial liabilities measured at fair value through profit or loss
+0.2793	0.1970	A financial liability is measured at fair value through profit or loss if it meets the definition of held
+0.2946	0.1969	for trading. The Sub-Fund includes in this category its redeemable units and the Sub-Fund's
+0.3095	0.1948	accounting policy regarding the redeemable units is described below.
+0.3362	0.1927	Financial liabilities measured at amortised cost
+0.3522	0.1927	This category includes all financial liabilities, other than those measured at fair value through profit
+0.3670	0.1948	or loss. The Sub-Fund includes redemption payable, management fee payable, trustee fee
+0.3820	0.1928	payable, transaction handling fee payable, amount due to broker and other payables.
+0.4088	0.1887	Recognition
+0.4234	0.1906	The Sub-Fund recognises a financial asset or a financial liability when it becomes a party to the
+0.4355	0.1887	contractual provisions of the instrument.
+0.4644	0.1885	Purchases or sales of financial assets that require delivery of assets within the time frame
+0.4780	0.1885	generally established by regulation or convention in the marketplace (regular way trades) are
+0.4919	0.1885	recognised on the trade date, i.e., the date that the Sub-Fund commits to purchase or sell the
+0.5007	0.1887	asset.
+0.5282	0.1530	(III) Initial measurement
+0.5446	0.1864	Financial assets and financial liabilities at fair value through profit or loss are recorded in the
+0.5578	0.1865	statement of financial position at fair value. All transaction costs for such instruments are
+0.5705	0.1845	recognised directly in profit or loss.
+0.5977	0.1864	Financial assets and liabilities (other than those classified at fair value through profit or loss) are
+0.6122	0.1844	measured initially at their fair value plus any directly attributable incremental costs of acquisition
+0.6229	0.1843	or issue.
+0.6515	0.1486	(iv) Subsequent measurement
+0.6660	0.1823	After initial measurement, the Sub-Fund measures financial instruments which are classified as
+0.6803	0.1823	at fair value through profit or loss at fair value. Subsequent changes in the fair value of those
+0.6940	0.1822	financial instruments are recorded inỗẠỗNet change in unrealised gains/(losses) on financial assets
+0.7065	0.1823	at fair value through profit or lossồạ Interest earned on such instruments is recorded separately in
+0.7470	0.1823	Debt instruments, other than those classified at fair value through profit or loss, are measured at
+0.7605	0.1823	amortised cost using the effective interest method less any allowance for impairment. Gains and
+0.7742	0.1781	losses are recognised in profit or loss when the debt instruments are derecognised or impaired,
+0.7862	0.1801	as well as through the amortisation process.
+0.8133	0.1801	Financial liabilities, other than those classified at fair value through profit or loss, are measured at
+0.8262	0.1802	amortised cost using the effective interest method. Gains and losses are recognised in profit or
+0.8404	0.1801	oss when the liabilities are derecognised, as well as through the amortisation process.
+0.9414	0.4675	- 17 -
