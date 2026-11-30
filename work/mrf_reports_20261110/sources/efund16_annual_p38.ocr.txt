@@ -1,0 +1,73 @@
+0.0838	0.0942	E FUND (HK) SELECT BOND FUND
+0.0972	0.0942	(A sub-fund of E Fund Selection Investment Series)
+0.1246	0.0943	NOTES TO THE FINANCIAL STATEMENTS
+0.1521	0.0943	31 December 2025
+0.1944	0.0943	10.
+0.1920	0.1550	NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (continued)
+0.2196	0.1572	Distributions (continued)
+0.2493	0.1572	Class A (distribution) (RMB)
+0.2815	0.1567	Ex-Day
+0.3123	0.1550	21 January 2025
+0.3286	0.1551	21 February 2025
+0.3435	0.1551	21 March 2025
+0.3598	0.1551	23 April 2025
+0.3769	0.1550	23 May 2025
+0.3917	0.1551	24 June 2025
+0.4080	0.1550	22 July 2025
+0.4243	0.1550	21 August 2025
+0.4396	0.1548	23 September 2025
+0.4555	0.1530	21 October 2025
+0.4718	0.1551	21 November 2025
+0.4874	0.1551	23 December 2025
+0.2804	0.4001	Payment Day
+0.3101	0.3983	27 January 2025
+0.3264	0.3983	28 February 2025
+0.3412	0.3982	31 March 2025
+0.3598	0.4004	30 April 2025
+0.3754	0.4004	30 May 2025
+0.3917	0.4003	30 June 2025
+0.4076	0.4002	31 July 2025
+0.4238	0.3981	29 August 2025
+0.4392	0.3983	30 September 2025
+0.4551	0.4002	31 October 2025
+0.4718	0.3983	28 November 2025
+0.4874	0.4004	31 December 2025
+0.2782	0.6624	Distribution
+0.2938	0.6855	per unit
+0.3056	0.6603	RMBO.5140
+0.3220	0.6603	RMBO.4990
+0.3383	0.6603	RMBO.5068
+0.3539	0.6604	RMBO.5068
+0.3717	0.6603	RMBO.5068
+0.3865	0.6602	RMBO.5068
+0.4028	0.6604	RMBO.5068
+0.4191	0.6603	RMBO.5068
+0.4355	0.6603	RMBO.5068
+0.4514	0.6601	RMBO.5068
+0.4674	0.6604	RMBO.5068
+0.4829	0.6604	RMBO.5068
+0.2782	0.8133	Distribution
+0.2915	0.8595	USD
+0.3056	0.8425	(3,912)
+0.3220	0.8428	(3,979)
+0.3375	0.8424	(4,012)
+0.3546	0.8428	(4,337)
+0.3706	0.8425	(4,734)
+0.3865	0.8428	(7,016)
+0.4028	0.8448	(9,761)
+0.4191	0.8343	(14,110)
+0.4347	0.8344	(20,714)
+0.4518	0.8363	(20,707)
+0.4681	0.8343	(30,939)
+0.4829	0.8344	(31,537)
+0.4993	0.8259	(155,758)
+0.5497	0.1551	Total distribution declared
+0.5816	0.1551	Transfer from Capital
+0.6148	0.1550	Undistributed income at 31 December 2025
+0.5475	0.8239	(350,458)
+0.5801	0.7924	(313,682,202łł
+0.6787	0.0942	The Manager may in its absolute discretion distribute income to unitholders at such time or times as it may
+0.6913	0.0963	determine in each financial year or determine that no distribution shail be made in any financial year. The
+0.7052	0.0964	amount to be distributed to unitholders, if any, will be derived from the net income and the capital of the Sub-
+0.7218	0.0943	Fund.
+0.9377	0.4675	- 36 -

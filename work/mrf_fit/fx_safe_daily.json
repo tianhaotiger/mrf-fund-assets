@@ -1,0 +1,7339 @@
+[
+  {
+    "date": "2024-01-02",
+    "rates": {
+      "USD": 7.077000000000001,
+      "EUR": 7.8218,
+      "HKD": 0.9056399999999999,
+      "AUD": 4.8277,
+      "CAD": 5.352
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-03",
+    "rates": {
+      "USD": 7.1002,
+      "EUR": 7.7802,
+      "HKD": 0.90864,
+      "AUD": 4.8174,
+      "CAD": 5.3427
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-04",
+    "rates": {
+      "USD": 7.0997,
+      "EUR": 7.7762,
+      "HKD": 0.9094599999999999,
+      "AUD": 4.7959,
+      "CAD": 5.3357
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-05",
+    "rates": {
+      "USD": 7.1029,
+      "EUR": 7.7907,
+      "HKD": 0.9093899999999999,
+      "AUD": 4.7756,
+      "CAD": 5.3322
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-08",
+    "rates": {
+      "USD": 7.100599999999999,
+      "EUR": 7.7828,
+      "HKD": 0.9091400000000001,
+      "AUD": 4.78,
+      "CAD": 5.326499999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-09",
+    "rates": {
+      "USD": 7.101,
+      "EUR": 7.7876,
+      "HKD": 0.9093399999999999,
+      "AUD": 4.7811,
+      "CAD": 5.3278
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-10",
+    "rates": {
+      "USD": 7.105499999999999,
+      "EUR": 7.7809,
+      "HKD": 0.9089700000000001,
+      "AUD": 4.7618,
+      "CAD": 5.3184000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-11",
+    "rates": {
+      "USD": 7.1087,
+      "EUR": 7.8139,
+      "HKD": 0.90937,
+      "AUD": 4.777,
+      "CAD": 5.3252
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-12",
+    "rates": {
+      "USD": 7.105,
+      "EUR": 7.8142,
+      "HKD": 0.9089400000000001,
+      "AUD": 4.7685,
+      "CAD": 5.3191999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-15",
+    "rates": {
+      "USD": 7.1084000000000005,
+      "EUR": 7.7975,
+      "HKD": 0.909,
+      "AUD": 4.7677,
+      "CAD": 5.314500000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-16",
+    "rates": {
+      "USD": 7.1134,
+      "EUR": 7.803,
+      "HKD": 0.9093399999999999,
+      "AUD": 4.745299999999999,
+      "CAD": 5.3113
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-17",
+    "rates": {
+      "USD": 7.1168,
+      "EUR": 7.7729,
+      "HKD": 0.9095399999999999,
+      "AUD": 4.7146,
+      "CAD": 5.3023
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-18",
+    "rates": {
+      "USD": 7.1174,
+      "EUR": 7.7737,
+      "HKD": 0.91021,
+      "AUD": 4.6825,
+      "CAD": 5.2925
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-19",
+    "rates": {
+      "USD": 7.1167,
+      "EUR": 7.7551,
+      "HKD": 0.91006,
+      "AUD": 4.6956999999999995,
+      "CAD": 5.2955
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-22",
+    "rates": {
+      "USD": 7.110499999999999,
+      "EUR": 7.7679,
+      "HKD": 0.90947,
+      "AUD": 4.7061,
+      "CAD": 5.310700000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-23",
+    "rates": {
+      "USD": 7.1117,
+      "EUR": 7.7635000000000005,
+      "HKD": 0.90967,
+      "AUD": 4.6924,
+      "CAD": 5.2966999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-24",
+    "rates": {
+      "USD": 7.1053,
+      "EUR": 7.7407,
+      "HKD": 0.90839,
+      "AUD": 4.6974,
+      "CAD": 5.299099999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-25",
+    "rates": {
+      "USD": 7.104400000000001,
+      "EUR": 7.7446,
+      "HKD": 0.90866,
+      "AUD": 4.6845,
+      "CAD": 5.2642999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-26",
+    "rates": {
+      "USD": 7.1074,
+      "EUR": 7.725599999999999,
+      "HKD": 0.9090900000000001,
+      "AUD": 4.694100000000001,
+      "CAD": 5.2896
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-29",
+    "rates": {
+      "USD": 7.1097,
+      "EUR": 7.721799999999999,
+      "HKD": 0.90973,
+      "AUD": 4.6891,
+      "CAD": 5.3031
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-30",
+    "rates": {
+      "USD": 7.105499999999999,
+      "EUR": 7.715,
+      "HKD": 0.9095,
+      "AUD": 4.7127,
+      "CAD": 5.3158
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-01-31",
+    "rates": {
+      "USD": 7.103899999999999,
+      "EUR": 7.7153,
+      "HKD": 0.90878,
+      "AUD": 4.6955,
+      "CAD": 5.3173
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-01",
+    "rates": {
+      "USD": 7.1049,
+      "EUR": 7.6953,
+      "HKD": 0.9087900000000001,
+      "AUD": 4.681,
+      "CAD": 5.3079
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-02",
+    "rates": {
+      "USD": 7.100599999999999,
+      "EUR": 7.732,
+      "HKD": 0.90805,
+      "AUD": 4.6775,
+      "CAD": 5.3187999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-05",
+    "rates": {
+      "USD": 7.107,
+      "EUR": 7.6754999999999995,
+      "HKD": 0.9085500000000001,
+      "AUD": 4.633,
+      "CAD": 5.301699999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-06",
+    "rates": {
+      "USD": 7.1082,
+      "EUR": 7.666900000000001,
+      "HKD": 0.90864,
+      "AUD": 4.6314,
+      "CAD": 5.2761000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-07",
+    "rates": {
+      "USD": 7.1049,
+      "EUR": 7.660900000000001,
+      "HKD": 0.9084300000000001,
+      "AUD": 4.6517,
+      "CAD": 5.2825999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-08",
+    "rates": {
+      "USD": 7.1063,
+      "EUR": 7.6781,
+      "HKD": 0.9087900000000001,
+      "AUD": 4.6535,
+      "CAD": 5.2971
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-09",
+    "rates": {
+      "USD": 7.1036,
+      "EUR": 7.6858,
+      "HKD": 0.90819,
+      "AUD": 4.6366000000000005,
+      "CAD": 5.3035000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-19",
+    "rates": {
+      "USD": 7.1032,
+      "EUR": 7.679600000000001,
+      "HKD": 0.90819,
+      "AUD": 4.6602,
+      "CAD": 5.294700000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-20",
+    "rates": {
+      "USD": 7.1068,
+      "EUR": 7.6799,
+      "HKD": 0.90862,
+      "AUD": 4.6605,
+      "CAD": 5.2852
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-21",
+    "rates": {
+      "USD": 7.103,
+      "EUR": 7.699400000000001,
+      "HKD": 0.90826,
+      "AUD": 4.6715,
+      "CAD": 5.2715
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-22",
+    "rates": {
+      "USD": 7.1018,
+      "EUR": 7.7088,
+      "HKD": 0.9081699999999999,
+      "AUD": 4.6715,
+      "CAD": 5.2801
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-23",
+    "rates": {
+      "USD": 7.1064,
+      "EUR": 7.7101999999999995,
+      "HKD": 0.90848,
+      "AUD": 4.6779,
+      "CAD": 5.288200000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-26",
+    "rates": {
+      "USD": 7.108,
+      "EUR": 7.7171,
+      "HKD": 0.9084399999999999,
+      "AUD": 4.6857,
+      "CAD": 5.2863999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-27",
+    "rates": {
+      "USD": 7.105700000000001,
+      "EUR": 7.7309,
+      "HKD": 0.9083199999999999,
+      "AUD": 4.6621,
+      "CAD": 5.279400000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-28",
+    "rates": {
+      "USD": 7.1075,
+      "EUR": 7.729,
+      "HKD": 0.90823,
+      "AUD": 4.6695,
+      "CAD": 5.271599999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-02-29",
+    "rates": {
+      "USD": 7.1036,
+      "EUR": 7.7249,
+      "HKD": 0.90753,
+      "AUD": 4.6345,
+      "CAD": 5.2548
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-01",
+    "rates": {
+      "USD": 7.1059,
+      "EUR": 7.7017,
+      "HKD": 0.9077200000000001,
+      "AUD": 4.6358,
+      "CAD": 5.2531
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-04",
+    "rates": {
+      "USD": 7.102,
+      "EUR": 7.7224,
+      "HKD": 0.9072499999999999,
+      "AUD": 4.6545,
+      "CAD": 5.2586
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-05",
+    "rates": {
+      "USD": 7.1027,
+      "EUR": 7.7347,
+      "HKD": 0.90763,
+      "AUD": 4.6417,
+      "CAD": 5.2532000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-06",
+    "rates": {
+      "USD": 7.1015999999999995,
+      "EUR": 7.7335,
+      "HKD": 0.90767,
+      "AUD": 4.6371,
+      "CAD": 5.2454
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-07",
+    "rates": {
+      "USD": 7.1002,
+      "EUR": 7.7594,
+      "HKD": 0.9076900000000001,
+      "AUD": 4.6779,
+      "CAD": 5.2712
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-08",
+    "rates": {
+      "USD": 7.097799999999999,
+      "EUR": 7.7915,
+      "HKD": 0.90765,
+      "AUD": 4.7135,
+      "CAD": 5.2913
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-11",
+    "rates": {
+      "USD": 7.096900000000001,
+      "EUR": 7.7878,
+      "HKD": 0.90751,
+      "AUD": 4.7176,
+      "CAD": 5.2805
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-12",
+    "rates": {
+      "USD": 7.0963,
+      "EUR": 7.778200000000001,
+      "HKD": 0.90731,
+      "AUD": 4.7117,
+      "CAD": 5.2835
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-13",
+    "rates": {
+      "USD": 7.093,
+      "EUR": 7.7796,
+      "HKD": 0.90661,
+      "AUD": 4.7077,
+      "CAD": 5.281000000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-14",
+    "rates": {
+      "USD": 7.0974,
+      "EUR": 7.7912,
+      "HKD": 0.90739,
+      "AUD": 4.718500000000001,
+      "CAD": 5.2866
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-15",
+    "rates": {
+      "USD": 7.0975,
+      "EUR": 7.756900000000001,
+      "HKD": 0.90735,
+      "AUD": 4.6937,
+      "CAD": 5.2702
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-18",
+    "rates": {
+      "USD": 7.0943,
+      "EUR": 7.7559000000000005,
+      "HKD": 0.90696,
+      "AUD": 4.6792,
+      "CAD": 5.265599999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-19",
+    "rates": {
+      "USD": 7.0985000000000005,
+      "EUR": 7.7439,
+      "HKD": 0.9077200000000001,
+      "AUD": 4.6753,
+      "CAD": 5.2675
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-20",
+    "rates": {
+      "USD": 7.096799999999999,
+      "EUR": 7.7440999999999995,
+      "HKD": 0.9072199999999999,
+      "AUD": 4.6587,
+      "CAD": 5.2577
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-21",
+    "rates": {
+      "USD": 7.0942,
+      "EUR": 7.7769,
+      "HKD": 0.9070900000000001,
+      "AUD": 4.6925,
+      "CAD": 5.2811
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-22",
+    "rates": {
+      "USD": 7.1004,
+      "EUR": 7.7465,
+      "HKD": 0.9079200000000001,
+      "AUD": 4.6912,
+      "CAD": 5.2757000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-25",
+    "rates": {
+      "USD": 7.099600000000001,
+      "EUR": 7.7166999999999994,
+      "HKD": 0.90774,
+      "AUD": 4.659,
+      "CAD": 5.2542
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-26",
+    "rates": {
+      "USD": 7.0943,
+      "EUR": 7.7203,
+      "HKD": 0.90706,
+      "AUD": 4.662,
+      "CAD": 5.2485
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-27",
+    "rates": {
+      "USD": 7.094600000000001,
+      "EUR": 7.717899999999999,
+      "HKD": 0.9069799999999999,
+      "AUD": 4.6616,
+      "CAD": 5.250800000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-28",
+    "rates": {
+      "USD": 7.0948,
+      "EUR": 7.7043,
+      "HKD": 0.90685,
+      "AUD": 4.6532,
+      "CAD": 5.2548
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-03-29",
+    "rates": {
+      "USD": 7.095,
+      "EUR": 7.6765,
+      "HKD": 0.90655,
+      "AUD": 4.6402,
+      "CAD": 5.2738
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-01",
+    "rates": {
+      "USD": 7.0938,
+      "EUR": 7.6889,
+      "HKD": 0.90644,
+      "AUD": 4.6597,
+      "CAD": 5.2726
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-02",
+    "rates": {
+      "USD": 7.095700000000001,
+      "EUR": 7.665,
+      "HKD": 0.90675,
+      "AUD": 4.643,
+      "CAD": 5.2665
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-03",
+    "rates": {
+      "USD": 7.0949,
+      "EUR": 7.6773,
+      "HKD": 0.90629,
+      "AUD": 4.6481,
+      "CAD": 5.2589999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-08",
+    "rates": {
+      "USD": 7.0947000000000005,
+      "EUR": 7.7137,
+      "HKD": 0.9062300000000001,
+      "AUD": 4.6848,
+      "CAD": 5.2409
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-09",
+    "rates": {
+      "USD": 7.095599999999999,
+      "EUR": 7.738200000000001,
+      "HKD": 0.90605,
+      "AUD": 4.712,
+      "CAD": 5.255199999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-10",
+    "rates": {
+      "USD": 7.0959,
+      "EUR": 7.7402,
+      "HKD": 0.9061499999999999,
+      "AUD": 4.732,
+      "CAD": 5.2577
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-11",
+    "rates": {
+      "USD": 7.096799999999999,
+      "EUR": 7.669,
+      "HKD": 0.90584,
+      "AUD": 4.6601,
+      "CAD": 5.224500000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-12",
+    "rates": {
+      "USD": 7.096699999999999,
+      "EUR": 7.6529,
+      "HKD": 0.9055,
+      "AUD": 4.6708,
+      "CAD": 5.2194
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-15",
+    "rates": {
+      "USD": 7.097899999999999,
+      "EUR": 7.6179,
+      "HKD": 0.90577,
+      "AUD": 4.6451,
+      "CAD": 5.206900000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-16",
+    "rates": {
+      "USD": 7.102799999999999,
+      "EUR": 7.596900000000001,
+      "HKD": 0.90705,
+      "AUD": 4.6151,
+      "CAD": 5.1935
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-17",
+    "rates": {
+      "USD": 7.1025,
+      "EUR": 7.597300000000001,
+      "HKD": 0.9068999999999999,
+      "AUD": 4.6063,
+      "CAD": 5.1829
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-18",
+    "rates": {
+      "USD": 7.102,
+      "EUR": 7.598,
+      "HKD": 0.9070699999999999,
+      "AUD": 4.5929,
+      "CAD": 5.1863
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-19",
+    "rates": {
+      "USD": 7.1046000000000005,
+      "EUR": 7.5873,
+      "HKD": 0.90711,
+      "AUD": 4.587,
+      "CAD": 5.194500000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-22",
+    "rates": {
+      "USD": 7.104299999999999,
+      "EUR": 7.5954999999999995,
+      "HKD": 0.90696,
+      "AUD": 4.5944,
+      "CAD": 5.2012
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-23",
+    "rates": {
+      "USD": 7.1059,
+      "EUR": 7.6053,
+      "HKD": 0.90687,
+      "AUD": 4.6119,
+      "CAD": 5.2161
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-24",
+    "rates": {
+      "USD": 7.1048,
+      "EUR": 7.6332,
+      "HKD": 0.9067799999999999,
+      "AUD": 4.6333,
+      "CAD": 5.2242
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-25",
+    "rates": {
+      "USD": 7.1058,
+      "EUR": 7.6372,
+      "HKD": 0.90743,
+      "AUD": 4.6465,
+      "CAD": 5.2139999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-26",
+    "rates": {
+      "USD": 7.105599999999999,
+      "EUR": 7.6561,
+      "HKD": 0.90777,
+      "AUD": 4.6636,
+      "CAD": 5.230599999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-29",
+    "rates": {
+      "USD": 7.106599999999999,
+      "EUR": 7.6486,
+      "HKD": 0.9077200000000001,
+      "AUD": 4.6811,
+      "CAD": 5.2368
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-04-30",
+    "rates": {
+      "USD": 7.1063,
+      "EUR": 7.6458,
+      "HKD": 0.90805,
+      "AUD": 4.6905,
+      "CAD": 5.225499999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-06",
+    "rates": {
+      "USD": 7.0994,
+      "EUR": 7.663200000000001,
+      "HKD": 0.90886,
+      "AUD": 4.7134,
+      "CAD": 5.2066
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-07",
+    "rates": {
+      "USD": 7.1002,
+      "EUR": 7.6742,
+      "HKD": 0.90806,
+      "AUD": 4.7274,
+      "CAD": 5.2177999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-08",
+    "rates": {
+      "USD": 7.1015999999999995,
+      "EUR": 7.665900000000001,
+      "HKD": 0.90788,
+      "AUD": 4.7063999999999995,
+      "CAD": 5.198300000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-09",
+    "rates": {
+      "USD": 7.102799999999999,
+      "EUR": 7.6639,
+      "HKD": 0.90878,
+      "AUD": 4.6983999999999995,
+      "CAD": 5.201499999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-10",
+    "rates": {
+      "USD": 7.1011,
+      "EUR": 7.681699999999999,
+      "HKD": 0.9086700000000001,
+      "AUD": 4.721,
+      "CAD": 5.2137
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-13",
+    "rates": {
+      "USD": 7.103,
+      "EUR": 7.6829,
+      "HKD": 0.90889,
+      "AUD": 4.7173,
+      "CAD": 5.220700000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-14",
+    "rates": {
+      "USD": 7.1053,
+      "EUR": 7.6951,
+      "HKD": 0.90962,
+      "AUD": 4.7197000000000005,
+      "CAD": 5.2222
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-15",
+    "rates": {
+      "USD": 7.1049,
+      "EUR": 7.712899999999999,
+      "HKD": 0.90955,
+      "AUD": 4.7316,
+      "CAD": 5.2275
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-16",
+    "rates": {
+      "USD": 7.102,
+      "EUR": 7.7498000000000005,
+      "HKD": 0.90998,
+      "AUD": 4.7715,
+      "CAD": 5.2364
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-17",
+    "rates": {
+      "USD": 7.104500000000001,
+      "EUR": 7.7446,
+      "HKD": 0.91057,
+      "AUD": 4.7679,
+      "CAD": 5.2387
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-20",
+    "rates": {
+      "USD": 7.1042,
+      "EUR": 7.7528,
+      "HKD": 0.91034,
+      "AUD": 4.7843,
+      "CAD": 5.244800000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-21",
+    "rates": {
+      "USD": 7.1069,
+      "EUR": 7.750299999999999,
+      "HKD": 0.9115300000000001,
+      "AUD": 4.7687,
+      "CAD": 5.2439
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-22",
+    "rates": {
+      "USD": 7.1076999999999995,
+      "EUR": 7.750800000000001,
+      "HKD": 0.91072,
+      "AUD": 4.7694,
+      "CAD": 5.2401
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-23",
+    "rates": {
+      "USD": 7.1098,
+      "EUR": 7.733,
+      "HKD": 0.91094,
+      "AUD": 4.739599999999999,
+      "CAD": 5.2247
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-24",
+    "rates": {
+      "USD": 7.1102,
+      "EUR": 7.7254,
+      "HKD": 0.9104800000000001,
+      "AUD": 4.7269,
+      "CAD": 5.210800000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-27",
+    "rates": {
+      "USD": 7.1091,
+      "EUR": 7.7402,
+      "HKD": 0.9098099999999999,
+      "AUD": 4.7352,
+      "CAD": 5.2227
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-28",
+    "rates": {
+      "USD": 7.1101,
+      "EUR": 7.7504,
+      "HKD": 0.91082,
+      "AUD": 4.7561,
+      "CAD": 5.239299999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-29",
+    "rates": {
+      "USD": 7.1106,
+      "EUR": 7.750800000000001,
+      "HKD": 0.91025,
+      "AUD": 4.7558,
+      "CAD": 5.2388
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-30",
+    "rates": {
+      "USD": 7.1111,
+      "EUR": 7.7222,
+      "HKD": 0.91019,
+      "AUD": 4.7366,
+      "CAD": 5.2189
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-05-31",
+    "rates": {
+      "USD": 7.1088,
+      "EUR": 7.732200000000001,
+      "HKD": 0.90927,
+      "AUD": 4.7402,
+      "CAD": 5.2224
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-03",
+    "rates": {
+      "USD": 7.1086,
+      "EUR": 7.7457,
+      "HKD": 0.90892,
+      "AUD": 4.7584,
+      "CAD": 5.244
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-04",
+    "rates": {
+      "USD": 7.108300000000001,
+      "EUR": 7.7787,
+      "HKD": 0.90911,
+      "AUD": 4.777699999999999,
+      "CAD": 5.2359
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-05",
+    "rates": {
+      "USD": 7.1097,
+      "EUR": 7.7698,
+      "HKD": 0.91024,
+      "AUD": 4.755,
+      "CAD": 5.2268
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-06",
+    "rates": {
+      "USD": 7.1108,
+      "EUR": 7.7664,
+      "HKD": 0.91061,
+      "AUD": 4.7598,
+      "CAD": 5.221900000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-07",
+    "rates": {
+      "USD": 7.1106,
+      "EUR": 7.776,
+      "HKD": 0.91037,
+      "AUD": 4.7688,
+      "CAD": 5.2280999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-11",
+    "rates": {
+      "USD": 7.1135,
+      "EUR": 7.697,
+      "HKD": 0.91059,
+      "AUD": 4.7335,
+      "CAD": 5.2048000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-12",
+    "rates": {
+      "USD": 7.113300000000001,
+      "EUR": 7.6788,
+      "HKD": 0.91081,
+      "AUD": 4.7348,
+      "CAD": 5.205299999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-13",
+    "rates": {
+      "USD": 7.1122000000000005,
+      "EUR": 7.7197000000000005,
+      "HKD": 0.9107999999999999,
+      "AUD": 4.7624,
+      "CAD": 5.2063999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-14",
+    "rates": {
+      "USD": 7.1151,
+      "EUR": 7.679500000000001,
+      "HKD": 0.9109099999999999,
+      "AUD": 4.7518,
+      "CAD": 5.2104
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-17",
+    "rates": {
+      "USD": 7.1149000000000004,
+      "EUR": 7.6555,
+      "HKD": 0.9108700000000001,
+      "AUD": 4.7405,
+      "CAD": 5.2132000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-18",
+    "rates": {
+      "USD": 7.1148,
+      "EUR": 7.6749,
+      "HKD": 0.91095,
+      "AUD": 4.7364,
+      "CAD": 5.2162
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-19",
+    "rates": {
+      "USD": 7.1159,
+      "EUR": 7.6687,
+      "HKD": 0.91137,
+      "AUD": 4.7619,
+      "CAD": 5.2098
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-20",
+    "rates": {
+      "USD": 7.119199999999999,
+      "EUR": 7.6800999999999995,
+      "HKD": 0.91199,
+      "AUD": 4.7761000000000005,
+      "CAD": 5.2181
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-21",
+    "rates": {
+      "USD": 7.1196,
+      "EUR": 7.6623,
+      "HKD": 0.91232,
+      "AUD": 4.7761000000000005,
+      "CAD": 5.2418
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-24",
+    "rates": {
+      "USD": 7.1201,
+      "EUR": 7.6507000000000005,
+      "HKD": 0.91239,
+      "AUD": 4.7589,
+      "CAD": 5.2314
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-25",
+    "rates": {
+      "USD": 7.1225,
+      "EUR": 7.6703,
+      "HKD": 0.9123399999999999,
+      "AUD": 4.7626,
+      "CAD": 5.2363
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-26",
+    "rates": {
+      "USD": 7.1248000000000005,
+      "EUR": 7.6654,
+      "HKD": 0.91235,
+      "AUD": 4.7653,
+      "CAD": 5.2456
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-27",
+    "rates": {
+      "USD": 7.127000000000001,
+      "EUR": 7.6501,
+      "HKD": 0.9127200000000001,
+      "AUD": 4.7697,
+      "CAD": 5.2334000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-06-28",
+    "rates": {
+      "USD": 7.126799999999999,
+      "EUR": 7.6617,
+      "HKD": 0.91268,
+      "AUD": 4.765,
+      "CAD": 5.2274
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-01",
+    "rates": {
+      "USD": 7.1265,
+      "EUR": 7.6787,
+      "HKD": 0.9126099999999999,
+      "AUD": 4.7768,
+      "CAD": 5.2336
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-02",
+    "rates": {
+      "USD": 7.129099999999999,
+      "EUR": 7.6892,
+      "HKD": 0.91267,
+      "AUD": 4.7779,
+      "CAD": 5.2237
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-03",
+    "rates": {
+      "USD": 7.1312,
+      "EUR": 7.6939,
+      "HKD": 0.91278,
+      "AUD": 4.783,
+      "CAD": 5.2413
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-04",
+    "rates": {
+      "USD": 7.1305,
+      "EUR": 7.7232,
+      "HKD": 0.9129,
+      "AUD": 4.8099,
+      "CAD": 5.254099999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-05",
+    "rates": {
+      "USD": 7.1289,
+      "EUR": 7.7409,
+      "HKD": 0.9129200000000001,
+      "AUD": 4.822900000000001,
+      "CAD": 5.2627
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-08",
+    "rates": {
+      "USD": 7.1286000000000005,
+      "EUR": 7.747000000000001,
+      "HKD": 0.9124,
+      "AUD": 4.8353,
+      "CAD": 5.250299999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-09",
+    "rates": {
+      "USD": 7.131,
+      "EUR": 7.7535,
+      "HKD": 0.9130400000000001,
+      "AUD": 4.8354,
+      "CAD": 5.257000000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-10",
+    "rates": {
+      "USD": 7.1342,
+      "EUR": 7.7495,
+      "HKD": 0.9132899999999999,
+      "AUD": 4.8399,
+      "CAD": 5.2621
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-11",
+    "rates": {
+      "USD": 7.1339,
+      "EUR": 7.7627999999999995,
+      "HKD": 0.9134,
+      "AUD": 4.8463,
+      "CAD": 5.2677
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-12",
+    "rates": {
+      "USD": 7.1315,
+      "EUR": 7.7726,
+      "HKD": 0.91339,
+      "AUD": 4.8412,
+      "CAD": 5.249
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-15",
+    "rates": {
+      "USD": 7.1312999999999995,
+      "EUR": 7.7928999999999995,
+      "HKD": 0.91333,
+      "AUD": 4.8538,
+      "CAD": 5.2499
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-16",
+    "rates": {
+      "USD": 7.1328,
+      "EUR": 7.8047,
+      "HKD": 0.9136799999999999,
+      "AUD": 4.8517,
+      "CAD": 5.2434
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-17",
+    "rates": {
+      "USD": 7.131799999999999,
+      "EUR": 7.8088999999999995,
+      "HKD": 0.9135800000000001,
+      "AUD": 4.829,
+      "CAD": 5.245299999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-18",
+    "rates": {
+      "USD": 7.1285,
+      "EUR": 7.8252999999999995,
+      "HKD": 0.9131699999999999,
+      "AUD": 4.8193,
+      "CAD": 5.2325
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-19",
+    "rates": {
+      "USD": 7.1315,
+      "EUR": 7.809,
+      "HKD": 0.9131100000000001,
+      "AUD": 4.8142000000000005,
+      "CAD": 5.235399999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-22",
+    "rates": {
+      "USD": 7.133500000000001,
+      "EUR": 7.8087,
+      "HKD": 0.91333,
+      "AUD": 4.807300000000001,
+      "CAD": 5.233300000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-23",
+    "rates": {
+      "USD": 7.1334,
+      "EUR": 7.8047,
+      "HKD": 0.91377,
+      "AUD": 4.7687,
+      "CAD": 5.215
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-24",
+    "rates": {
+      "USD": 7.135800000000001,
+      "EUR": 7.7764,
+      "HKD": 0.91381,
+      "AUD": 4.7482999999999995,
+      "CAD": 5.2052
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-25",
+    "rates": {
+      "USD": 7.1321,
+      "EUR": 7.7642999999999995,
+      "HKD": 0.9134,
+      "AUD": 4.7168,
+      "CAD": 5.1923
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-26",
+    "rates": {
+      "USD": 7.127000000000001,
+      "EUR": 7.7599,
+      "HKD": 0.9130400000000001,
+      "AUD": 4.6825,
+      "CAD": 5.1775
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-29",
+    "rates": {
+      "USD": 7.1316,
+      "EUR": 7.7679,
+      "HKD": 0.91339,
+      "AUD": 4.7016,
+      "CAD": 5.1821
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-30",
+    "rates": {
+      "USD": 7.1364,
+      "EUR": 7.749700000000001,
+      "HKD": 0.91354,
+      "AUD": 4.6996,
+      "CAD": 5.175
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-07-31",
+    "rates": {
+      "USD": 7.134600000000001,
+      "EUR": 7.7439,
+      "HKD": 0.91336,
+      "AUD": 4.6893,
+      "CAD": 5.1733
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-01",
+    "rates": {
+      "USD": 7.1323,
+      "EUR": 7.7359,
+      "HKD": 0.91283,
+      "AUD": 4.6796,
+      "CAD": 5.1770000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-02",
+    "rates": {
+      "USD": 7.1376,
+      "EUR": 7.724600000000001,
+      "HKD": 0.9134300000000001,
+      "AUD": 4.6594,
+      "CAD": 5.1661
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-05",
+    "rates": {
+      "USD": 7.1345,
+      "EUR": 7.7889,
+      "HKD": 0.9173699999999999,
+      "AUD": 4.6389,
+      "CAD": 5.1449
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-06",
+    "rates": {
+      "USD": 7.131799999999999,
+      "EUR": 7.814299999999999,
+      "HKD": 0.9155599999999999,
+      "AUD": 4.6487,
+      "CAD": 5.165800000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-07",
+    "rates": {
+      "USD": 7.1386,
+      "EUR": 7.7995,
+      "HKD": 0.91562,
+      "AUD": 4.6563,
+      "CAD": 5.180700000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-08",
+    "rates": {
+      "USD": 7.146,
+      "EUR": 7.8151,
+      "HKD": 0.9173300000000001,
+      "AUD": 4.6617,
+      "CAD": 5.2008
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-09",
+    "rates": {
+      "USD": 7.1449,
+      "EUR": 7.8064,
+      "HKD": 0.9165800000000001,
+      "AUD": 4.7127,
+      "CAD": 5.2067
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-12",
+    "rates": {
+      "USD": 7.1458,
+      "EUR": 7.8038,
+      "HKD": 0.9162300000000001,
+      "AUD": 4.6985,
+      "CAD": 5.2049
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-13",
+    "rates": {
+      "USD": 7.1479,
+      "EUR": 7.8217,
+      "HKD": 0.91743,
+      "AUD": 4.7142,
+      "CAD": 5.2089
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-14",
+    "rates": {
+      "USD": 7.1415,
+      "EUR": 7.851699999999999,
+      "HKD": 0.91691,
+      "AUD": 4.7373,
+      "CAD": 5.209099999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-15",
+    "rates": {
+      "USD": 7.1399,
+      "EUR": 7.8618,
+      "HKD": 0.9162600000000001,
+      "AUD": 4.708600000000001,
+      "CAD": 5.2056
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-16",
+    "rates": {
+      "USD": 7.1464,
+      "EUR": 7.8488,
+      "HKD": 0.9165399999999999,
+      "AUD": 4.7314,
+      "CAD": 5.2095
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-19",
+    "rates": {
+      "USD": 7.1415,
+      "EUR": 7.8748000000000005,
+      "HKD": 0.9162399999999999,
+      "AUD": 4.7656,
+      "CAD": 5.2200999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-20",
+    "rates": {
+      "USD": 7.1325,
+      "EUR": 7.9026,
+      "HKD": 0.9159999999999999,
+      "AUD": 4.7991,
+      "CAD": 5.228400000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-21",
+    "rates": {
+      "USD": 7.130700000000001,
+      "EUR": 7.9325,
+      "HKD": 0.91553,
+      "AUD": 4.8097,
+      "CAD": 5.2357000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-22",
+    "rates": {
+      "USD": 7.1228,
+      "EUR": 7.9463,
+      "HKD": 0.91411,
+      "AUD": 4.8072,
+      "CAD": 5.244
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-23",
+    "rates": {
+      "USD": 7.135800000000001,
+      "EUR": 7.9315999999999995,
+      "HKD": 0.91524,
+      "AUD": 4.7885,
+      "CAD": 5.2477
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-26",
+    "rates": {
+      "USD": 7.1139,
+      "EUR": 7.9584,
+      "HKD": 0.91267,
+      "AUD": 4.8268,
+      "CAD": 5.2642999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-27",
+    "rates": {
+      "USD": 7.1249,
+      "EUR": 7.949400000000001,
+      "HKD": 0.9135899999999999,
+      "AUD": 4.8251,
+      "CAD": 5.2828
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-28",
+    "rates": {
+      "USD": 7.1216,
+      "EUR": 7.9616,
+      "HKD": 0.91278,
+      "AUD": 4.8351999999999995,
+      "CAD": 5.2961
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-29",
+    "rates": {
+      "USD": 7.1299,
+      "EUR": 7.931799999999999,
+      "HKD": 0.91423,
+      "AUD": 4.8372,
+      "CAD": 5.2907
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-08-30",
+    "rates": {
+      "USD": 7.1124,
+      "EUR": 7.880700000000001,
+      "HKD": 0.9122199999999999,
+      "AUD": 4.8345,
+      "CAD": 5.2732
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-02",
+    "rates": {
+      "USD": 7.1027,
+      "EUR": 7.8444,
+      "HKD": 0.9109099999999999,
+      "AUD": 4.8084,
+      "CAD": 5.2649
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-03",
+    "rates": {
+      "USD": 7.1112,
+      "EUR": 7.865399999999999,
+      "HKD": 0.91208,
+      "AUD": 4.8254,
+      "CAD": 5.266900000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-04",
+    "rates": {
+      "USD": 7.1148,
+      "EUR": 7.8582,
+      "HKD": 0.91255,
+      "AUD": 4.7755,
+      "CAD": 5.2533
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-05",
+    "rates": {
+      "USD": 7.0988999999999995,
+      "EUR": 7.8660000000000005,
+      "HKD": 0.91081,
+      "AUD": 4.7693,
+      "CAD": 5.2553
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-06",
+    "rates": {
+      "USD": 7.0925,
+      "EUR": 7.8783,
+      "HKD": 0.91003,
+      "AUD": 4.7793,
+      "CAD": 5.2526
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-09",
+    "rates": {
+      "USD": 7.0988999999999995,
+      "EUR": 7.8708,
+      "HKD": 0.91057,
+      "AUD": 4.7369,
+      "CAD": 5.2349
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-10",
+    "rates": {
+      "USD": 7.1136,
+      "EUR": 7.8498,
+      "HKD": 0.9123399999999999,
+      "AUD": 4.7383999999999995,
+      "CAD": 5.2462
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-11",
+    "rates": {
+      "USD": 7.118200000000001,
+      "EUR": 7.8443,
+      "HKD": 0.91293,
+      "AUD": 4.7366,
+      "CAD": 5.231
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-12",
+    "rates": {
+      "USD": 7.1213999999999995,
+      "EUR": 7.84,
+      "HKD": 0.9133199999999999,
+      "AUD": 4.7559,
+      "CAD": 5.2457
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-13",
+    "rates": {
+      "USD": 7.103,
+      "EUR": 7.867999999999999,
+      "HKD": 0.91069,
+      "AUD": 4.7757,
+      "CAD": 5.2315
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-18",
+    "rates": {
+      "USD": 7.087000000000001,
+      "EUR": 7.883500000000001,
+      "HKD": 0.90937,
+      "AUD": 4.7918,
+      "CAD": 5.2136000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-19",
+    "rates": {
+      "USD": 7.0983,
+      "EUR": 7.8859,
+      "HKD": 0.9106000000000001,
+      "AUD": 4.7974,
+      "CAD": 5.215199999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-20",
+    "rates": {
+      "USD": 7.064400000000001,
+      "EUR": 7.8834,
+      "HKD": 0.90655,
+      "AUD": 4.81,
+      "CAD": 5.2088
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-23",
+    "rates": {
+      "USD": 7.0531,
+      "EUR": 7.8713999999999995,
+      "HKD": 0.90536,
+      "AUD": 4.8018,
+      "CAD": 5.1989
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-24",
+    "rates": {
+      "USD": 7.051,
+      "EUR": 7.833200000000001,
+      "HKD": 0.90545,
+      "AUD": 4.8156,
+      "CAD": 5.2105
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-25",
+    "rates": {
+      "USD": 7.0202,
+      "EUR": 7.8524,
+      "HKD": 0.9019400000000001,
+      "AUD": 4.8419,
+      "CAD": 5.2282
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-26",
+    "rates": {
+      "USD": 7.035399999999999,
+      "EUR": 7.8317,
+      "HKD": 0.9038200000000001,
+      "AUD": 4.8012,
+      "CAD": 5.2183
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-27",
+    "rates": {
+      "USD": 7.0100999999999996,
+      "EUR": 7.8326,
+      "HKD": 0.9011199999999999,
+      "AUD": 4.8322,
+      "CAD": 5.2023
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-09-30",
+    "rates": {
+      "USD": 7.0074000000000005,
+      "EUR": 7.8267,
+      "HKD": 0.90179,
+      "AUD": 4.8471,
+      "CAD": 5.1868
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-08",
+    "rates": {
+      "USD": 7.0709,
+      "EUR": 7.7642999999999995,
+      "HKD": 0.91042,
+      "AUD": 4.7761000000000005,
+      "CAD": 5.190499999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-09",
+    "rates": {
+      "USD": 7.056799999999999,
+      "EUR": 7.7461,
+      "HKD": 0.90767,
+      "AUD": 4.7568,
+      "CAD": 5.169700000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-10",
+    "rates": {
+      "USD": 7.074199999999999,
+      "EUR": 7.739199999999999,
+      "HKD": 0.9101600000000001,
+      "AUD": 4.7507,
+      "CAD": 5.159400000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-11",
+    "rates": {
+      "USD": 7.073099999999999,
+      "EUR": 7.7334000000000005,
+      "HKD": 0.91037,
+      "AUD": 4.7682,
+      "CAD": 5.1463
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-14",
+    "rates": {
+      "USD": 7.0723,
+      "EUR": 7.725499999999999,
+      "HKD": 0.9099200000000001,
+      "AUD": 4.7612,
+      "CAD": 5.132000000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-15",
+    "rates": {
+      "USD": 7.082999999999999,
+      "EUR": 7.725499999999999,
+      "HKD": 0.9122499999999999,
+      "AUD": 4.763999999999999,
+      "CAD": 5.1326
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-16",
+    "rates": {
+      "USD": 7.1190999999999995,
+      "EUR": 7.750800000000001,
+      "HKD": 0.9165000000000001,
+      "AUD": 4.762,
+      "CAD": 5.1666
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-17",
+    "rates": {
+      "USD": 7.122000000000001,
+      "EUR": 7.7337,
+      "HKD": 0.91637,
+      "AUD": 4.745,
+      "CAD": 5.1771
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-18",
+    "rates": {
+      "USD": 7.1274,
+      "EUR": 7.7173,
+      "HKD": 0.91696,
+      "AUD": 4.7726,
+      "CAD": 5.1655
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-21",
+    "rates": {
+      "USD": 7.0982,
+      "EUR": 7.7126,
+      "HKD": 0.9136,
+      "AUD": 4.7632,
+      "CAD": 5.143
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-22",
+    "rates": {
+      "USD": 7.1223,
+      "EUR": 7.7016,
+      "HKD": 0.9161199999999999,
+      "AUD": 4.7405,
+      "CAD": 5.1485
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-23",
+    "rates": {
+      "USD": 7.1245,
+      "EUR": 7.6912,
+      "HKD": 0.9166,
+      "AUD": 4.7599,
+      "CAD": 5.1552
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-24",
+    "rates": {
+      "USD": 7.1286000000000005,
+      "EUR": 7.6868,
+      "HKD": 0.91755,
+      "AUD": 4.7282,
+      "CAD": 5.1514
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-25",
+    "rates": {
+      "USD": 7.109,
+      "EUR": 7.6939,
+      "HKD": 0.91496,
+      "AUD": 4.714700000000001,
+      "CAD": 5.1314
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-28",
+    "rates": {
+      "USD": 7.130700000000001,
+      "EUR": 7.699,
+      "HKD": 0.9173300000000001,
+      "AUD": 4.711600000000001,
+      "CAD": 5.1322
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-29",
+    "rates": {
+      "USD": 7.1283,
+      "EUR": 7.7073,
+      "HKD": 0.9172899999999999,
+      "AUD": 4.689,
+      "CAD": 5.1309000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-30",
+    "rates": {
+      "USD": 7.138999999999999,
+      "EUR": 7.7248,
+      "HKD": 0.91877,
+      "AUD": 4.683,
+      "CAD": 5.1315
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-10-31",
+    "rates": {
+      "USD": 7.125,
+      "EUR": 7.7368,
+      "HKD": 0.91673,
+      "AUD": 4.6831,
+      "CAD": 5.123099999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-01",
+    "rates": {
+      "USD": 7.1135,
+      "EUR": 7.742100000000001,
+      "HKD": 0.915,
+      "AUD": 4.6808,
+      "CAD": 5.1071
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-04",
+    "rates": {
+      "USD": 7.120299999999999,
+      "EUR": 7.7419,
+      "HKD": 0.9157500000000001,
+      "AUD": 4.6945,
+      "CAD": 5.1147
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-05",
+    "rates": {
+      "USD": 7.1015999999999995,
+      "EUR": 7.724,
+      "HKD": 0.9135599999999999,
+      "AUD": 4.6766000000000005,
+      "CAD": 5.1089
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-06",
+    "rates": {
+      "USD": 7.0992999999999995,
+      "EUR": 7.7411,
+      "HKD": 0.9132399999999999,
+      "AUD": 4.7044999999999995,
+      "CAD": 5.1286000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-07",
+    "rates": {
+      "USD": 7.165900000000001,
+      "EUR": 7.6862,
+      "HKD": 0.9217,
+      "AUD": 4.7074,
+      "CAD": 5.139600000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-08",
+    "rates": {
+      "USD": 7.1433,
+      "EUR": 7.7099,
+      "HKD": 0.9190600000000001,
+      "AUD": 4.7653,
+      "CAD": 5.151
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-11",
+    "rates": {
+      "USD": 7.1786,
+      "EUR": 7.691599999999999,
+      "HKD": 0.9232299999999999,
+      "AUD": 4.7269,
+      "CAD": 5.1608
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-12",
+    "rates": {
+      "USD": 7.192699999999999,
+      "EUR": 7.6640999999999995,
+      "HKD": 0.9250400000000001,
+      "AUD": 4.7282,
+      "CAD": 5.1644000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-13",
+    "rates": {
+      "USD": 7.1991,
+      "EUR": 7.6875,
+      "HKD": 0.92553,
+      "AUD": 4.7253,
+      "CAD": 5.1915
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-14",
+    "rates": {
+      "USD": 7.1966,
+      "EUR": 7.6316999999999995,
+      "HKD": 0.92496,
+      "AUD": 4.6929,
+      "CAD": 5.165
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-15",
+    "rates": {
+      "USD": 7.199199999999999,
+      "EUR": 7.613099999999999,
+      "HKD": 0.92499,
+      "AUD": 4.6679,
+      "CAD": 5.1451
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-18",
+    "rates": {
+      "USD": 7.1907000000000005,
+      "EUR": 7.6029,
+      "HKD": 0.9237099999999999,
+      "AUD": 4.6652,
+      "CAD": 5.126900000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-19",
+    "rates": {
+      "USD": 7.1911000000000005,
+      "EUR": 7.6386,
+      "HKD": 0.92392,
+      "AUD": 4.6943,
+      "CAD": 5.1496
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-20",
+    "rates": {
+      "USD": 7.1935,
+      "EUR": 7.6517,
+      "HKD": 0.9242199999999999,
+      "AUD": 4.7226,
+      "CAD": 5.18
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-21",
+    "rates": {
+      "USD": 7.1934000000000005,
+      "EUR": 7.6178,
+      "HKD": 0.92425,
+      "AUD": 4.7067000000000005,
+      "CAD": 5.1770000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-22",
+    "rates": {
+      "USD": 7.1941999999999995,
+      "EUR": 7.5641,
+      "HKD": 0.9243899999999999,
+      "AUD": 4.7074,
+      "CAD": 5.1734
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-25",
+    "rates": {
+      "USD": 7.1918,
+      "EUR": 7.564500000000001,
+      "HKD": 0.92408,
+      "AUD": 4.7227,
+      "CAD": 5.181699999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-26",
+    "rates": {
+      "USD": 7.191,
+      "EUR": 7.5613,
+      "HKD": 0.92407,
+      "AUD": 4.6891,
+      "CAD": 5.1612
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-27",
+    "rates": {
+      "USD": 7.198200000000001,
+      "EUR": 7.5739,
+      "HKD": 0.9250499999999999,
+      "AUD": 4.6805,
+      "CAD": 5.144500000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-28",
+    "rates": {
+      "USD": 7.189400000000001,
+      "EUR": 7.617000000000001,
+      "HKD": 0.9239799999999999,
+      "AUD": 4.6899,
+      "CAD": 5.145599999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-11-29",
+    "rates": {
+      "USD": 7.1876999999999995,
+      "EUR": 7.6087,
+      "HKD": 0.9235500000000001,
+      "AUD": 4.690799999999999,
+      "CAD": 5.1475
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-02",
+    "rates": {
+      "USD": 7.1865,
+      "EUR": 7.590700000000001,
+      "HKD": 0.9234300000000001,
+      "AUD": 4.6856,
+      "CAD": 5.1429
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-03",
+    "rates": {
+      "USD": 7.1996,
+      "EUR": 7.5799,
+      "HKD": 0.92526,
+      "AUD": 4.6806,
+      "CAD": 5.1473
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-04",
+    "rates": {
+      "USD": 7.1934000000000005,
+      "EUR": 7.5945,
+      "HKD": 0.92416,
+      "AUD": 4.6919,
+      "CAD": 5.1441
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-05",
+    "rates": {
+      "USD": 7.1879,
+      "EUR": 7.5889,
+      "HKD": 0.9235,
+      "AUD": 4.6468,
+      "CAD": 5.1352
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-06",
+    "rates": {
+      "USD": 7.1848,
+      "EUR": 7.6243,
+      "HKD": 0.9231999999999999,
+      "AUD": 4.6493,
+      "CAD": 5.1418
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-09",
+    "rates": {
+      "USD": 7.187,
+      "EUR": 7.619800000000001,
+      "HKD": 0.92373,
+      "AUD": 4.622,
+      "CAD": 5.103
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-10",
+    "rates": {
+      "USD": 7.1896,
+      "EUR": 7.6216,
+      "HKD": 0.9250799999999999,
+      "AUD": 4.6552999999999995,
+      "CAD": 5.1025
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-11",
+    "rates": {
+      "USD": 7.1842999999999995,
+      "EUR": 7.6004,
+      "HKD": 0.92392,
+      "AUD": 4.6093,
+      "CAD": 5.0963
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-12",
+    "rates": {
+      "USD": 7.1854,
+      "EUR": 7.5789,
+      "HKD": 0.92416,
+      "AUD": 4.6084,
+      "CAD": 5.1035
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-13",
+    "rates": {
+      "USD": 7.1876,
+      "EUR": 7.5675,
+      "HKD": 0.9244199999999999,
+      "AUD": 4.6061000000000005,
+      "CAD": 5.0874
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-16",
+    "rates": {
+      "USD": 7.1882,
+      "EUR": 7.5874,
+      "HKD": 0.92444,
+      "AUD": 4.6042000000000005,
+      "CAD": 5.0818
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-17",
+    "rates": {
+      "USD": 7.1891,
+      "EUR": 7.597,
+      "HKD": 0.9248000000000001,
+      "AUD": 4.6101,
+      "CAD": 5.080299999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-18",
+    "rates": {
+      "USD": 7.188,
+      "EUR": 7.582999999999999,
+      "HKD": 0.92518,
+      "AUD": 4.5856,
+      "CAD": 5.055899999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-19",
+    "rates": {
+      "USD": 7.1911000000000005,
+      "EUR": 7.4998000000000005,
+      "HKD": 0.92526,
+      "AUD": 4.5089999999999995,
+      "CAD": 5.0212
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-20",
+    "rates": {
+      "USD": 7.1901,
+      "EUR": 7.4984,
+      "HKD": 0.92545,
+      "AUD": 4.5186,
+      "CAD": 5.0346
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-23",
+    "rates": {
+      "USD": 7.187,
+      "EUR": 7.531499999999999,
+      "HKD": 0.9246800000000001,
+      "AUD": 4.5205,
+      "CAD": 5.0327
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-24",
+    "rates": {
+      "USD": 7.1876,
+      "EUR": 7.5235,
+      "HKD": 0.92506,
+      "AUD": 4.5245999999999995,
+      "CAD": 5.04
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-25",
+    "rates": {
+      "USD": 7.1868,
+      "EUR": 7.517799999999999,
+      "HKD": 0.9253199999999999,
+      "AUD": 4.517799999999999,
+      "CAD": 5.0421
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-26",
+    "rates": {
+      "USD": 7.1897,
+      "EUR": 7.515700000000001,
+      "HKD": 0.92572,
+      "AUD": 4.5188999999999995,
+      "CAD": 5.0432
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-27",
+    "rates": {
+      "USD": 7.189299999999999,
+      "EUR": 7.5337,
+      "HKD": 0.9256399999999999,
+      "AUD": 4.5059,
+      "CAD": 5.0242
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-30",
+    "rates": {
+      "USD": 7.1889,
+      "EUR": 7.5407,
+      "HKD": 0.92584,
+      "AUD": 4.510400000000001,
+      "CAD": 5.0267
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2024-12-31",
+    "rates": {
+      "USD": 7.188400000000001,
+      "EUR": 7.5257000000000005,
+      "HKD": 0.92604,
+      "AUD": 4.507,
+      "CAD": 5.0498
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-02",
+    "rates": {
+      "USD": 7.1879,
+      "EUR": 7.4910000000000005,
+      "HKD": 0.92489,
+      "AUD": 4.4904,
+      "CAD": 5.0442
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-03",
+    "rates": {
+      "USD": 7.187799999999999,
+      "EUR": 7.426900000000001,
+      "HKD": 0.92427,
+      "AUD": 4.4963999999999995,
+      "CAD": 5.0302
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-06",
+    "rates": {
+      "USD": 7.1876,
+      "EUR": 7.444299999999999,
+      "HKD": 0.9240600000000001,
+      "AUD": 4.503299999999999,
+      "CAD": 5.015899999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-07",
+    "rates": {
+      "USD": 7.1879,
+      "EUR": 7.5035,
+      "HKD": 0.9245300000000001,
+      "AUD": 4.518,
+      "CAD": 5.0495
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-08",
+    "rates": {
+      "USD": 7.1887,
+      "EUR": 7.4905,
+      "HKD": 0.9245300000000001,
+      "AUD": 4.524,
+      "CAD": 5.0527999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-09",
+    "rates": {
+      "USD": 7.1886,
+      "EUR": 7.4694,
+      "HKD": 0.92404,
+      "AUD": 4.508500000000001,
+      "CAD": 5.0489999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-10",
+    "rates": {
+      "USD": 7.1891,
+      "EUR": 7.4527,
+      "HKD": 0.92389,
+      "AUD": 4.4931,
+      "CAD": 5.0359
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-13",
+    "rates": {
+      "USD": 7.1885,
+      "EUR": 7.4222,
+      "HKD": 0.9230800000000001,
+      "AUD": 4.4698,
+      "CAD": 5.0376
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-14",
+    "rates": {
+      "USD": 7.187799999999999,
+      "EUR": 7.420599999999999,
+      "HKD": 0.9234600000000001,
+      "AUD": 4.4855,
+      "CAD": 5.0465
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-15",
+    "rates": {
+      "USD": 7.188300000000001,
+      "EUR": 7.453099999999999,
+      "HKD": 0.92314,
+      "AUD": 4.4871,
+      "CAD": 5.0501
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-16",
+    "rates": {
+      "USD": 7.1880999999999995,
+      "EUR": 7.4441999999999995,
+      "HKD": 0.92326,
+      "AUD": 4.5177,
+      "CAD": 5.0556
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-17",
+    "rates": {
+      "USD": 7.1889,
+      "EUR": 7.4562,
+      "HKD": 0.92304,
+      "AUD": 4.5036000000000005,
+      "CAD": 5.0369
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-20",
+    "rates": {
+      "USD": 7.1886,
+      "EUR": 7.4228,
+      "HKD": 0.9234,
+      "AUD": 4.4829,
+      "CAD": 5.011
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-21",
+    "rates": {
+      "USD": 7.1703,
+      "EUR": 7.5001999999999995,
+      "HKD": 0.92129,
+      "AUD": 4.5238,
+      "CAD": 5.0498
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-22",
+    "rates": {
+      "USD": 7.1696,
+      "EUR": 7.4976,
+      "HKD": 0.9207599999999999,
+      "AUD": 4.5176,
+      "CAD": 5.0317
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-23",
+    "rates": {
+      "USD": 7.170800000000001,
+      "EUR": 7.501799999999999,
+      "HKD": 0.92097,
+      "AUD": 4.5278,
+      "CAD": 5.0165
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-24",
+    "rates": {
+      "USD": 7.1705,
+      "EUR": 7.5062,
+      "HKD": 0.9204399999999999,
+      "AUD": 4.5362,
+      "CAD": 5.0195
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-01-27",
+    "rates": {
+      "USD": 7.1698,
+      "EUR": 7.5301,
+      "HKD": 0.9205500000000001,
+      "AUD": 4.5306999999999995,
+      "CAD": 5.0051
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-05",
+    "rates": {
+      "USD": 7.1693,
+      "EUR": 7.479400000000001,
+      "HKD": 0.9207899999999999,
+      "AUD": 4.5167,
+      "CAD": 5.0431
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-06",
+    "rates": {
+      "USD": 7.169099999999999,
+      "EUR": 7.484299999999999,
+      "HKD": 0.92054,
+      "AUD": 4.5293,
+      "CAD": 5.0336
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-07",
+    "rates": {
+      "USD": 7.1699,
+      "EUR": 7.4815,
+      "HKD": 0.92084,
+      "AUD": 4.5344,
+      "CAD": 5.045
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-10",
+    "rates": {
+      "USD": 7.1707,
+      "EUR": 7.4325,
+      "HKD": 0.92054,
+      "AUD": 4.5258,
+      "CAD": 5.0476
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-11",
+    "rates": {
+      "USD": 7.1716,
+      "EUR": 7.4369000000000005,
+      "HKD": 0.9207500000000001,
+      "AUD": 4.5368,
+      "CAD": 5.0470999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-12",
+    "rates": {
+      "USD": 7.171,
+      "EUR": 7.4735000000000005,
+      "HKD": 0.92021,
+      "AUD": 4.5489,
+      "CAD": 5.057799999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-13",
+    "rates": {
+      "USD": 7.171900000000001,
+      "EUR": 7.5061,
+      "HKD": 0.9209,
+      "AUD": 4.543,
+      "CAD": 5.0576
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-14",
+    "rates": {
+      "USD": 7.170599999999999,
+      "EUR": 7.5318,
+      "HKD": 0.9209099999999999,
+      "AUD": 4.552099999999999,
+      "CAD": 5.078399999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-17",
+    "rates": {
+      "USD": 7.1701999999999995,
+      "EUR": 7.5394000000000005,
+      "HKD": 0.9211,
+      "AUD": 4.573,
+      "CAD": 5.0821
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-18",
+    "rates": {
+      "USD": 7.169700000000001,
+      "EUR": 7.533099999999999,
+      "HKD": 0.92135,
+      "AUD": 4.5721,
+      "CAD": 5.080299999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-19",
+    "rates": {
+      "USD": 7.1705,
+      "EUR": 7.517799999999999,
+      "HKD": 0.9220900000000001,
+      "AUD": 4.5783,
+      "CAD": 5.0886000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-20",
+    "rates": {
+      "USD": 7.1712,
+      "EUR": 7.5024,
+      "HKD": 0.9220999999999999,
+      "AUD": 4.573,
+      "CAD": 5.072
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-21",
+    "rates": {
+      "USD": 7.1696,
+      "EUR": 7.5388,
+      "HKD": 0.9220999999999999,
+      "AUD": 4.6026,
+      "CAD": 5.0781
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-24",
+    "rates": {
+      "USD": 7.1716999999999995,
+      "EUR": 7.5475,
+      "HKD": 0.92306,
+      "AUD": 4.5927999999999995,
+      "CAD": 5.0733999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-25",
+    "rates": {
+      "USD": 7.1726,
+      "EUR": 7.5322000000000005,
+      "HKD": 0.92245,
+      "AUD": 4.5727,
+      "CAD": 5.0527
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-26",
+    "rates": {
+      "USD": 7.1732000000000005,
+      "EUR": 7.5713,
+      "HKD": 0.92298,
+      "AUD": 4.5760000000000005,
+      "CAD": 5.0372
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-27",
+    "rates": {
+      "USD": 7.1739999999999995,
+      "EUR": 7.555599999999999,
+      "HKD": 0.9230200000000001,
+      "AUD": 4.5515,
+      "CAD": 5.0308
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-02-28",
+    "rates": {
+      "USD": 7.1738,
+      "EUR": 7.5045,
+      "HKD": 0.9226000000000001,
+      "AUD": 4.5100999999999996,
+      "CAD": 5.0079
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-03",
+    "rates": {
+      "USD": 7.1745,
+      "EUR": 7.5139,
+      "HKD": 0.92252,
+      "AUD": 4.496700000000001,
+      "CAD": 5.0041
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-04",
+    "rates": {
+      "USD": 7.1739,
+      "EUR": 7.555700000000001,
+      "HKD": 0.92244,
+      "AUD": 4.4876,
+      "CAD": 4.9814
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-05",
+    "rates": {
+      "USD": 7.1714,
+      "EUR": 7.6452,
+      "HKD": 0.9224899999999999,
+      "AUD": 4.5181000000000004,
+      "CAD": 5.0053
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-06",
+    "rates": {
+      "USD": 7.1692,
+      "EUR": 7.7573,
+      "HKD": 0.92252,
+      "AUD": 4.5588999999999995,
+      "CAD": 5.0176
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-07",
+    "rates": {
+      "USD": 7.1705,
+      "EUR": 7.760700000000001,
+      "HKD": 0.92256,
+      "AUD": 4.559,
+      "CAD": 5.0368
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-10",
+    "rates": {
+      "USD": 7.1733,
+      "EUR": 7.8092999999999995,
+      "HKD": 0.92305,
+      "AUD": 4.5381,
+      "CAD": 5.0077
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-11",
+    "rates": {
+      "USD": 7.174099999999999,
+      "EUR": 7.8118,
+      "HKD": 0.9236,
+      "AUD": 4.5294,
+      "CAD": 5.0001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-12",
+    "rates": {
+      "USD": 7.1696,
+      "EUR": 7.843999999999999,
+      "HKD": 0.9226800000000001,
+      "AUD": 4.5283999999999995,
+      "CAD": 4.9848
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-13",
+    "rates": {
+      "USD": 7.1728,
+      "EUR": 7.834,
+      "HKD": 0.9232299999999999,
+      "AUD": 4.5523,
+      "CAD": 5.016
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-14",
+    "rates": {
+      "USD": 7.1738,
+      "EUR": 7.8113,
+      "HKD": 0.92303,
+      "AUD": 4.531000000000001,
+      "CAD": 4.9947
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-17",
+    "rates": {
+      "USD": 7.1688,
+      "EUR": 7.8196,
+      "HKD": 0.92242,
+      "AUD": 4.5511,
+      "CAD": 5.0068
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-18",
+    "rates": {
+      "USD": 7.1733,
+      "EUR": 7.8439,
+      "HKD": 0.9232299999999999,
+      "AUD": 4.59,
+      "CAD": 5.0308
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-19",
+    "rates": {
+      "USD": 7.169700000000001,
+      "EUR": 7.863300000000001,
+      "HKD": 0.92278,
+      "AUD": 4.5760000000000005,
+      "CAD": 5.0308
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-20",
+    "rates": {
+      "USD": 7.1754,
+      "EUR": 7.845700000000001,
+      "HKD": 0.92353,
+      "AUD": 4.577,
+      "CAD": 5.0283
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-21",
+    "rates": {
+      "USD": 7.176,
+      "EUR": 7.8209,
+      "HKD": 0.92328,
+      "AUD": 4.5381,
+      "CAD": 5.0333
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-24",
+    "rates": {
+      "USD": 7.178,
+      "EUR": 7.8004,
+      "HKD": 0.9234699999999999,
+      "AUD": 4.5333,
+      "CAD": 5.0306
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-25",
+    "rates": {
+      "USD": 7.1788,
+      "EUR": 7.7863999999999995,
+      "HKD": 0.92342,
+      "AUD": 4.537,
+      "CAD": 5.0394
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-26",
+    "rates": {
+      "USD": 7.1754,
+      "EUR": 7.7688999999999995,
+      "HKD": 0.92286,
+      "AUD": 4.5469,
+      "CAD": 5.0515
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-27",
+    "rates": {
+      "USD": 7.1763,
+      "EUR": 7.7485,
+      "HKD": 0.92294,
+      "AUD": 4.5423,
+      "CAD": 5.0518
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-28",
+    "rates": {
+      "USD": 7.1752,
+      "EUR": 7.775499999999999,
+      "HKD": 0.9227299999999999,
+      "AUD": 4.5415,
+      "CAD": 5.0398000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-03-31",
+    "rates": {
+      "USD": 7.1782,
+      "EUR": 7.7962,
+      "HKD": 0.92283,
+      "AUD": 4.527,
+      "CAD": 5.0375
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-01",
+    "rates": {
+      "USD": 7.1775,
+      "EUR": 7.7913,
+      "HKD": 0.92257,
+      "AUD": 4.5016,
+      "CAD": 5.0097000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-02",
+    "rates": {
+      "USD": 7.1793,
+      "EUR": 7.7825999999999995,
+      "HKD": 0.92267,
+      "AUD": 4.5373,
+      "CAD": 5.0508
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-03",
+    "rates": {
+      "USD": 7.1889,
+      "EUR": 7.8414,
+      "HKD": 0.92353,
+      "AUD": 4.5185,
+      "CAD": 5.065
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-07",
+    "rates": {
+      "USD": 7.1979999999999995,
+      "EUR": 7.935599999999999,
+      "HKD": 0.9261199999999999,
+      "AUD": 4.3555,
+      "CAD": 5.092099999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-08",
+    "rates": {
+      "USD": 7.2038,
+      "EUR": 7.9155,
+      "HKD": 0.9270099999999999,
+      "AUD": 4.3729000000000005,
+      "CAD": 5.1019
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-09",
+    "rates": {
+      "USD": 7.2066,
+      "EUR": 7.962000000000001,
+      "HKD": 0.92791,
+      "AUD": 4.3243,
+      "CAD": 5.0903
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-10",
+    "rates": {
+      "USD": 7.209199999999999,
+      "EUR": 7.9462,
+      "HKD": 0.9290600000000001,
+      "AUD": 4.4702,
+      "CAD": 5.1496
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-11",
+    "rates": {
+      "USD": 7.2087,
+      "EUR": 8.1339,
+      "HKD": 0.9292199999999999,
+      "AUD": 4.505199999999999,
+      "CAD": 5.1835
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-14",
+    "rates": {
+      "USD": 7.211,
+      "EUR": 8.222000000000001,
+      "HKD": 0.9295,
+      "AUD": 4.559200000000001,
+      "CAD": 5.2262
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-15",
+    "rates": {
+      "USD": 7.2096,
+      "EUR": 8.2092,
+      "HKD": 0.92948,
+      "AUD": 4.586,
+      "CAD": 5.2182
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-16",
+    "rates": {
+      "USD": 7.2133,
+      "EUR": 8.1789,
+      "HKD": 0.92997,
+      "AUD": 4.593999999999999,
+      "CAD": 5.2045
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-17",
+    "rates": {
+      "USD": 7.2085,
+      "EUR": 8.247,
+      "HKD": 0.92888,
+      "AUD": 4.6188,
+      "CAD": 5.2301
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-18",
+    "rates": {
+      "USD": 7.206900000000001,
+      "EUR": 8.2318,
+      "HKD": 0.9283100000000001,
+      "AUD": 4.6301,
+      "CAD": 5.235499999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-21",
+    "rates": {
+      "USD": 7.2055,
+      "EUR": 8.2806,
+      "HKD": 0.92848,
+      "AUD": 4.6267000000000005,
+      "CAD": 5.2379999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-22",
+    "rates": {
+      "USD": 7.2074,
+      "EUR": 8.324,
+      "HKD": 0.9287099999999999,
+      "AUD": 4.6455,
+      "CAD": 5.2326999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-23",
+    "rates": {
+      "USD": 7.2116,
+      "EUR": 8.249600000000001,
+      "HKD": 0.9295,
+      "AUD": 4.6397,
+      "CAD": 5.255
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-24",
+    "rates": {
+      "USD": 7.2098,
+      "EUR": 8.2124,
+      "HKD": 0.92915,
+      "AUD": 4.6202,
+      "CAD": 5.231
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-25",
+    "rates": {
+      "USD": 7.2066,
+      "EUR": 8.2241,
+      "HKD": 0.9288299999999999,
+      "AUD": 4.6375,
+      "CAD": 5.228
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-28",
+    "rates": {
+      "USD": 7.2043,
+      "EUR": 8.2125,
+      "HKD": 0.92877,
+      "AUD": 4.6242,
+      "CAD": 5.2238999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-29",
+    "rates": {
+      "USD": 7.2029,
+      "EUR": 8.237,
+      "HKD": 0.92853,
+      "AUD": 4.6467,
+      "CAD": 5.2297
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-04-30",
+    "rates": {
+      "USD": 7.2014,
+      "EUR": 8.225,
+      "HKD": 0.92813,
+      "AUD": 4.6177,
+      "CAD": 5.2298
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-06",
+    "rates": {
+      "USD": 7.2008,
+      "EUR": 8.153500000000001,
+      "HKD": 0.92903,
+      "AUD": 4.6617,
+      "CAD": 5.2202
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-07",
+    "rates": {
+      "USD": 7.2005,
+      "EUR": 8.165,
+      "HKD": 0.92891,
+      "AUD": 4.6876,
+      "CAD": 5.2326999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-08",
+    "rates": {
+      "USD": 7.2073,
+      "EUR": 8.159600000000001,
+      "HKD": 0.9287000000000001,
+      "AUD": 4.6431000000000004,
+      "CAD": 5.2197000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-09",
+    "rates": {
+      "USD": 7.2095,
+      "EUR": 8.111799999999999,
+      "HKD": 0.9276399999999999,
+      "AUD": 4.6269,
+      "CAD": 5.1959
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-12",
+    "rates": {
+      "USD": 7.2066,
+      "EUR": 8.1074,
+      "HKD": 0.9263899999999999,
+      "AUD": 4.6393,
+      "CAD": 5.1864
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-13",
+    "rates": {
+      "USD": 7.1991,
+      "EUR": 8.0017,
+      "HKD": 0.92374,
+      "AUD": 4.598,
+      "CAD": 5.1623
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-14",
+    "rates": {
+      "USD": 7.1956,
+      "EUR": 8.0358,
+      "HKD": 0.92286,
+      "AUD": 4.6468,
+      "CAD": 5.1537
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-15",
+    "rates": {
+      "USD": 7.1963,
+      "EUR": 8.0564,
+      "HKD": 0.9220900000000001,
+      "AUD": 4.6318,
+      "CAD": 5.1557
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-16",
+    "rates": {
+      "USD": 7.1937999999999995,
+      "EUR": 8.0573,
+      "HKD": 0.9214600000000001,
+      "AUD": 4.6114,
+      "CAD": 5.1596
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-19",
+    "rates": {
+      "USD": 7.191599999999999,
+      "EUR": 8.055,
+      "HKD": 0.91985,
+      "AUD": 4.6163,
+      "CAD": 5.160900000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-20",
+    "rates": {
+      "USD": 7.193099999999999,
+      "EUR": 8.081,
+      "HKD": 0.9194100000000001,
+      "AUD": 4.6456,
+      "CAD": 5.157
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-21",
+    "rates": {
+      "USD": 7.1937,
+      "EUR": 8.1265,
+      "HKD": 0.91889,
+      "AUD": 4.6278,
+      "CAD": 5.178
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-22",
+    "rates": {
+      "USD": 7.1903,
+      "EUR": 8.1462,
+      "HKD": 0.9185800000000001,
+      "AUD": 4.6273,
+      "CAD": 5.188400000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-23",
+    "rates": {
+      "USD": 7.1919,
+      "EUR": 8.126900000000001,
+      "HKD": 0.9186,
+      "AUD": 4.6192,
+      "CAD": 5.198300000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-26",
+    "rates": {
+      "USD": 7.1833,
+      "EUR": 8.1676,
+      "HKD": 0.91689,
+      "AUD": 4.6661,
+      "CAD": 5.2262
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-27",
+    "rates": {
+      "USD": 7.1876,
+      "EUR": 8.1849,
+      "HKD": 0.91723,
+      "AUD": 4.6588,
+      "CAD": 5.2317
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-28",
+    "rates": {
+      "USD": 7.189400000000001,
+      "EUR": 8.155800000000001,
+      "HKD": 0.9172,
+      "AUD": 4.6402,
+      "CAD": 5.2107
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-29",
+    "rates": {
+      "USD": 7.1907000000000005,
+      "EUR": 8.1027,
+      "HKD": 0.91762,
+      "AUD": 4.6309,
+      "CAD": 5.2016
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-05-30",
+    "rates": {
+      "USD": 7.1848,
+      "EUR": 8.162,
+      "HKD": 0.91642,
+      "AUD": 4.6224,
+      "CAD": 5.1959
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-03",
+    "rates": {
+      "USD": 7.1869000000000005,
+      "EUR": 8.2169,
+      "HKD": 0.91617,
+      "AUD": 4.6592,
+      "CAD": 5.2319
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-04",
+    "rates": {
+      "USD": 7.1886,
+      "EUR": 8.1853,
+      "HKD": 0.91635,
+      "AUD": 4.6513,
+      "CAD": 5.2461
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-05",
+    "rates": {
+      "USD": 7.1865,
+      "EUR": 8.204500000000001,
+      "HKD": 0.91605,
+      "AUD": 4.6613999999999995,
+      "CAD": 5.249099999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-06",
+    "rates": {
+      "USD": 7.184500000000001,
+      "EUR": 8.2174,
+      "HKD": 0.91572,
+      "AUD": 4.6693999999999996,
+      "CAD": 5.2486
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-09",
+    "rates": {
+      "USD": 7.185499999999999,
+      "EUR": 8.1975,
+      "HKD": 0.91566,
+      "AUD": 4.6733,
+      "CAD": 5.2498000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-10",
+    "rates": {
+      "USD": 7.184,
+      "EUR": 8.208,
+      "HKD": 0.91537,
+      "AUD": 4.6825,
+      "CAD": 5.2458
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-11",
+    "rates": {
+      "USD": 7.1815,
+      "EUR": 8.2082,
+      "HKD": 0.91502,
+      "AUD": 4.6875,
+      "CAD": 5.2548
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-12",
+    "rates": {
+      "USD": 7.1803,
+      "EUR": 8.2578,
+      "HKD": 0.9148099999999999,
+      "AUD": 4.6675,
+      "CAD": 5.249700000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-13",
+    "rates": {
+      "USD": 7.1772,
+      "EUR": 8.308300000000001,
+      "HKD": 0.91444,
+      "AUD": 4.678,
+      "CAD": 5.2715
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-16",
+    "rates": {
+      "USD": 7.1789,
+      "EUR": 8.287,
+      "HKD": 0.9145699999999999,
+      "AUD": 4.6629000000000005,
+      "CAD": 5.2885
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-17",
+    "rates": {
+      "USD": 7.174600000000001,
+      "EUR": 8.2932,
+      "HKD": 0.91402,
+      "AUD": 4.6782,
+      "CAD": 5.2902
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-18",
+    "rates": {
+      "USD": 7.1761,
+      "EUR": 8.2558,
+      "HKD": 0.91417,
+      "AUD": 4.6594,
+      "CAD": 5.256799999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-19",
+    "rates": {
+      "USD": 7.172899999999999,
+      "EUR": 8.2395,
+      "HKD": 0.91378,
+      "AUD": 4.6717,
+      "CAD": 5.2438
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-20",
+    "rates": {
+      "USD": 7.1695,
+      "EUR": 8.260299999999999,
+      "HKD": 0.91333,
+      "AUD": 4.6529,
+      "CAD": 5.239199999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-23",
+    "rates": {
+      "USD": 7.171,
+      "EUR": 8.2509,
+      "HKD": 0.91352,
+      "AUD": 4.6276,
+      "CAD": 5.225
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-24",
+    "rates": {
+      "USD": 7.1655999999999995,
+      "EUR": 8.310599999999999,
+      "HKD": 0.91283,
+      "AUD": 4.6426,
+      "CAD": 5.2194
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-25",
+    "rates": {
+      "USD": 7.166799999999999,
+      "EUR": 8.3224,
+      "HKD": 0.91298,
+      "AUD": 4.651,
+      "CAD": 5.220599999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-26",
+    "rates": {
+      "USD": 7.162000000000001,
+      "EUR": 8.3606,
+      "HKD": 0.91254,
+      "AUD": 4.6669,
+      "CAD": 5.2198
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-27",
+    "rates": {
+      "USD": 7.1627,
+      "EUR": 8.3768,
+      "HKD": 0.9125,
+      "AUD": 4.6921,
+      "CAD": 5.251900000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-06-30",
+    "rates": {
+      "USD": 7.1586,
+      "EUR": 8.4024,
+      "HKD": 0.9119499999999999,
+      "AUD": 4.6817,
+      "CAD": 5.2358
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-01",
+    "rates": {
+      "USD": 7.1534,
+      "EUR": 8.4305,
+      "HKD": 0.9112600000000001,
+      "AUD": 4.7036,
+      "CAD": 5.255700000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-02",
+    "rates": {
+      "USD": 7.1546,
+      "EUR": 8.4451,
+      "HKD": 0.91146,
+      "AUD": 4.709700000000001,
+      "CAD": 5.245
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-03",
+    "rates": {
+      "USD": 7.1523,
+      "EUR": 8.4463,
+      "HKD": 0.9111400000000001,
+      "AUD": 4.7119,
+      "CAD": 5.268400000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-04",
+    "rates": {
+      "USD": 7.1535,
+      "EUR": 8.4228,
+      "HKD": 0.9115000000000001,
+      "AUD": 4.7103,
+      "CAD": 5.2751
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-07",
+    "rates": {
+      "USD": 7.1506,
+      "EUR": 8.4292,
+      "HKD": 0.91092,
+      "AUD": 4.6863,
+      "CAD": 5.261
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-08",
+    "rates": {
+      "USD": 7.1534,
+      "EUR": 8.411,
+      "HKD": 0.91128,
+      "AUD": 4.6637,
+      "CAD": 5.2462
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-09",
+    "rates": {
+      "USD": 7.1541,
+      "EUR": 8.3966,
+      "HKD": 0.91136,
+      "AUD": 4.6775,
+      "CAD": 5.2418
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-10",
+    "rates": {
+      "USD": 7.151,
+      "EUR": 8.401,
+      "HKD": 0.91096,
+      "AUD": 4.6821,
+      "CAD": 5.2328
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-11",
+    "rates": {
+      "USD": 7.1475,
+      "EUR": 8.3697,
+      "HKD": 0.91054,
+      "AUD": 4.7156,
+      "CAD": 5.2391
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-14",
+    "rates": {
+      "USD": 7.1491,
+      "EUR": 8.361,
+      "HKD": 0.91072,
+      "AUD": 4.7127,
+      "CAD": 5.2349
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-15",
+    "rates": {
+      "USD": 7.1498,
+      "EUR": 8.3534,
+      "HKD": 0.91081,
+      "AUD": 4.6879,
+      "CAD": 5.2264
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-16",
+    "rates": {
+      "USD": 7.1526,
+      "EUR": 8.3157,
+      "HKD": 0.91121,
+      "AUD": 4.6733,
+      "CAD": 5.2242
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-17",
+    "rates": {
+      "USD": 7.146100000000001,
+      "EUR": 8.3207,
+      "HKD": 0.91035,
+      "AUD": 4.6658,
+      "CAD": 5.2274
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-18",
+    "rates": {
+      "USD": 7.1498,
+      "EUR": 8.3151,
+      "HKD": 0.91092,
+      "AUD": 4.652699999999999,
+      "CAD": 5.2104
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-21",
+    "rates": {
+      "USD": 7.152200000000001,
+      "EUR": 8.322799999999999,
+      "HKD": 0.91125,
+      "AUD": 4.6594999999999995,
+      "CAD": 5.215199999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-22",
+    "rates": {
+      "USD": 7.146,
+      "EUR": 8.3601,
+      "HKD": 0.91034,
+      "AUD": 4.6654,
+      "CAD": 5.2282
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-23",
+    "rates": {
+      "USD": 7.1414,
+      "EUR": 8.392000000000001,
+      "HKD": 0.90975,
+      "AUD": 4.6844,
+      "CAD": 5.255599999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-24",
+    "rates": {
+      "USD": 7.1385000000000005,
+      "EUR": 8.4077,
+      "HKD": 0.90941,
+      "AUD": 4.715199999999999,
+      "CAD": 5.250800000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-25",
+    "rates": {
+      "USD": 7.141900000000001,
+      "EUR": 8.4001,
+      "HKD": 0.90983,
+      "AUD": 4.7158,
+      "CAD": 5.2407
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-28",
+    "rates": {
+      "USD": 7.146699999999999,
+      "EUR": 8.4099,
+      "HKD": 0.91051,
+      "AUD": 4.703399999999999,
+      "CAD": 5.223
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-29",
+    "rates": {
+      "USD": 7.1511000000000005,
+      "EUR": 8.3063,
+      "HKD": 0.91102,
+      "AUD": 4.6786,
+      "CAD": 5.2209
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-30",
+    "rates": {
+      "USD": 7.1441,
+      "EUR": 8.270299999999999,
+      "HKD": 0.9101,
+      "AUD": 4.6638,
+      "CAD": 5.198300000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-07-31",
+    "rates": {
+      "USD": 7.149400000000001,
+      "EUR": 8.192,
+      "HKD": 0.91079,
+      "AUD": 4.6238,
+      "CAD": 5.1863
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-01",
+    "rates": {
+      "USD": 7.1496,
+      "EUR": 8.1885,
+      "HKD": 0.91079,
+      "AUD": 4.6121,
+      "CAD": 5.175700000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-04",
+    "rates": {
+      "USD": 7.139500000000001,
+      "EUR": 8.2695,
+      "HKD": 0.90952,
+      "AUD": 4.622,
+      "CAD": 5.189
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-05",
+    "rates": {
+      "USD": 7.1366,
+      "EUR": 8.275,
+      "HKD": 0.90916,
+      "AUD": 4.6254,
+      "CAD": 5.1897
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-06",
+    "rates": {
+      "USD": 7.1409,
+      "EUR": 8.2768,
+      "HKD": 0.90968,
+      "AUD": 4.6312999999999995,
+      "CAD": 5.1936
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-07",
+    "rates": {
+      "USD": 7.1345,
+      "EUR": 8.3291,
+      "HKD": 0.9089499999999999,
+      "AUD": 4.6455,
+      "CAD": 5.201499999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-08",
+    "rates": {
+      "USD": 7.1382,
+      "EUR": 8.338099999999999,
+      "HKD": 0.90937,
+      "AUD": 4.6611,
+      "CAD": 5.2029
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-11",
+    "rates": {
+      "USD": 7.140499999999999,
+      "EUR": 8.3349,
+      "HKD": 0.90964,
+      "AUD": 4.6667000000000005,
+      "CAD": 5.2051
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-12",
+    "rates": {
+      "USD": 7.1418,
+      "EUR": 8.3142,
+      "HKD": 0.9098,
+      "AUD": 4.666399999999999,
+      "CAD": 5.1979
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-13",
+    "rates": {
+      "USD": 7.135,
+      "EUR": 8.3464,
+      "HKD": 0.9089700000000001,
+      "AUD": 4.6671,
+      "CAD": 5.1914
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-14",
+    "rates": {
+      "USD": 7.1337,
+      "EUR": 8.364700000000001,
+      "HKD": 0.90887,
+      "AUD": 4.6788,
+      "CAD": 5.1958
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-15",
+    "rates": {
+      "USD": 7.1371,
+      "EUR": 8.3297,
+      "HKD": 0.91054,
+      "AUD": 4.6481,
+      "CAD": 5.181799999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-18",
+    "rates": {
+      "USD": 7.1322,
+      "EUR": 8.3686,
+      "HKD": 0.91108,
+      "AUD": 4.656499999999999,
+      "CAD": 5.176
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-19",
+    "rates": {
+      "USD": 7.1359,
+      "EUR": 8.3427,
+      "HKD": 0.91247,
+      "AUD": 4.6462,
+      "CAD": 5.1835
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-20",
+    "rates": {
+      "USD": 7.138400000000001,
+      "EUR": 8.3243,
+      "HKD": 0.9147700000000001,
+      "AUD": 4.6145,
+      "CAD": 5.1615
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-21",
+    "rates": {
+      "USD": 7.1287,
+      "EUR": 8.3287,
+      "HKD": 0.91254,
+      "AUD": 4.6004000000000005,
+      "CAD": 5.1547
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-22",
+    "rates": {
+      "USD": 7.1321,
+      "EUR": 8.298,
+      "HKD": 0.9128499999999999,
+      "AUD": 4.5911,
+      "CAD": 5.144500000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-25",
+    "rates": {
+      "USD": 7.1161,
+      "EUR": 8.3446,
+      "HKD": 0.91066,
+      "AUD": 4.6243,
+      "CAD": 5.158099999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-26",
+    "rates": {
+      "USD": 7.1188,
+      "EUR": 8.298,
+      "HKD": 0.91164,
+      "AUD": 4.6266,
+      "CAD": 5.1526
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-27",
+    "rates": {
+      "USD": 7.1108,
+      "EUR": 8.2924,
+      "HKD": 0.9129900000000001,
+      "AUD": 4.6278,
+      "CAD": 5.1535
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-28",
+    "rates": {
+      "USD": 7.1063,
+      "EUR": 8.2915,
+      "HKD": 0.91267,
+      "AUD": 4.6374,
+      "CAD": 5.168200000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-08-29",
+    "rates": {
+      "USD": 7.103,
+      "EUR": 8.3008,
+      "HKD": 0.91157,
+      "AUD": 4.6432,
+      "CAD": 5.1721
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-01",
+    "rates": {
+      "USD": 7.107200000000001,
+      "EUR": 8.312899999999999,
+      "HKD": 0.9117400000000001,
+      "AUD": 4.6542,
+      "CAD": 5.1774000000000004
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-02",
+    "rates": {
+      "USD": 7.1089,
+      "EUR": 8.3276,
+      "HKD": 0.91183,
+      "AUD": 4.6608,
+      "CAD": 5.1744
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-03",
+    "rates": {
+      "USD": 7.1108,
+      "EUR": 8.285499999999999,
+      "HKD": 0.91086,
+      "AUD": 4.6433,
+      "CAD": 5.170599999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-04",
+    "rates": {
+      "USD": 7.1052,
+      "EUR": 8.297,
+      "HKD": 0.9111499999999999,
+      "AUD": 4.658399999999999,
+      "CAD": 5.1595
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-05",
+    "rates": {
+      "USD": 7.1064,
+      "EUR": 8.2953,
+      "HKD": 0.9110299999999999,
+      "AUD": 4.6426,
+      "CAD": 5.1528
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-08",
+    "rates": {
+      "USD": 7.1029,
+      "EUR": 8.3265,
+      "HKD": 0.91094,
+      "AUD": 4.6594999999999995,
+      "CAD": 5.138999999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-09",
+    "rates": {
+      "USD": 7.1008000000000004,
+      "EUR": 8.3611,
+      "HKD": 0.91121,
+      "AUD": 4.6888,
+      "CAD": 5.1478
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-10",
+    "rates": {
+      "USD": 7.1062,
+      "EUR": 8.321,
+      "HKD": 0.91226,
+      "AUD": 4.6859,
+      "CAD": 5.1392
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-11",
+    "rates": {
+      "USD": 7.103400000000001,
+      "EUR": 8.315800000000001,
+      "HKD": 0.91189,
+      "AUD": 4.7058,
+      "CAD": 5.1293
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-12",
+    "rates": {
+      "USD": 7.1019000000000005,
+      "EUR": 8.3326,
+      "HKD": 0.91193,
+      "AUD": 4.732,
+      "CAD": 5.1341
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-15",
+    "rates": {
+      "USD": 7.105599999999999,
+      "EUR": 8.332699999999999,
+      "HKD": 0.9133100000000001,
+      "AUD": 4.7258,
+      "CAD": 5.1366
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-16",
+    "rates": {
+      "USD": 7.1027,
+      "EUR": 8.3571,
+      "HKD": 0.9129999999999999,
+      "AUD": 4.739599999999999,
+      "CAD": 5.158099999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-17",
+    "rates": {
+      "USD": 7.1013,
+      "EUR": 8.424900000000001,
+      "HKD": 0.91278,
+      "AUD": 4.747,
+      "CAD": 5.1671000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-18",
+    "rates": {
+      "USD": 7.1085,
+      "EUR": 8.4025,
+      "HKD": 0.91419,
+      "AUD": 4.7292000000000005,
+      "CAD": 5.1619
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-19",
+    "rates": {
+      "USD": 7.1128,
+      "EUR": 8.3834,
+      "HKD": 0.9145699999999999,
+      "AUD": 4.7059,
+      "CAD": 5.1574
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-22",
+    "rates": {
+      "USD": 7.1106,
+      "EUR": 8.3516,
+      "HKD": 0.91499,
+      "AUD": 4.6911000000000005,
+      "CAD": 5.1626
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-23",
+    "rates": {
+      "USD": 7.105700000000001,
+      "EUR": 8.3877,
+      "HKD": 0.9145099999999999,
+      "AUD": 4.6891,
+      "CAD": 5.14
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-24",
+    "rates": {
+      "USD": 7.1076999999999995,
+      "EUR": 8.3939,
+      "HKD": 0.91429,
+      "AUD": 4.6894,
+      "CAD": 5.1363
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-25",
+    "rates": {
+      "USD": 7.1118,
+      "EUR": 8.3614,
+      "HKD": 0.9143399999999999,
+      "AUD": 4.6924,
+      "CAD": 5.1261
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-26",
+    "rates": {
+      "USD": 7.1152,
+      "EUR": 8.3117,
+      "HKD": 0.9143000000000001,
+      "AUD": 4.6599,
+      "CAD": 5.1128
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-29",
+    "rates": {
+      "USD": 7.1089,
+      "EUR": 8.3316,
+      "HKD": 0.9136799999999999,
+      "AUD": 4.6616,
+      "CAD": 5.1053
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-09-30",
+    "rates": {
+      "USD": 7.105499999999999,
+      "EUR": 8.3351,
+      "HKD": 0.91298,
+      "AUD": 4.6761,
+      "CAD": 5.1094
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-09",
+    "rates": {
+      "USD": 7.1102,
+      "EUR": 8.2825,
+      "HKD": 0.91377,
+      "AUD": 4.692699999999999,
+      "CAD": 5.1067
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-10",
+    "rates": {
+      "USD": 7.1048,
+      "EUR": 8.2338,
+      "HKD": 0.9129600000000001,
+      "AUD": 4.6720999999999995,
+      "CAD": 5.0805
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-13",
+    "rates": {
+      "USD": 7.100700000000001,
+      "EUR": 8.2524,
+      "HKD": 0.91251,
+      "AUD": 4.6227,
+      "CAD": 5.081
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-14",
+    "rates": {
+      "USD": 7.1021,
+      "EUR": 8.2257,
+      "HKD": 0.91305,
+      "AUD": 4.6371,
+      "CAD": 5.0681
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-15",
+    "rates": {
+      "USD": 7.099500000000001,
+      "EUR": 8.2498,
+      "HKD": 0.91336,
+      "AUD": 4.6166,
+      "CAD": 5.064
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-16",
+    "rates": {
+      "USD": 7.096799999999999,
+      "EUR": 8.2755,
+      "HKD": 0.91295,
+      "AUD": 4.6215,
+      "CAD": 5.0581
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-17",
+    "rates": {
+      "USD": 7.0949,
+      "EUR": 8.3074,
+      "HKD": 0.9131900000000001,
+      "AUD": 4.603899999999999,
+      "CAD": 5.0557
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-20",
+    "rates": {
+      "USD": 7.097300000000001,
+      "EUR": 8.2896,
+      "HKD": 0.91362,
+      "AUD": 4.6237,
+      "CAD": 5.0758
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-21",
+    "rates": {
+      "USD": 7.093,
+      "EUR": 8.2734,
+      "HKD": 0.9129600000000001,
+      "AUD": 4.6309,
+      "CAD": 5.0633
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-22",
+    "rates": {
+      "USD": 7.0954,
+      "EUR": 8.245,
+      "HKD": 0.91303,
+      "AUD": 4.6163,
+      "CAD": 5.0721
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-23",
+    "rates": {
+      "USD": 7.091799999999999,
+      "EUR": 8.243400000000001,
+      "HKD": 0.91251,
+      "AUD": 4.6098,
+      "CAD": 5.0778
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-24",
+    "rates": {
+      "USD": 7.0927999999999995,
+      "EUR": 8.2486,
+      "HKD": 0.91266,
+      "AUD": 4.6266,
+      "CAD": 5.0777
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-27",
+    "rates": {
+      "USD": 7.0881,
+      "EUR": 8.2546,
+      "HKD": 0.9124599999999999,
+      "AUD": 4.6386,
+      "CAD": 5.0739
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-28",
+    "rates": {
+      "USD": 7.0855999999999995,
+      "EUR": 8.2622,
+      "HKD": 0.91228,
+      "AUD": 4.651,
+      "CAD": 5.0708
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-29",
+    "rates": {
+      "USD": 7.0843,
+      "EUR": 8.2582,
+      "HKD": 0.912,
+      "AUD": 4.6663,
+      "CAD": 5.083600000000001
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-30",
+    "rates": {
+      "USD": 7.0864,
+      "EUR": 8.2334,
+      "HKD": 0.9119499999999999,
+      "AUD": 4.6659,
+      "CAD": 5.0888
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-10-31",
+    "rates": {
+      "USD": 7.087999999999999,
+      "EUR": 8.213799999999999,
+      "HKD": 0.91227,
+      "AUD": 4.6561,
+      "CAD": 5.079
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-03",
+    "rates": {
+      "USD": 7.0866999999999996,
+      "EUR": 8.1845,
+      "HKD": 0.91175,
+      "AUD": 4.6486,
+      "CAD": 5.0655
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-04",
+    "rates": {
+      "USD": 7.0885,
+      "EUR": 8.1759,
+      "HKD": 0.91181,
+      "AUD": 4.6436,
+      "CAD": 5.0526
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-05",
+    "rates": {
+      "USD": 7.0901,
+      "EUR": 8.1586,
+      "HKD": 0.9119700000000001,
+      "AUD": 4.6116,
+      "CAD": 5.0407
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-06",
+    "rates": {
+      "USD": 7.0865,
+      "EUR": 8.1621,
+      "HKD": 0.9115099999999999,
+      "AUD": 4.6201,
+      "CAD": 5.0344
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-07",
+    "rates": {
+      "USD": 7.083600000000001,
+      "EUR": 8.1892,
+      "HKD": 0.91113,
+      "AUD": 4.5992,
+      "CAD": 5.0257
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-10",
+    "rates": {
+      "USD": 7.0855999999999995,
+      "EUR": 8.1942,
+      "HKD": 0.91113,
+      "AUD": 4.6137,
+      "CAD": 5.0541
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-11",
+    "rates": {
+      "USD": 7.0866,
+      "EUR": 8.1986,
+      "HKD": 0.9116,
+      "AUD": 4.6371,
+      "CAD": 5.0607
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-12",
+    "rates": {
+      "USD": 7.0833,
+      "EUR": 8.2152,
+      "HKD": 0.9113899999999999,
+      "AUD": 4.632099999999999,
+      "CAD": 5.0624
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-13",
+    "rates": {
+      "USD": 7.0865,
+      "EUR": 8.2223,
+      "HKD": 0.9119499999999999,
+      "AUD": 4.6412,
+      "CAD": 5.0659
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-14",
+    "rates": {
+      "USD": 7.0825,
+      "EUR": 8.2403,
+      "HKD": 0.9113899999999999,
+      "AUD": 4.6273,
+      "CAD": 5.0492
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-17",
+    "rates": {
+      "USD": 7.0816,
+      "EUR": 8.2296,
+      "HKD": 0.91117,
+      "AUD": 4.6292,
+      "CAD": 5.0533
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-18",
+    "rates": {
+      "USD": 7.0855999999999995,
+      "EUR": 8.2223,
+      "HKD": 0.91145,
+      "AUD": 4.6089,
+      "CAD": 5.051
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-19",
+    "rates": {
+      "USD": 7.0872,
+      "EUR": 8.2164,
+      "HKD": 0.91023,
+      "AUD": 4.6181,
+      "CAD": 5.0743
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-20",
+    "rates": {
+      "USD": 7.0905,
+      "EUR": 8.191799999999999,
+      "HKD": 0.9106399999999999,
+      "AUD": 4.6080000000000005,
+      "CAD": 5.0575
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-21",
+    "rates": {
+      "USD": 7.0875,
+      "EUR": 8.1826,
+      "HKD": 0.9103,
+      "AUD": 4.578,
+      "CAD": 5.0386
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-24",
+    "rates": {
+      "USD": 7.084700000000001,
+      "EUR": 8.1638,
+      "HKD": 0.9103,
+      "AUD": 4.5843,
+      "CAD": 5.0331
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-25",
+    "rates": {
+      "USD": 7.0826,
+      "EUR": 8.1687,
+      "HKD": 0.9102,
+      "AUD": 4.5838,
+      "CAD": 5.0258
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-26",
+    "rates": {
+      "USD": 7.0796,
+      "EUR": 8.19,
+      "HKD": 0.91059,
+      "AUD": 4.5812,
+      "CAD": 5.0209
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-27",
+    "rates": {
+      "USD": 7.0779,
+      "EUR": 8.205599999999999,
+      "HKD": 0.90998,
+      "AUD": 4.6133999999999995,
+      "CAD": 5.0378
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-11-28",
+    "rates": {
+      "USD": 7.0789,
+      "EUR": 8.207799999999999,
+      "HKD": 0.9098999999999999,
+      "AUD": 4.6243,
+      "CAD": 5.046
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-01",
+    "rates": {
+      "USD": 7.075900000000001,
+      "EUR": 8.2052,
+      "HKD": 0.90877,
+      "AUD": 4.630199999999999,
+      "CAD": 5.0621
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-02",
+    "rates": {
+      "USD": 7.079400000000001,
+      "EUR": 8.2113,
+      "HKD": 0.9087999999999999,
+      "AUD": 4.6292,
+      "CAD": 5.0539
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-03",
+    "rates": {
+      "USD": 7.075399999999999,
+      "EUR": 8.221,
+      "HKD": 0.9089700000000001,
+      "AUD": 4.6437,
+      "CAD": 5.0588999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-04",
+    "rates": {
+      "USD": 7.073300000000001,
+      "EUR": 8.2373,
+      "HKD": 0.9089100000000001,
+      "AUD": 4.6586,
+      "CAD": 5.0597
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-05",
+    "rates": {
+      "USD": 7.0749,
+      "EUR": 8.2376,
+      "HKD": 0.9090600000000001,
+      "AUD": 4.6754,
+      "CAD": 5.0682
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-08",
+    "rates": {
+      "USD": 7.0764,
+      "EUR": 8.237400000000001,
+      "HKD": 0.9091899999999999,
+      "AUD": 4.6954,
+      "CAD": 5.1152999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-09",
+    "rates": {
+      "USD": 7.0773,
+      "EUR": 8.2372,
+      "HKD": 0.9098099999999999,
+      "AUD": 4.688,
+      "CAD": 5.1092
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-10",
+    "rates": {
+      "USD": 7.0752999999999995,
+      "EUR": 8.2258,
+      "HKD": 0.90928,
+      "AUD": 4.6973,
+      "CAD": 5.1093
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-11",
+    "rates": {
+      "USD": 7.0686,
+      "EUR": 8.2593,
+      "HKD": 0.90862,
+      "AUD": 4.7084,
+      "CAD": 5.1167
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-12",
+    "rates": {
+      "USD": 7.0638,
+      "EUR": 8.2842,
+      "HKD": 0.90779,
+      "AUD": 4.6996,
+      "CAD": 5.120299999999999
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-15",
+    "rates": {
+      "USD": 7.0656,
+      "EUR": 8.285499999999999,
+      "HKD": 0.90776,
+      "AUD": 4.6919,
+      "CAD": 5.1278
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-16",
+    "rates": {
+      "USD": 7.0602,
+      "EUR": 8.2899,
+      "HKD": 0.9073300000000001,
+      "AUD": 4.684200000000001,
+      "CAD": 5.1208
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-17",
+    "rates": {
+      "USD": 7.057300000000001,
+      "EUR": 8.2803,
+      "HKD": 0.9071899999999999,
+      "AUD": 4.67,
+      "CAD": 5.1213999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-18",
+    "rates": {
+      "USD": 7.0583,
+      "EUR": 8.2759,
+      "HKD": 0.90736,
+      "AUD": 4.6525,
+      "CAD": 5.1126
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-19",
+    "rates": {
+      "USD": 7.055,
+      "EUR": 8.2616,
+      "HKD": 0.90675,
+      "AUD": 4.6578,
+      "CAD": 5.1131
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-22",
+    "rates": {
+      "USD": 7.0572,
+      "EUR": 8.2531,
+      "HKD": 0.90699,
+      "AUD": 4.6575999999999995,
+      "CAD": 5.1071
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-23",
+    "rates": {
+      "USD": 7.0523,
+      "EUR": 8.2828,
+      "HKD": 0.90673,
+      "AUD": 4.6841,
+      "CAD": 5.1172
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-24",
+    "rates": {
+      "USD": 7.0471,
+      "EUR": 8.2969,
+      "HKD": 0.9062300000000001,
+      "AUD": 4.7108,
+      "CAD": 5.1364
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-25",
+    "rates": {
+      "USD": 7.039199999999999,
+      "EUR": 8.2825,
+      "HKD": 0.90526,
+      "AUD": 4.7120999999999995,
+      "CAD": 5.1366
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-26",
+    "rates": {
+      "USD": 7.0358,
+      "EUR": 8.274700000000001,
+      "HKD": 0.90486,
+      "AUD": 4.7057,
+      "CAD": 5.1292
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-29",
+    "rates": {
+      "USD": 7.033099999999999,
+      "EUR": 8.263,
+      "HKD": 0.90494,
+      "AUD": 4.7061,
+      "CAD": 5.1305
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-30",
+    "rates": {
+      "USD": 7.034800000000001,
+      "EUR": 8.268099999999999,
+      "HKD": 0.90447,
+      "AUD": 4.6986,
+      "CAD": 5.1284
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2025-12-31",
+    "rates": {
+      "USD": 7.0288,
+      "EUR": 8.2355,
+      "HKD": 0.90322,
+      "AUD": 4.6892000000000005,
+      "CAD": 5.1142
+    },
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "date": "2026-01-05",
+    "rates": {
+      "USD": 7.023,
+      "EUR": 8.2027,
+      "HKD": 0.90141,
+      "AUD": 4.6817,
+      "CAD": 5.0945
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-06",
+    "rates": {
+      "USD": 7.0173000000000005,
+      "EUR": 8.1919,
+      "HKD": 0.90161,
+      "AUD": 4.6862,
+      "CAD": 5.0742
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-07",
+    "rates": {
+      "USD": 7.0187,
+      "EUR": 8.1822,
+      "HKD": 0.9013100000000001,
+      "AUD": 4.711,
+      "CAD": 5.0637
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-08",
+    "rates": {
+      "USD": 7.0197,
+      "EUR": 8.1769,
+      "HKD": 0.90146,
+      "AUD": 4.7027,
+      "CAD": 5.0502
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-09",
+    "rates": {
+      "USD": 7.0127999999999995,
+      "EUR": 8.1556,
+      "HKD": 0.89973,
+      "AUD": 4.6825,
+      "CAD": 5.0426
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-12",
+    "rates": {
+      "USD": 7.010800000000001,
+      "EUR": 8.14,
+      "HKD": 0.89959,
+      "AUD": 4.6758999999999995,
+      "CAD": 5.024100000000001
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-13",
+    "rates": {
+      "USD": 7.0103,
+      "EUR": 8.1463,
+      "HKD": 0.89914,
+      "AUD": 4.6827,
+      "CAD": 5.0308
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-14",
+    "rates": {
+      "USD": 7.0120000000000005,
+      "EUR": 8.1423,
+      "HKD": 0.89884,
+      "AUD": 4.6712,
+      "CAD": 5.0328
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-15",
+    "rates": {
+      "USD": 7.0064,
+      "EUR": 8.1312,
+      "HKD": 0.8987999999999999,
+      "AUD": 4.6593,
+      "CAD": 5.0254
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-16",
+    "rates": {
+      "USD": 7.0078,
+      "EUR": 8.1067,
+      "HKD": 0.89877,
+      "AUD": 4.6745,
+      "CAD": 5.0245
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-19",
+    "rates": {
+      "USD": 7.0051,
+      "EUR": 8.1097,
+      "HKD": 0.8982800000000001,
+      "AUD": 4.6637,
+      "CAD": 5.018
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-20",
+    "rates": {
+      "USD": 7.0005999999999995,
+      "EUR": 8.1186,
+      "HKD": 0.89775,
+      "AUD": 4.6739999999999995,
+      "CAD": 5.0219
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-21",
+    "rates": {
+      "USD": 7.0014,
+      "EUR": 8.1745,
+      "HKD": 0.89779,
+      "AUD": 4.6898,
+      "CAD": 5.0365
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-22",
+    "rates": {
+      "USD": 7.001900000000001,
+      "EUR": 8.1537,
+      "HKD": 0.8981999999999999,
+      "AUD": 4.7138,
+      "CAD": 5.0408
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-23",
+    "rates": {
+      "USD": 6.9929,
+      "EUR": 8.19,
+      "HKD": 0.89676,
+      "AUD": 4.7529,
+      "CAD": 5.047
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-26",
+    "rates": {
+      "USD": 6.984299999999999,
+      "EUR": 8.249,
+      "HKD": 0.89594,
+      "AUD": 4.8006,
+      "CAD": 5.0738
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-27",
+    "rates": {
+      "USD": 6.9858,
+      "EUR": 8.2755,
+      "HKD": 0.8959199999999999,
+      "AUD": 4.8135,
+      "CAD": 5.0782
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-28",
+    "rates": {
+      "USD": 6.975499999999999,
+      "EUR": 8.3436,
+      "HKD": 0.8942700000000001,
+      "AUD": 4.845400000000001,
+      "CAD": 5.1016
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-29",
+    "rates": {
+      "USD": 6.9771,
+      "EUR": 8.3349,
+      "HKD": 0.89435,
+      "AUD": 4.9,
+      "CAD": 5.1372
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-01-30",
+    "rates": {
+      "USD": 6.9677999999999995,
+      "EUR": 8.3244,
+      "HKD": 0.89262,
+      "AUD": 4.9019,
+      "CAD": 5.1577
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-02-02",
+    "rates": {
+      "USD": 6.9695,
+      "EUR": 8.2651,
+      "HKD": 0.89249,
+      "AUD": 4.843,
+      "CAD": 5.1098
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-02-03",
+    "rates": {
+      "USD": 6.960800000000001,
+      "EUR": 8.2174,
+      "HKD": 0.89117,
+      "AUD": 4.8441,
+      "CAD": 5.092
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-02-04",
+    "rates": {
+      "USD": 6.9533000000000005,
+      "EUR": 8.2111,
+      "HKD": 0.8897799999999999,
+      "AUD": 4.8751999999999995,
+      "CAD": 5.0933
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-02-05",
+    "rates": {
+      "USD": 6.957000000000001,
+      "EUR": 8.2036,
+      "HKD": 0.89062,
+      "AUD": 4.8637,
+      "CAD": 5.0851
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-02-06",
+    "rates": {
+      "USD": 6.959,
+      "EUR": 8.1923,
+      "HKD": 0.8908,
+      "AUD": 4.8103,
+      "CAD": 5.0725
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-02-09",
+    "rates": {
+      "USD": 6.9523,
+      "EUR": 8.204600000000001,
+      "HKD": 0.88969,
+      "AUD": 4.8748000000000005,
+      "CAD": 5.077
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-02-10",
+    "rates": {
+      "USD": 6.9458,
+      "EUR": 8.2513,
+      "HKD": 0.88882,
+      "AUD": 4.9055,
+      "CAD": 5.1071
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-02-11",
+    "rates": {
+      "USD": 6.9437999999999995,
+      "EUR": 8.2392,
+      "HKD": 0.88825,
+      "AUD": 4.8976999999999995,
+      "CAD": 5.1105
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-02-12",
+    "rates": {
+      "USD": 6.9457,
+      "EUR": 8.225299999999999,
+      "HKD": 0.88881,
+      "AUD": 4.9364,
+      "CAD": 5.1029
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-02-13",
+    "rates": {
+      "USD": 6.9398,
+      "EUR": 8.2195,
+      "HKD": 0.88787,
+      "AUD": 4.9048,
+      "CAD": 5.0865
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-02-24",
+    "rates": {
+      "USD": 6.9414,
+      "EUR": 8.173,
+      "HKD": 0.8877299999999999,
+      "AUD": 4.8902,
+      "CAD": 5.0601
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-02-25",
+    "rates": {
+      "USD": 6.9321,
+      "EUR": 8.1352,
+      "HKD": 0.8861100000000001,
+      "AUD": 4.8732999999999995,
+      "CAD": 5.0387
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-02-26",
+    "rates": {
+      "USD": 6.9228,
+      "EUR": 8.1462,
+      "HKD": 0.88557,
+      "AUD": 4.9024,
+      "CAD": 5.0382
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-02-27",
+    "rates": {
+      "USD": 6.9228,
+      "EUR": 8.120800000000001,
+      "HKD": 0.88484,
+      "AUD": 4.8776,
+      "CAD": 5.0266
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-02",
+    "rates": {
+      "USD": 6.9236,
+      "EUR": 8.1135,
+      "HKD": 0.88518,
+      "AUD": 4.8724,
+      "CAD": 5.0439
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-03",
+    "rates": {
+      "USD": 6.9088,
+      "EUR": 8.0732,
+      "HKD": 0.88327,
+      "AUD": 4.9025,
+      "CAD": 5.0472
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-04",
+    "rates": {
+      "USD": 6.9124,
+      "EUR": 8.0214,
+      "HKD": 0.88574,
+      "AUD": 4.8638,
+      "CAD": 5.0529
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-05",
+    "rates": {
+      "USD": 6.9007000000000005,
+      "EUR": 8.036200000000001,
+      "HKD": 0.88259,
+      "AUD": 4.8855,
+      "CAD": 5.0605
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-06",
+    "rates": {
+      "USD": 6.9025,
+      "EUR": 8.013200000000001,
+      "HKD": 0.88253,
+      "AUD": 4.8415,
+      "CAD": 5.0494
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-09",
+    "rates": {
+      "USD": 6.915800000000001,
+      "EUR": 7.967899999999999,
+      "HKD": 0.88505,
+      "AUD": 4.8208,
+      "CAD": 5.0827
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-10",
+    "rates": {
+      "USD": 6.8982,
+      "EUR": 8.0198,
+      "HKD": 0.88196,
+      "AUD": 4.8765,
+      "CAD": 5.0785
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-11",
+    "rates": {
+      "USD": 6.891699999999999,
+      "EUR": 7.9986,
+      "HKD": 0.88075,
+      "AUD": 4.9036,
+      "CAD": 5.0684
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-12",
+    "rates": {
+      "USD": 6.8959,
+      "EUR": 7.956799999999999,
+      "HKD": 0.88128,
+      "AUD": 4.9158,
+      "CAD": 5.0655
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-13",
+    "rates": {
+      "USD": 6.9007000000000005,
+      "EUR": 7.9402,
+      "HKD": 0.8816299999999999,
+      "AUD": 4.8788,
+      "CAD": 5.0544
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-16",
+    "rates": {
+      "USD": 6.9057,
+      "EUR": 7.896,
+      "HKD": 0.88217,
+      "AUD": 4.8337,
+      "CAD": 5.0356
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-17",
+    "rates": {
+      "USD": 6.896100000000001,
+      "EUR": 7.9238,
+      "HKD": 0.8807299999999999,
+      "AUD": 4.8668000000000005,
+      "CAD": 5.0339
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-18",
+    "rates": {
+      "USD": 6.8909,
+      "EUR": 7.9425,
+      "HKD": 0.8791800000000001,
+      "AUD": 4.8918,
+      "CAD": 5.0266
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-19",
+    "rates": {
+      "USD": 6.8975,
+      "EUR": 7.9083000000000006,
+      "HKD": 0.88006,
+      "AUD": 4.8485000000000005,
+      "CAD": 5.022
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-20",
+    "rates": {
+      "USD": 6.8898,
+      "EUR": 7.9675,
+      "HKD": 0.8791500000000001,
+      "AUD": 4.8729000000000005,
+      "CAD": 5.0105
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-23",
+    "rates": {
+      "USD": 6.9041,
+      "EUR": 7.9676,
+      "HKD": 0.88114,
+      "AUD": 4.8326,
+      "CAD": 5.0275
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-24",
+    "rates": {
+      "USD": 6.894299999999999,
+      "EUR": 7.9940999999999995,
+      "HKD": 0.88015,
+      "AUD": 4.8255,
+      "CAD": 5.0183
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-25",
+    "rates": {
+      "USD": 6.8911,
+      "EUR": 8.0008,
+      "HKD": 0.88092,
+      "AUD": 4.8187,
+      "CAD": 5.0045
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-26",
+    "rates": {
+      "USD": 6.9056,
+      "EUR": 7.9798,
+      "HKD": 0.88357,
+      "AUD": 4.7958,
+      "CAD": 5.0009
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-27",
+    "rates": {
+      "USD": 6.9140999999999995,
+      "EUR": 7.968500000000001,
+      "HKD": 0.88361,
+      "AUD": 4.7607,
+      "CAD": 4.9877
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-30",
+    "rates": {
+      "USD": 6.9223,
+      "EUR": 7.9551,
+      "HKD": 0.88384,
+      "AUD": 4.7419,
+      "CAD": 4.9795
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-03-31",
+    "rates": {
+      "USD": 6.9194,
+      "EUR": 7.9302,
+      "HKD": 0.88295,
+      "AUD": 4.7382,
+      "CAD": 4.9684
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-01",
+    "rates": {
+      "USD": 6.9025,
+      "EUR": 7.980599999999999,
+      "HKD": 0.8806499999999999,
+      "AUD": 4.7649,
+      "CAD": 4.9582
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-02",
+    "rates": {
+      "USD": 6.888,
+      "EUR": 7.98,
+      "HKD": 0.8787600000000001,
+      "AUD": 4.7653,
+      "CAD": 4.9592
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-03",
+    "rates": {
+      "USD": 6.8929,
+      "EUR": 7.9517999999999995,
+      "HKD": 0.87945,
+      "AUD": 4.7619,
+      "CAD": 4.9497
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-07",
+    "rates": {
+      "USD": 6.8854,
+      "EUR": 7.9398,
+      "HKD": 0.87858,
+      "AUD": 4.7584,
+      "CAD": 4.9454
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-08",
+    "rates": {
+      "USD": 6.867999999999999,
+      "EUR": 7.999,
+      "HKD": 0.87652,
+      "AUD": 4.8349,
+      "CAD": 4.9456
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-09",
+    "rates": {
+      "USD": 6.8649000000000004,
+      "EUR": 7.9754,
+      "HKD": 0.87651,
+      "AUD": 4.8178,
+      "CAD": 4.9402
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-10",
+    "rates": {
+      "USD": 6.865399999999999,
+      "EUR": 8.003,
+      "HKD": 0.87641,
+      "AUD": 4.841600000000001,
+      "CAD": 4.9507
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-13",
+    "rates": {
+      "USD": 6.8657,
+      "EUR": 8.0014,
+      "HKD": 0.87646,
+      "AUD": 4.8105,
+      "CAD": 4.9384
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-14",
+    "rates": {
+      "USD": 6.859299999999999,
+      "EUR": 8.0456,
+      "HKD": 0.87579,
+      "AUD": 4.8501,
+      "CAD": 4.9572
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-15",
+    "rates": {
+      "USD": 6.8582,
+      "EUR": 8.059800000000001,
+      "HKD": 0.8754000000000001,
+      "AUD": 4.8693,
+      "CAD": 4.9603
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-16",
+    "rates": {
+      "USD": 6.861599999999999,
+      "EUR": 8.0724,
+      "HKD": 0.87629,
+      "AUD": 4.904100000000001,
+      "CAD": 4.9773000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-17",
+    "rates": {
+      "USD": 6.8622000000000005,
+      "EUR": 8.0618,
+      "HKD": 0.87697,
+      "AUD": 4.9005,
+      "CAD": 4.9923
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-20",
+    "rates": {
+      "USD": 6.8648,
+      "EUR": 8.0402,
+      "HKD": 0.87663,
+      "AUD": 4.8891,
+      "CAD": 4.9931
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-21",
+    "rates": {
+      "USD": 6.859400000000001,
+      "EUR": 8.0565,
+      "HKD": 0.87588,
+      "AUD": 4.9038,
+      "CAD": 5.0084
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-22",
+    "rates": {
+      "USD": 6.8635,
+      "EUR": 8.036200000000001,
+      "HKD": 0.8764,
+      "AUD": 4.8966,
+      "CAD": 5.0081999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-23",
+    "rates": {
+      "USD": 6.865,
+      "EUR": 8.0178,
+      "HKD": 0.8764799999999999,
+      "AUD": 4.9032,
+      "CAD": 5.0079
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-24",
+    "rates": {
+      "USD": 6.8674,
+      "EUR": 8.0079,
+      "HKD": 0.87666,
+      "AUD": 4.8884,
+      "CAD": 5.0028
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-27",
+    "rates": {
+      "USD": 6.8579,
+      "EUR": 8.0173,
+      "HKD": 0.87536,
+      "AUD": 4.890899999999999,
+      "CAD": 5.0036000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-28",
+    "rates": {
+      "USD": 6.8589,
+      "EUR": 8.0207,
+      "HKD": 0.8751399999999999,
+      "AUD": 4.9177,
+      "CAD": 5.0215
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-29",
+    "rates": {
+      "USD": 6.8608,
+      "EUR": 8.0226,
+      "HKD": 0.87563,
+      "AUD": 4.9191,
+      "CAD": 5.0038
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-04-30",
+    "rates": {
+      "USD": 6.8628,
+      "EUR": 8.005700000000001,
+      "HKD": 0.87581,
+      "AUD": 4.8824000000000005,
+      "CAD": 5.008500000000001
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-06",
+    "rates": {
+      "USD": 6.8562,
+      "EUR": 8.009400000000001,
+      "HKD": 0.87504,
+      "AUD": 4.9245,
+      "CAD": 5.0224
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-07",
+    "rates": {
+      "USD": 6.8487,
+      "EUR": 8.0251,
+      "HKD": 0.8741500000000001,
+      "AUD": 4.9401,
+      "CAD": 5.007
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-08",
+    "rates": {
+      "USD": 6.8502,
+      "EUR": 8.0139,
+      "HKD": 0.8746299999999999,
+      "AUD": 4.9232,
+      "CAD": 4.9985
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-11",
+    "rates": {
+      "USD": 6.846699999999999,
+      "EUR": 8.025599999999999,
+      "HKD": 0.87468,
+      "AUD": 4.937,
+      "CAD": 4.9843
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-12",
+    "rates": {
+      "USD": 6.8426,
+      "EUR": 8.0329,
+      "HKD": 0.87393,
+      "AUD": 4.9413,
+      "CAD": 4.9838
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-13",
+    "rates": {
+      "USD": 6.8431,
+      "EUR": 8.0039,
+      "HKD": 0.87408,
+      "AUD": 4.9366,
+      "CAD": 4.9773000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-14",
+    "rates": {
+      "USD": 6.8401,
+      "EUR": 7.986000000000001,
+      "HKD": 0.87363,
+      "AUD": 4.9458,
+      "CAD": 4.971
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-15",
+    "rates": {
+      "USD": 6.8415,
+      "EUR": 7.9534,
+      "HKD": 0.87343,
+      "AUD": 4.9244,
+      "CAD": 4.9687
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-18",
+    "rates": {
+      "USD": 6.843500000000001,
+      "EUR": 7.929500000000001,
+      "HKD": 0.87408,
+      "AUD": 4.8721,
+      "CAD": 4.9608
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-19",
+    "rates": {
+      "USD": 6.8375,
+      "EUR": 7.9437,
+      "HKD": 0.87318,
+      "AUD": 4.8864,
+      "CAD": 4.959
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-20",
+    "rates": {
+      "USD": 6.839700000000001,
+      "EUR": 7.9207,
+      "HKD": 0.87306,
+      "AUD": 4.8498,
+      "CAD": 4.9629
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-21",
+    "rates": {
+      "USD": 6.8349,
+      "EUR": 7.9236,
+      "HKD": 0.87267,
+      "AUD": 4.8712,
+      "CAD": 4.9544999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-22",
+    "rates": {
+      "USD": 6.8373,
+      "EUR": 7.9193,
+      "HKD": 0.87261,
+      "AUD": 4.8735,
+      "CAD": 4.9468
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-25",
+    "rates": {
+      "USD": 6.831799999999999,
+      "EUR": 7.9297,
+      "HKD": 0.87208,
+      "AUD": 4.875,
+      "CAD": 4.9322
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-26",
+    "rates": {
+      "USD": 6.8288,
+      "EUR": 7.9233,
+      "HKD": 0.87155,
+      "AUD": 4.8811,
+      "CAD": 4.9288
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-27",
+    "rates": {
+      "USD": 6.8290999999999995,
+      "EUR": 7.9234,
+      "HKD": 0.87151,
+      "AUD": 4.8825,
+      "CAD": 4.9293000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-28",
+    "rates": {
+      "USD": 6.824,
+      "EUR": 7.912100000000001,
+      "HKD": 0.87115,
+      "AUD": 4.8584,
+      "CAD": 4.916
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-05-29",
+    "rates": {
+      "USD": 6.8176,
+      "EUR": 7.916,
+      "HKD": 0.87029,
+      "AUD": 4.8641000000000005,
+      "CAD": 4.9257
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-01",
+    "rates": {
+      "USD": 6.8167,
+      "EUR": 7.9122,
+      "HKD": 0.8698600000000001,
+      "AUD": 4.8759,
+      "CAD": 4.9188
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-02",
+    "rates": {
+      "USD": 6.8187,
+      "EUR": 7.9068,
+      "HKD": 0.8699800000000001,
+      "AUD": 4.8681,
+      "CAD": 4.9081
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-03",
+    "rates": {
+      "USD": 6.8184000000000005,
+      "EUR": 7.899,
+      "HKD": 0.8700100000000001,
+      "AUD": 4.875,
+      "CAD": 4.906499999999999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-04",
+    "rates": {
+      "USD": 6.8203,
+      "EUR": 7.892,
+      "HKD": 0.87033,
+      "AUD": 4.847300000000001,
+      "CAD": 4.8918
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-05",
+    "rates": {
+      "USD": 6.8157000000000005,
+      "EUR": 7.891900000000001,
+      "HKD": 0.87005,
+      "AUD": 4.8457,
+      "CAD": 4.8843
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-08",
+    "rates": {
+      "USD": 6.8198,
+      "EUR": 7.8476,
+      "HKD": 0.87048,
+      "AUD": 4.7970999999999995,
+      "CAD": 4.880199999999999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-09",
+    "rates": {
+      "USD": 6.8147,
+      "EUR": 7.84,
+      "HKD": 0.86957,
+      "AUD": 4.7863,
+      "CAD": 4.8701
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-10",
+    "rates": {
+      "USD": 6.813,
+      "EUR": 7.8392,
+      "HKD": 0.8693500000000001,
+      "AUD": 4.7685,
+      "CAD": 4.8669
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-11",
+    "rates": {
+      "USD": 6.815,
+      "EUR": 7.8425,
+      "HKD": 0.8697499999999999,
+      "AUD": 4.7556,
+      "CAD": 4.8726
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-12",
+    "rates": {
+      "USD": 6.8109,
+      "EUR": 7.8576,
+      "HKD": 0.86926,
+      "AUD": 4.7806999999999995,
+      "CAD": 4.8559
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-15",
+    "rates": {
+      "USD": 6.8088,
+      "EUR": 7.8686,
+      "HKD": 0.86897,
+      "AUD": 4.7949,
+      "CAD": 4.8525
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-16",
+    "rates": {
+      "USD": 6.8108,
+      "EUR": 7.8636,
+      "HKD": 0.86932,
+      "AUD": 4.7961,
+      "CAD": 4.8465
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-17",
+    "rates": {
+      "USD": 6.8096000000000005,
+      "EUR": 7.8776,
+      "HKD": 0.86945,
+      "AUD": 4.7943999999999996,
+      "CAD": 4.845
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-18",
+    "rates": {
+      "USD": 6.813,
+      "EUR": 7.8174,
+      "HKD": 0.8694799999999999,
+      "AUD": 4.7702,
+      "CAD": 4.8168
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-22",
+    "rates": {
+      "USD": 6.815,
+      "EUR": 7.7886,
+      "HKD": 0.8695499999999999,
+      "AUD": 4.7589999999999995,
+      "CAD": 4.7915
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-23",
+    "rates": {
+      "USD": 6.8171,
+      "EUR": 7.7654,
+      "HKD": 0.86953,
+      "AUD": 4.7541,
+      "CAD": 4.7989999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-24",
+    "rates": {
+      "USD": 6.819500000000001,
+      "EUR": 7.7434,
+      "HKD": 0.8697499999999999,
+      "AUD": 4.7046,
+      "CAD": 4.787
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-25",
+    "rates": {
+      "USD": 6.8209,
+      "EUR": 7.7349,
+      "HKD": 0.87012,
+      "AUD": 4.6992,
+      "CAD": 4.785299999999999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-26",
+    "rates": {
+      "USD": 6.816599999999999,
+      "EUR": 7.7405,
+      "HKD": 0.86942,
+      "AUD": 4.7021,
+      "CAD": 4.7954
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-29",
+    "rates": {
+      "USD": 6.8175,
+      "EUR": 7.7564,
+      "HKD": 0.86919,
+      "AUD": 4.6955,
+      "CAD": 4.8004
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-06-30",
+    "rates": {
+      "USD": 6.8109,
+      "EUR": 7.7671,
+      "HKD": 0.86855,
+      "AUD": 4.680400000000001,
+      "CAD": 4.7847
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-01",
+    "rates": {
+      "USD": 6.806699999999999,
+      "EUR": 7.7574000000000005,
+      "HKD": 0.8678400000000001,
+      "AUD": 4.6987,
+      "CAD": 4.7842
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-02",
+    "rates": {
+      "USD": 6.8088,
+      "EUR": 7.7362,
+      "HKD": 0.86804,
+      "AUD": 4.685,
+      "CAD": 4.7811
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-03",
+    "rates": {
+      "USD": 6.8047,
+      "EUR": 7.7609,
+      "HKD": 0.8675400000000001,
+      "AUD": 4.6964,
+      "CAD": 4.7857
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-06",
+    "rates": {
+      "USD": 6.8065999999999995,
+      "EUR": 7.7708,
+      "HKD": 0.8678100000000001,
+      "AUD": 4.712,
+      "CAD": 4.7825
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-07",
+    "rates": {
+      "USD": 6.8054,
+      "EUR": 7.7756,
+      "HKD": 0.86776,
+      "AUD": 4.7265,
+      "CAD": 4.7814
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-08",
+    "rates": {
+      "USD": 6.8077,
+      "EUR": 7.7614,
+      "HKD": 0.8680599999999999,
+      "AUD": 4.7142,
+      "CAD": 4.7916
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-09",
+    "rates": {
+      "USD": 6.8036,
+      "EUR": 7.7696000000000005,
+      "HKD": 0.86791,
+      "AUD": 4.715,
+      "CAD": 4.7999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-10",
+    "rates": {
+      "USD": 6.7989,
+      "EUR": 7.7712,
+      "HKD": 0.8675400000000001,
+      "AUD": 4.7173,
+      "CAD": 4.797
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-13",
+    "rates": {
+      "USD": 6.7972,
+      "EUR": 7.74,
+      "HKD": 0.86693,
+      "AUD": 4.7128,
+      "CAD": 4.7934
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-14",
+    "rates": {
+      "USD": 6.7989999999999995,
+      "EUR": 7.7367,
+      "HKD": 0.8674599999999999,
+      "AUD": 4.701499999999999,
+      "CAD": 4.8016000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-15",
+    "rates": {
+      "USD": 6.791,
+      "EUR": 7.749099999999999,
+      "HKD": 0.8664700000000001,
+      "AUD": 4.7306,
+      "CAD": 4.8233999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-16",
+    "rates": {
+      "USD": 6.790900000000001,
+      "EUR": 7.769,
+      "HKD": 0.8663,
+      "AUD": 4.7446,
+      "CAD": 4.8236
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-17",
+    "rates": {
+      "USD": 6.7934,
+      "EUR": 7.7631,
+      "HKD": 0.8664799999999999,
+      "AUD": 4.7463,
+      "CAD": 4.831
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-20",
+    "rates": {
+      "USD": 6.7948,
+      "EUR": 7.757000000000001,
+      "HKD": 0.86669,
+      "AUD": 4.7364999999999995,
+      "CAD": 4.8415
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-21",
+    "rates": {
+      "USD": 6.7917,
+      "EUR": 7.7418,
+      "HKD": 0.86628,
+      "AUD": 4.7468,
+      "CAD": 4.8176
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-22",
+    "rates": {
+      "USD": 6.7933,
+      "EUR": 7.734500000000001,
+      "HKD": 0.8663599999999999,
+      "AUD": 4.7476,
+      "CAD": 4.8066
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-23",
+    "rates": {
+      "USD": 6.7905999999999995,
+      "EUR": 7.7395000000000005,
+      "HKD": 0.86616,
+      "AUD": 4.7401,
+      "CAD": 4.8136
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-24",
+    "rates": {
+      "USD": 6.7939,
+      "EUR": 7.7237,
+      "HKD": 0.86637,
+      "AUD": 4.7304,
+      "CAD": 4.8187999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-27",
+    "rates": {
+      "USD": 6.7911,
+      "EUR": 7.726699999999999,
+      "HKD": 0.86601,
+      "AUD": 4.74,
+      "CAD": 4.8113
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-28",
+    "rates": {
+      "USD": 6.7928,
+      "EUR": 7.711900000000001,
+      "HKD": 0.86627,
+      "AUD": 4.738,
+      "CAD": 4.8012
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-29",
+    "rates": {
+      "USD": 6.7899,
+      "EUR": 7.7175,
+      "HKD": 0.8658899999999999,
+      "AUD": 4.7269,
+      "CAD": 4.8034
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-30",
+    "rates": {
+      "USD": 6.789199999999999,
+      "EUR": 7.7613,
+      "HKD": 0.8657299999999999,
+      "AUD": 4.7084,
+      "CAD": 4.819599999999999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-07-31",
+    "rates": {
+      "USD": 6.7894000000000005,
+      "EUR": 7.7886,
+      "HKD": 0.86559,
+      "AUD": 4.7441,
+      "CAD": 4.8206
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-03",
+    "rates": {
+      "USD": 6.7898000000000005,
+      "EUR": 7.806799999999999,
+      "HKD": 0.86587,
+      "AUD": 4.7608,
+      "CAD": 4.8222000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-04",
+    "rates": {
+      "USD": 6.7917,
+      "EUR": 7.7986,
+      "HKD": 0.86603,
+      "AUD": 4.7419,
+      "CAD": 4.8224
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-05",
+    "rates": {
+      "USD": 6.7889,
+      "EUR": 7.8059,
+      "HKD": 0.86562,
+      "AUD": 4.7694,
+      "CAD": 4.8095
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-06",
+    "rates": {
+      "USD": 6.7895,
+      "EUR": 7.8197,
+      "HKD": 0.8655700000000001,
+      "AUD": 4.7739,
+      "CAD": 4.8276
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-07",
+    "rates": {
+      "USD": 6.7904,
+      "EUR": 7.806699999999999,
+      "HKD": 0.8656,
+      "AUD": 4.7635000000000005,
+      "CAD": 4.8332
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-10",
+    "rates": {
+      "USD": 6.7884,
+      "EUR": 7.8171,
+      "HKD": 0.86536,
+      "AUD": 4.7757,
+      "CAD": 4.8453
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-11",
+    "rates": {
+      "USD": 6.79,
+      "EUR": 7.8153,
+      "HKD": 0.8654999999999999,
+      "AUD": 4.7764,
+      "CAD": 4.855
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-12",
+    "rates": {
+      "USD": 6.788200000000001,
+      "EUR": 7.809500000000001,
+      "HKD": 0.86515,
+      "AUD": 4.7793,
+      "CAD": 4.8574
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-13",
+    "rates": {
+      "USD": 6.7888,
+      "EUR": 7.8014,
+      "HKD": 0.8651800000000001,
+      "AUD": 4.7797,
+      "CAD": 4.8526
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-14",
+    "rates": {
+      "USD": 6.7878,
+      "EUR": 7.801699999999999,
+      "HKD": 0.865,
+      "AUD": 4.777,
+      "CAD": 4.853899999999999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-17",
+    "rates": {
+      "USD": 6.7873,
+      "EUR": 7.8288,
+      "HKD": 0.86496,
+      "AUD": 4.7929,
+      "CAD": 4.8729000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-18",
+    "rates": {
+      "USD": 6.7905,
+      "EUR": 7.8378,
+      "HKD": 0.86559,
+      "AUD": 4.8091,
+      "CAD": 4.8766
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-19",
+    "rates": {
+      "USD": 6.785399999999999,
+      "EUR": 7.8328,
+      "HKD": 0.8650199999999999,
+      "AUD": 4.7915,
+      "CAD": 4.8658
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-20",
+    "rates": {
+      "USD": 6.7808,
+      "EUR": 7.8815,
+      "HKD": 0.86476,
+      "AUD": 4.8041,
+      "CAD": 4.8839999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-21",
+    "rates": {
+      "USD": 6.7817,
+      "EUR": 7.890599999999999,
+      "HKD": 0.86466,
+      "AUD": 4.8058,
+      "CAD": 4.8966
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-24",
+    "rates": {
+      "USD": 6.7841,
+      "EUR": 7.8863,
+      "HKD": 0.86542,
+      "AUD": 4.8395,
+      "CAD": 4.8919
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-25",
+    "rates": {
+      "USD": 6.7852,
+      "EUR": 7.879099999999999,
+      "HKD": 0.86587,
+      "AUD": 4.8302,
+      "CAD": 4.8757
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-26",
+    "rates": {
+      "USD": 6.7829,
+      "EUR": 7.880700000000001,
+      "HKD": 0.8652299999999999,
+      "AUD": 4.8351,
+      "CAD": 4.8744
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-27",
+    "rates": {
+      "USD": 6.784,
+      "EUR": 7.8739,
+      "HKD": 0.86535,
+      "AUD": 4.8488,
+      "CAD": 4.8652
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-28",
+    "rates": {
+      "USD": 6.7811,
+      "EUR": 7.8683000000000005,
+      "HKD": 0.8649800000000001,
+      "AUD": 4.855,
+      "CAD": 4.8716
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-08-31",
+    "rates": {
+      "USD": 6.7828,
+      "EUR": 7.8344000000000005,
+      "HKD": 0.8651000000000001,
+      "AUD": 4.841,
+      "CAD": 4.86
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-01",
+    "rates": {
+      "USD": 6.7809,
+      "EUR": 7.840599999999999,
+      "HKD": 0.8649800000000001,
+      "AUD": 4.8373,
+      "CAD": 4.8687000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-02",
+    "rates": {
+      "USD": 6.7829,
+      "EUR": 7.8267,
+      "HKD": 0.86497,
+      "AUD": 4.8246,
+      "CAD": 4.857200000000001
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-03",
+    "rates": {
+      "USD": 6.7807,
+      "EUR": 7.8208,
+      "HKD": 0.86476,
+      "AUD": 4.8344,
+      "CAD": 4.8716
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-04",
+    "rates": {
+      "USD": 6.7787,
+      "EUR": 7.839700000000001,
+      "HKD": 0.86458,
+      "AUD": 4.8487,
+      "CAD": 4.8849
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-07",
+    "rates": {
+      "USD": 6.7795000000000005,
+      "EUR": 7.8337,
+      "HKD": 0.86465,
+      "AUD": 4.853899999999999,
+      "CAD": 4.8713
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-08",
+    "rates": {
+      "USD": 6.780399999999999,
+      "EUR": 7.841900000000001,
+      "HKD": 0.86482,
+      "AUD": 4.8616,
+      "CAD": 4.8809
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-09",
+    "rates": {
+      "USD": 6.7769,
+      "EUR": 7.839700000000001,
+      "HKD": 0.8641800000000001,
+      "AUD": 4.861000000000001,
+      "CAD": 4.8867
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-10",
+    "rates": {
+      "USD": 6.776599999999999,
+      "EUR": 7.844600000000001,
+      "HKD": 0.86413,
+      "AUD": 4.8613,
+      "CAD": 4.881600000000001
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-11",
+    "rates": {
+      "USD": 6.774299999999999,
+      "EUR": 7.8366999999999996,
+      "HKD": 0.86384,
+      "AUD": 4.833,
+      "CAD": 4.8751
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-14",
+    "rates": {
+      "USD": 6.7698,
+      "EUR": 7.8149,
+      "HKD": 0.8632500000000001,
+      "AUD": 4.8231,
+      "CAD": 4.8594
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-15",
+    "rates": {
+      "USD": 6.767,
+      "EUR": 7.7811,
+      "HKD": 0.8626999999999999,
+      "AUD": 4.8091,
+      "CAD": 4.8453
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-16",
+    "rates": {
+      "USD": 6.7627999999999995,
+      "EUR": 7.7762,
+      "HKD": 0.8621,
+      "AUD": 4.8043000000000005,
+      "CAD": 4.8391
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-17",
+    "rates": {
+      "USD": 6.757999999999999,
+      "EUR": 7.735,
+      "HKD": 0.86154,
+      "AUD": 4.7841000000000005,
+      "CAD": 4.819599999999999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-18",
+    "rates": {
+      "USD": 6.7521,
+      "EUR": 7.725700000000001,
+      "HKD": 0.8606199999999999,
+      "AUD": 4.7860000000000005,
+      "CAD": 4.8088
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-21",
+    "rates": {
+      "USD": 6.7487,
+      "EUR": 7.7192,
+      "HKD": 0.8602500000000001,
+      "AUD": 4.7891,
+      "CAD": 4.8023
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-22",
+    "rates": {
+      "USD": 6.745900000000001,
+      "EUR": 7.705900000000001,
+      "HKD": 0.8597400000000001,
+      "AUD": 4.785,
+      "CAD": 4.7871
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-23",
+    "rates": {
+      "USD": 6.7467999999999995,
+      "EUR": 7.6935,
+      "HKD": 0.86015,
+      "AUD": 4.7795,
+      "CAD": 4.7756
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-24",
+    "rates": {
+      "USD": 6.7489,
+      "EUR": 7.663099999999999,
+      "HKD": 0.86054,
+      "AUD": 4.7387,
+      "CAD": 4.7735
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-28",
+    "rates": {
+      "USD": 6.7399000000000004,
+      "EUR": 7.6564,
+      "HKD": 0.85923,
+      "AUD": 4.7181999999999995,
+      "CAD": 4.751
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-29",
+    "rates": {
+      "USD": 6.7411,
+      "EUR": 7.649400000000001,
+      "HKD": 0.8593500000000001,
+      "AUD": 4.7197000000000005,
+      "CAD": 4.7449
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "date": "2026-09-30",
+    "rates": {
+      "USD": 6.7351,
+      "EUR": 7.6215,
+      "HKD": 0.85842,
+      "AUD": 4.6959,
+      "CAD": 4.734100000000001
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "Data": [
+    {
+      "FUNDCODE": "968174",
+      "TITLE": "关于东方汇理香港组合-创新动力股票基金采用摆动定价调整机制及修改基金文件的公告",
+      "ShortTitle": "东方汇理创新动力股票基金非对冲分派",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-09-28T00:00:00",
+      "PUBLISHDATEDesc": "2026-09-28",
+      "ATTACHTYPE": "0",
+      "ID": "AN202609281829947956"
+    },
+    {
+      "FUNDCODE": "968174",
+      "TITLE": "关于东方汇理香港组合-创新动力股票基金修改基金文件的公告",
+      "ShortTitle": "东方汇理创新动力股票基金非对冲分派",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-06-29T00:00:00",
+      "PUBLISHDATEDesc": "2026-06-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202606291826522769"
+    },
+    {
+      "FUNDCODE": "968174",
+      "TITLE": "东方汇理创新动力股票基金：2025其他",
+      "ShortTitle": "东方汇理创新动力股票基金非对冲分派",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2025-05-27T00:00:00",
+      "PUBLISHDATEDesc": "2025-05-27",
+      "ATTACHTYPE": "0",
+      "ID": "AN202505271679923396"
+    },
+    {
+      "FUNDCODE": "968174",
+      "TITLE": "东方汇理创新动力股票基金：2025其他",
+      "ShortTitle": "东方汇理创新动力股票基金非对冲分派",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2025-04-21T00:00:00",
+      "PUBLISHDATEDesc": "2025-04-21",
+      "ATTACHTYPE": "0",
+      "ID": "AN202504211659931282"
+    },
+    {
+      "FUNDCODE": "968174",
+      "TITLE": "关于东方汇理香港组合-创新动力股票基金修改销售文件及增加在内地销售的份额类别的公告",
+      "ShortTitle": "东方汇理创新动力股票基金非对冲分派",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2025-04-10T00:00:00",
+      "PUBLISHDATEDesc": "2025-04-10",
+      "ATTACHTYPE": "0",
+      "ID": "AN202504101653977312"
+    }
+  ],
+  "ErrCode": 0,
+  "ErrMsg": null,
+  "TotalCount": 5,
+  "Expansion": 6,
+  "PageSize": 100,
+  "PageIndex": 1
+}

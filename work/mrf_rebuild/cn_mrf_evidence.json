@@ -1,0 +1,27 @@
+{
+  "screen_page": "https://www.morningstar.cn/page.html#/wmc",
+  "javascript_url": "https://www.morningstar.cn/www-assets/wmc-D5if99t5.js",
+  "observed_at": "2026-11-09",
+  "filter_key": "categoryTypes",
+  "filter_value": "mrf",
+  "filter_label": "北上互认基金",
+  "filter_definition": "符合《香港互认基金管理规定》，经中国证监会批准，在内地公开销售的于香港设立、运作和公开销售的单位信托、互惠基金或者其他形式的集体投资计划。",
+  "definition_evidence": "label:`北上互认基金`,value:`mrf`,selected:!0,comment:`符合《香港互认基金管理规定》，经中国证监会批准，在内地公开销售的于香港设立、运作和公开销售的单位信托、互惠基金或者其他形式的集体投资计划。`},{label:`跨境理财通`,value:`crossBorder`,selected:!1,comment:`“粤港澳大湾区跨境理财通”（跨境理财",
+  "body_construction_evidence": "l,globalCategoryId:d.fundTypeChildrenVal,inceptionDate:d.establishVal,fundSize:d.fundSizeVal,firmName:d.companyVal,inc:d.incVal,currencyHedged:d.currencyHedgVal,baseCurrencyId:d.currenciesVal,rating3Year:N(),rating5Year:F(),totalRisk:d.riskLevelsVal,categoryTypes:M(),keyword:d.fundName?d.fundName.trim():``};C(e),a(`updateFunds`,e)",
+  "category_values_evidence": "M=()=>d.categoryTypes.reduce((e,t,n)=>(t.selected&&(e&&(e+=`,`),e+=t.value),e),``),N=()=>d.threeYearRatings.reduce((e,t,n)=>(t.selected&&(e&&(e+=`,`),e+=t.level),e),``)",
+  "api_call_evidence": "nc e=>{let t=R(e);if(Object.keys(t).length===0)return;let r=await M(`/cn-api/es/global-fund?size=10000`,{method:`post`,data:t});r.error?W(r.error):r.data&&(n.globalData=r.data,U(),K())},R=e=>{let t={...e};for(let e in t)t[e]===`ALL`&&(t[e]=``);return t},z=()=>{C()},U=()=>{P(),N(),n.globalData.forEach(e=>{if(e&&typeof e==`object`){let t=n.currenciesMa",
+  "mapping_url": "https://www.morningstar.cn/cn-api/es/global-fund-mapping",
+  "full_query_url": "https://www.morningstar.cn/cn-api/es/global-fund?size=10000",
+  "request_body": {
+    "categoryTypes": "mrf"
+  },
+  "unauthenticated_request_succeeded": true,
+  "raw_response_filename": "cn_mrf_response.json",
+  "row_count": 185,
+  "unique_secid_count": 185,
+  "limitations": [
+    "This is Morningstar China MRF-labeled data as queried. Website response does not expose regulatory validity status or current registration date.",
+    "The website response fundSize has no observation date, so the raw field needs dated asset data from the plugin for selected asset reporting.",
+    "MRF lists share classes, not distinct portfolios. FundID is not included and must be retrieved separately."
+  ]
+}
