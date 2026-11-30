@@ -1,0 +1,730 @@
+{
+  "Data": [
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币：2026招募说明书",
+      "ShortTitle": "中银香港环球股票基金A类-人民币单位",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2026-09-30T00:00:00",
+      "PUBLISHDATEDesc": "2026-09-30",
+      "ATTACHTYPE": "0",
+      "ID": "AN202609301830019346"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币：2026产品资料概要",
+      "ShortTitle": "中银香港环球股票基金A类-人民币单位",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2026-09-30T00:00:00",
+      "PUBLISHDATEDesc": "2026-09-30",
+      "ATTACHTYPE": "0",
+      "ID": "AN202609301830019345"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币（对冲）：2026产品资料概要",
+      "ShortTitle": "中银香港环球股票基金A类-人民币单位",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2026-09-30T00:00:00",
+      "PUBLISHDATEDesc": "2026-09-30",
+      "ATTACHTYPE": "0",
+      "ID": "AN202609301830019344"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币（对冲）：2026招募说明书",
+      "ShortTitle": "中银香港环球股票基金A类-人民币单位",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2026-09-30T00:00:00",
+      "PUBLISHDATEDesc": "2026-09-30",
+      "ATTACHTYPE": "0",
+      "ID": "AN202609301830019342"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金_关于开通份额转换业务并更新招募说明书及产品资料概要的公告",
+      "ShortTitle": "中银香港环球股票基金A类-人民币单位",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2026-09-24T00:00:00",
+      "PUBLISHDATEDesc": "2026-09-24",
+      "ATTACHTYPE": "0",
+      "ID": "AN202609241829834326"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币（对冲）：2026招募说明书",
+      "ShortTitle": "中银香港环球股票基金A类-人民币单位",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2026-08-27T00:00:00",
+      "PUBLISHDATEDesc": "2026-08-27",
+      "ATTACHTYPE": "0",
+      "ID": "AN202608271828516173"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币：2026招募说明书",
+      "ShortTitle": "中银香港环球股票基金A类-人民币单位",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2026-08-27T00:00:00",
+      "PUBLISHDATEDesc": "2026-08-27",
+      "ATTACHTYPE": "0",
+      "ID": "AN202608271828516172"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币：2026招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2026-07-10T00:00:00",
+      "PUBLISHDATEDesc": "2026-07-10",
+      "ATTACHTYPE": "0",
+      "ID": "AN202607101826860770"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币：2026产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2026-06-23T00:00:00",
+      "PUBLISHDATEDesc": "2026-06-23",
+      "ATTACHTYPE": "0",
+      "ID": "AN202606231823760684"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币：2026招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2026-06-23T00:00:00",
+      "PUBLISHDATEDesc": "2026-06-23",
+      "ATTACHTYPE": "0",
+      "ID": "AN202606231823760683"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币（对冲）：2026招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2026-06-23T00:00:00",
+      "PUBLISHDATEDesc": "2026-06-23",
+      "ATTACHTYPE": "0",
+      "ID": "AN202606231823760681"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币（对冲）：2026产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2026-06-23T00:00:00",
+      "PUBLISHDATEDesc": "2026-06-23",
+      "ATTACHTYPE": "0",
+      "ID": "AN202606231823760678"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币（对冲）：2026产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2026-04-29T00:00:00",
+      "PUBLISHDATEDesc": "2026-04-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202604291821725239"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币：2026产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2026-04-29T00:00:00",
+      "PUBLISHDATEDesc": "2026-04-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202604291821725238"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币：2026招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2026-04-28T00:00:00",
+      "PUBLISHDATEDesc": "2026-04-28",
+      "ATTACHTYPE": "0",
+      "ID": "AN202604281821660756"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币（对冲）：2026招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2026-04-28T00:00:00",
+      "PUBLISHDATEDesc": "2026-04-28",
+      "ATTACHTYPE": "0",
+      "ID": "AN202604281821660755"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币（对冲）：2026产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2026-03-05T00:00:00",
+      "PUBLISHDATEDesc": "2026-03-05",
+      "ATTACHTYPE": "0",
+      "ID": "AN202603051820288008"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币（对冲）：2026招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2026-03-05T00:00:00",
+      "PUBLISHDATEDesc": "2026-03-05",
+      "ATTACHTYPE": "0",
+      "ID": "AN202603051820288006"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币：2026产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2026-03-05T00:00:00",
+      "PUBLISHDATEDesc": "2026-03-05",
+      "ATTACHTYPE": "0",
+      "ID": "AN202603051820288005"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币：2026招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2026-03-05T00:00:00",
+      "PUBLISHDATEDesc": "2026-03-05",
+      "ATTACHTYPE": "0",
+      "ID": "AN202603051820288003"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A-人民币：2025年招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2025-12-25T00:00:00",
+      "PUBLISHDATEDesc": "2025-12-25",
+      "ATTACHTYPE": "0",
+      "ID": "AN202512251807694951"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币：2025产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2025-12-25T00:00:00",
+      "PUBLISHDATEDesc": "2025-12-25",
+      "ATTACHTYPE": "0",
+      "ID": "AN202512251807694950"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币（对冲）：2025产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2025-12-24T00:00:00",
+      "PUBLISHDATEDesc": "2025-12-24",
+      "ATTACHTYPE": "0",
+      "ID": "AN202512241807266991"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币（对冲）：2025招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2025-12-24T00:00:00",
+      "PUBLISHDATEDesc": "2025-12-24",
+      "ATTACHTYPE": "0",
+      "ID": "AN202512241807237757"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A—人民币（对冲）：2025信托契约/公司章程",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,7",
+      "PUBLISHDATE": "2025-12-24T00:00:00",
+      "PUBLISHDATEDesc": "2025-12-24",
+      "ATTACHTYPE": "0",
+      "ID": "AN202512241807237755"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票A人民币（对冲）产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2025-12-24T00:00:00",
+      "PUBLISHDATEDesc": "2025-12-24",
+      "ATTACHTYPE": "0",
+      "ID": "AN202512241807207388"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金：2025产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2025-12-18T00:00:00",
+      "PUBLISHDATEDesc": "2025-12-18",
+      "ATTACHTYPE": "0",
+      "ID": "AN202512181802875597"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金：2025招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2025-12-17T00:00:00",
+      "PUBLISHDATEDesc": "2025-12-17",
+      "ATTACHTYPE": "0",
+      "ID": "AN202512171802172453"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金：2025招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2025-11-18T00:00:00",
+      "PUBLISHDATEDesc": "2025-11-18",
+      "ATTACHTYPE": "0",
+      "ID": "AN202511181783503093"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金：2025招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2025-09-04T00:00:00",
+      "PUBLISHDATEDesc": "2025-09-04",
+      "ATTACHTYPE": "0",
+      "ID": "AN202509041738867269"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金关于修订招募说明书的公告",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2025-07-31T00:00:00",
+      "PUBLISHDATEDesc": "2025-07-31",
+      "ATTACHTYPE": "0",
+      "ID": "AN202507311718794585"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金：2025招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2025-07-31T00:00:00",
+      "PUBLISHDATEDesc": "2025-07-31",
+      "ATTACHTYPE": "0",
+      "ID": "AN202507311718794583"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港投资基金-中银香港环球股票基金招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2025-04-29T00:00:00",
+      "PUBLISHDATEDesc": "2025-04-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202504291664292777"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金：2025产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2025-04-29T00:00:00",
+      "PUBLISHDATEDesc": "2025-04-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202504291664292776"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金：2025招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2025-01-13T00:00:00",
+      "PUBLISHDATEDesc": "2025-01-13",
+      "ATTACHTYPE": "0",
+      "ID": "AN202501131641898704"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金：2025产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2025-01-13T00:00:00",
+      "PUBLISHDATEDesc": "2025-01-13",
+      "ATTACHTYPE": "0",
+      "ID": "AN202501131641898700"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港投资基金-中银香港环球股票基金招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2024-12-30T00:00:00",
+      "PUBLISHDATEDesc": "2024-12-30",
+      "ATTACHTYPE": "0",
+      "ID": "AN202412301641465651"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金：2024产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2024-12-30T00:00:00",
+      "PUBLISHDATEDesc": "2024-12-30",
+      "ATTACHTYPE": "0",
+      "ID": "AN202412301641465650"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金关于修订招募说明书及产品资料概要的公告",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2024-12-30T00:00:00",
+      "PUBLISHDATEDesc": "2024-12-30",
+      "ATTACHTYPE": "0",
+      "ID": "AN202412301641465355"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金：2024招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2024-11-15T00:00:00",
+      "PUBLISHDATEDesc": "2024-11-15",
+      "ATTACHTYPE": "0",
+      "ID": "AN202411151640905254"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金：2024产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2024-04-29T00:00:00",
+      "PUBLISHDATEDesc": "2024-04-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202404291631563400"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "关于更新产品资料概要的公告",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2024-04-29T00:00:00",
+      "PUBLISHDATEDesc": "2024-04-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202404291631563157"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港投资基金-中银香港环球股票基金招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2023-12-29T00:00:00",
+      "PUBLISHDATEDesc": "2023-12-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202312291615466149"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金：2023产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2023-12-29T00:00:00",
+      "PUBLISHDATEDesc": "2023-12-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202312291615466063"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金关于修订招募说明书及产品资料概要的公告",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2023-12-29T00:00:00",
+      "PUBLISHDATEDesc": "2023-12-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202312291615465806"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港投资基金-中银香港环球股票基金招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2023-11-29T00:00:00",
+      "PUBLISHDATEDesc": "2023-11-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202311291612723175"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金_修订招募说明书及产品资料概要的公告",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2023-11-29T00:00:00",
+      "PUBLISHDATEDesc": "2023-11-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202311291612722925"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金：2023招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2023-10-20T00:00:00",
+      "PUBLISHDATEDesc": "2023-10-20",
+      "ATTACHTYPE": "0",
+      "ID": "AN202310201602157748"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金关于修订招募说明书的公告",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2023-10-20T00:00:00",
+      "PUBLISHDATEDesc": "2023-10-20",
+      "ATTACHTYPE": "0",
+      "ID": "AN202310201602157686"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2023招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2023-06-19T00:00:00",
+      "PUBLISHDATEDesc": "2023-06-19",
+      "ATTACHTYPE": "0",
+      "ID": "AN202306191591058076"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金关于修订招募说明书的公告",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2023-06-19T00:00:00",
+      "PUBLISHDATEDesc": "2023-06-19",
+      "ATTACHTYPE": "0",
+      "ID": "AN202306191591058075"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2023招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2023-04-03T00:00:00",
+      "PUBLISHDATEDesc": "2023-04-03",
+      "ATTACHTYPE": "0",
+      "ID": "AN202304031585028733"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港投资基金-中银香港环球股票基金关于修订招募说明书及更新产品资料概要的公告",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2023-04-03T00:00:00",
+      "PUBLISHDATEDesc": "2023-04-03",
+      "ATTACHTYPE": "0",
+      "ID": "AN202304031585028728"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2023产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2023-04-03T00:00:00",
+      "PUBLISHDATEDesc": "2023-04-03",
+      "ATTACHTYPE": "0",
+      "ID": "AN202304031585028723"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2022产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2022-12-29T00:00:00",
+      "PUBLISHDATEDesc": "2022-12-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202212291581456424"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金关于更新产品资料概要的公告",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2022-12-29T00:00:00",
+      "PUBLISHDATEDesc": "2022-12-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202212291581456419"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2022招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2022-10-07T00:00:00",
+      "PUBLISHDATEDesc": "2022-10-07",
+      "ATTACHTYPE": "0",
+      "ID": "AN202210071578931588"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2022招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2022-09-02T00:00:00",
+      "PUBLISHDATEDesc": "2022-09-02",
+      "ATTACHTYPE": "0",
+      "ID": "AN202209021577961083"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2022产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2022-09-02T00:00:00",
+      "PUBLISHDATEDesc": "2022-09-02",
+      "ATTACHTYPE": "0",
+      "ID": "AN202209021577961082"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金-关于修订招募说明书的公告",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2022-06-17T00:00:00",
+      "PUBLISHDATEDesc": "2022-06-17",
+      "ATTACHTYPE": "0",
+      "ID": "AN202206171572704446"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2022招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2022-06-17T00:00:00",
+      "PUBLISHDATEDesc": "2022-06-17",
+      "ATTACHTYPE": "0",
+      "ID": "AN202206171572704444"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2022招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2022-04-29T00:00:00",
+      "PUBLISHDATEDesc": "2022-04-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202204291562296687"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2022产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2022-04-29T00:00:00",
+      "PUBLISHDATEDesc": "2022-04-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202204291562296686"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金关于更新产品资料概要的公告",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2021-12-31T00:00:00",
+      "PUBLISHDATEDesc": "2021-12-31",
+      "ATTACHTYPE": "0",
+      "ID": "AN202112311537643393"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2021产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2021-12-31T00:00:00",
+      "PUBLISHDATEDesc": "2021-12-31",
+      "ATTACHTYPE": "0",
+      "ID": "AN202112311537643206"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2021招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2021-11-05T00:00:00",
+      "PUBLISHDATEDesc": "2021-11-05",
+      "ATTACHTYPE": "0",
+      "ID": "AN202111051527204324"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2021招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2021-09-30T00:00:00",
+      "PUBLISHDATEDesc": "2021-09-30",
+      "ATTACHTYPE": "0",
+      "ID": "AN202109301519466067"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2021招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2021-07-29T00:00:00",
+      "PUBLISHDATEDesc": "2021-07-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202107291506753332"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2021基金份额发售公告",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2021-06-18T00:00:00",
+      "PUBLISHDATEDesc": "2021-06-18",
+      "ATTACHTYPE": "0",
+      "ID": "AN202106181498484090"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2021信托契约/公司章程",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,7",
+      "PUBLISHDATE": "2021-06-18T00:00:00",
+      "PUBLISHDATEDesc": "2021-06-18",
+      "ATTACHTYPE": "0",
+      "ID": "AN202106181498484089"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2021产品资料概要",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1",
+      "PUBLISHDATE": "2021-06-18T00:00:00",
+      "PUBLISHDATEDesc": "2021-06-18",
+      "ATTACHTYPE": "0",
+      "ID": "AN202106181498484035"
+    },
+    {
+      "FUNDCODE": "968022",
+      "TITLE": "中银香港环球股票基金:2021招募说明书",
+      "ShortTitle": "中银香港环球股",
+      "NEWCATEGORY": "1,8",
+      "PUBLISHDATE": "2021-06-18T00:00:00",
+      "PUBLISHDATEDesc": "2021-06-18",
+      "ATTACHTYPE": "0",
+      "ID": "AN202106181498484033"
+    }
+  ],
+  "ErrCode": 0,
+  "ErrMsg": null,
+  "TotalCount": 72,
+  "Expansion": 1,
+  "PageSize": 100,
+  "PageIndex": 1
+}

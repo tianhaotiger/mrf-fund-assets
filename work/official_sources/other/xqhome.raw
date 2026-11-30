@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	<title>兴证全球基金</title>
+	<!--Page Metadata-->
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+	<meta charset="utf-8" />
+    <meta http-equiv="pragma" content="no-cache">
+    <meta http-equiv="cache-control" content="no-cache,no-store">
+	<meta name="msapplication-config" content="none" />
+	<meta http-equiv="content-language" content="zh-CN" />
+	<meta name="language" content="zh-CN" />
+    <meta http-equiv="description" name="description" content="" />
+	<meta http-equiv="keywords" name="keywords" content="" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="/css/swiper-3.4.2.min.css">
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/index.css">
+    <script src="/js/jquery.min.js"></script>
+    <script src="/js/swiper-3.4.2.min.js"></script>
+    <script src="/js/jquery.SuperSlide.2.1.3.js"></script>
+    <script src="/js/Tablesort.js"></script>
+    <script src="/js/main.js"></script>
+</head>
+<body>
+<nav>
+   	<div class="w1360 nav">
+   		<img src="/img/logo2.png"/>
+   		<ul>
+   		    <li><img style="width: 20px;height: 20px;" src="/img/icon/contractUs-icon-04.png"/><a href="https://www.xqfunds.com/live800/chatClient/chatbox.jsp?companyID=9107&configID=4&domainId=3&prplType=Web&enterurl=WWW" target="_blank">在线客服</a></li>
+            <li class="split"></li>
+   			<li><a href="https://capital.xqfunds.com" target="_blank">兴证全球资本</a></li>
+   			<li class="split"></li>
+   			<li class="jgkh">
+              <a href="https://trade.xqfunds.com/etrading/" target="_blank">机构客户</a>
+              <div class="kh_list">
+                <a href="https://trade.xqfunds.com/etrading/" target="_blank">账号查询</a>
+                <a href="https://www.xqfunds.com/khfw/index.html?m=djxz" target="_blank">单据下载</a>
+                <a href="https://www.xqfunds.com/khfw/index.html?m=xsjg" target="_blank">直销账户信息</a>
+              </div>
+            </li>
+            <li class="split"></li>
+   			<li><a href="https://trade.xqfunds.com/qy/static/h5/pc/account/account.html#/account/ETFApplyNo" target="_blank">ETF补券信息查询</a></li>
+   		</ul>
+   	</div>
+   	
+   	<!-- header -->
+   	<header>
+   	    <div class="header w1360">
+   	       <ul>
+   			   <li class="active"><a href="/index.html">首页</a></li>
+        <li><a href="/products/index.html">旗下基金</a>
+        </li>
+        <li><a href="/zhlc/index.html">专户理财</a>
+        </li>
+        <li><a href="/jjtg/index.html">基金投顾</a>
+        </li>
+        <li><a href="/zxzx/index.html">资讯中心</a>
+        </li>
+        <li><a href="/khfw/index.html">客户服务</a>
+        </li>
+        <li><a href="/gywm/index.html">关于我们</a>
+        </li>
+        <li><a href="/zrwh/index.html">责任文化</a>
+        </li>
+   		   </ul>
+   		   <div class="operate">
+   			   <img src="/img/service-phone.png" alt="" class="header-phone">
+   			   <p class="line"></p>
+   			   <div class="search">
+   				   <div class="header-search">
+   					   <img src="/img/icon/search-arrow-top.png"/>
+                       <div class="formbox">
+                            <form name="formT" method="get" target="_blank" action="/search.html" class="fx">
+                                <input id="queryStrings" name="queryString" type="text" placeholder="搜索基金产品、资讯、公告">
+                                <button id="searchBtn" disabled class="btn fx-al-c fx-x-c"><img src="/img/icon/search2.png" alt=""></button>
+                            </form>
+                       </div>
+   				   </div>
+   			   </div>
+   			   <p class="line"></p>
+   			   <a href="https://trade.xqfunds.com/etrading/" class="header-login fx-x-c fx-al-c">
+   			       <p class="bg"></p>
+   			       <p>登录 / 开户</p>
+   			   </a>
+   		   </div>
+   	    </div>
+		<script>
+			$("#queryStrings").click(function(event){
+				 event.stopPropagation();
+			}).keyup(function(){
+				if($(this).val()!=''&&$(this).val()!=null){
+					$("#searchBtn").removeAttr("disabled");
+				}else{
+					$("#searchBtn").attr("disabled",true);
+				}
+			});
+			$('.header .search').click(function(){
+				if($('.header .search').hasClass('searchClose')){
+					$('.header .search').removeClass('searchClose');
+					$('.header .search .header-search').removeClass('displayFlex');
+				}else{
+					$('.header .search').addClass('searchClose');
+					$('.header .search .header-search').addClass('displayFlex');
+				}
+				
+			})
+			$('body').on('click', function(event) {
+			    if (!$(event.target).closest('.search').length) {
+			        if($('.header .search').hasClass('searchClose')){
+						$('.header .search').removeClass('searchClose');
+						$('.header .search .header-search').removeClass('displayFlex');
+					}
+			    }
+			});
+		</script>
+   	</header>
+   </nav>	
+	
+    <div class="main-bg">
+    <!-- banner -->
+    <article class="rel">
+        <div id="slideshow">
+            <div class="swiper-container" id="mainBanner">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <a href="https://cloud.xqfunds.com/Xqretire/index.html" target="_blank" class="fx"><img src="/upload/jpg/1790760140995-20260930-官网banner养老.jpg" alt=""></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a  class="fx"><img src="/upload/png/1769771641990-1920_880.png" style="display:none;" alt=""></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a  class="fx"><img src="/upload/jpg/1766804473548-xiangshan.jpg" style="display:none;" alt=""></a>
+                    </div>
+                </div>
+                <div class="swiper-pagination pageList"></div>
+                <div class="swiper-button-prev" style="display: none;"></div>
+                <div class="swiper-button-next" style="display: none;"></div>
+    <!-- marquee -->
+    <article class="marquee">
+        <div class="w900">
+            <div class="txtMarquee-top rel">
+                <div class="bd" >
+                    <div class="tempWrap" style="width: 900px;float: left;text-align:left;height:40px;overflow:hidden;">
+                        <ul class="infoList">
+                            <li>
+                                <a href="https://www.xqfunds.com/upload/pdf/1788144990460-20260630gm.pdf" target="_blank" title="">关于我司旗下基金产品风险等级情况的说明</a>
+                            </li>
+                            <li>
+                                <a href="https://www.xqfunds.com/upload/pdf/1766994717694-12302026fggt.pdf" target="_blank" title="">关于旗下部分基金2026年非港股通交易日暂停申购、赎回等业务安排的提示性公告</a>
+                            </li>
+                            <li>
+                                <a href="https://www.xqfunds.com/xzqq/contents/2021/11/26-101AA2CF7BA34912BE335E4205AB4254.html" target="_blank" title="">关于旗下所有采取后端收费模式的基金份额暂停通过网上直销系统办理部分业务的公告</a>
+                            </li>
+                            <li>
+                                <a href="https://www.xqfunds.com/kfjj/index.html" target="_blank" title="">旗下基金交易限购状态一览</a>
+                            </li>
+                            <li>
+                                <a href="https://www.xqfunds.com/contents/2026/11/3-43892F8CC8B8470DA0CB096AB19C6482.html" target="_blank" title="">2026年全国公募基金投资者调查问卷</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script type="text/javascript">
+            $(function () {
+                //基金列表菜单
+                setInterval('autoScroll(".txtMarquee-top .tempWrap")', 4000);
+            });
+
+            function autoScroll(obj) {
+                $(obj)
+                .find("ul")
+                .animate(
+                    {
+                    marginTop: "-30px",
+                    },
+                    500,
+                    function () {
+                    $(this).css({ marginTop: "0px" }).find("li:first").appendTo(this);
+                    }
+                );
+            }
+        </script>
+    </article>
+            </div>
+        </div>
+        <script>
+            setTimeout(function(){
+                $("#mainBanner img").each(function(i,index){
+                $(this).css({
+                    'display':'block'
+                })
+                })
+            },3000)
+            var mySwiper = new Swiper('#mainBanner',{
+                pagination: '.swiper-pagination',
+                nextButton: '.swiper-button-next',
+                prevButton: '.swiper-button-prev',
+                paginationClickable: true ,
+                autoplayDisableOnInteraction: false,
+                observer: true,
+		        observeParents: true,
+                initialSlide : 0,
+                effect: 'fade',
+                fade: {
+                    crossFade: false,
+                },
+                loop:true,  
+                autoplay: 5000,
+                
+            });
+        </script>
+        <div class="main-login">
+            <a href="https://trade.xqfunds.com/etrading/">登录</a>
+            <a href="https://trade.xqfunds.com/qy/static/h5/pc/login/login.html#/register">开户</a>
+            <div class="btm fx-x-b">
+                <div>
+                    <p>扫一扫</p>
+                    <p>立即下载官方APP</p>
+                    <p>直销专享买基0费用</p>
+                </div>
+                <img src="/img/download-app.png" alt="">
+            </div>
+        </div>
+    </article>
+    <!-- brand -->
+    <article class="brand">
+        <div class="w1360">
+            <h2 class="main-h2 rel">品牌专区</h2>
+            <ul class="brand-container fx-x-b">
+                <li class="rel" onclick="window.open('https://cloud.xqfunds.com/Xqretire/index.html', '_blank')" style="cursor: pointer;">
+                    <div class="brand-title fx-x-b fx-al-c">
+                        <h3>养老投资</h3>
+                        <a href="https://cloud.xqfunds.com/Xqretire/index.html" target="_blank" class="fx fx-al-c rel"><p>了解详情</p><img src="/img/icon/main-more.png" alt=""></a>
+                    </div>
+                    <div class="brand-bg" style="background-image: url('/upload/picture/1752483499502-brand01.png');"></div>
+                </li>
+                <li class="rel" onclick="window.open('https://mp.weixin.qq.com/s/P2pBv3gMU7SBxb5FLNVUeA?poc_token=HP3O5WmjLY1MJfiBXE2xspoFjwpTlpsy4qony64H', '_blank')" style="cursor: pointer;">
+                    <div class="brand-title fx-x-b fx-al-c">
+                        <h3>投资者教育基地</h3>
+                        <a href="https://mp.weixin.qq.com/s/P2pBv3gMU7SBxb5FLNVUeA?poc_token=HP3O5WmjLY1MJfiBXE2xspoFjwpTlpsy4qony64H" target="_blank" class="fx fx-al-c rel"><p>了解详情</p><img src="/img/icon/main-more.png" alt=""></a>
+                    </div>
+                    <div class="brand-bg" style="background-image: url('/upload/picture/1752483506136-brand02.png');"></div>
+                </li>
+                <li class="rel" onclick="window.open('/zrwh/zrtz/index.html', '_blank')" style="cursor: pointer;">
+                    <div class="brand-title fx-x-b fx-al-c">
+                        <h3>责任投资</h3>
+                        <a href="/zrwh/zrtz/index.html" target="_blank" class="fx fx-al-c rel"><p>了解详情</p><img src="/img/icon/main-more.png" alt=""></a>
+                    </div>
+                    <div class="brand-bg" style="background-image: url('/upload/picture/1752483513306-brand03.png');"></div>
+                </li>
+            </ul>
+        </div>
+    </article>
+    <!-- hot -->
+    <article class="hot">
+        <div class="w1360 rel">
+            <h2 class="main-h2 rel">基金精选</h2>
+            <div class="hot-container">
+                <div class="left-bg"></div>
+                <div class="right-bg"></div>
+                <ul class="swiper-wrapper fx">
+                    <li class="swiper-slide hot-content rel" fundcode="000575">
+                        <h3>兴全添利宝货币</h3>
+                        <p class="risk"><span>R1-低风险</span></p>
+                        <p class="ad"><span></span></p>
+                                <p class="inc">+0.9730%</p>
+                                <p class="date">7日年化收益率(2026-11-08)</p>
+                        <a href="/products/huobi/000575/index.html" target="_blank" class="fx-x-c fx-al-c"><span>立即购买</span><img src="./img/icon/main-more02.png" alt=""></a>
+                    </li>
+                    <li class="swiper-slide hot-content rel" fundcode="163417">
+                        <h3>兴全合宜混合（LOF）A</h3>
+                        <p class="risk"><span>R3-中风险</span></p>
+                        <p class="ad"><span>经典均衡风格，挖掘沪港深优质资产</span></p>
+                                <p class="inc">-9.60%</p>
+                                <p class="date">近一年净值增长率(2026-11-06)</p>
+                        <a href="/products/hunhe/163417/index.html" target="_blank" class="fx-x-c fx-al-c"><span>立即购买</span><img src="./img/icon/main-more02.png" alt=""></a>
+                    </li>
+                    <li class="swiper-slide hot-content rel" fundcode="163415">
+                        <h3>兴全商业模式混合（LOF）</h3>
+                        <p class="risk"><span>R3-中风险</span></p>
+                        <p class="ad"><span>乔迁掌舵，追求中长期高确定性</span></p>
+                                <p class="inc">-6.02%</p>
+                                <p class="date">近一年净值增长率(2026-11-06)</p>
+                        <a href="/products/hunhe/163415/index.html" target="_blank" class="fx-x-c fx-al-c"><span>立即购买</span><img src="./img/icon/main-more02.png" alt=""></a>
+                    </li>
+                    <li class="swiper-slide hot-content rel" fundcode="007449">
+                        <h3>兴全多维价值混合A</h3>
+                        <p class="risk"><span>R3-中风险</span></p>
+                        <p class="ad"><span>聚焦成长股+科技股</span></p>
+                                <p class="inc">+0.87%</p>
+                                <p class="date">近一年净值增长率(2026-11-06)</p>
+                        <a href="/products/hunhe/007449/index.html" target="_blank" class="fx-x-c fx-al-c"><span>立即购买</span><img src="./img/icon/main-more02.png" alt=""></a>
+                    </li>
+                    <li class="swiper-slide hot-content rel" fundcode="014900">
+                        <h3>兴全兴裕混合A</h3>
+                        <p class="risk"><span>R2-中低风险</span></p>
+                        <p class="ad"><span>债股搭配，攻守兼备</span></p>
+                                <p class="inc">+3.77%</p>
+                                <p class="date">近一年净值增长率(2026-11-06)</p>
+                        <a href="/products/hunhe/014900/index.html" target="_blank" class="fx-x-c fx-al-c"><span>立即购买</span><img src="./img/icon/main-more02.png" alt=""></a>
+                    </li>
+                    <li class="swiper-slide hot-content rel" fundcode="019498">
+                        <h3>兴全创新优势混合A</h3>
+                        <p class="risk"><span>R3-中风险</span></p>
+                        <p class="ad"><span>紧抓科技主线，掘金“真成长”</span></p>
+                                <p class="inc">-24.96%</p>
+                                <p class="date">近一年净值增长率(2026-11-06)</p>
+                        <a href="/products/hunhe/019498/index.html" target="_blank" class="fx-x-c fx-al-c"><span>立即购买</span><img src="./img/icon/main-more02.png" alt=""></a>
+                    </li>
+                    <li class="swiper-slide hot-content rel" fundcode="018868">
+                        <h3>兴全品质甄选混合A</h3>
+                        <p class="risk"><span>R3-中风险</span></p>
+                        <p class="ad"><span>把握稳健增长、趋势成长等机遇</span></p>
+                                <p class="inc">-7.84%</p>
+                                <p class="date">近一年净值增长率(2026-11-06)</p>
+                        <a href="/products/hunhe/018868/index.html" target="_blank" class="fx-x-c fx-al-c"><span>立即购买</span><img src="./img/icon/main-more02.png" alt=""></a>
+                    </li>
+                    <li class="swiper-slide hot-content rel" fundcode="021247">
+                        <h3>兴全红利混合A</h3>
+                        <p class="risk"><span>R3-中风险</span></p>
+                        <p class="ad"><span>震荡市防御压舱石</span></p>
+                                <p class="inc">+5.90%</p>
+                                <p class="date">近一年净值增长率(2026-11-06)</p>
+                        <a href="/products/hunhe/021247/index.html" target="_blank" class="fx-x-c fx-al-c"><span>立即购买</span><img src="./img/icon/main-more02.png" alt=""></a>
+                    </li>
+                </ul>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+                <!-- <div class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets"></div> -->
+                <script>
+                    var mySwiper2 = new Swiper('.hot-container', {
+                        //pagination: '.swiper-pagination',
+                        slidesPerView: 5,       // 同时显示5个幻灯片
+                        slideToClickedSlide: true, // 点击非活动幻灯片可切换
+                        loop: true,            // 无限循环
+                        paginationClickable: true,
+                        nextButton: '.swiper-button-next',
+                        prevButton: '.swiper-button-prev',
+                        spaceBetween: 16
+                    });
+                </script>
+            </div>
+        </div>
+    </article>
+<!-- funds -->
+
+    <!-- middle-banner -->
+    <article class="middle-banner">
+        <div id="">
+            <div class="swiper-container" id="middleBanner">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <a href="https://cloud.xqfunds.com/gjdl/" target="_blank" class="fx"><img src="/data/xzqq/jpg/1765531057917-大讲堂.jpg" alt=""></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="https://www.xqfunds.com/website/tenyears/index.html" target="_blank" class="fx"><img src="/upload/jpg/1764320634234-10年之约.jpg" alt=""></a>
+                    </div>
+                </div>
+                <div class="swiper-pagination pageList" style="bottom:20px"></div>
+                <div class="swiper-button-prev" style="display: none;"></div>
+                <div class="swiper-button-next" style="display: none;"></div>
+            </div>
+        </div>
+        <script>
+            var mySwiper = new Swiper('#middleBanner',{
+                pagination: '.swiper-pagination',
+                nextButton: '.swiper-button-next',
+                prevButton: '.swiper-button-prev',
+                paginationClickable: true ,
+                autoplayDisableOnInteraction: false,
+                effect: 'fade',
+                loop:true,  
+                autoplay: 5000,
+            });
+        </script>
+    </article>
+    <!-- main-serve -->
+    <article class="main-serve">
+        <div class="w1360">
+            <h2 class="main-h2 rel">快捷服务</h2>
+            <ul class="main-serve-container fx">
+                <li class="rel">
+                    <h3 class="fx fx-al-c">
+                        <img src="./img/icon/serve01.png" alt="">
+                        <p>业务规则</p>
+                    </h3>
+                    <p>了解交易规则和服务流程</p>
+                    <a href="/khfw/cjwd/ywl/index.html" target="_blank" class="fx-x-c fx-al-c"><span>立即前往</span><img src="./img/icon/main-more02.png" alt=""></a>
+                </li>
+                <li class="rel">
+                    <h3 class="fx fx-al-c">
+                        <img src="/upload/png/1769053034069-20260121官网icon-常见问答.png" alt="">
+                        <p>常见问答</p>
+                    </h3>
+                    <p>常见疑问，快速解答</p>
+                    <a href="/khfw/index.html?m=cjwd" target="_blank" class="fx-x-c fx-al-c"><span>立即前往</span><img src="./img/icon/main-more02.png" alt=""></a>
+                </li>
+                <li class="rel">
+                    <h3 class="fx fx-al-c">
+                        <img src="./img/icon/serve03.png" alt="">
+                        <p>APP下载</p>
+                    </h3>
+                    <p>买基金，更快更省更智能</p>
+                    <a href="/xyapp/APP2023/index.html" target="_blank" class="fx-x-c fx-al-c"><span>立即前往</span><img src="./img/icon/main-more02.png" alt=""></a>
+                </li>
+                <li class="rel">
+                    <h3 class="fx fx-al-c">
+                        <img src="./img/icon/serve04.png" alt="">
+                        <p>代销网点</p>
+                    </h3>
+                    <p>旗下产品销售机构网点查询</p>
+                    <a href="/khfw/index.html?m=xsjg&s=dxzx" target="_blank" class="fx-x-c fx-al-c"><span>立即前往</span><img src="./img/icon/main-more02.png" alt=""></a>
+                </li>
+                <li class="rel">
+                    <h3 class="fx fx-al-c">
+                        <img src="./img/icon/serve05.png" alt="">
+                        <p>单据下载</p>
+                    </h3>
+                    <p>直销柜台交易单据下载</p>
+                    <a href="/khfw/index.html?m=djxz&s=gr" target="_blank" class="fx-x-c fx-al-c"><span>立即前往</span><img src="./img/icon/main-more02.png" alt=""></a>
+                </li>
+            </ul>
+        </div>
+    </article>
+    <!-- main-information -->
+    <article class="main-information">
+        <div class="w1360">
+            <h2 class="main-h2 rel">资讯了解</h2>
+            <div class="main-information-container fx fx-wrap">
+                    <div class="main-information-box">
+                        <h3 class="fx-x-b fx-al-c"><p>新闻动态</p><a href="/zxzx/index.html?m=gsdt" target="_blank" class="fx fx-al-c">更多<span></span></a></h3>
+                        <ul class="article-list-1">
+                            <li>
+                                <a href="https://mp.weixin.qq.com/s/w8KEXboiR0Df0dfr1v6tNQ" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">2026上海养老金宣传月 | 兴证全球基金参与个人养老金市集活动</span>
+                                        <img src='/img/icon/information-new.png' alt=''>
+                                    </p>
+                                    <p>2026-11-04</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://mp.weixin.qq.com/s/CrDhNbJ1NuQHnMjHi0k0NQ" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">18年，牵手“真爱”</span>
+                                        <img src='/img/icon/information-new.png' alt=''>
+                                    </p>
+                                    <p>2026-11-03</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://api3.cls.cn/share/article/2522486?os=ios&sv=8.8.5&app=cailianpress" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">聚焦多元成长机遇，兴全合真混合型发起式基金正在发行</span>
+                                        
+                                    </p>
+                                    <p>2026-11-02</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://mp.weixin.qq.com/s/Ha9-eqqpxpjIgzsWn9b2wQ" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">A股当前具备较高“性价比”！多名基金经理发声：耐心等待价值回归</span>
+                                        
+                                    </p>
+                                    <p>2026-11-01</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://bm.cnfic.com.cn/sharing/share/articleDetail/541360296670388224/1?v=1793437377986&date=1793442685000" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">兴证全球基金姚丹丹：供需两端形成正向循环 国产替代长期潜力凸显</span>
+                                        
+                                    </p>
+                                    <p>2026-10-31</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="line"></div>
+                    <div class="main-information-box">
+                        <h3 class="fx-x-b fx-al-c"><p>信息披露</p><a href="/zxzx/index.html?m=xxpl" target="_blank" class="fx fx-al-c">更多<span></span></a></h3>
+                        <ul class="article-list-1">
+                            <li>
+                                <a href="/upload/pdf/1793950295312-1109xxlh.pdf" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">关于增加兴全星选领航三个月持有期混合型基金中基金（FOF）销售机构的公告</span>
+                                        <img src='/img/icon/information-new.png' alt=''>
+                                    </p>
+                                    <p>2026-11-09</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/contents/2026/11/3-43892F8CC8B8470DA0CB096AB19C6482.html" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">《2026年全国公募基金投资者调查问卷》</span>
+                                        <img src='/img/icon/information-new.png' alt=''>
+                                    </p>
+                                    <p>2026-11-03</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/contents/2026/10/29-5EC5A26226DB4D0A99BC918835DF8432.html" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">关于我司网上交易系统暂停服务的通知</span>
+                                        
+                                    </p>
+                                    <p>2026-10-28</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/upload/pdf/1793149369497-1028yycl.pdf" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">兴全盈远多元配置三个月持有期混合型基金中基金（FOF）基金合同生效公告</span>
+                                        
+                                    </p>
+                                    <p>2026-10-28</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/contents/2026/10/27-F0D23151233741F4B51942093D52F96B.html" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">旗下基金2026年第3季度报告一览</span>
+                                        
+                                    </p>
+                                    <p>2026-10-27</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="main-information-box">
+                        <h3 class="fx-x-b fx-al-c"><p>投教分享</p><a href="/flfg/index.html?m=tjfx" target="_blank" class="fx fx-al-c">更多<span></span></a></h3>
+                        <ul class="article-list-1">
+                            <li>
+                                <a href="https://mp.weixin.qq.com/s/R8mtt3iUWA6qwGg8Y6KOOQ" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">十月的下跌，谁扛住了？</span>
+                                        <img src='/img/icon/information-new.png' alt=''>
+                                    </p>
+                                    <p>2026-11-06</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://mp.weixin.qq.com/s/OKNdyzDp0t36MlDXLwF5LQ" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">2万份问卷的发现：个人投资者决策偏好画像</span>
+                                        <img src='/img/icon/information-new.png' alt=''>
+                                    </p>
+                                    <p>2026-11-05</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://mp.weixin.qq.com/s/bFhaKSaw2XwHgjtc7ymYDA" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">历史上跌40%的创业板，后来怎么样了？</span>
+                                        <img src='/img/icon/information-new.png' alt=''>
+                                    </p>
+                                    <p>2026-11-04</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/upload/pdf/1793780851233-jcfx.pdf" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">个人投资者决策偏好与投资行为分析报告</span>
+                                        <img src='/img/icon/information-new.png' alt=''>
+                                    </p>
+                                    <p>2026-11-04</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://mp.weixin.qq.com/s/hbOZZzOjQ6W-IcymDniV1w" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">超12000个样本，一场覆盖十年的持仓实验</span>
+                                        
+                                    </p>
+                                    <p>2026-10-30</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="line"></div>
+                    <div class="main-information-box">
+                        <h3 class="fx-x-b fx-al-c"><p>常见问答</p><a href="/khfw/index.html?m=cjwd" target="_blank" class="fx fx-al-c">更多<span></span></a></h3>
+                        <ul class="article-list-1">
+                            <li>
+                                <a href="https://mp.weixin.qq.com/s/-Lr_AHH2yvtPobYJD7O30Q" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">兴全星选领航三个月持有混合FOF十问十答</span>
+                                        <img src='/img/icon/information-new.png' alt=''>
+                                    </p>
+                                    <p>2026-11-03</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/upload/pdf/1792485478172-hzswsd.pdf" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">兴全合真混合型发起式基金十问十答</span>
+                                        
+                                    </p>
+                                    <p>2026-10-20</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/upload/pdf/1791787221608-xqyy10QA.pdf" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">兴全盈远多元配置三个月持有FOF十问十答</span>
+                                        
+                                    </p>
+                                    <p>2026-10-12</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/upload/pdf/1787561091080-jiazeQA.pdf" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">兴全嘉泽债券型基金Q&A</span>
+                                        
+                                    </p>
+                                    <p>2026-08-24</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/upload/pdf/1787558220665-yxswsd.pdf" target="_blank" class="fx-x-b fx-al-c">
+                                    <p class="fx fx-al-c">
+                                        <img src="./img/icon/information01.png" alt="">
+                                        <span class="ellipsis-1">兴全盈旭多元配置三个月持有FOF十问十答</span>
+                                        
+                                    </p>
+                                    <p>2026-08-17</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+            </div>
+        </div>
+    </article>
+        <div style="height: 100px;"></div>
+    </div>
+
+<!-- footer -->
+<footer>
+    <div class="footer-top fx-x-c">
+        <div class="footer-nav">
+            <h3 class="rel">客户服务</h3>
+            <ul class="fx-y-start fx-wrap">
+            <li><a href="/khfw/cjwd/ywl/index.html" target="_blank">业务规则</a></li>
+            <li><a href="/khfw/index.html?m=xsjg" target="_blank">销售机构</a></li>
+            <li><a href="/rygs/index.html" target="_blank">销售团队</a></li>
+            <li><a href="/khfw/index.html?m=cjwd" target="_blank">常见问答</a></li>
+            <li><a href="/khfw/index.html?m=djxz" target="_blank">单据下载</a></li>
+            <li><a href="/gywm/index.html?m=cpjm" target="_blank">诚聘加盟</a></li>
+            <li><a href="/khfw/index.html?m=kfdhyylc" target="_blank">客服电话语音流程</a></li>
+            <li><a href="/khfw/index.html?m=jjtzrqyxz" target="_blank">基金投资人权益须知</a></li>
+            </ul>
+        </div>
+        <div class="line"></div>
+        <div class="footer-nav">
+            <h3 class="rel">投教分享</h3>
+            <ul class="fx-y-start fx-wrap">
+            <li><a href="/flfg/index.html?m=tjfx" target="_blank">投资者教育园地</a></li>
+            <li><a href="/flfg/index.html?m=flfg" target="_blank">法律法规</a></li>
+            <li><a href="/flfg/index.html?m=fxq" target="_blank">反洗钱</a></li>
+            <li><a href="/flfg/index.html?m=ljcy" target="_blank">廉洁从业</a></li>
+            <li><a href="/flfg/index.html?m=ffzt" target="_blank">防非专题</a></li>
+            </ul>
+        </div>
+        <div class="line"></div>
+        <div class="footer-nav">
+            <h3 class="rel">投资研究</h3>
+            <ul class="fx-y-start fx-wrap">
+            <li><a href="/tzyj/index.html" target="_blank">投资理念</a></li>
+            <li><a href="/tzyj/index.html?m=tytd" target="_blank">投研团队</a></li>
+            </ul>
+        </div>
+        <div class="QR-code fx">
+            <div class="QR-code-content">
+                <img src="/img/fuwu02.png" alt="">
+                <p>微信服务号</p>
+            </div>
+            <div class="QR-code-content">
+                <img src="/img/dingyue02.png" alt="">
+                <p>微信订阅号</p>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom" style="position: relative;">
+		<div class="gongshang"><img src="/img/icon/gongshang.png"></div>
+        <p>
+            <span>客服热线：4006780099</span><span>&nbsp;|&nbsp;</span>
+            <span>客服信箱：service@xqfunds.com</span><span>&nbsp;|&nbsp;</span>
+            <a href="https://www.xqfunds.com/live800/chatClient/chatbox.jsp?companyID=9107&configID=4&domainId=3&prplType=Web&enterurl=WWW" target="_blank">在线客服</a><span>&nbsp;|&nbsp;</span>
+            <a href="/rygs/index.html" target="_blank">相关资质</a><span>&nbsp;|&nbsp;</span>
+            <a href="/cgxm/index.html" target="_blank">采购项目</a><span>&nbsp;|&nbsp;</span>
+            <span class="ipv6">本网站支持IPV6 </span>
+        </p>
+        <p>
+            <span>办公地址：上海市浦东新区芳甸路1155号嘉里城办公楼28-29楼(201204)</span><span>&nbsp;|&nbsp;</span>
+            <span>电话：(86-21)20398888 兴证全球基金管理有限公司版权所有</span>
+        </p>
+        <p>
+            <span>客服中心/直销中心办公地址：上海市浦东新区锦康路308号陆家嘴世纪金融广场6号楼13层(200127)</span>
+        </p>
+        <p>
+            <a href="http://beian.miit.gov.cn" target="_blank">沪ICP备08018085号</a><span>&nbsp;|&nbsp;</span>
+            <a href="https://www.beian.gov.cn/portal/registerSystemInfo" target="_blank">沪公网安备31011502401183号</a>
+        </p>
+    </div>
+</footer>
+<!-- rmenu -->
+<article class="rmenu">
+    <ul>
+        <li class="weixin fx-y-start fx-al-c rel">
+            <img src="/img/icon/weixin01.png" alt="">
+            <img src="/img/icon/weixin02.png" alt="">
+            <p>微信</p>
+            <div class="tips">
+                <div class="tips-container rel">
+                    <p class="title">扫码关注</p>
+                    <div class="fx-x-b">
+                        <div class="tips-content">
+                            <img src="/img/fuwu02.png" alt="">
+                            <p>微信服务号</p>
+                        </div>
+                        <div class="tips-content">
+                            <img src="/img/dingyue02.png" alt="">
+                            <p>微信订阅号</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </li>
+        <li class="download fx-y-start fx-al-c rel">
+            <img src="/img/icon/download01.png" alt="">
+            <img src="/img/icon/download02.png" alt="">
+            <p>下载</p>
+            <div class="tips">
+                <div class="tips-container rel">
+                    <p class="title">扫码下载</p>
+                    <div class="fx-x-b">
+                        <div class="tips-content">
+                            <img src="/img/download-app-right.png" alt="">
+                            <p>官方APP</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </li>
+        <li class="service fx-y-start fx-al-c rel">
+            <img src="/img/icon/service01.png" alt="">
+            <img src="/img/icon/service02.png" alt="">
+            <p><a href="https://www.xqfunds.com/live800/chatClient/chatbox.jsp?companyID=9107&configID=4&domainId=3&prplType=Web&enterurl=WWW" target="_blank">在线客服</a></p>
+        </li>
+        <li class="goTop fx-y-start fx-al-c rel">
+            <img src="/img/icon/goTop01.png" alt="">
+            <img src="/img/icon/goTop02.png" alt="">
+            <p>回到顶部</p>
+        </li>
+    </ul>
+    <script>
+        //返回顶部
+        $(".goTop").hide();
+        $(".goTop").on("click", function () {
+            $('html, body').animate({scrollTop: 0}, 300);
+            return false;
+        });
+        $(window).bind('scroll resize', function () {
+            if ($(window).scrollTop() <= 300) {
+                $(".goTop").hide();
+            } else {
+                $(".goTop").show();
+            }
+        });
+		
+		//点击客服头像跳转
+		$(".service>img").on("click",function(){
+			window.open("https://www.xqfunds.com/live800/chatClient/chatbox.jsp?companyID=9107&configID=4&domainId=3&prplType=Web&enterurl=WWW","_blank");
+		})
+    </script>
+</article>
+<script>
+    //var fundCodList = ["340006","340007","340008"];
+
+    var fundCodList = [
+        '009556',
+        '163418',
+        '010670',
+        '007802',
+        '007803',
+        '163406',
+        '023875',
+        '011338',
+        '011339',
+        '163415',
+        '023881',
+        '007449',
+        '007450',
+        '009007',
+        '008378',
+        '340007',
+        '163411',
+        '163409',
+        '163412',
+        '019498',
+        '019499',
+        '019384',
+        '024474',
+        '024475',
+        '016464',
+        '016465',
+        '014639',
+        '014640',
+        '023205',
+        '023206',
+        '018868',
+        '018869',
+        '017826',
+        '017827',
+        '024747',
+        '021590',
+        '021591',
+        '021247',
+        '021248',
+        '027317',
+        '027318',
+        '340001',
+        '009611',
+        '009612',
+        '011336',
+        '011337',
+        '010981',
+        '010982',
+        '018610',
+        '018620',
+        '018621',
+        '014900',
+        '014901',
+        '026943',
+        '026944',
+        '026976',
+        '563960',
+        '010673',
+        '010674',
+        '022963',
+        '163407',
+        '007230',
+        '022962',
+        '023142',
+        '023143',
+        '022473',
+        '022474',
+        '023203',
+        '023204',
+        '023201',
+        '023202',
+        '026814',
+        '026815',
+        '027160',
+        '027161',
+        '027254',
+        '027255',
+        '159079',
+        '163417',
+        '005491',
+        '001511',
+        '340008',
+        '163402',
+        '340006',
+        '021979',
+        '027053',
+        '027054',
+        '021980',
+        '004919',
+        '006984',
+        '004952',
+        '004953',
+        '009666',
+        '006985',
+        '012118',
+        '008452',
+        '008453',
+        '340009',
+        '007398',
+        '005712',
+        '003949',
+        '008173',
+        '001819',
+        '020764',
+        '020765',
+        '021684',
+        '021685',
+        '015464',
+        '015465',
+        '016481',
+        '016482',
+        '012948',
+        '022318',
+        '022319',
+        '023166',
+        '014086',
+        '014087',
+        '012324',
+        '012325',
+        '015811',
+        '018691',
+        '018692',
+        '019063',
+        '019064',
+        '018196',
+        '018197',
+        '018597',
+        '018598',
+        '026057',
+        '026058',
+        '027315',
+        '027316',
+        '028546',
+        '028547',
+        '001820',
+        '001821',
+        '024177',
+        '021751',
+        '000575',
+        '340005',
+        '004417',
+        '017269',
+        '008145',
+        '013255',
+        '006580',
+        '017672',
+        '010267',
+        '017386',
+        '010266',
+        '017384',
+        '012654',
+        '016460',
+        '017844',
+        '017845',
+        '017264',
+        '018321',
+        '012509',
+        '017387',
+        '023226',
+        '023227',
+        '023003',
+        '023004',
+        '501215',
+        '013786',
+        '022471',
+        '025826',
+        '027500',
+        '027501',
+        '027901',
+        '027902',
+        '027871',
+        '027870',
+        '015377',
+        '015378',
+        '968148',
+    ];
+
+    // 基金筛选
+    let type = "-1",
+        fundSearchStr = '';
+
+    $(function(){
+        //
+        //
+        //
+        var baseUrl = "https://www.xqfunds.com/fetch";
+        //
+//        var settings2 = {
+//            url: baseUrl+"/api/fundnav/fundLatestMarketInfos/",
+//            type: "POST",
+//            timeout: 1000,
+//            headers: {
+//                "Content-Type": "application/json"
+//            },
+//            data: JSON.stringify({"body":{fundCodList: fundCodList}}),
+//        };
+//
+//
+//        $.ajax(settings2).done(function (response) {
+//            if(response){
+//                var fundList = response.data.fundMarketInfos;
+//                hotIncApply(fundList);
+//                fundTableIncApply(fundList);
+//                // 表格排序
+//                new TableSorter("fundsTableAll",4,5,6,7,4,false);
+//                new TableSorter("fundsTableFive",2,2,false);
+//                // 首页基金列表只展示6条
+//                $('#fundsTableAll').find('tbody tr:visible').slice(6).hide();
+//                $("#fundsTableFive").parent(".fundTable-box").hide();
+//            }else{
+//                console.log(response);
+//            }
+//        });
+
+         // 表格排序
+         new TableSorter("fundsTableAll",5,6,7,8);
+         new TableSorter("fundsTableFive",3);
+         // 首页基金列表只展示6条
+         $('#fundsTableAll').find('tbody tr:visible').slice(6).hide();
+         $("#fundsTableFive").parent(".fundTable-box").hide();
+
+        $('.fundFiltre li').click(function(){
+            $(this).addClass("active").siblings().removeClass("active");
+            const dataAttr = Object.keys(this.dataset)[0]
+            if(dataAttr == "type"){
+                type = $(this).data(dataAttr)
+            }
+            fundFiltre();
+        });
+
+        // 基金搜索框输入
+        $("#fundSearch").bind({
+            keyup: function(){
+                fundFiltre();
+            }
+        })
+
+        fundFiltre();
+    })
+
+    // 筛选
+    const fundFiltre = () => {
+        // 货币基金表显示/隐藏
+        if(type == "5" || type == "-1"){
+            $("#fundsTableFive").parent(".fundTable-box").show();
+        }else{
+            $("#fundsTableFive").parent(".fundTable-box").hide();
+        }
+        // 获取基金行并重置基金行显示状态
+        const rows = $('.fundTable-box tbody tr').show();    
+        // 条件筛选   
+        if (type != "-1") rows.not('[type="' + type + '"]').hide();
+        // 搜索内容筛选
+        fundSearchStr = $('#fundSearch').val();
+        if(fundSearchStr != ''){
+            rows.not('[fundcode*="' + fundSearchStr + '"], [shortname*="' + fundSearchStr + '"]').hide();
+        }
+        // 首页基金表一次只展示6条
+        $('.fundTable-box').show().each(function(){
+            // 表中基金行显示数量大于0当前表显示
+            if($(this).find('tbody tr:visible').length > 0){
+                if($(this).find('tbody tr:visible').length > 6){
+                    $(this).find('tbody tr:visible').slice(6).hide();
+                }
+                $(this).show();
+            }else{
+                $(this).hide();
+            }
+        });
+
+        // 其他类型基金表小于6行内容，货币基金表补充行数
+        if (type == "-1"){
+            let otherVisible = $('#fundsTableAll').find('tbody tr:visible').length;
+            let fiveVisible = $('#fundsTableFive').find('tbody tr:visible').length;
+            if(fiveVisible == 0){
+                $("#fundsTableFive").parent(".fundTable-box").hide();
+            }else{
+                if(otherVisible < 6){
+                    $('#fundsTableFive tbody tr:visible').hide().slice(0,6-otherVisible).show();
+                }else{
+                    $("#fundsTableFive").parent(".fundTable-box").hide();
+                }
+            }
+        }
+    };
+
+
+    // 基金精选净值渲染
+    const hotIncApply = (fundList) => {
+        $(fundList).each(function(){
+            const elemHot = $('.hot-container .hot-content[fundcode="'+ this.fundCode +'"]');
+            const hotsy = elemHot.find('.date').attr("hotsy");
+            if(hotsy){
+                const hotSyMap = {
+                    "1": ["日涨跌幅", this.dayInc],
+                    "2": ["近一周净值增长率", this.weekInc],
+                    "3": ["近一月净值增长率", this.monthInc],
+                    "4": ["近一年净值增长率", this.yearInc],
+                    "5": ["近三年净值增长率", this.threeYearInc],
+                    "6": ["今年以来净值增长率", this.thisYearInc],
+                    "7": ["成立以来净值增长率", this.setupInc]
+                };
+                let [hotSyStr, incStr] = hotSyMap[hotsy] || ['--', '--'];
+                let date = formatDate(this.date);
+                if(incStr!=='--'){
+                    incStr = truncateDecimal(incStr,2);
+                    incStr.indexOf('-')!==1?incStr = incStr+'%':incStr = '+'+incStr+'%';
+                    elemHot.find('.inc').html(incStr);
+                    elemHot.find('.date').html(hotSyStr+'('+date+')');
+                }
+            }
+        });
+    }
+
+    // 基金超市净值渲染
+    const fundTableIncApply = (fundList) => {
+        $(fundList).each(function(){
+            const elemFundTr = $('.fundTable-box tbody tr[fundcode="'+ this.fundCode +'"]');
+            if(elemFundTr){
+                if(this.nav != null){
+                    elemFundTr.find('.nav').html(truncateDecimal(this.nav,4));
+                }
+                if(this.totalNav != null){
+                    elemFundTr.find('.totalNav').html(truncateDecimal(this.totalNav,4));
+                }
+                if(this.date != null){
+                    elemFundTr.find('.date').html(formatDate(this.date));
+                }
+                if(this.dayInc != null){
+                    elemFundTr.find('.dayInc').html(truncateDecimal(this.dayInc,2)+'%');
+                    this.dayInc.indexOf('-')==-1?elemFundTr.find('.dayInc').addClass('red'):elemFundTr.find('.dayInc').addClass('green');
+                }
+                if(this.thisYearInc != null){
+                    elemFundTr.find('.thisYearInc').html(truncateDecimal(this.thisYearInc,2)+'%');
+                    this.thisYearInc.indexOf('-')==-1?elemFundTr.find('.thisYearInc').addClass('red'):elemFundTr.find('.thisYearInc').addClass('green');
+                }
+                if(this.yearInc != null){
+                    elemFundTr.find('.yearInc').html(truncateDecimal(this.yearInc,2)+'%');
+                    this.yearInc.indexOf('-')==-1?elemFundTr.find('.yearInc').addClass('red'):elemFundTr.find('.yearInc').addClass('green');
+                }
+                if(this.setupInc != null){
+                    elemFundTr.find('.setupInc').html(truncateDecimal(this.setupInc,2)+'%');
+                    this.setupInc.indexOf('-')==-1?elemFundTr.find('.setupInc').addClass('red'):elemFundTr.find('.setupInc').addClass('green');
+                }
+
+
+                // 货币
+                if(this.incomeUnit != null){
+                    elemFundTr.find('.incomeUnit').html(truncateDecimal(this.incomeUnit,4)+'%');
+                }
+                if(this.incomeRatio != null){
+                    elemFundTr.find('.incomeRatio').html(truncateDecimal(this.incomeRatio,4)+'%');
+                    this.incomeRatio.indexOf('-')==-1?elemFundTr.find('.incomeRatio').addClass('red'):elemFundTr.find('.incomeRatio').addClass('green');
+                }
+            }
+        });
+    }
+
+    function formatDate(str) {
+        var year = str.substring(0, 4);
+        var month = str.substring(4, 6);
+        var day = str.substring(6);
+        return year + "-" + month + "-" + day;
+    }
+
+    // 取小数点后数位或补满小数
+    function truncateDecimal(str, digits) {
+        const truncated = str.replace(new RegExp("(\\.\\d{" + digits + "})\\d*"), "$1");
+        if (truncated.indexOf('.') === -1) {
+            return truncated + '.' + '0'.repeat(digits);
+        } else {
+            const missing = digits - (truncated.split('.'))[1].length;
+            if (missing > 0) {
+                return truncated + '0'.repeat(missing);
+            } else {
+                return truncated;
+            }
+        }
+    }
+
+</script>
+
+</body>
+</html>

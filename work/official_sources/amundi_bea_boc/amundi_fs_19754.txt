@@ -1,0 +1,171 @@
+  AMUNDI HK - GROWTH FUND
+
+
+                                                                               MONTHLY
+                                                                                  REPORT
+
+                                                                                                       30/09/2026
+BALANCED ■
+
+
+
+
+        1. The Fund aims to achieve high long term capital growth through an actively managed portfolio of global equities, money market instruments, government bonds and cash. The
+        Fund will have limited RMB-denominated underlying investments.
+        2. Investing in this Fund may expose investors to equity, market and volatility risk, credit risk and counterparty risks. Investment in small and medium sized companies as well as
+        emerging markets may involve a higher degree of risk. The use of financial derivative instruments for hedging and investment purposes may subject to additional risks, including
+            liquidity, volatility, valuation and credit risk of the issuers.
+        3. As RMB is not freely convertible, the investment in RMB classes may be adversely affected by the fluctuation in the exchange rate between RMB and other foreign currencies and
+         the liquidity of RMB at the relevant time. In case of sizable redemption requests for the RMB classes, the Manager has the absolute discretion to delay any payment of redemption
+         requests from the RMB classes.
+        4. For hedged classes, there is no guarantee that the hedging techniques employed by the manager will fully and effectively achieve the desired result and effect. Furthermore the
+            volatility of the hedged classes may be higher than that of the equivalent class denominated in the Fund’s base currency.  If the counterparties of the instruments used for hedging
+        purpose default, investors of the hedged classes may be exposed to currency exchange risk of the currency of denomination of the relevant class on an unhedged basis and may
+          therefore suffer further losses.
+        5. The value of the Fund can be volatile and the Fund may suffer substantial loss.
+        6. For Distribution classes, the Manager may at its discretion determine to pay dividends out of income or capital of the Fund. In addition, the Manager may at its discretion pay
+         dividends out of gross income while charging / paying all or part of the Fund’s fees and expenses to the capital of the Fund, resulting in an increase in distributable income for the
+        payment of dividends by the Fund, in which case, the Fund is effectively paying dividends out of capital. Payment of dividends out of capital amounts to a return or withdrawal of
+          part of an investor’s original investment or from any capital gains attributable to that original investment. Such distributions may result in an immediate reduction in the net asset
+         value per unit of the Fund.
+        7. Investors should not make investment decisions solely based on this marketing material.
+
+Key information                           Investment objective                    Fund information
+
+ Fund size : 49.13 ( million USD )                             To achieve high long term capital growth through an      Fund launch date : 29/01/2010
+                                                                       actively managed  portfolio  of  global  equities, money
+ Fund currency : USD                                                                                                  Class launch date : 30/06/2011 (USD - Acc.)                                                          market  instruments, government bonds and  cash.   It
+ Benchmark : None                                        cannot be guaranteed that the performance of the Fund      Management fee (p.a.) : 1.20%
+  Morningstar Category :                                                     will generate a return and there may be circumstances       Subscription fee (max.) : 4.50%
+  EAA FUND USD AGGRESSIVE ALLOCATION                where no return is generated or capital is not preserved.         Switching fee (max.) : 1.00%
+                                                                                                                 Frequency of NAV calculation : Daily
+
+Performance
+
+Since launch to 30/09/2026                                                                                          Portfolio analysis (3 years)
+
+        250                                                                                           150           Annualised portfolio volatility                 10.83%
+                                                                                                              Sharpe ratio                                     0.90
+
+                                                                                                                                     Source : Amundi, based on NAV of Class Classic USD - Acc.
+        200                                                                                           100
+      100                                             %
+    to
+        150                                                                                           50        Fund statistics
+                                                                                                                                                                                                                                                                                                  change       Modified duration                                0.71               rebased
+                                                                                                                 Average credit rating                       A
+        100                                                                                           0              Yield to maturity (bonds only)                 4.75%
+                                                                                                  Number of holdings                           371
+
+         50                                                                                                         -50
+            09/11 09/12 09/13 09/14 09/15 09/16 09/17 09/18 09/19 09/20 09/21 09/22 09/23 09/24 09/25 09/26
+
+                                      USD - Acc.
+
+
+
+Cumulative performance *
+
+                                NAV     YTD      1 month     3 months     6 months     1 year     3 years     5 years      Since launch       Launch date
+ USD - Acc.                USD    21.50    8.97%     -2.45%      -0.74%      12.51%     12.45%    50.03%    26.69%       115.00%         30/06/2011
+ USD - Dis.                 USD    10.68    8.93%     -2.45%      -0.72%      12.47%     12.37%    49.89%    26.71%       33.24%          04/12/2020
+ HKD - Dis.                HKD    9.94    9.79%     -2.36%      -0.64%      12.60%     13.33%    49.83%    27.28%       23.19%          11/02/2021
+ AUD (hedged) - Dis.           AUD    9.35    8.57%     -2.47%      -0.67%      12.35%     11.79%    43.36%    16.24%       10.97%          11/02/2021
+ EUR (hedged) - Dis.           EUR    9.47    7.65%     -2.52%      -1.11%      11.34%     10.37%    40.68%    12.60%       7.62%          11/02/2021
+ GBP (hedged) - Dis.          GBP    9.51    12.69%     -2.38%      -0.81%      13.42%     16.20%    52.12%    25.06%       19.27%          11/02/2021
+ RMB (hedged) - Acc.         RMB   11.72    6.84%     -2.66%      -1.35%      10.98%     9.43%    38.21%          -          27.39%          19/01/2021
+ RMB (hedged) - Dis.         RMB    9.53    6.76%     -2.69%      -1.44%      10.82%     9.34%    38.13%    14.62%       11.75%          11/02/2021
+
+
+
+
+
+                                                                                                       Download the fund documents here
+
+   AMUNDI HK - GROWTH FUND
+
+
+                                                                                                                                                                         MONTHLY
+                                                                                                                                                                               REPORT
+BALANCED ■                                                                                                                                                                                               30/09/2026
+Calendar year performance *
+
+                                        2021          2022          2023         2024        2025                  ISIN                  Bloomberg code
+ USD - Acc.                            3.51%        -16.38%        5.32%       9.30%      19.94%         HK0000059813           CAGROCL HK
+ USD - Dis.                             3.42%        -16.33%        5.38%       9.26%      19.89%         HK0000200623          ACRWCUD HK
+ HKD - Dis.                             -2.34%^       -16.25%        5.21%       8.59%      20.08%         HK0000678398            AMAHGHI HK
+ AUD (hedged) - Dis.                      -3.99%^       -18.03%        2.88%       7.26%      17.70%         HK0000678406            AMAHGAI HK
+ EUR (hedged) - Dis.                      -3.96%^       -18.80%        2.56%       7.02%      16.80%         HK0000678414           AMAHGEH HK
+ GBP (hedged) - Dis.                      -4.08%^       -17.67%        3.95%       8.52%      18.81%         HK0000678422            AMAHGGI HK
+ RMB (hedged) - Acc.                                   -                    -          -3.70%^      6.32%      16.45%         HK0000179330          AMHGRHR HK
+ RMB (hedged) - Dis.                     -1.15%^       -16.36%        2.32%       6.23%      16.47%         HK0000200631            AGCRHDI HK
+
+* All performance figures are calculated based on NAV to NAV in denominated currencies with dividend reinvested. For Class Classic RMB (hedged) - Acc. it was reactivated on 06/02/2023, the performance figures are calculated
+from 06/02/2023.
+^ Performance figures are calculated from the class launch date to 31 Dec of the corresponding calendar year.
+Last distribution and annualised dividend yield**
+
+                                       Month                         Distribution               Ex-dividend date                      Annualised dividend yield**
+ USD - Dis.                                09/2026     USD          0.03075                  02/10/2026                             3.5%
+ HKD - Dis.                                09/2026     HKD          0.02859                  02/10/2026                             3.5%
+ AUD (hedged) - Dis.                        09/2026     AUD          0.03105                  02/10/2026                             4.1%
+ EUR (hedged) - Dis.                         09/2026     EUR          0.01551                  02/10/2026                             2.0%
+ GBP (hedged) - Dis.                        09/2026     GBP          0.02655                  02/10/2026                             3.4%
+ RMB (hedged) - Dis.                        09/2026     RMB          0.00633                  02/10/2026                             0.8%
+
+** Annualised dividend yield = (1+monthly distribution per unit/ex-dividend NAV)^12-1. The annualised dividend yield may be higher or lower than the actual annual yield. Positive distribution yield does not imply positive return.
+Dividend is not guaranteed.
+
+Portfolio breakdown
+
+Equities - Top 10 holdings                        Bonds - Top 10 holdings                             Asset Allocation
+
+ NVIDIA CORP                             2.58%     US TSY 4.125% 06/31                      1.83%
+ ALPHABET INC                           2.14%     US TSY 3.875% 08/34                      1.21%                     Equities                           79.43 %
+ APPLE INC                               2.10%     US TSY 4.25% 08/35                       1.05%
+                                                                                                                             Bonds      10.60 %
+ MICROSOFT CORP                        1.86%     BTPS 3.3% 06/33 7Y                       0.66%
+ TAIWAN SEMICOND MANUFG -TSMC          1.58%     US TSY 2.375% 02/42                      0.55%        ETF and/or Index      9.46 %
+ SAMSUNG ELECTRONICS CO LTD            1.32%     BTPS 2.85% 02/31 5Y                      0.44%                   Fund(s)
+                                                                                                                  Cash and Cash
+ ADVANCED MICRO DEVICES INC             1.12%    DBR 3% 08/36                            0.44%                              0.52 %                                                                                                                                                    Equivalent
+ AMAZON COM INC                        1.09%     US TSY 4.125% 11/32                      0.39%
+ HSBC HOLDINGS PLC                      1.08%     US TSY 2.75% 08/32                       0.36%                        0 %   25 %   50 %   75 % 100 %
+ ASML HOLDING NV                        1.05%     BTPS 2.25% 01/09/36                      0.28%
+Geographical breakdown                                                      Sector breakdown (Equities analysis)
+
+                 United States                                                49.38 %                    Information Technology                                                     22.63 %
+                     Japan          7.97 %                                                                            Financials                               12.56 %
+                      China         6.39 %                                                                                     Industrials                          10.26 %
+              United Kingdom       4.88 %                                                   Consumer Discretionary                    7.62 %
+                 Germany      3.83 %
+                                                                                                                    Healthcare                    7.61 %
+                     Korea      3.47 %
+                                                                                              Communication Services                5.93 %
+                     Taiwan      3.33 %
+                                                                                            Consumer Staples             4.50 %
+                                 Italy     2.69 %
+                     France     2.51 %                                                                                   Materials            3.79 %
+                           India     2.19 %                                                                                                           Utilities       2.03 %
+                      Others              12.84 %                                                              Energy      1.39 %
+    Cash and Cash Equivalent   0.52 %                                                                        Real Estate     1.10 %
+
+                          0 %     10 %    20 %    30 %    40 %    50 %  60 %                                  0 %       5 %      10 %      15 %      20 %    25 %
+
+
+
+
+
+  All information is as of the date of this document unless otherwise specified.
+
+ The issuer of this document is Amundi Hong Kong Limited. This document and the mentioned website have not been reviewed by the Securities and Futures Commission in Hong Kong (the
+  "SFC"). Investment involves risk. Past performance is not indicative of future performance. Investment returns not denominated in HKD or USD are exposed to exchange rate fluctuations.
+ The offering document(s) should be read for further details including the risk factors. Investors are advised to be aware of any new risks that may have emerged in the prevailing market
+  circumstances before subscribing to the Fund. This document is not intended for citizens or residents of the United States of America or to any «U.S. Person», as defined in SEC Regulation
+ S under the U.S. Securities Act of 1933 and in the Explanatory Memorandum of the Fund.
+
+
+
+
+
+                                        ■ www.amundi.com.hk
