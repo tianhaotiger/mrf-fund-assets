@@ -1,0 +1,346 @@
+[
+  {
+    "confidence" : 1,
+    "h" : 0.018081550213507214,
+    "text" : "E FUND (HK) SELECT BOND FUND (previously known as E Fund Select Bond Fund)",
+    "w" : 0.65118075377189066,
+    "x" : 0.088177354056831039,
+    "y" : 0.070678776976097812
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.017835925906578454,
+    "text" : "(A sub-fund of E Fund Selection Investment Series)",
+    "w" : 0.39458857286696458,
+    "x" : 0.088139139841954026,
+    "y" : 0.084018495223399325
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.013167604715657255,
+    "text" : "NOTES TO THE FINANCIAL STATEMENTS",
+    "w" : 0.33880904536919304,
+    "x" : 0.090349070630717288,
+    "y" : 0.11328588378353122
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.013222778677798974,
+    "text" : "For the year ended 31 December 2018",
+    "w" : 0.29363450427983434,
+    "x" : 0.092402460221245764,
+    "y" : 0.14098837195404568
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.011627906582109437,
+    "text" : "2.2",
+    "w" : 0.028747433784024015,
+    "x" : 0.088295687514874738,
+    "y" : 0.18313953503631564
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016757145470995938,
+    "text" : "CHANGES IN ACCOUNTING POLICIES AND DISCLOSURES",
+    "w" : 0.47452232821675755,
+    "x" : 0.15184159777178832,
+    "y" : 0.18158469237943031
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.018498901511992183,
+    "text" : "The accounting policies adopted are consistent with those of the previous year, except for the following",
+    "w" : 0.75582281535103812,
+    "x" : 0.14980454088154926,
+    "y" : 0.21032337829732317
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014534883510458396,
+    "text" : "amendments to the HKFRSS effective as of 1 January 2018:",
+    "w" : 0.45379879330628664,
+    "x" : 0.14989731782530641,
+    "y" : 0.22529069777600252
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.017537320070278084,
+    "text" : "HKFRS 9 Financial Instruments: Classification and Measurement",
+    "w" : 0.49106198509267507,
+    "x" : 0.14974210418846609,
+    "y" : 0.25026076560086008
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.017089984029496241,
+    "text" : "HKFRS15 Revenue from Contracts with Customers",
+    "w" : 0.38846600935763165,
+    "x" : 0.14973912808875192,
+    "y" : 0.26352909440747463
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.01309174065912333,
+    "text" : "HKFRS 9 Financial Instruments",
+    "w" : 0.24024640793768354,
+    "x" : 0.14989732963748076,
+    "y" : 0.29359430596883862
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.023051971218339906,
+    "text" : "The Sub-Fund adopted HKFRS 9 Financial Instruments on its effective date of 1 January 2018.",
+    "w" : 0.75607883530175135,
+    "x" : 0.14970638145485055,
+    "y" : 0.30303926468158682
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.022166778184340874,
+    "text" : "HKFRS 9 replaces HKAS 39 Financial Instruments: Recognition and Measurement and introduces",
+    "w" : 0.7560522092268771,
+    "x" : 0.14968925710966674,
+    "y" : 0.31772261633005372
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.020246175401716915,
+    "text" : "new requirements for classification and measurement, impairment and hedge accounting. HKFRS 9",
+    "w" : 0.74771415147205333,
+    "x" : 0.14772435799217257,
+    "y" : 0.33267079951073142
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.02157517882287141,
+    "text" : "is not applicable to items that have already been derecognised at 1 January 2018, the date of initial",
+    "w" : 0.75600540877988676,
+    "x" : 0.14766794594342189,
+    "y" : 0.34583388368340728
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014734106414541426,
+    "text" : "application.",
+    "w" : 0.09041293995492411,
+    "x" : 0.14781201042426759,
+    "y" : 0.36181899326378142
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.013193467616469223,
+    "text" : "(a) Classification and measurement",
+    "w" : 0.2731006033468566,
+    "x" : 0.14579056058433607,
+    "y" : 0.38953488357916555
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.015844814576570942,
+    "text" : "The Sub-Fund has assessed the classification of financial instruments as at the date of initial",
+    "w" : 0.75379749272493712,
+    "x" : 0.14980006891865566,
+    "y" : 0.40217649090433605
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016547095591770256,
+    "text" : "application and has applied such classification retrospectively. Based on that assessment:",
+    "w" : 0.67165687100199245,
+    "x" : 0.14980412478014918,
+    "y" : 0.41623656663135067
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016442166528667812,
+    "text" : "1. All financial assets previously held at fair value continue to be measured at fair value.",
+    "w" : 0.66756172948235637,
+    "x" : 0.14979373482214101,
+    "y" : 0.44435026925344645
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.019045183808495292,
+    "text" : "2. Debt instruments and equity instruments are acquired for the purpose of generating short-term",
+    "w" : 0.7538878677675388,
+    "x" : 0.14768971579137743,
+    "y" : 0.469928042560257
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.0177763761291867,
+    "text" : "profit. Therefore, they meet the held for trading criteria and are required to be measured at FVPL",
+    "w" : 0.72299184095139479,
+    "x" : 0.17650405996703181,
+    "y" : 0.48531552999609318
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016461883716877401,
+    "text" : "The classification of financial liabilities under HKFRS 9 remains broadly the same as under HKAS",
+    "w" : 0.73120403929844791,
+    "x" : 0.17033887326135191,
+    "y" : 0.51220844023687795
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.017902597130971198,
+    "text" : "39. The main impact on measurement from the classification of liabilities under HKFRS 9 relates",
+    "w" : 0.72507210545891887,
+    "x" : 0.1764791067247572,
+    "y" : 0.52584379874758369
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.017889600914426818,
+    "text" : "to the element of gains or losses for financial liabilities designated as at FVPL attributable to",
+    "w" : 0.72711765366112613,
+    "x" : 0.17442674060517468,
+    "y" : 0.53998472758428728
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016268577439929266,
+    "text" : "changes in credit risk. HKFRS 9 requires that such element be recognised in other comprehensive",
+    "w" : 0.72500323609217698,
+    "x" : 0.17651822608395004,
+    "y" : 0.55422885307626857
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.0190704318552255,
+    "text" : "income, unless this treatment creates or enlarges an accounting mismatch in profit or loss, in",
+    "w" : 0.72514839940423126,
+    "x" : 0.17643040535940968,
+    "y" : 0.56684804412397127
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.0176736575994344,
+    "text" : "which case, all gains and losses on that liability (including the effects of changes in credit risk)",
+    "w" : 0.72712139155240663,
+    "x" : 0.17443419171459806,
+    "y" : 0.58122030183945417
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.017491123430245392,
+    "text" : "should be presented in profit or loss. The Sub-Fund has not designated any financial liabilities at",
+    "w" : 0.72509243344300545,
+    "x" : 0.1785272429639857,
+    "y" : 0.59398007400607844
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.017625119762488595,
+    "text" : "FVPL. Therefore, this requirement has not had an impact on the Sub-Fund.",
+    "w" : 0.56486388340892413,
+    "x" : 0.17649190854413116,
+    "y" : 0.6087824789440146
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.013291745847654468,
+    "text" : "(b) Impairment",
+    "w" : 0.11704311754879534,
+    "x" : 0.14373716802231687,
+    "y" : 0.6364175565975797
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.022243054029073339,
+    "text" : "For financial assets carried at amortised cost, including cash at bank, margin deposits, interest",
+    "w" : 0.76011483621277276,
+    "x" : 0.14357301034726283,
+    "y" : 0.64636995125350294
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014534883510458396,
+    "text" : "receivable on bank deposits, interest receivable on financial assets at FVPL and amounts due from",
+    "w" : 0.7556468272369179,
+    "x" : 0.14373716115808416,
+    "y" : 0.66424418614818503
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014827995255041415,
+    "text" : "brokers, the expected credit loss (\"ECLi) is based on the 12-month ECL. This represents the portion",
+    "w" : 0.7556468272369179,
+    "x" : 0.14373716118732799,
+    "y" : 0.67852906296001814
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.019916102272477088,
+    "text" : "of lifetime ECL that results from default events on the financial instrument that are possible within 12",
+    "w" : 0.75597043645461937,
+    "x" : 0.14358958006146788,
+    "y" : 0.68893872535341583
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016981335297173827,
+    "text" : "months after the reporting date. However, when there has been a significant increase in credit risk",
+    "w" : 0.75580238495897123,
+    "x" : 0.14570867360729328,
+    "y" : 0.7042394522081904
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.018835484062366792,
+    "text" : "since origination, the allowance will be based on the lifetime ECL. The Manager has closely monitored",
+    "w" : 0.75587084469379207,
+    "x" : 0.14362768222270644,
+    "y" : 0.71706601920624824
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.015135618574113052,
+    "text" : "the credit qualities and the collectability of other financial assets at amortised cost and considers that",
+    "w" : 0.7557944995444893,
+    "x" : 0.14571382634442018,
+    "y" : 0.73198967458358088
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.011862396204033177,
+    "text" : "the ECL is immaterial.",
+    "w" : 0.16632443626455012,
+    "x" : 0.14579055363363869,
+    "y" : 0.7455516012866833
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014534883510458396,
+    "text" : "(c) Hedge accounting",
+    "w" : 0.1663244362645501,
+    "x" : 0.14168377667265311,
+    "y" : 0.7732558139133755
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.018055680524977746,
+    "text" : "The Sub-Fund has not applied hedge accounting under HKAS 39 nor will it apply hedge accounting",
+    "w" : 0.75184365086907512,
+    "x" : 0.14565074314333762,
+    "y" : 0.78577350588877093
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014827995255041526,
+    "text" : "under HKFRS 9.",
+    "w" : 0.1314168328406827,
+    "x" : 0.14168378061691297,
+    "y" : 0.80071174403365486
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.010307781495516255,
+    "text" : "- 13 -",
+    "w" : 0.051387390034310698,
+    "x" : 0.46198597637625227,
+    "y" : 0.93743331849114464
+  }
+]

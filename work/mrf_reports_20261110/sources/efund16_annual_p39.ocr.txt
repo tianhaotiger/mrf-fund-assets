@@ -1,0 +1,64 @@
+0.0862	0.0963	E FUND (HK) SELECT BOND FUND
+0.0994	0.0964	(A sub-fund of E Fund Selection Investment Series)
+0.1276	0.0943	NOTES TO THE FINANCIAL STATEMENTS
+0.1550	0.0964	31 December 2025
+0.1973	0.0964	11.
+0.1951	0.1551	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES
+0.2230	0.1551	Investment in the Sub-Fund is subject to market fluctuations and other risks inherent in investing in
+0.2359	0.1551	securities and there can be no assurance that any appreciation in value will occur. The performance
+0.2500	0.1551	of the Sub-Fund will be affected by a number of risk factors, including the following:
+0.2789	0.1530	Market risk
+0.2901	0.1551	Market risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate
+0.3047	0.1551	because of changes in market variables such as interest rates, foreign exchange rates and equity
+0.3185	0.1551	prices. The maximum risk resulting from financial instruments equals their fair value.
+0.3450	0.1551	The Sub-Fund assumes market risk in trading activities. The Sub-Fund distinguishes market risk as
+0.3605	0.1551	price risk, interest rate risk, and foreign exchange risk.
+0.3872	0.1529	Price risk
+0.4005	0.1530	The Sub-Fund's market price risk is managed through diversification of the investment portfolio as
+0.4132	0.1550	well as investing in securities with strong fundamentals. The Manager considers that the table below
+0.4269	0.1550	summarises the overall market exposures of the Sub-Fund and the impact of increases/decreases
+0.4414	0.1530	from the Sub-Fund's financial assets and liabilities at FVPL on the Sub-Fund's net asset value as at
+0.4547	0.1551	31 December 2025 and 2024. The analysis is based on the assumption that the underlying
+0.4682	0.1551	investments in debt securities and Investee Funds increased/decreased by a reasonable possible
+0.4827	0.1551	shift, with all other variables held constant. However, this does not represent a prediction of the future
+0.4970	0.1551	movement in the corresponding key markets.
+0.5495	0.4913	Net
+0.5643	0.3959	carrying value of
+0.5772	0.4046	financial assets
+0.5898	0.4067	and liabilities at
+0.6061	0.3899	fair value through
+0.6189	0.4274	profit or loss
+0.6313	0.4822	USD
+0.6039	0.6038	% of
+0.6180	0.5618	net assets
+0.6306	0.6205	%
+0.5623	0.7170	Shift in
+0.5764	0.6918	underlying
+0.5899	0.6976	securities
+0.6039	0.6980	increase/
+0.6172	0.6897	(decrease)
+0.6306	0.7526	%
+0.5482	0.8176	Estimated
+0.5624	0.8295	possible
+0.5757	0.7945	change in net
+0.5890	0.8092	asset value
+0.6033	0.8214	increase/
+0.6172	0.8092	(decrease)
+0.6306	0.8574	USD
+0.6459	0.1550	As at 31 December 2025
+0.6743	0.1530	Financial assets
+0.6877	0.1719	and liabilities at FVPL
+0.6867	0.4086	4,144,618,132ł
+0.6855	0.5870	106.28
+0.6855	0.7317	2/(2)
+0.6847	0.8113	82,892,363
+0.6981	0.7986	(82,892,363)
+0.7292	0.1509	As at 31 December 2024
+0.7559	0.1530	Financial assets
+0.7693	0.1698	and liabilities at FVPL
+0.7678	0.4109	2,091,359,701
+0.7671	0.5889	103.81
+0.7678	0.7317	21(2)
+0.7663	0.8113	41,827,194
+0.7804	0.8050	(41,827,194)
+0.9444	0.4673	- 37 -
