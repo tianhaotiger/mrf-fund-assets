@@ -1,0 +1,9 @@
+{"kind":"workbook","id":"wb/dk8s5n","sheets":4,"tables":4}
+{"kind":"sheet","id":"ws/prcqvp","name":"基金汇总","index":0,"range":"A1:L307","address":"A1:L307","tables":1}
+{"kind":"table","sheet":"基金汇总","address":"A1:L307","rows":307,"cols":12,"values":[[null,null,null,null,null,null],["MRF基金2021年以来定报规模",null,null,null,null,null]],"valuesTruncated":true,"valuesPreviewRows":2,"valuesPreviewCols":6,"valuesPreviewAddress":"A1:F2"}
+{"kind":"sheet","id":"ws/wok9qp","name":"定报底稿","index":1,"range":"A1:AH307","address":"A1:AH307","tables":1}
+{"kind":"table","sheet":"定报底稿","address":"A1:AH307","rows":307,"cols":34,"values":[[null,null,null,null,null,null],["实际期末、原币规模与来源",null,null,null,null,null]],"valuesTruncated":true,"valuesPreviewRows":2,"valuesPreviewCols":6,"valuesPreviewAddress":"A1:F2"}
+{"kind":"sheet","id":"ws/62ax1b","name":"份额底稿","index":2,"range":"A1:AB1117","address":"A1:AB1117","tables":1}
+{"kind":"table","sheet":"份额底稿","address":"A1:AB1117","rows":1117,"cols":28,"values":[[null,null,null,null,null,null],["185个MRF份额的历史底稿",null,null,null,null,null]],"valuesTruncated":true,"valuesPreviewRows":2,"valuesPreviewCols":6,"valuesPreviewAddress":"A1:F2"}
+{"kind":"sheet","id":"ws/5u7hm6","name":"期末汇率","index":3,"range":"A1:H271","address":"A1:H271","tables":1}
+{"kind":"table","sheet":"期末汇率","address":"A1:H271","rows":271,"cols":8,"values":[[null,null,null,null,null,null],["实际报告期末汇率",null,null,null,null,null]],"valuesTruncated":true,"valuesPreviewRows":2,"valuesPreviewCols":6,"valuesPreviewAddress":"A1:F2"}

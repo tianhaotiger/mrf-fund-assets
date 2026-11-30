@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Citibank not found - Citibank Hong Kong</title>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="keywords" content="">
+<meta name="description" content="">
+<meta name="format-detection" content="telephone=no" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=1.0,user-scalable=0;">
+<META NAME="ROBOTS" CONTENT="NOINDEX, NOFOLLOW">
+<link rel="shortcut icon" href="/notfound/views/images/favicon.ico" />
+<link href="/notfound/views/css/jquery.fancybox.css" rel="stylesheet" type="text/css">
+<!--[if IE]>
+<link href="/gcb/css/iestyle.css" rel="stylesheet" type="text/css">
+<![endif]-->
+<script type="text/javascript">var type = 'home',pageTitle = "" ; </script>
+<script type="text/javascript" src="/views/js/xfs.js"></script>
+<script type="text/javascript" src="/notfound/views/js/global.js"></script>
+<script type="text/javascript" src="/views/js/jquery-3.6.0.min.js"></script>
+<script type="text/javascript" src="/notfound/views/js/common.js"></script>
+<script type="text/javascript" src="/views/templates/en/xss.js"></script>
+<script type="text/javascript" src="/notfound/views/js/jquery.fancybox.js"></script>
+<link rel="canonical" href="https://www.citibank.com.hk/NotFound.html" /> 
+	<script>
+	function facebookHK()
+{
+        if (confirm('You are now leaving the Citibank Hongkong website and entering a third party site. All the information you provide will be subject to confidentiality and security terms of the applicable third party site. Citibank Hongkong Limited does not take responsibility for information you provide at such third party sites. Would you like to continue?')) {
+               window.open("https://www.facebook.com/citihk"); 
+        }
+}
+function facebookHKZH()
+{
+        if (confirm('您確認您正離開花旗銀行(香港)有限公司網站並進入第三者網站。所有您提供的資料將受制於該第三網站的有關條款。花旗銀行(香港) 有限公司對該網站之內容及閣下使用有關內容一切概不負責。請確認是否前往第三者網站?')) {
+               window.open("https://www.facebook.com/citihk"); 
+        }
+}
+
+	</script>
+<style>
+.caption.fade-caption a {
+float: right !important;
+text-align: center !important;
+width: 45%;
+margin-right:35px;
+}
+.a_linkred {
+padding: 5px 30px 5px 30px;
+display: inline-block;
+background-color: red;
+}
+.l_linkred {
+padding: 5px 10px 5px 10px;
+display: inline-block;
+background-color: red;
+}
+.hidden{
+    display:none;
+}
+</style>
+<script>
+
+$(window).on("load", function() {
+$(".showresult").click(function(){
+
+
+value = document.getElementById("searchTerm").value;
+ window.location.href="/search/results-bing-en.htm?q="+value;
+
+
+});
+});
+
+var callSearch1 = function() {$("#searchTerm").keypress(function(e) {
+      if(e.which == 13) {
+
+value = document.getElementById("searchTerm").value;
+ window.location.href="/search/results-bing-en.htm?q="+value;
+
+
+}
+});
+} 
+
+$( document ).ready(function() {
+  
+var querydata= getParameter("q");
+  var c1=querydata.replace(/%20/g," ");
+   var uri_dec = decodeURIComponent(querydata);
+
+      $('#searchTerm').val(uri_dec);
+      $('#searchTermheader').val(uri_dec);
+
+
+});
+</script>
+
+
+                   
+<style>
+        .cookies-notice-continue:hover {
+            background-image: url(/portal/home_chinese/js/close-focus.svg) !important;
+        }
+        .cookies-notice-continue {
+            background-image: url(/portal/home_chinese/js/close.svg) !important;
+            padding: 0px 0px !important;
+            border-radius: 50% !important;
+            background-color: #ffffff !important;
+            background-repeat: no-repeat;
+            height: 20px;
+            width: 20px;
+            background-position: center;
+        }
+        .cookies-notice {
+            display: none; /* Initially hide, will be shown conditionally */
+            margin-top: 5px;
+            width: calc(100% - 30px);
+            margin-left: 15px;
+            margin-bottom: 10px;
+            margin-right: 15px;
+            right: 0;
+            background-color: #fff;
+            box-shadow: 0px 0px 2px 2px rgba(0, 0, 0, 0.4);
+            border-radius: 3px;
+            z-index: 999;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        #cookies-modal, .cookies-notice {
+            font-family: Arial,sans-serif;
+        }
+        .cookies-notice .description {
+            display: inline-block;
+        }
+        .cookies-notice .description {
+            font-size: 14px;
+            width: 97%;
+        }
+		.description{
+        color: black;
+        }
+        .cookies-notice-footer {
+            width: 0px;
+            display: inline-block;
+            top: 0px;
+            vertical-align: top;
+        }
+        .cookies-notice-footer {
+            text-align: right;
+        }
+        .cookies-notice-footer .btn {
+            display: inline-block;
+            padding: 6px 12px;
+            margin-bottom: 0;
+            font-weight: 400;
+            line-height: 1.42857143;
+            text-align: center;
+            white-space: nowrap;
+            vertical-align: middle;
+            touch-action: manipulation;
+            cursor: pointer;
+            -webkit-appearance: button;
+            user-select: none;
+            background-image: none;
+            border: 1px solid transparent;
+            margin-left: 20px;
+            font-size: 14px;
+            color: #000;
+            border-radius: 4px;
+            text-transform: none;
+            background-color: #ddd;
+        }
+        .cookies-notice-footer .glyphicon-remove {
+            top: 2px;
+        }
+</style>
+
+</head>
+<body class="bg">
+ 
+  <div class="cookies-notice" id="cookiesNotice">
+<p class="description">Citibank uses cookies on this website to give you a better browsing experience. By continuing to browse the site, you are agreeing to our privacy policy and our use of cookies. Please read our Privacy Policy at citibank.hk/privacye to learn more.</p>
+<div class="cookies-notice-footer">
+<button type="button" class="btn cookies-notice-continue" id="closeCookiesNotice">
+<span class="glyphicon glyphicon-remove" aria-hidden="true"></span>
+</button>
+</div>
+</div>
+<!-- Site Catalyst Page Tag -->
+	<script type="text/javascript" src="/gcb/portal/js/Site_Catalyst.js"></script>
+
+	<script type="text/javascript">
+		if (s)
+		{
+			s.t();
+		}
+	</script>
+	<!-- Site Catalyst Page Tag End -->
+
+	<div id="container">
+		<div id="header"><script type="text/javascript" src="/notfound/views/templates/en/header.js"></script></div>
+		<div id="wrapper-pad-res" class="pad-bot-sp">
+
+			<div class="errorMessage">
+				<div class="contWrap device">
+					<div class="errorMessageInner last">
+						
+							<img src="/notfound/images/error.jpg" alt="" width="50" height="50" class="v_align">
+					
+						
+							<div class="contInnerWrap last">
+								<p>抱歉，你所輸入的網址可能有誤以未能顯示該網頁。</p>
+								<h2>Sorry, the page that you have requested cannot be displayed.</h2>
+								
+								
+							</div>
+				
+						
+					</div>
+
+					<div class="text_device">
+					<h2 class="pad-res">您可使用搜索欄找尋你需要的內容</h2>
+								<p>You could use the Search bar to find what you're looking for</p>
+					</div>
+					<div class="searchbox wid-res-ser">
+								<div class="sear-ali">
+			<ul class="topMenuRight stoppropagationQL searchErr border">						
+				<li class="search last">
+					<div class="innerwrap">
+					<span class="searchIcon"></span>
+						<!-- <div id="gssSearchBoxnew"></div>
+                         <div class="go"><input type="button" value="GO" class="searchBtn margin0" title="GO" onclick="javascript:gsearch()"/></div> -->
+
+						<span><input onclick="callSearch1()" style="width: 72%;font-size:10px;border: none !important;outline: none;padding: 0 !important;font-family: arial,verdana,times New Roman !important;" id="searchTerm" type="text"><span><button class="showresult" style="font-size:10px;margin:0px -9px;float:right;background-color: Transparent; background-repeat:no-repeat; border: none; cursor:pointer; overflow: hidden; overflow:hidden;">| GO</button></span></span>
+					</div>
+					
+				</li>
+			</ul>
+    
+    </div>
+					</div>
+					<div class="text">
+					<h2 class="pad-res">您可使用搜索欄找尋你需要的內容</h2>
+								<p>You could use the Search bar to find what you're looking for</p>
+					</div>
+					<div class="img_hover">
+						<h2>最新優惠  Latest Offer</h2>
+						</div>
+				</div>
+				
+	<div id="mainwrapper" class="mar-res-off">
+	
+		<!-- Image Caption 1 -->
+		<!-- <div id="box-1" class="box">
+			<a title="" id="golf-overlay1" href="#golf-overlay_fancybox1" class="cg-link"><img src="/notfound/images/Rewards-card.gif" alt="Citi Rewards Card"  /></a>
+				<div class="caption fade-caption">
+				<h3 style="text-align:center;">全年可享5X積分</h3><a href="/chinese/credit-cards/rewards-card.htm?icid=HKCCUCUZHNFNDCAAP" title="立即申請" class="blueBtn" style="background-color:red;">立即申請</a>
+					<p style="padding-top:30px; text-align:center;">Enjoy 5X Points all year round</p><a href="/english/credit-cards/rewards-card.htm?icid=HKCCUCUENNFNDCAAP" title="Apply Now" class="blueBtn" style="background-color:red;">Apply Now</a>
+				</div>
+		</div> -->
+		<!-- Image Caption 2 -->
+		<div id="box-1" class="box">
+			<a title="" id="golf-overlay2" href="#golf-overlay_fancybox2" class="cg-link"><img src="/notfound/images/2.gif" alt=""/></a>
+			<div class="caption fade-caption">
+				<h3 style="text-align:center;">網上電匯及本地跨行轉賬</h3><a href="/chinese/banking/citi_priority.html?icid=HKBKURRZHNFNDCAAP" title="立即開戶" class="blueBtn" style="background-color:red;">立即開戶</a>
+					<p style="padding-top:29px; text-align:center;">Online telegraphic transfer or local inter-bank funds transfer</p><a href="/english/banking/citi_priority.html?icid=HKBKURRENNFNDCAAP" title="Apply Now" class="blueBtn" style="background-color:red;">Apply Now</a>
+			</div>
+		</div>
+		<!-- Image Caption 3 -->
+		<div id="box-2" class="box">
+		<a title="" id="golf-overlay3" href="#golf-overlay_fancybox3" class="cg-link"><img src="/notfound/images/3-en.gif"  alt=""/></a>
+		<a title="" id="golf-overlay3-en" href="#golf-overlay_fancybox3" class="cg-link hidden"><img src="/notfound/images/3-en.gif"  alt=""/></a>
+		
+		<div class="caption fade-caption">
+			<h3 style="text-align:center; padding-bottom:3px;">Citi稅季貸款<br/></h3><a href="https://www1.citibank.com.hk/chinese/loans/tax-season-loan" title="立即申請" class="blueBtn" style="background-color:red;">立即申請</a>
+					<p style="padding-top:35px; text-align:center;">Citi Tax Loan<br/></p><a href="https://www1.citibank.com.hk/english/loans/tax-season-loan" title="Apply Now" class="blueBtn" style="background-color:red;">Apply Now</a>
+		</div>
+		</div>
+		<!-- Image Caption 4 -->
+		<div id="box-3" class="box">
+			<a title="" id="golf-overlay4" href="#golf-overlay_fancybox4" class="cg-link"><img src="/notfound/images/9.jpg"  alt=""/></a>
+				<div class="caption fade-caption">
+				<h3 style="text-align:center;">開戶可享無上限買入港股$0佣金</h3><a href="/chinese/investment/hk-securities.htm?icid=HKIVUKCZHNFNDCAAP" title="立即申請" class="blueBtn" style="background-color:red;">立即申請</a>
+					<p style="padding-top:30px; text-align:center;">Enjoy unlimited HK Stock buy fee waiver</p><a href="/english/investment/hk-securities.htm?icid=HKIVUKCENNFNDCAAP" title="Apply Now" class="blueBtn" style="background-color:red;">Apply Now</a>
+				</div>
+		</div>
+		<!-- Image Caption 5 -->
+		<div id="box-4" class="box">
+			<a title="" id="golf-overlay5" href="#golf-overlay_fancybox5" class="cg-link"><img src="/notfound/images/5.gif"  alt=""/></a>
+				<div class="caption fade-caption">
+				<h3 style="text-align:center;">9成按揭計劃，讓您輕鬆上車</h3><a href="/chinese/mortgages/90-mortgage.html?icid=HKMTU0SZHNFNDCAAP" title="立即申請" class="blueBtn" style="background-color:red;">立即申請</a>
+					<p style="padding-top:30px; text-align:center;">90% Mortgage plan - Own your home sooner</p><a href="/english/mortgages/90-mortgage.html?icid=HKMTU0SENNFNDCAAP" title="Apply Now" class="blueBtn" style="background-color:red;">Apply Now</a>
+				</div>
+		</div>
+		<!-- Image Caption 6 -->
+		<div id="box-5" class="box">
+			<a title="" id="golf-overlay6" href="#golf-overlay_fancybox6" class="cg-link"><img src="/notfound/images/6.jpg"  alt=""/></a>
+			<div class="caption fade-caption">
+				<h3 style="text-align:center;">Citi信用卡最新優惠</h3><a href="/chinese/credit-cards/credit-promotions.htm?icid=HKCCUYIZHNFNDCAAP" title="了解詳情" class="blueBtn">了解詳情</a>
+					<p style="padding-top:30px; text-align:center;">Citi Credit Card latest promotions</p><a href="/english/credit-cards/credit-promotions.htm?icid=HKCCUYIENNFNDCAAP" title="Details" class="blueBtn">Details</a>
+			</div>
+		</div>
+		<!-- Image Caption 7 -->
+		<div id="box-6" class="box">
+		<a title="" id="golf-overlay7" href="#golf-overlay_fancybox7" class="cg-link"><img src="/notfound/images/7.jpg"  alt=""/></a>
+		<div class="caption fade-caption">
+			<h3 style="text-align:center;">盡賺至HOT獨家著數驚喜!</h3><a href="javascript:;" onclick="facebookHKZH()" title="立即讚好" class="blueBtn">立即讚好</a>
+					<p style="padding-top:30px; text-align:center;">Don't miss out the hot surprises and deals!</p><a href="javascript:;" onclick="facebookHK()" title="Like us" class="blueBtn">Like us</a>
+		</div>
+		</div>
+		<!-- Image Caption 8 -->
+		<div id="box-7" class="box">
+			<a title="" id="golf-overlay8" href="#golf-overlay_fancybox8" class="cg-link"><img src="/notfound/images/8.jpg"    alt=""/></a>
+				<div class="caption fade-caption">
+					<h3 style="text-align:center;">簡單、易用、便捷的理財新體驗</h3><a href="/chinese/ways-to-bank/citimobile.html?icid=HKWBU33ZHNFNDCAAP#home" title="了解詳情" class="blueBtn">了解詳情</a>
+					<p style="padding-top:28px; text-align:center;">Simplified, more user-friendly interface for greater convenience</p><a href="/english/ways-to-bank/citimobile.html?icid=HKWBU33ENNFNDCAAP#home" title="Learn more" class="blueBtn" style="width:47%;">Learn more</a>
+				</div>
+		</div>
+		
+	</div>
+	<div class="whole_link">
+	<!--<div class="contWrap">-->
+	<div class="chinese_links">
+	<ul class="List_link">			
+	<li><a title="銀行服務" href="/chinese/banking/banking.htm?lid=HKZHCBLUDCATLBankingNFND">銀行服務</a></li>
+		
+	<li><a title="投資" href="/chinese/investment/investment.htm?lid=HKZHCBLUDCATLInvestmentNFND">投資</a></li>
+		
+	<li><a title="信用卡" href="/chinese/credit-cards/credit-cards.htm?lid=HKZHCBLUDCATLCreditcardsNFND"> 信用卡 </a></li>
+		
+	<li><a title="私人貸款" href="/chinese/loans/loans.htm?lid=HKZHCBLUDCATLPersonalloansNFND">私人貸款</a></li>
+	
+	<li><a title="按揭" href="/chinese/mortgages/mortgages.htm?lid=HKZHCBLUDCATLMortgagesNFND">按揭</a></li>
+			
+	<li class="remove_border_chinese"><a title="保險" href="/chinese/insurance/insurance.htm?lid=HKENCBLUDCATLInsuranceNFND"> 保險</a></li>
+	</ul>
+	</div>
+	
+	
+	<div class="links">
+	<ul class="List_link">			
+	<li><a title="Banking" href="/english/banking/banking.htm?lid=HKENCBLUDCATLBankingNFND">Banking</a></li>
+	
+	<li><a title="Investment" href="/english/investment/investment.htm?lid=HKENCBLUDCATLInvestmentNFND">Investment</a></li>
+	
+	<li><a title="Credit Cards" href="/english/credit-cards/credit-cards.htm?lid=HKENCBLUDCATLCreditcardsNFND"> Credit Cards </a></li>
+	
+	<li><a title="Personal Loans" href="/english/loans/loans.htm?lid=HKENCBLUDCATLPersonalloansNFND">Personal Loans</a></li>
+	
+	<li><a title="Mortgages" href="/english/mortgages/mortgages.htm?lid=HKENCBLUDCATLMortgagesNFND">Mortgages</a></li>
+		
+	<li class="remove_border"><a title="Insurance" href="/english/insurance/insurance.htm?lid=HKENCBLUDCATLInsuranceNFND"> Insurance</a></li>
+	</ul>
+	
+	</div>
+	</div>
+	
+	
+			</div>	
+			
+		</div>
+		<div class="listcontentFooter lef">
+					<ul>
+						<li class="firstph">
+							 <span class="iconPhone_ch">&nbsp;</span><a  title="(852) 28600333">(852) 28600333</a>
+							
+						</li>
+						<li class="center">
+							<span class="iconMail_ch">&nbsp;</span><a href="/form/info/chinese/contact_us.htm?icid=HKCUAICZHNFNDCAWT" class="center" title="致函我們" >致函我們 </a><br/><a href="/form/info/english/contact_us.htm?icid=HKCUAICENNFNDCAWT" class="center" title="Write to us" >Write to us</a>
+						</li>
+						<li class="right">
+							<span class="iconVisit_ch">&nbsp;</span><a href="/global_docs/chinese/locations/citibank/index.html?lid=HKZHCBLUDCATLVisitABranchNFND" title="分行位置" class="center" >分行位置</a><br/><a href="/global_docs/english/locations/citibank/index.html?lid=HKENCBLUDCATLVisitABranchNFND" title="Visit a Branch" class="center" > Visit a Branch</a>
+						</li>
+					</ul>
+		</div>
+		
+		<!-- <div id="footerCh"><script type="text/javascript" src="new/views/templates/en/footer.js"></script></div>  href="tel:132484" -->
+		
+		<div id="footer"><script type="text/javascript" src="/views/templates/en/footer.js"></script></div>
+</div>
+	
+	
+	
+	<div id="golf-overlay_fancybox1" style="display:none;text-align: center;">
+				<div class="content">
+				
+								<img id="image-1" src="/notfound/images/Rewards-card.gif" alt="Citi Rewards Card" width="100" height="100" class="image"/>
+				
+								<p class="padding_top">Citi Rewards信用卡</p>
+								<!-- <p>開立股票戶口可享無上</p> -->
+								<p>全年可享5X積分</p>
+								<span class="a_linkred"><a style="color:#FFFFFF;" href="/chinese/credit-cards/rewards-card.htm?icid=HKCCUCUZHNFNDCAAP" title="立即申請">立即申請</a></span>
+								
+								<p class="padding_top">Citi Rewards Card</p>
+								<p>Enjoy 5X Points all year round</p>
+								<span class="l_linkred"><a style="color:#FFFFFF;" href="/english/credit-cards/rewards-card.htm?icid=HKCCUCUENNFNDCAAP" title="Apply Now">Apply Now</a></span>
+				</div>
+			</div>
+				<div id="golf-overlay_fancybox2" style="display:none;text-align: center;">
+				<div class="content">
+								<img id="image-2" src="/notfound/images/2.gif" alt="" width="100" height="100" class="image"/>
+				
+								<p class="padding_top">$0手續費</p>
+								<!-- <p>開立股票戶口可享無上</p> -->
+								<p>網上電匯及本地跨行轉賬</p>
+								<span class="a_linkred"><a style="color:#FFFFFF;" href="/chinese/banking/citi_priority.html?icid=HKBKURRZHNFNDCAAP" title="立即開戶">立即開戶</a></span>
+								
+								<p class="padding_top">$0 handling fee</p>
+								<p>Online telegraphic transfer or local inter-bank funds transfer</p>
+								<span class="l_linkred"><a style="color:#FFFFFF;" href="/english/banking/citi_priority.html?icid=HKBKURRENNFNDCAAP" title="Apply Now">Apply Now</a></span>
+							</div>
+			</div>
+				<div id="golf-overlay_fancybox3" style="display:none;text-align: center;">
+				<div class="content">
+								<img id="image-3" src="/notfound/images/3-en.gif" alt="" width="100" height="100" class="image "/>
+								<img id="image-3-en" src="/notfound/images/3-en.gif" alt="" width="100" height="100" class="image hidden"/>
+				
+								<p class="padding_top">Citi 私人貸款</p>
+								<!-- <p>實際年利率低至1.38%</p> -->
+								
+								<span class="a_linkred"><a style="color:#FFFFFF;" href="https://www1.citibank.com.hk/chinese/loans/tax-loan?icid=HKLPU55ZHNFNDCAAN" title="立即申請">立即申請</a></span>
+								
+								<p class="padding_top">Citi Personal Loan</p>
+								<!-- <p>APR as low as 1.38%</p> -->
+								<span class="l_linkred"><a style="color:#FFFFFF;" href="https://www1.citibank.com.hk/english/loans/tax-loan?icid=HKLPU55ENNFNDCAAN" title="Apply Now">Apply Now</a></span>
+							</div>
+			</div>	<div id="golf-overlay_fancybox4" style="display:none;text-align: center;">
+				<div class="content">
+								<img id="image-4" src="/notfound/images/9.jpg" alt="" width="100" height="100" class="image"/>
+				
+								<p class="padding_top">Citibank股票戶口</p>
+								<!-- <p>開立股票戶口可享無上</p> -->
+								<p>開戶可享無上限買入港股$0佣金</p>
+								<span class="a_linkred"><a style="color:#FFFFFF;" href="/chinese/investment/hk-securities.htm?icid=HKIVUKCZHNFNDCAAP" title="立即申請">立即申請</a></span>
+								
+								<p class="padding_top">Citibank Stock Account</p>
+								<p>Enjoy unlimited HK Stock buy fee waiver</p>
+								<span class="l_linkred"><a style="color:#FFFFFF;" href="/english/investment/hk-securities.htm?icid=HKIVUKCENNFNDCAAP" title="Apply Now">Apply Now</a></span>
+							</div>
+			</div>
+				<div id="golf-overlay_fancybox5" style="display:none;text-align: center;">
+				<div class="content">
+								<img id="image-5" src="/notfound/images/5.gif" alt="" width="100" height="100" class="image"/>
+				
+								<p class="padding_top">9成按揭計劃</p>
+								<!-- <p>開立股票戶口可享無上</p> -->
+								<p>只需1成首期即可成為業主，輕鬆上車</p>
+								<span class="a_linkred"><a style="color:#FFFFFF;" href="/chinese/mortgages/90-mortgage.html?icid=HKMTU0SZHNFNDCAAP" title="立即申請">立即申請</a></span>
+								
+								<p class="padding_top">90% Mortgage plan</p>
+								<p>Only need to pay 10% of property value to own your home</p>
+								<span class="l_linkred"><a style="color:#FFFFFF;" href="/english/mortgages/90-mortgage.html?icid=HKMTU0SENNFNDCAAP" title="Apply Now">Apply Now</a></span>
+							</div>
+			</div>
+				<div id="golf-overlay_fancybox6" style="display:none;text-align: center;">
+				<div class="content">
+								<img id="image-6" src="/notfound/images/6.jpg" alt="" width="100" height="100" class="image"/>
+				
+								<p class="padding_top">Citi信用卡優惠</p>
+								<!-- <p>開立股票戶口可享無上</p> -->
+								<p>食邊間  隨便揀<br/>您的至愛食府日日有折</p>
+								<span class="a_link"><a style="color:#FFFFFF;" href="/chinese/credit-cards/credit-promotions.htm?icid=HKCCUYIZHNFNDCAAP" title="了解詳情">了解詳情</a></span>
+								
+								<p class="padding_top">Citi Credit Card Offer</p>
+								<p>Daily Discount at your favorite restaurant</p>
+								<span class="l_link"><a style="color:#FFFFFF;" href="/english/credit-cards/credit-promotions.htm?icid=HKCCUYIENNFNDCAAP" title="Details">Details</a></span>
+							</div>
+			</div>
+				<div id="golf-overlay_fancybox7" style="display:none;text-align: center;">
+				<div class="content">
+								<img id="image-7" src="/notfound/images/7.jpg" alt="" width="100" height="100" class="image"/>
+				
+								<p class="padding_top">Citi HK 專頁</p>
+								<!-- <p>開立股票戶口可享無上</p> -->
+								<p>盡賺至HOT獨家著數驚喜!</p>
+								<span class="a_link"><a style="color:#FFFFFF;" href="javascript:;" onclick="facebookHKZH()" title="立即讚好">立即讚好</a></span>
+								
+								<p class="padding_top">Citi Hong Kong page</p>
+								<p>Don't miss out the hot surprises and deals!</p>
+								<span class="l_link"><a style="color:#FFFFFF;" href="javascript:;" onclick="facebookHK()" title="Like us">Like us</a></span>
+							</div>
+			</div>
+				<div id="golf-overlay_fancybox8" style="display:none;text-align: center;">
+				<div class="content">
+								<img id="image-8" src="/notfound/images/8.jpg" alt="" width="100" height="100" class="image"/>
+				
+								<p class="padding_top">Citi Mobile<sup>®</sup> 流動理財手機程式</p>
+								<!-- <p>開立股票戶口可享無上</p> -->
+								<p>簡單、易用、便捷的理財新體驗</p>
+								<span class="a_link"><a style="color:#FFFFFF;" href="/chinese/ways-to-bank/citimobile.html?icid=HKWBU33ZHNFNDCAAP#home" title="了解詳情">了解詳情</a></span>
+								
+								<p class="padding_top">Citi Mobile<sup>®</sup> App</p>
+								<p>Simplified, more user-friendly interface for greater convenience</p>
+								<span class="l_link"><a style="color:#FFFFFF;" href="/english/ways-to-bank/citimobile.html?icid=HKWBU33ENNFNDCAAP#home" title="Learn more">Learn more</a></span>
+							</div>
+			</div>
+	<script type="text/javascript">
+		$(document).ready(function(){
+			$(".pageTitle, .lftNavMo").remove();
+			
+			$("#golf-overlay1").fancybox({
+			
+				'onStart': function() { $("#golf-overlay_fancybox1").css("display","block");
+				
+				},
+				'onClosed': function() { $("#golf-overlay_fancybox1").css("display","none"); }
+				
+			});
+			$("#golf-overlay2").fancybox({
+				'onStart': function() { $("#golf-overlay_fancybox2").css("display","block");
+				
+				},
+				'onClosed': function() { $("#golf-overlay_fancybox2").css("display","none"); }
+			});
+			$("#golf-overlay3").fancybox({
+				'onStart': function() { $("#golf-overlay_fancybox3").css("display","block");
+				
+				},
+				'onClosed': function() { $("#golf-overlay_fancybox3").css("display","none"); }
+			});
+			$("#golf-overlay4").fancybox({
+				'onStart': function() { $("#golf-overlay_fancybox4").css("display","block");
+				
+				},
+				'onClosed': function() { $("#golf-overlay_fancybox4").css("display","none"); }
+			});
+			$("#golf-overlay5").fancybox({
+				'onStart': function() { $("#golf-overlay_fancybox5").css("display","block");
+				
+				},
+				'onClosed': function() { $("#golf-overlay_fancybox5").css("display","none"); }
+			});
+			$("#golf-overlay6").fancybox({
+				'onStart': function() { $("#golf-overlay_fancybox6").css("display","block");
+				
+				},
+				'onClosed': function() { $("#golf-overlay_fancybox6").css("display","none"); }
+			});
+			$("#golf-overlay7").fancybox({
+				'onStart': function() { $("#golf-overlay_fancybox7").css("display","block");
+				
+				},
+				'onClosed': function() { $("#golf-overlay_fancybox7").css("display","none"); }
+			});
+			$("#golf-overlay8").fancybox({
+				'onStart': function() { $("#golf-overlay_fancybox8").css("display","block");
+				
+				},
+				'onClosed': function() { $("#golf-overlay_fancybox8").css("display","none"); }
+			});
+			
+if(screen.width<=1024)
+{
+	$('.caption.fade-caption').css('display','none')
+}
+$("#early_bird-overlay").fancybox({
+'onStart': function() { $("#early_bird_fancybox").css("display","block");},
+      'onClosed': function() { $("#early_bird_fancybox").css("display","none"); }
+});
+
+	if(screen.width>1024){
+$('.caption').hide();
+$('.box').hover( 
+        function(){ 
+            $(this).find('.caption').fadeIn(250); 
+        }, 
+        function(){ 
+            $(this).find('.caption').fadeOut(250); 
+        } 
+    );
+}
+
+		})
+	</script>
+	
+
+	
+	
+	
+	
+	<script type="text/javascript">
+
+</script>
+
+<script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var cookiesAccepted = localStorage.getItem('cookiesAccepted');
+            console.log('cookiesAccepted:', cookiesAccepted);
+            if (!cookiesAccepted) {
+                document.getElementById('cookiesNotice').style.display = 'block';
+            }
+        });
+    document.getElementById('closeCookiesNotice').addEventListener('click', function() {
+            document.getElementById('cookiesNotice').style.display = 'none';
+            localStorage.setItem('cookiesAccepted', 'true');
+});
+</script>
+
+<script>
+ // Select the GIF elements
+const gif1 = document.getElementById("golf-overlay3");
+const gif2 = document.getElementById("golf-overlay3-en");
+// Initialize a variable to track which GIF is currently visible
+let isGif1Visible = true;
+// Function to toggle GIFs
+function toggleGifs() {
+if (isGif1Visible) {
+gif1.classList.add("hidden");
+gif2.classList.remove("hidden");
+} else {
+gif2.classList.add("hidden");
+gif1.classList.remove("hidden");
+}
+isGif1Visible = !isGif1Visible;
+}
+// Set an interval to toggle the GIFs every 5 seconds
+setInterval(toggleGifs, 5000);
+</script>
+
+<script>
+ // Select the GIF elements
+const gif1 = document.getElementById("image-3-en");
+const gif2 = document.getElementById("image-3-en");
+// Initialize a variable to track which GIF is currently visible
+let isGif1Visible = true;
+// Function to toggle GIFs
+function toggleGifs() {
+if (isGif1Visible) {
+gif1.classList.add("hidden");
+gif2.classList.remove("hidden");
+} else {
+gif2.classList.add("hidden");
+gif1.classList.remove("hidden");
+}
+isGif1Visible = !isGif1Visible;
+} 
+</script>
+
+</body>
+</html>

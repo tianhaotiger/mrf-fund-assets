@@ -1,0 +1,39 @@
+0.0720	0.1162	EY**
+0.1500	0.0942	Independent auditor's report (continued)
+0.1629	0.0984	To the unitholders of GaoTeng Asian Income Fund
+0.1788	0.0942	(A sub-fund of GaoTeng WeFund, an open-ended unit trust established as an umbrella fund under the laws of
+0.1914	0.1173	Hong Kong)
+0.1722	0.3840	pen ende d unt rust est
+0.2328	0.0942	Auditor's responsibilities for the audit of the financial statements (continued)
+0.2478	0.1214	• Obtain an understanding of internal control relevant to the audit in order to design audit procedures
+0.2620	0.1529	that are appropriate in the circumstances, but not for the purpose of expressing an opinion on the
+0.2731	0.1550	effectiveness of the Sub-Fund's internal control.
+0.2908	0.1215	• Evaluate the appropriateness of accounting policies used and the reasonableness of accounting
+0.3029	0.1530	estimates and related disclosures made by the Manager.
+0.3181	0.1193	• Conclude on the appropriateness of the Manager's use of the going concern basis of accounting and,
+0.3325	0.1529	based on the audit evidence obtained, whether a material uncertainty exists related to events or
+0.3465	0.1509	conditions that may cast significant doubt on the Sub-Fund's ability to continue as a going concern. If
+0.3591	0.1550	we conclude that a material uncertainty exists, we are required to draw attention in our auditor's report
+0.3730	0.1529	to the related disclosures in the financial statements or, if such disclosures are inadequate, to modify
+0.3866	0.1530	our opinion. Our conclusions are based on the audit evidence obtained up to the date of our auditor's
+0.4003	0.1530	report. However, future events or conditions may cause the Sub-Fund to cease to continue as a going
+0.4125	0.1530	concern.
+0.4279	0.1194	• Evaluate the overall presentation, structure and content of the financial statements, including the
+0.4422	0.1529	disclosures, and whether the financial statements represent the underlying transactions and events in
+0.4538	0.1508	a manner that achieves fair presentation.
+0.4828	0.0900	We communicate with the Manager and the Trustee regarding, among other matters, the planned scope and
+0.4967	0.0900	timing of the audit and significant audit findings, including any significant deficiencies in internal control that we
+0.5074	0.0881	identify during our audit.
+0.5366	0.0900	Report on matters under the relevant disclosure provisions of the Trust Deed and the relevant
+0.5487	0.0880	disclosure provisions of Appendix E of the SFC Code
+0.5779	0.0858	In our opinion, the financial statements have been properly prepared, in all material respects, in accordance
+0.5912	0.0879	with the relevant disclosure provisions of the Trust Deed and the relevant disclosure provisions of Appendix E
+0.6024	0.0876	of the SFC Code.
+0.6328	0.0879	The engagement partner on the audit resulting in this independent auditor's report is LI, Siu Hong (practising
+0.6441	0.0858	certificate number: P08592).
+0.7190	0.1140	Et297
+0.7530	0.0860	Certified Public Accountants
+0.7678	0.0817	Hong Kong
+0.7812	0.0817	29 April 2026
+0.9395	0.4670	- 5 -
+0.9718	0.0964	A member firm of Ernst & Young Global Limited
