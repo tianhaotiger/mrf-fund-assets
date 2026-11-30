@@ -1,0 +1,53 @@
+     INCOME PARTNERS MANAGED VOLATILITY HIGH YIELD BOND FUND
+        (Sub-Fund of Income Partners Strategy Fund)
+
+     NOTES TO THE FINANCIAL STATEMENTS
+
+10      Reconciliation between NAV per statement of assets and liabilities and published NAV
+
+                                                               As at              As at
+                                                          31 December 2025    31 December 2024
+                                               RMB          RMB
+          Accounting net assets attributable to unitholders as
+            reported in the statement of financial position                   859,551,174          203,207,043
+          Adjustment for redemptions payable                                                    -              188,247
+                                         ───────────   ───────────
+          Dealing net asset value                                        859,551,174          203,395,290
+                                         ═══════════   ═══════════
+
+       Net assets attributable to unitholders per unit are calculated based on the net assets attributable to unitholders
+        divided by the total units in issue as at 31 December 2025 and 2024. The detailed breakdowns are as follows:
+
+                                                                  Class
+          Net asset value per unit (Dealing net asset value)       Currency          2025            2024
+
+           Class 1A USD (Accumulation) Units              USD          106.48             74.58
+           Class 1B RMB (Accumulation) Units            RMB          103.30                       -
+           Class 1E USD (Distribution) Units                USD                    -             50.60
+           Class 1E USD-Hedged (Accumulation) Units         USD          104.80                       -
+           Class 2A USD (Distribution) Units                USD           40.89             40.94
+           Class 2A USD (Accumulation)Units               USD          125.18            115.91
+           Class 2B RMB (Distribution) Units             RMB           43.79             45.97
+           Class 2B RMB (Accumulation) Units            RMB          135.78            132.13
+           Class 2C USD (Distribution) Units                USD           44.63             44.37
+           Class 2D HKD (Distribution) Units              HKD           40.22             40.10
+           Class 2D HKD (Accumulation) Units             HKD           75.73             69.97
+           Class 2E AUD (Distribution) Units              AUD           51.73             55.10
+           Class 2F AUD-Hedged (Distribution) Units         AUD           47.66             48.94
+           Class 2F AUD-Hedged (Accumulation) Units        AUD           88.11             85.07
+           Class 2G USD-Hedged (Distribution) Units          USD           43.14             44.15
+           Class 2G USD-Hedged (Accumulation) Units         USD           95.66             90.38
+           Class 2I SGD-Hedged (Distribution) Units           SGD           46.48             48.41
+           Class 2I SGD-Hedged (Accumulation) Units          SGD                    -             72.07
+           Class 2K EUR-Hedged (Distribution) Units          EUR           49.96             51.28
+           Class 2L HKD-Hedged (Distribution) Units         HKD           45.79             47.70
+           Class 2X CNH (Accumulation) Units             CNH          100.10             99.89
+           Class 2XB RMB (Accumulation) Units           RMB          100.55             97.85
+           Class 4A USD (Accumulation) Units              USD          101.46                       -
+           Class 4C USD-Hedged (Accumulation) Units         USD           92.20             85.83
+
+
+
+
+
+                                                                   - 62 -

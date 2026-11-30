@@ -1,0 +1,56 @@
+[
+  {
+    "name": "boc_official_2016",
+    "url": "https://www.bochkam.com/attachment/Interim_Report_2016.pdf",
+    "error": 404,
+    "bytes": 6076
+  },
+  {
+    "name": "boc_official_2017",
+    "url": "https://www.bochkam.com/attachment/Interim_Report_2017.pdf",
+    "error": 404,
+    "bytes": 6076
+  },
+  {
+    "name": "boc_official_2018",
+    "url": "https://www.bochkam.com/attachment/Interim_Report_2018.pdf",
+    "error": 404,
+    "bytes": 6076
+  },
+  {
+    "name": "boc_official_2019",
+    "url": "https://www.bochkam.com/attachment/Interim_Report_2019.pdf",
+    "error": 404,
+    "bytes": 6076
+  },
+  {
+    "name": "boc_official_2020",
+    "url": "https://www.bochkam.com/attachment/Interim_Report_2020.pdf",
+    "pages": 202,
+    "title": "BOCHK WEALTH CREATION SERIES\nINTERIM REPORT\n31 DECEMBER 2020\n"
+  },
+  {
+    "name": "amundi_growth2017",
+    "url": "https://fundsresearch.investments.hsbc.com.cn/RBWM/Casdocument.aspx?documentid=196800694",
+    "pages": 47,
+    "title": "东方汇理香港组合- 灵活配置平稳基金\n东方汇理香港组合- 灵活配置均衡基金\n东方汇理香港组合- 灵活配置增长基金\n东方汇理香港组合- 美元货币市场基金\n东方汇理香港组合- 亚太新动力股息基金\n东方汇理香港组合- 环球银发动力基金\n东方汇理香港组合- 创新动力股票基金\n(东方汇理香港组合之子基金)\n截"
+  },
+  {
+    "name": "amundi_api_2020",
+    "url": "https://rbwm-api.hsbc.com.hk/pws-hk-hase-fsm-papi-prod-proxy/v1/Documents?file=%2FODSRevamp%2F0C00001SY9%2FODAR%2F0C00001SY9ODAR1343567E_20201231.PDF",
+    "error": 200,
+    "bytes": 0
+  },
+  {
+    "name": "amundi_api_2018",
+    "url": "https://rbwm-api.hsbc.com.hk/pws-hk-hase-fsm-papi-prod-proxy/v1/Documents?file=%2FODSRevamp%2F0C00001SY9%2FODAR%2F0C00001SY9ODAR1343567E_20181231.PDF",
+    "error": 200,
+    "bytes": 0
+  },
+  {
+    "name": "amundi_api_2016",
+    "url": "https://rbwm-api.hsbc.com.hk/pws-hk-hase-fsm-papi-prod-proxy/v1/Documents?file=%2FODSRevamp%2F0C00001SY9%2FODAR%2F0C00001SY9ODAR1343567E_20161231.PDF",
+    "error": 200,
+    "bytes": 0
+  }
+]
