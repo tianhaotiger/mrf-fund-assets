@@ -1,0 +1,3947 @@
+[
+  {
+    "fund_id": "FSGBR06FMW",
+    "fund_name": "摩根亚洲股票高息基金",
+    "english_name": "JPMorgan Asia Equity High Income Fund",
+    "report_type": "2026_interim",
+    "report_name": "JPMorgan Funds Unit Trust Range Semi-annual report",
+    "period_end": "2026-03-31",
+    "publication_date": "2026-05-28",
+    "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/regulatory/semi-annual-report/sfin_jf.pdf",
+    "source_pdf": "work/mrf_reports_20261110/sources/jpm_unittrust_interim2026.pdf",
+    "total_net_assets_native": 2421404365,
+    "total_currency": "USD",
+    "total_pdf_page": 57,
+    "all_classes": [
+      {
+        "class_name": "AUD Class (acc)",
+        "asset_currency": "AUD",
+        "assets": 9693435.0,
+        "pdf_page": 61,
+        "method": "direct",
+        "signature": [
+          "",
+          "AUD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "AUD Hedged Class (mth)",
+        "asset_currency": "AUD",
+        "assets": 138762346.0,
+        "pdf_page": 61,
+        "method": "direct",
+        "signature": [
+          "",
+          "AUD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "CAD Hedged Class (mth)",
+        "asset_currency": "CAD",
+        "assets": 61359709.0,
+        "pdf_page": 61,
+        "method": "direct",
+        "signature": [
+          "",
+          "CAD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "GBP Hedged Class (mth)",
+        "asset_currency": "GBP",
+        "assets": 41820054.0,
+        "pdf_page": 61,
+        "method": "direct",
+        "signature": [
+          "",
+          "GBP",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "HKD Class (mth)",
+        "asset_currency": "HKD",
+        "assets": 7321943640.0,
+        "pdf_page": 61,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (icn)",
+        "asset_currency": "CNY",
+        "assets": 1300397.0,
+        "pdf_page": 61,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "icn"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 882882636.0,
+        "pdf_page": 61,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 45661154.0,
+        "pdf_page": 61,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class (mth)",
+        "asset_currency": "USD",
+        "assets": 1110561976.0,
+        "pdf_page": 61,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class I2 (acc)",
+        "asset_currency": "USD",
+        "assets": 2471926.0,
+        "pdf_page": 61,
+        "method": "direct",
+        "signature": [
+          "I2",
+          "USD",
+          false,
+          "acc"
+        ]
+      }
+    ],
+    "mrf_classes": [
+      {
+        "sec_id": "F00001TIKK",
+        "isin": "HK0001226007",
+        "code": "968213",
+        "mrf_name": "摩根亚洲股票高息 - PRC人民币对冲份额(累计)",
+        "mrf_english_name": "JPMorgan Asia Equity Hi Inc PRC AccRMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-04-13",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-13，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      },
+      {
+        "sec_id": "F00001TIKR",
+        "isin": "HK0001226056",
+        "code": "968218",
+        "mrf_name": "摩根亚洲股票高息 - PRC美元份额(每月派息)",
+        "mrf_english_name": "JPMorgan Asia Equity Hi Inc PRC MTH USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2026-04-13",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-13，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      },
+      {
+        "sec_id": "F00001TIKP",
+        "isin": "HK0001226031",
+        "code": "968216",
+        "mrf_name": "摩根亚洲股票高息基金 PRC (MTH) - RMB",
+        "mrf_english_name": "JPMorgan Asia Equity Hi Inc PRC MTH RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-04-13",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-13，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      },
+      {
+        "sec_id": "F00001TIKM",
+        "isin": "HK0001226015",
+        "code": "968214",
+        "mrf_name": "摩根亚洲股票高息基金 PRC (MTH) - RMB (hedged)",
+        "mrf_english_name": "JPMorgan Asia Equity Hi Inc PRC MTHRMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-04-13",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-13，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      },
+      {
+        "sec_id": "F00001TIKO",
+        "isin": "HK0001226023",
+        "code": "968215",
+        "mrf_name": "摩根亚洲股票高息基金 PRC (acc) - RMB",
+        "mrf_english_name": "JPMorgan Asia Equity Hi Inc PRC Acc RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-04-13",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-13，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      },
+      {
+        "sec_id": "F00001TIKQ",
+        "isin": "HK0001226049",
+        "code": "968217",
+        "mrf_name": "摩根亚洲股票高息基金 PRC (acc) - USD",
+        "mrf_english_name": "JPMorgan Asia Equity Hi Inc PRC Acc USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2026-04-13",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-13，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      },
+      {
+        "sec_id": "F00002JJE0",
+        "isin": "HK0001303756",
+        "code": "968223",
+        "mrf_name": "摩根亚洲股票高息－PRC人民币对冲份额(icn月派)",
+        "mrf_english_name": "JPMorgan Asia Eqty Hi Inc PRC (icn) RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-06-15",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-06-15，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      }
+    ],
+    "mrf_net_assets_by_currency": {},
+    "mrf_complete": true,
+    "all_class_reconciliation": {
+      "status": "not_testable_without_report_fx",
+      "note": "逐类资产按各份额币种直接披露，母基金以USD列报；未找到报告折算汇率，不能跨币种直接相加作精确勾稽。"
+    },
+    "original_report_obtained": true,
+    "requested_report_obtained": true,
+    "report_status": "requested_report_obtained",
+    "expected_mrf_count": 7,
+    "covered_mrf_count": 0,
+    "not_issued_mrf_count": 7,
+    "unknown_mrf_secids": [],
+    "all_report_classes_count": 10,
+    "disclosed_mrf_subtotal_by_currency": {},
+    "mrf_aggregate_contribution_native": 0,
+    "mrf_aggregate_note": "报告期末全部表内MRF份额尚未发行，适用汇总贡献为0，各单类仍标不适用。"
+  },
+  {
+    "fund_id": "FS00008Z98",
+    "fund_name": "摩根亚洲股息基金",
+    "english_name": "JPMorgan Asia Equity Dividend Fund",
+    "report_type": "2026_interim",
+    "report_name": "JPMorgan Funds Unit Trust Range Semi-annual report",
+    "period_end": "2026-03-31",
+    "publication_date": "2026-05-28",
+    "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/regulatory/semi-annual-report/sfin_jf.pdf",
+    "source_pdf": "work/mrf_reports_20261110/sources/jpm_unittrust_interim2026.pdf",
+    "total_net_assets_native": 2621937437,
+    "total_currency": "USD",
+    "total_pdf_page": 33,
+    "all_classes": [
+      {
+        "class_name": "AUD Hedged Class (mth)",
+        "asset_currency": "AUD",
+        "assets": 132217465.0,
+        "pdf_page": 38,
+        "method": "direct",
+        "signature": [
+          "",
+          "AUD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "CAD Hedged Class (mth)",
+        "asset_currency": "CAD",
+        "assets": 47289247.0,
+        "pdf_page": 38,
+        "method": "direct",
+        "signature": [
+          "",
+          "CAD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "EUR Hedged Class (mth)",
+        "asset_currency": "EUR",
+        "assets": 26031947.0,
+        "pdf_page": 38,
+        "method": "direct",
+        "signature": [
+          "",
+          "EUR",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "GBP Hedged Class (mth)",
+        "asset_currency": "GBP",
+        "assets": 32947141.0,
+        "pdf_page": 38,
+        "method": "direct",
+        "signature": [
+          "",
+          "GBP",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "HKD Class (acc)",
+        "asset_currency": "HKD",
+        "assets": 53526358.0,
+        "pdf_page": 38,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "HKD Class (mth)",
+        "asset_currency": "HKD",
+        "assets": 2141097492.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "NZD Hedged Class (mth)",
+        "asset_currency": "NZD",
+        "assets": 37839456.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "",
+          "NZD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 2835146681.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 1586835703.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 2707001466.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 606646767.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 187064899.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (mth)",
+        "asset_currency": "USD",
+        "assets": 77835474.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 69567412.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (icn)",
+        "asset_currency": "CNY",
+        "assets": 1297682.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "icn"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 898637624.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "SGD Hedged Class (mth)",
+        "asset_currency": "SGD",
+        "assets": 6743019.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "",
+          "SGD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 22638849.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class (mth)",
+        "asset_currency": "USD",
+        "assets": 461265392.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class C (acc)",
+        "asset_currency": "USD",
+        "assets": 947.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "C",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class C (div)",
+        "asset_currency": "USD",
+        "assets": 69932213.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "C",
+          "USD",
+          false,
+          "div"
+        ]
+      },
+      {
+        "class_name": "USD Class C (mth)",
+        "asset_currency": "USD",
+        "assets": 38195678.0,
+        "pdf_page": 39,
+        "method": "direct",
+        "signature": [
+          "C",
+          "USD",
+          false,
+          "mth"
+        ]
+      }
+    ],
+    "mrf_classes": [
+      {
+        "sec_id": "F0000125UB",
+        "isin": "HK0000431830",
+        "code": "968046",
+        "mrf_name": "JF 亚洲焦点基金 (PRC) acc USD",
+        "mrf_english_name": "JPMorgan Asia Equity Div (PRC) (acc)-USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2019-01-24",
+        "matched_report_class": "PRC USD Class (acc)",
+        "assets_native": 187064899.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 39,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F0000125UA",
+        "isin": "HK0000431822",
+        "code": "968049",
+        "mrf_name": "JF 亚洲焦点基金 (PRC) mth RMB",
+        "mrf_english_name": "JPMorgan Asia Equity Div (PRC) (mth)-RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-24",
+        "matched_report_class": "PRC RMB Class (mth)",
+        "assets_native": 1586835703.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 39,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F0000125U9",
+        "isin": "HK0000431814",
+        "code": "968048",
+        "mrf_name": "摩根亚洲股息-PRC人民币份额（累计）",
+        "mrf_english_name": "JPMorgan Asia Equity Div (PRC) (acc)-RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-24",
+        "matched_report_class": "PRC RMB Class (acc)",
+        "assets_native": 2835146681.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 39,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F0000125UE",
+        "isin": "HK0000431806",
+        "code": "968045",
+        "mrf_name": "摩根亚洲股息-PRC人民币对冲份额（每月派息）",
+        "mrf_english_name": "JPMorgan Asia Equity Div (PRC)(mth)-RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-24",
+        "matched_report_class": "PRC RMB Hedged Class (mth)",
+        "assets_native": 606646767.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 39,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F0000125UD",
+        "isin": "HK0000431798",
+        "code": "968044",
+        "mrf_name": "摩根亚洲股息-PRC人民币对冲份额（累计）",
+        "mrf_english_name": "JPMorgan Asia Equity Div (PRC)(acc)-RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-24",
+        "matched_report_class": "PRC RMB Hedged Class (acc)",
+        "assets_native": 2707001466.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 39,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000026E19",
+        "isin": "HK0001290664",
+        "code": "968220",
+        "mrf_name": "摩根亚洲股息PRC (icn) - RMB (hedged)",
+        "mrf_english_name": "JPMorgan Asia Equity Div (PRC)(icn)-RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-04-22",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-22，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      },
+      {
+        "sec_id": "F0000125UC",
+        "isin": "HK0000431848",
+        "code": "968047",
+        "mrf_name": "摩根亚洲股息PRC美元份额（每月派息）",
+        "mrf_english_name": "JPMorgan Asia Equity Div (PRC) (mth)-USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2019-01-24",
+        "matched_report_class": "PRC USD Class (mth)",
+        "assets_native": 77835474.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 39,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      }
+    ],
+    "mrf_net_assets_by_currency": {
+      "USD": 264900373.0,
+      "CNY": 7735630617.0
+    },
+    "mrf_complete": true,
+    "all_class_reconciliation": {
+      "status": "not_testable_without_report_fx",
+      "note": "逐类资产按各份额币种直接披露，母基金以USD列报；未找到报告折算汇率，不能跨币种直接相加作精确勾稽。"
+    },
+    "original_report_obtained": true,
+    "requested_report_obtained": true,
+    "report_status": "requested_report_obtained",
+    "expected_mrf_count": 7,
+    "covered_mrf_count": 6,
+    "not_issued_mrf_count": 1,
+    "unknown_mrf_secids": [],
+    "all_report_classes_count": 22,
+    "disclosed_mrf_subtotal_by_currency": {
+      "USD": 264900373.0,
+      "CNY": 7735630617.0
+    }
+  },
+  {
+    "fund_id": "FSGBR06GP7",
+    "fund_name": "摩根亚洲总收益债券基金",
+    "english_name": "JPMorgan Asian Total Return Bond Fund",
+    "report_type": "2026_interim",
+    "report_name": "JPMorgan Funds Unit Trust Range Semi-annual report",
+    "period_end": "2026-03-31",
+    "publication_date": "2026-05-28",
+    "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/regulatory/semi-annual-report/sfin_jf.pdf",
+    "source_pdf": "work/mrf_reports_20261110/sources/jpm_unittrust_interim2026.pdf",
+    "total_net_assets_native": 2702197094,
+    "total_currency": "USD",
+    "total_pdf_page": 118,
+    "all_classes": [
+      {
+        "class_name": "AUD Hedged Class (mth)",
+        "asset_currency": "AUD",
+        "assets": 79842414.0,
+        "pdf_page": 123,
+        "method": "direct",
+        "signature": [
+          "",
+          "AUD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "CAD Hedged Class (mth)",
+        "asset_currency": "CAD",
+        "assets": 78896568.0,
+        "pdf_page": 123,
+        "method": "direct",
+        "signature": [
+          "",
+          "CAD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "GBP Hedged Class (mth)",
+        "asset_currency": "GBP",
+        "assets": 18581054.0,
+        "pdf_page": 123,
+        "method": "direct",
+        "signature": [
+          "",
+          "GBP",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "HKD Class (icp)",
+        "asset_currency": "HKD",
+        "assets": 16158544.0,
+        "pdf_page": 123,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "icp"
+        ]
+      },
+      {
+        "class_name": "HKD Class (mth)",
+        "asset_currency": "HKD",
+        "assets": 2054652177.0,
+        "pdf_page": 123,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "NZD Hedged Class (mth)",
+        "asset_currency": "NZD",
+        "assets": 42598589.0,
+        "pdf_page": 123,
+        "method": "direct",
+        "signature": [
+          "",
+          "NZD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 3108748337.0,
+        "pdf_page": 123,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 759182856.0,
+        "pdf_page": 123,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 4455462646.0,
+        "pdf_page": 123,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 678136181.0,
+        "pdf_page": 123,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 117373885.0,
+        "pdf_page": 124,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (mth)",
+        "asset_currency": "USD",
+        "assets": 83552355.0,
+        "pdf_page": 124,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 28020286.0,
+        "pdf_page": 124,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 1249373466.0,
+        "pdf_page": 124,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 95463205.0,
+        "pdf_page": 124,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class (icp)",
+        "asset_currency": "USD",
+        "assets": 1836794.0,
+        "pdf_page": 124,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "icp"
+        ]
+      },
+      {
+        "class_name": "USD Class (mth)",
+        "asset_currency": "USD",
+        "assets": 241633173.0,
+        "pdf_page": 124,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class X (acc)",
+        "asset_currency": "USD",
+        "assets": 249934758.0,
+        "pdf_page": 124,
+        "method": "direct",
+        "signature": [
+          "X",
+          "USD",
+          false,
+          "acc"
+        ]
+      }
+    ],
+    "mrf_classes": [
+      {
+        "sec_id": "F00000WR74",
+        "isin": "HK0000259702",
+        "code": "968003",
+        "mrf_name": "摩根亚洲总收益债券 PRC USD Acc",
+        "mrf_english_name": "JPMorgan Asian Tot Ret Bd (PRC)(acc) USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2016-01-11",
+        "matched_report_class": "PRC USD Class (acc)",
+        "assets_native": 117373885.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 124,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F00000WR73",
+        "isin": "HK0000259694",
+        "code": "968001",
+        "mrf_name": "摩根亚洲总收益债券PRC人民币对冲份额（每月派息）现金红利",
+        "mrf_english_name": "JPMorgan Asian Tot Ret Bd (PRC)(mth)RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2016-01-11",
+        "matched_report_class": "PRC RMB Hedged Class (mth)",
+        "assets_native": 678136181.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 123,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F00000WR72",
+        "isin": "HK0000259686",
+        "code": "968000",
+        "mrf_name": "摩根亚洲总收益债券PRC人民币对冲份额（累计）",
+        "mrf_english_name": "JPMorgan Asian Tot Ret Bd (PRC)(acc)RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2016-01-11",
+        "matched_report_class": "PRC RMB Hedged Class (acc)",
+        "assets_native": 4455462646.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 123,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F00000WR75",
+        "isin": "HK0000259710",
+        "code": "968004",
+        "mrf_name": "摩根亚洲总收益债券PRC美元份额（每月派息）",
+        "mrf_english_name": "JPMorgan Asian Tot Ret Bd (PRC)(mth) USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2016-01-11",
+        "matched_report_class": "PRC USD Class (mth)",
+        "assets_native": 83552355.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 124,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F00001NPF0",
+        "isin": "HK0001066676",
+        "code": "968163",
+        "mrf_name": "摩根亚洲总收益债券基金 (PRC) (acc) - RMB",
+        "mrf_english_name": "JPMorgan Asian Tot Ret Bd (PRC)(acc) RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2024-10-31",
+        "matched_report_class": "PRC RMB Class (acc)",
+        "assets_native": 3108748337.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 123,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F00001NPF1",
+        "isin": "HK0001066684",
+        "code": "968164",
+        "mrf_name": "摩根亚洲总收益债券基金 (PRC) (mth) - RMB",
+        "mrf_english_name": "JPMorgan Asian Tot Ret Bd (PRC)(mth) RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2024-10-31",
+        "matched_report_class": "PRC RMB Class (mth)",
+        "assets_native": 759182856.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 123,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000026E1A",
+        "isin": "HK0001290672",
+        "code": "968219",
+        "mrf_name": "摩根亚洲总收益债券基金－PRC 人民币对冲份额(icn 月派)",
+        "mrf_english_name": "JPMorgan Asian Tot Ret Bd (PRC)(icn)RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-04-22",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-22，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      }
+    ],
+    "mrf_net_assets_by_currency": {
+      "USD": 200926240.0,
+      "CNY": 9001530020.0
+    },
+    "mrf_complete": true,
+    "all_class_reconciliation": {
+      "status": "not_testable_without_report_fx",
+      "note": "逐类资产按各份额币种直接披露，母基金以USD列报；未找到报告折算汇率，不能跨币种直接相加作精确勾稽。"
+    },
+    "original_report_obtained": true,
+    "requested_report_obtained": true,
+    "report_status": "requested_report_obtained",
+    "expected_mrf_count": 7,
+    "covered_mrf_count": 6,
+    "not_issued_mrf_count": 1,
+    "unknown_mrf_secids": [],
+    "all_report_classes_count": 18,
+    "disclosed_mrf_subtotal_by_currency": {
+      "USD": 200926240.0,
+      "CNY": 9001530020.0
+    }
+  },
+  {
+    "fund_id": "FSGBR06FME",
+    "fund_name": "摩根国际债券基金",
+    "english_name": "JPMorgan Global Bond Fund",
+    "report_type": "2026_interim",
+    "report_name": "JPMorgan Funds Unit Trust Range Semi-annual report",
+    "period_end": "2026-03-31",
+    "publication_date": "2026-05-28",
+    "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/regulatory/semi-annual-report/sfin_jf.pdf",
+    "source_pdf": "work/mrf_reports_20261110/sources/jpm_unittrust_interim2026.pdf",
+    "total_net_assets_native": 2869877125,
+    "total_currency": "USD",
+    "total_pdf_page": 226,
+    "all_classes": [
+      {
+        "class_name": "AUD Hedged Class (mth)",
+        "asset_currency": "AUD",
+        "assets": 70357644.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "",
+          "AUD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "CAD Hedged Class (mth)",
+        "asset_currency": "CAD",
+        "assets": 63710941.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "",
+          "CAD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "HKD Class (mth)",
+        "asset_currency": "HKD",
+        "assets": 2229085889.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "NZD Hedged Class (mth)",
+        "asset_currency": "NZD",
+        "assets": 41914251.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "",
+          "NZD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 4270430319.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 1752946789.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 4497848793.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 198448392.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 40680633.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (mth)",
+        "asset_currency": "USD",
+        "assets": 72268295.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 9948399.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 531093863.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class (mth)",
+        "asset_currency": "USD",
+        "assets": 421969773.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class (san)",
+        "asset_currency": "USD",
+        "assets": 25927550.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "san"
+        ]
+      },
+      {
+        "class_name": "USD Class X (acc)",
+        "asset_currency": "USD",
+        "assets": 142232582.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "X",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class X (mth)",
+        "asset_currency": "USD",
+        "assets": 134327744.0,
+        "pdf_page": 231,
+        "method": "direct",
+        "signature": [
+          "X",
+          "USD",
+          false,
+          "mth"
+        ]
+      }
+    ],
+    "mrf_classes": [
+      {
+        "sec_id": "F000013F3B",
+        "isin": "HK0000479904",
+        "code": "968054",
+        "mrf_name": "摩根国际债券 USD Accumulation",
+        "mrf_english_name": "JPMorgan Global Bd (PRC) (acc) USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2019-01-23",
+        "matched_report_class": "PRC USD Class (acc)",
+        "assets_native": 40680633.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 231,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000013F3A",
+        "isin": "HK0000479896",
+        "code": "968053",
+        "mrf_name": "摩根国际债券PRC人民币份额（每月派息）",
+        "mrf_english_name": "JPMorgan Global Bd (PRC) (mth) RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-23",
+        "matched_report_class": "PRC RMB Class (mth)",
+        "assets_native": 1752946789.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 231,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000013F39",
+        "isin": "HK0000479888",
+        "code": "968052",
+        "mrf_name": "摩根国际债券PRC人民币份额（累积）",
+        "mrf_english_name": "JPMorgan Global Bd (PRC) (acc) RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-23",
+        "matched_report_class": "PRC RMB Class (acc)",
+        "assets_native": 4270430319.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 231,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000013F3D",
+        "isin": "HK0000479862",
+        "code": "968050",
+        "mrf_name": "摩根国际债券PRC人民币对冲份额（累计）",
+        "mrf_english_name": "JPMorgan Global Bd (PRC) (acc) RMB H",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-23",
+        "matched_report_class": "PRC RMB Hedged Class (acc)",
+        "assets_native": 4497848793.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 231,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000013F3C",
+        "isin": "HK0000479912",
+        "code": "968055",
+        "mrf_name": "摩根国际债券PRC美元份额（每月派息）",
+        "mrf_english_name": "JPMorgan Global Bd (PRC) (mth) USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2019-01-23",
+        "matched_report_class": "PRC USD Class (mth)",
+        "assets_native": 72268295.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 231,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000013F3E",
+        "isin": "HK0000479870",
+        "code": "968051",
+        "mrf_name": "摩根国际债券人民币对冲派息",
+        "mrf_english_name": "JPMorgan Global Bd (PRC) (mth) RMB H",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-23",
+        "matched_report_class": "PRC RMB Hedged Class (mth)",
+        "assets_native": 198448392.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 231,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000026E1B",
+        "isin": "HK0001290698",
+        "code": "968221",
+        "mrf_name": "摩根国际债券－PRC 人民币对冲份额(icn 月派)",
+        "mrf_english_name": "JPMorgan Global Bd (PRC) (icn) RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-04-22",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-22，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      }
+    ],
+    "mrf_net_assets_by_currency": {
+      "USD": 112948928.0,
+      "CNY": 10719674293.0
+    },
+    "mrf_complete": true,
+    "all_class_reconciliation": {
+      "status": "not_testable_without_report_fx",
+      "note": "逐类资产按各份额币种直接披露，母基金以USD列报；未找到报告折算汇率，不能跨币种直接相加作精确勾稽。"
+    },
+    "original_report_obtained": true,
+    "requested_report_obtained": true,
+    "report_status": "requested_report_obtained",
+    "expected_mrf_count": 7,
+    "covered_mrf_count": 6,
+    "not_issued_mrf_count": 1,
+    "unknown_mrf_secids": [],
+    "all_report_classes_count": 16,
+    "disclosed_mrf_subtotal_by_currency": {
+      "USD": 112948928.0,
+      "CNY": 10719674293.0
+    }
+  },
+  {
+    "fund_id": "FSUSA08BCR",
+    "fund_name": "摩根太平洋科技基金",
+    "english_name": "JPMorgan Pacific Technology Fund",
+    "report_type": "2026_interim",
+    "report_name": "JPMorgan Funds Unit Trust Range Semi-annual report",
+    "period_end": "2026-03-31",
+    "publication_date": "2026-05-28",
+    "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/regulatory/semi-annual-report/sfin_jf.pdf",
+    "source_pdf": "work/mrf_reports_20261110/sources/jpm_unittrust_interim2026.pdf",
+    "total_net_assets_native": 922740432,
+    "total_currency": "USD",
+    "total_pdf_page": 446,
+    "all_classes": [
+      {
+        "class_name": "AUD Hedged Class (acc)",
+        "asset_currency": "AUD",
+        "assets": 2898077.0,
+        "pdf_page": 450,
+        "method": "direct",
+        "signature": [
+          "",
+          "AUD",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "HKD Class (acc)",
+        "asset_currency": "HKD",
+        "assets": 331490038.0,
+        "pdf_page": 450,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 289269565.0,
+        "pdf_page": 450,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 924316532.0,
+        "pdf_page": 450,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 61628839.0,
+        "pdf_page": 450,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "SGD Hedged Class (acc)",
+        "asset_currency": "SGD",
+        "assets": 36593481.0,
+        "pdf_page": 450,
+        "method": "direct",
+        "signature": [
+          "",
+          "SGD",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 407805378.0,
+        "pdf_page": 450,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class C (acc)",
+        "asset_currency": "USD",
+        "assets": 200997525.0,
+        "pdf_page": 450,
+        "method": "direct",
+        "signature": [
+          "C",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class Digital (acc)",
+        "asset_currency": "USD",
+        "assets": 3967817.0,
+        "pdf_page": 450,
+        "method": "direct",
+        "signature": [
+          "Digital",
+          "USD",
+          false,
+          "acc"
+        ]
+      }
+    ],
+    "mrf_classes": [
+      {
+        "sec_id": "F000014JRY",
+        "isin": "HK0000555760",
+        "code": "968062",
+        "mrf_name": "摩根太平洋科技人民币累计",
+        "mrf_english_name": "JPMorgan Pacific Tech (PRC) (acc) - RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2020-02-24",
+        "matched_report_class": "PRC RMB Class (acc)",
+        "assets_native": 289269565.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 450,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000014JRX",
+        "isin": "HK0000555752",
+        "code": "968061",
+        "mrf_name": "摩根太平洋科技基金(PRC) (acc) - RMBH",
+        "mrf_english_name": "JPMorgan Pacific Tech (PRC) (acc) - RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2020-02-24",
+        "matched_report_class": "PRC RMB Hedged Class (acc)",
+        "assets_native": 924316532.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 450,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000014JRZ",
+        "isin": "HK0000555778",
+        "code": "968063",
+        "mrf_name": "摩根太平洋科技基金(PRC) (acc) - USD",
+        "mrf_english_name": "JPMorgan Pacific Tech (PRC) (acc) - USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2020-02-24",
+        "matched_report_class": "PRC USD Class (acc)",
+        "assets_native": 61628839.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 450,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      }
+    ],
+    "mrf_net_assets_by_currency": {
+      "CNY": 1213586097.0,
+      "USD": 61628839.0
+    },
+    "mrf_complete": true,
+    "all_class_reconciliation": {
+      "status": "not_testable_without_report_fx",
+      "note": "逐类资产按各份额币种直接披露，母基金以USD列报；未找到报告折算汇率，不能跨币种直接相加作精确勾稽。"
+    },
+    "original_report_obtained": true,
+    "requested_report_obtained": true,
+    "report_status": "requested_report_obtained",
+    "expected_mrf_count": 3,
+    "covered_mrf_count": 3,
+    "not_issued_mrf_count": 0,
+    "unknown_mrf_secids": [],
+    "all_report_classes_count": 9,
+    "disclosed_mrf_subtotal_by_currency": {
+      "CNY": 1213586097.0,
+      "USD": 61628839.0
+    }
+  },
+  {
+    "fund_id": "FSHKG08AAC",
+    "fund_name": "摩根亚洲增长基金",
+    "english_name": "JPMorgan Asia Growth Fund",
+    "report_type": "2026_interim",
+    "report_name": "JPMorgan Funds Unit Trust Range Semi-annual report",
+    "period_end": "2026-03-31",
+    "publication_date": "2026-05-28",
+    "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/regulatory/semi-annual-report/sfin_jf.pdf",
+    "source_pdf": "work/mrf_reports_20261110/sources/jpm_unittrust_interim2026.pdf",
+    "total_net_assets_native": 591219715,
+    "total_currency": "USD",
+    "total_pdf_page": 71,
+    "all_classes": [
+      {
+        "class_name": "HKD Class (acc)",
+        "asset_currency": "HKD",
+        "assets": 49515481.0,
+        "pdf_page": 75,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 132225440.0,
+        "pdf_page": 75,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 328279906.0,
+        "pdf_page": 75,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 30460764.0,
+        "pdf_page": 75,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 44492946.0,
+        "pdf_page": 75,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 477587691.0,
+        "pdf_page": 76,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class C (acc)",
+        "asset_currency": "USD",
+        "assets": 471343.0,
+        "pdf_page": 76,
+        "method": "direct",
+        "signature": [
+          "C",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class Digital (acc)",
+        "asset_currency": "USD",
+        "assets": 3267167.0,
+        "pdf_page": 76,
+        "method": "direct",
+        "signature": [
+          "Digital",
+          "USD",
+          false,
+          "acc"
+        ]
+      }
+    ],
+    "mrf_classes": [
+      {
+        "sec_id": "F000014XB8",
+        "isin": "HK0000584083",
+        "code": "968073",
+        "mrf_name": "摩根亚洲增长基金 acc RMB",
+        "mrf_english_name": "JPMorgan Asia Growth (PRC) (acc) - RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2020-02-03",
+        "matched_report_class": "PRC RMB Class (acc)",
+        "assets_native": 132225440.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 75,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000014XB7",
+        "isin": "HK0000584075",
+        "code": "968072",
+        "mrf_name": "摩根亚洲增长基金 acc RMB Hedged",
+        "mrf_english_name": "JPMorgan Asia Growth (PRC) (acc) - RMB H",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2020-02-03",
+        "matched_report_class": "PRC RMB Hedged Class (acc)",
+        "assets_native": 328279906.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 75,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000014XB9",
+        "isin": "HK0000584091",
+        "code": "968074",
+        "mrf_name": "摩根亚洲增长基金 acc USD",
+        "mrf_english_name": "JPMorgan Asia Growth (PRC) (acc) - USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2020-02-03",
+        "matched_report_class": "PRC USD Class (acc)",
+        "assets_native": 30460764.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 75,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      }
+    ],
+    "mrf_net_assets_by_currency": {
+      "CNY": 460505346.0,
+      "USD": 30460764.0
+    },
+    "mrf_complete": true,
+    "all_class_reconciliation": {
+      "status": "not_testable_without_report_fx",
+      "note": "逐类资产按各份额币种直接披露，母基金以USD列报；未找到报告折算汇率，不能跨币种直接相加作精确勾稽。"
+    },
+    "original_report_obtained": true,
+    "requested_report_obtained": true,
+    "report_status": "requested_report_obtained",
+    "expected_mrf_count": 3,
+    "covered_mrf_count": 3,
+    "not_issued_mrf_count": 0,
+    "unknown_mrf_secids": [],
+    "all_report_classes_count": 8,
+    "disclosed_mrf_subtotal_by_currency": {
+      "CNY": 460505346.0,
+      "USD": 30460764.0
+    }
+  },
+  {
+    "fund_id": "FSGBR05GK2",
+    "fund_name": "摩根太平洋证券基金",
+    "english_name": "JPMorgan Pacific Securities Fund",
+    "report_type": "2026_interim",
+    "report_name": "JPMorgan Funds Unit Trust Range Semi-annual report",
+    "period_end": "2026-03-31",
+    "publication_date": "2026-05-28",
+    "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/regulatory/semi-annual-report/sfin_jf.pdf",
+    "source_pdf": "work/mrf_reports_20261110/sources/jpm_unittrust_interim2026.pdf",
+    "total_net_assets_native": 688455877,
+    "total_currency": "USD",
+    "total_pdf_page": 433,
+    "all_classes": [
+      {
+        "class_name": "PRC RMB Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 302630543.0,
+        "pdf_page": 437,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 1023922013.0,
+        "pdf_page": 437,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 79993197.0,
+        "pdf_page": 437,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 416395186.0,
+        "pdf_page": 437,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "acc"
+        ]
+      }
+    ],
+    "mrf_classes": [
+      {
+        "sec_id": "F00001NPF2",
+        "isin": "HK0001066692",
+        "code": "968162",
+        "mrf_name": "摩根太平洋证券基金 (PRC) (acc) - RMB",
+        "mrf_english_name": "JPMorgan Pacific Sec (PRC) (acc) - RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2024-10-31",
+        "matched_report_class": "PRC RMB Class (acc)",
+        "assets_native": 302630543.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 437,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F00000WYPF",
+        "isin": "HK0000259660",
+        "code": "968010",
+        "mrf_name": "摩根太平洋证券基金 PRC(acc)-RMB H",
+        "mrf_english_name": "JPMorgan Pacific Sec (PRC) (acc) - RMB H",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2016-03-08",
+        "matched_report_class": "PRC RMB Hedged Class (acc)",
+        "assets_native": 1023922013.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 437,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F00000WYPG",
+        "isin": "HK0000259678",
+        "code": "968011",
+        "mrf_name": "摩根太平洋证券基金 PRC(acc)-USD",
+        "mrf_english_name": "JPMorgan Pacific Sec (PRC) (acc) - USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2016-03-08",
+        "matched_report_class": "PRC USD Class (acc)",
+        "assets_native": 79993197.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 437,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      }
+    ],
+    "mrf_net_assets_by_currency": {
+      "CNY": 1326552556.0,
+      "USD": 79993197.0
+    },
+    "mrf_complete": true,
+    "all_class_reconciliation": {
+      "status": "not_testable_without_report_fx",
+      "note": "逐类资产按各份额币种直接披露，母基金以USD列报；未找到报告折算汇率，不能跨币种直接相加作精确勾稽。"
+    },
+    "original_report_obtained": true,
+    "requested_report_obtained": true,
+    "report_status": "requested_report_obtained",
+    "expected_mrf_count": 3,
+    "covered_mrf_count": 3,
+    "not_issued_mrf_count": 0,
+    "unknown_mrf_secids": [],
+    "all_report_classes_count": 4,
+    "disclosed_mrf_subtotal_by_currency": {
+      "CNY": 1326552556.0,
+      "USD": 79993197.0
+    }
+  },
+  {
+    "fund_id": "FSGBR06FMW",
+    "fund_name": "摩根亚洲股票高息基金",
+    "english_name": "JPMorgan Asia Equity High Income Fund",
+    "report_type": "2025_annual",
+    "report_name": "JPMorgan Funds Unit Trust Range Audited annual report",
+    "period_end": "2025-09-30",
+    "publication_date": "2026-01-29",
+    "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/regulatory/annual-report/afin_jf.pdf",
+    "source_pdf": "work/mrf_reports_20261110/sources/jpm_unittrust_annual2025.pdf",
+    "total_net_assets_native": 1040612378,
+    "total_currency": "USD",
+    "total_pdf_page": 85,
+    "all_classes": [
+      {
+        "class_name": "AUD Class (acc)",
+        "asset_currency": "AUD",
+        "assets": 5895194.0,
+        "pdf_page": 90,
+        "method": "direct",
+        "signature": [
+          "",
+          "AUD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "AUD Hedged Class (mth)",
+        "asset_currency": "AUD",
+        "assets": 67986998.0,
+        "pdf_page": 90,
+        "method": "direct",
+        "signature": [
+          "",
+          "AUD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "CAD Hedged Class (mth)",
+        "asset_currency": "CAD",
+        "assets": 23561489.0,
+        "pdf_page": 90,
+        "method": "direct",
+        "signature": [
+          "",
+          "CAD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "GBP Hedged Class (mth)",
+        "asset_currency": "GBP",
+        "assets": 13642122.0,
+        "pdf_page": 90,
+        "method": "direct",
+        "signature": [
+          "",
+          "GBP",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "HKD Class (mth)",
+        "asset_currency": "HKD",
+        "assets": 2950544892.0,
+        "pdf_page": 90,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (mth)",
+        "asset_currency": "RMB",
+        "assets": 470298794.0,
+        "pdf_page": 90,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 30265319.0,
+        "pdf_page": 90,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class (mth)",
+        "asset_currency": "USD",
+        "assets": 477378077.0,
+        "pdf_page": 90,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class I2 (acc)",
+        "asset_currency": "USD",
+        "assets": 3491657.0,
+        "pdf_page": 90,
+        "method": "direct",
+        "signature": [
+          "I2",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class I2 (mth)",
+        "asset_currency": "USD",
+        "assets": 0,
+        "pdf_page": 90,
+        "method": "direct",
+        "signature": [
+          "I2",
+          "USD",
+          false,
+          "mth"
+        ]
+      }
+    ],
+    "mrf_classes": [
+      {
+        "sec_id": "F00001TIKK",
+        "isin": "HK0001226007",
+        "code": "968213",
+        "mrf_name": "摩根亚洲股票高息 - PRC人民币对冲份额(累计)",
+        "mrf_english_name": "JPMorgan Asia Equity Hi Inc PRC AccRMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-04-13",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-13，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      },
+      {
+        "sec_id": "F00001TIKR",
+        "isin": "HK0001226056",
+        "code": "968218",
+        "mrf_name": "摩根亚洲股票高息 - PRC美元份额(每月派息)",
+        "mrf_english_name": "JPMorgan Asia Equity Hi Inc PRC MTH USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2026-04-13",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-13，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      },
+      {
+        "sec_id": "F00001TIKP",
+        "isin": "HK0001226031",
+        "code": "968216",
+        "mrf_name": "摩根亚洲股票高息基金 PRC (MTH) - RMB",
+        "mrf_english_name": "JPMorgan Asia Equity Hi Inc PRC MTH RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-04-13",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-13，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      },
+      {
+        "sec_id": "F00001TIKM",
+        "isin": "HK0001226015",
+        "code": "968214",
+        "mrf_name": "摩根亚洲股票高息基金 PRC (MTH) - RMB (hedged)",
+        "mrf_english_name": "JPMorgan Asia Equity Hi Inc PRC MTHRMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-04-13",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-13，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      },
+      {
+        "sec_id": "F00001TIKO",
+        "isin": "HK0001226023",
+        "code": "968215",
+        "mrf_name": "摩根亚洲股票高息基金 PRC (acc) - RMB",
+        "mrf_english_name": "JPMorgan Asia Equity Hi Inc PRC Acc RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-04-13",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-13，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      },
+      {
+        "sec_id": "F00001TIKQ",
+        "isin": "HK0001226049",
+        "code": "968217",
+        "mrf_name": "摩根亚洲股票高息基金 PRC (acc) - USD",
+        "mrf_english_name": "JPMorgan Asia Equity Hi Inc PRC Acc USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2026-04-13",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-13，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      },
+      {
+        "sec_id": "F00002JJE0",
+        "isin": "HK0001303756",
+        "code": "968223",
+        "mrf_name": "摩根亚洲股票高息－PRC人民币对冲份额(icn月派)",
+        "mrf_english_name": "JPMorgan Asia Eqty Hi Inc PRC (icn) RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-06-15",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-06-15，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      }
+    ],
+    "mrf_net_assets_by_currency": {},
+    "mrf_complete": true,
+    "all_class_reconciliation": {
+      "status": "not_testable_without_report_fx",
+      "note": "逐类资产按各份额币种直接披露，母基金以USD列报；未找到报告折算汇率，不能跨币种直接相加作精确勾稽。"
+    },
+    "original_report_obtained": true,
+    "requested_report_obtained": true,
+    "report_status": "requested_report_obtained",
+    "expected_mrf_count": 7,
+    "covered_mrf_count": 0,
+    "not_issued_mrf_count": 7,
+    "unknown_mrf_secids": [],
+    "all_report_classes_count": 10,
+    "disclosed_mrf_subtotal_by_currency": {},
+    "mrf_aggregate_contribution_native": 0,
+    "mrf_aggregate_note": "报告期末全部表内MRF份额尚未发行，适用汇总贡献为0，各单类仍标不适用。"
+  },
+  {
+    "fund_id": "FS00008Z98",
+    "fund_name": "摩根亚洲股息基金",
+    "english_name": "JPMorgan Asia Equity Dividend Fund",
+    "report_type": "2025_annual",
+    "report_name": "JPMorgan Funds Unit Trust Range Audited annual report",
+    "period_end": "2025-09-30",
+    "publication_date": "2026-01-29",
+    "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/regulatory/annual-report/afin_jf.pdf",
+    "source_pdf": "work/mrf_reports_20261110/sources/jpm_unittrust_annual2025.pdf",
+    "total_net_assets_native": 1449013693,
+    "total_currency": "USD",
+    "total_pdf_page": 35,
+    "all_classes": [
+      {
+        "class_name": "AUD Hedged Class (mth)",
+        "asset_currency": "AUD",
+        "assets": 120608148.0,
+        "pdf_page": 40,
+        "method": "direct",
+        "signature": [
+          "",
+          "AUD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "CAD Hedged Class (mth)",
+        "asset_currency": "CAD",
+        "assets": 46819170.0,
+        "pdf_page": 40,
+        "method": "direct",
+        "signature": [
+          "",
+          "CAD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "EUR Hedged Class (mth)",
+        "asset_currency": "EUR",
+        "assets": 13639132.0,
+        "pdf_page": 40,
+        "method": "direct",
+        "signature": [
+          "",
+          "EUR",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "GBP Hedged Class (mth)",
+        "asset_currency": "GBP",
+        "assets": 29754828.0,
+        "pdf_page": 40,
+        "method": "direct",
+        "signature": [
+          "",
+          "GBP",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "HKD Class (acc)",
+        "asset_currency": "HKD",
+        "assets": 33385519.0,
+        "pdf_page": 40,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "HKD Class (mth)",
+        "asset_currency": "HKD",
+        "assets": 1520295280.0,
+        "pdf_page": 40,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "NZD Hedged Class (mth)",
+        "asset_currency": "NZD",
+        "assets": 35495563.0,
+        "pdf_page": 40,
+        "method": "direct",
+        "signature": [
+          "",
+          "NZD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 1117252108.0,
+        "pdf_page": 40,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 1072850049.0,
+        "pdf_page": 40,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 504826083.0,
+        "pdf_page": 40,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 268520378.0,
+        "pdf_page": 41,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 55413002.0,
+        "pdf_page": 41,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (mth)",
+        "asset_currency": "USD",
+        "assets": 46561728.0,
+        "pdf_page": 41,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 67191500.0,
+        "pdf_page": 41,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 919856562.0,
+        "pdf_page": 41,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "SGD Hedged Class (mth)",
+        "asset_currency": "SGD",
+        "assets": 5316400.0,
+        "pdf_page": 41,
+        "method": "direct",
+        "signature": [
+          "",
+          "SGD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 9101226.0,
+        "pdf_page": 41,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class (mth)",
+        "asset_currency": "USD",
+        "assets": 294816523.0,
+        "pdf_page": 41,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class C (div)",
+        "asset_currency": "USD",
+        "assets": 60777891.0,
+        "pdf_page": 41,
+        "method": "direct",
+        "signature": [
+          "C",
+          "USD",
+          false,
+          "div"
+        ]
+      },
+      {
+        "class_name": "USD Class C (mth)",
+        "asset_currency": "USD",
+        "assets": 33982986.0,
+        "pdf_page": 41,
+        "method": "direct",
+        "signature": [
+          "C",
+          "USD",
+          false,
+          "mth"
+        ]
+      }
+    ],
+    "mrf_classes": [
+      {
+        "sec_id": "F0000125UB",
+        "isin": "HK0000431830",
+        "code": "968046",
+        "mrf_name": "JF 亚洲焦点基金 (PRC) acc USD",
+        "mrf_english_name": "JPMorgan Asia Equity Div (PRC) (acc)-USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2019-01-24",
+        "matched_report_class": "PRC USD Class (acc)",
+        "assets_native": 55413002.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 41,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F0000125UA",
+        "isin": "HK0000431822",
+        "code": "968049",
+        "mrf_name": "JF 亚洲焦点基金 (PRC) mth RMB",
+        "mrf_english_name": "JPMorgan Asia Equity Div (PRC) (mth)-RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-24",
+        "matched_report_class": "PRC RMB Class (mth)",
+        "assets_native": 1072850049.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 40,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F0000125U9",
+        "isin": "HK0000431814",
+        "code": "968048",
+        "mrf_name": "摩根亚洲股息-PRC人民币份额（累计）",
+        "mrf_english_name": "JPMorgan Asia Equity Div (PRC) (acc)-RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-24",
+        "matched_report_class": "PRC RMB Class (acc)",
+        "assets_native": 1117252108.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 40,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F0000125UE",
+        "isin": "HK0000431806",
+        "code": "968045",
+        "mrf_name": "摩根亚洲股息-PRC人民币对冲份额（每月派息）",
+        "mrf_english_name": "JPMorgan Asia Equity Div (PRC)(mth)-RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-24",
+        "matched_report_class": "PRC RMB Hedged Class (mth)",
+        "assets_native": 268520378.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 41,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F0000125UD",
+        "isin": "HK0000431798",
+        "code": "968044",
+        "mrf_name": "摩根亚洲股息-PRC人民币对冲份额（累计）",
+        "mrf_english_name": "JPMorgan Asia Equity Div (PRC)(acc)-RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-24",
+        "matched_report_class": "PRC RMB Hedged Class (acc)",
+        "assets_native": 504826083.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 40,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000026E19",
+        "isin": "HK0001290664",
+        "code": "968220",
+        "mrf_name": "摩根亚洲股息PRC (icn) - RMB (hedged)",
+        "mrf_english_name": "JPMorgan Asia Equity Div (PRC)(icn)-RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-04-22",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-22，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      },
+      {
+        "sec_id": "F0000125UC",
+        "isin": "HK0000431848",
+        "code": "968047",
+        "mrf_name": "摩根亚洲股息PRC美元份额（每月派息）",
+        "mrf_english_name": "JPMorgan Asia Equity Div (PRC) (mth)-USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2019-01-24",
+        "matched_report_class": "PRC USD Class (mth)",
+        "assets_native": 46561728.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 41,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      }
+    ],
+    "mrf_net_assets_by_currency": {
+      "USD": 101974730.0,
+      "CNY": 2963448618.0
+    },
+    "mrf_complete": true,
+    "all_class_reconciliation": {
+      "status": "not_testable_without_report_fx",
+      "note": "逐类资产按各份额币种直接披露，母基金以USD列报；未找到报告折算汇率，不能跨币种直接相加作精确勾稽。"
+    },
+    "original_report_obtained": true,
+    "requested_report_obtained": true,
+    "report_status": "requested_report_obtained",
+    "expected_mrf_count": 7,
+    "covered_mrf_count": 6,
+    "not_issued_mrf_count": 1,
+    "unknown_mrf_secids": [],
+    "all_report_classes_count": 20,
+    "disclosed_mrf_subtotal_by_currency": {
+      "USD": 101974730.0,
+      "CNY": 2963448618.0
+    }
+  },
+  {
+    "fund_id": "FSGBR06GP7",
+    "fund_name": "摩根亚洲总收益债券基金",
+    "english_name": "JPMorgan Asian Total Return Bond Fund",
+    "report_type": "2025_annual",
+    "report_name": "JPMorgan Funds Unit Trust Range Audited annual report",
+    "period_end": "2025-09-30",
+    "publication_date": "2026-01-29",
+    "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/regulatory/annual-report/afin_jf.pdf",
+    "source_pdf": "work/mrf_reports_20261110/sources/jpm_unittrust_annual2025.pdf",
+    "total_net_assets_native": 2950298640,
+    "total_currency": "USD",
+    "total_pdf_page": 186,
+    "all_classes": [
+      {
+        "class_name": "AUD Hedged Class (mth)",
+        "asset_currency": "AUD",
+        "assets": 88391554.542,
+        "pdf_page": 191,
+        "method": "direct",
+        "signature": [
+          "",
+          "AUD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "CAD Hedged Class (mth)",
+        "asset_currency": "CAD",
+        "assets": 71834144.742,
+        "pdf_page": 191,
+        "method": "direct",
+        "signature": [
+          "",
+          "CAD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "GBP Hedged Class (mth)",
+        "asset_currency": "GBP",
+        "assets": 13855426.488,
+        "pdf_page": 191,
+        "method": "direct",
+        "signature": [
+          "",
+          "GBP",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "HKD Class (icp)",
+        "asset_currency": "HKD",
+        "assets": 8544838.46,
+        "pdf_page": 191,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "icp"
+        ]
+      },
+      {
+        "class_name": "HKD Class (mth)",
+        "asset_currency": "HKD",
+        "assets": 1770065346.038,
+        "pdf_page": 191,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "NZD Hedged Class (mth)",
+        "asset_currency": "NZD",
+        "assets": 44064574.426,
+        "pdf_page": 191,
+        "method": "direct",
+        "signature": [
+          "",
+          "NZD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 6418166975.016,
+        "pdf_page": 191,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 975618545.271,
+        "pdf_page": 191,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 3309774435.041,
+        "pdf_page": 191,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 824105348.598,
+        "pdf_page": 191,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 123131391.43,
+        "pdf_page": 192,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (mth)",
+        "asset_currency": "USD",
+        "assets": 86947116.15,
+        "pdf_page": 192,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 18772637.34,
+        "pdf_page": 192,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 1363050841.186,
+        "pdf_page": 192,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 40830051.59,
+        "pdf_page": 192,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class (icp)",
+        "asset_currency": "USD",
+        "assets": 877617.3,
+        "pdf_page": 192,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "icp"
+        ]
+      },
+      {
+        "class_name": "USD Class (mth)",
+        "asset_currency": "USD",
+        "assets": 258791108.73,
+        "pdf_page": 192,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class X (acc)",
+        "asset_currency": "USD",
+        "assets": 245424295.83,
+        "pdf_page": 192,
+        "method": "direct",
+        "signature": [
+          "X",
+          "USD",
+          false,
+          "acc"
+        ]
+      }
+    ],
+    "mrf_classes": [
+      {
+        "sec_id": "F00000WR74",
+        "isin": "HK0000259702",
+        "code": "968003",
+        "mrf_name": "摩根亚洲总收益债券 PRC USD Acc",
+        "mrf_english_name": "JPMorgan Asian Tot Ret Bd (PRC)(acc) USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2016-01-11",
+        "matched_report_class": "PRC USD Class (acc)",
+        "assets_native": 123131391.43,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 192,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F00000WR73",
+        "isin": "HK0000259694",
+        "code": "968001",
+        "mrf_name": "摩根亚洲总收益债券PRC人民币对冲份额（每月派息）现金红利",
+        "mrf_english_name": "JPMorgan Asian Tot Ret Bd (PRC)(mth)RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2016-01-11",
+        "matched_report_class": "PRC RMB Hedged Class (mth)",
+        "assets_native": 824105348.598,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 191,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F00000WR72",
+        "isin": "HK0000259686",
+        "code": "968000",
+        "mrf_name": "摩根亚洲总收益债券PRC人民币对冲份额（累计）",
+        "mrf_english_name": "JPMorgan Asian Tot Ret Bd (PRC)(acc)RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2016-01-11",
+        "matched_report_class": "PRC RMB Hedged Class (acc)",
+        "assets_native": 3309774435.041,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 191,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F00000WR75",
+        "isin": "HK0000259710",
+        "code": "968004",
+        "mrf_name": "摩根亚洲总收益债券PRC美元份额（每月派息）",
+        "mrf_english_name": "JPMorgan Asian Tot Ret Bd (PRC)(mth) USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2016-01-11",
+        "matched_report_class": "PRC USD Class (mth)",
+        "assets_native": 86947116.15,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 192,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F00001NPF0",
+        "isin": "HK0001066676",
+        "code": "968163",
+        "mrf_name": "摩根亚洲总收益债券基金 (PRC) (acc) - RMB",
+        "mrf_english_name": "JPMorgan Asian Tot Ret Bd (PRC)(acc) RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2024-10-31",
+        "matched_report_class": "PRC RMB Class (acc)",
+        "assets_native": 6418166975.016,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 191,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F00001NPF1",
+        "isin": "HK0001066684",
+        "code": "968164",
+        "mrf_name": "摩根亚洲总收益债券基金 (PRC) (mth) - RMB",
+        "mrf_english_name": "JPMorgan Asian Tot Ret Bd (PRC)(mth) RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2024-10-31",
+        "matched_report_class": "PRC RMB Class (mth)",
+        "assets_native": 975618545.271,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 191,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000026E1A",
+        "isin": "HK0001290672",
+        "code": "968219",
+        "mrf_name": "摩根亚洲总收益债券基金－PRC 人民币对冲份额(icn 月派)",
+        "mrf_english_name": "JPMorgan Asian Tot Ret Bd (PRC)(icn)RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-04-22",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-22，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      }
+    ],
+    "mrf_net_assets_by_currency": {
+      "USD": 210078507.58,
+      "CNY": 11527665303.925999
+    },
+    "mrf_complete": true,
+    "all_class_reconciliation": {
+      "status": "not_testable_without_report_fx",
+      "note": "逐类资产按各份额币种直接披露，母基金以USD列报；未找到报告折算汇率，不能跨币种直接相加作精确勾稽。"
+    },
+    "original_report_obtained": true,
+    "requested_report_obtained": true,
+    "report_status": "requested_report_obtained",
+    "expected_mrf_count": 7,
+    "covered_mrf_count": 6,
+    "not_issued_mrf_count": 1,
+    "unknown_mrf_secids": [],
+    "all_report_classes_count": 18,
+    "disclosed_mrf_subtotal_by_currency": {
+      "USD": 210078507.58,
+      "CNY": 11527665303.925999
+    }
+  },
+  {
+    "fund_id": "FSGBR06FME",
+    "fund_name": "摩根国际债券基金",
+    "english_name": "JPMorgan Global Bond Fund",
+    "report_type": "2025_annual",
+    "report_name": "JPMorgan Funds Unit Trust Range Audited annual report",
+    "period_end": "2025-09-30",
+    "publication_date": "2026-01-29",
+    "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/regulatory/annual-report/afin_jf.pdf",
+    "source_pdf": "work/mrf_reports_20261110/sources/jpm_unittrust_annual2025.pdf",
+    "total_net_assets_native": 4258110571,
+    "total_currency": "USD",
+    "total_pdf_page": 431,
+    "all_classes": [
+      {
+        "class_name": "AUD Hedged Class (mth)",
+        "asset_currency": "AUD",
+        "assets": 84071479.0,
+        "pdf_page": 436,
+        "method": "direct",
+        "signature": [
+          "",
+          "AUD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "CAD Hedged Class (mth)",
+        "asset_currency": "CAD",
+        "assets": 78381407.0,
+        "pdf_page": 436,
+        "method": "direct",
+        "signature": [
+          "",
+          "CAD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "HKD Class (mth)",
+        "asset_currency": "HKD",
+        "assets": 2224990820.0,
+        "pdf_page": 436,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "NZD Hedged Class (mth)",
+        "asset_currency": "NZD",
+        "assets": 49654690.0,
+        "pdf_page": 436,
+        "method": "direct",
+        "signature": [
+          "",
+          "NZD",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 14474417799.0,
+        "pdf_page": 436,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 2700196492.0,
+        "pdf_page": 436,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 2962712166.0,
+        "pdf_page": 436,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 290668244.0,
+        "pdf_page": 436,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 45044278.0,
+        "pdf_page": 436,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (mth)",
+        "asset_currency": "USD",
+        "assets": 78813814.0,
+        "pdf_page": 436,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 14421096.0,
+        "pdf_page": 437,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (mth)",
+        "asset_currency": "CNY",
+        "assets": 711832320.0,
+        "pdf_page": 437,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class (mth)",
+        "asset_currency": "USD",
+        "assets": 537514608.0,
+        "pdf_page": 437,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "mth"
+        ]
+      },
+      {
+        "class_name": "USD Class (san)",
+        "asset_currency": "USD",
+        "assets": 23245952.0,
+        "pdf_page": 437,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "san"
+        ]
+      },
+      {
+        "class_name": "USD Class X (acc)",
+        "asset_currency": "USD",
+        "assets": 178617426.0,
+        "pdf_page": 437,
+        "method": "direct",
+        "signature": [
+          "X",
+          "USD",
+          false,
+          "acc"
+        ]
+      }
+    ],
+    "mrf_classes": [
+      {
+        "sec_id": "F000013F3B",
+        "isin": "HK0000479904",
+        "code": "968054",
+        "mrf_name": "摩根国际债券 USD Accumulation",
+        "mrf_english_name": "JPMorgan Global Bd (PRC) (acc) USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2019-01-23",
+        "matched_report_class": "PRC USD Class (acc)",
+        "assets_native": 45044278.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 436,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000013F3A",
+        "isin": "HK0000479896",
+        "code": "968053",
+        "mrf_name": "摩根国际债券PRC人民币份额（每月派息）",
+        "mrf_english_name": "JPMorgan Global Bd (PRC) (mth) RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-23",
+        "matched_report_class": "PRC RMB Class (mth)",
+        "assets_native": 2700196492.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 436,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000013F39",
+        "isin": "HK0000479888",
+        "code": "968052",
+        "mrf_name": "摩根国际债券PRC人民币份额（累积）",
+        "mrf_english_name": "JPMorgan Global Bd (PRC) (acc) RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-23",
+        "matched_report_class": "PRC RMB Class (acc)",
+        "assets_native": 14474417799.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 436,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000013F3D",
+        "isin": "HK0000479862",
+        "code": "968050",
+        "mrf_name": "摩根国际债券PRC人民币对冲份额（累计）",
+        "mrf_english_name": "JPMorgan Global Bd (PRC) (acc) RMB H",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-23",
+        "matched_report_class": "PRC RMB Hedged Class (acc)",
+        "assets_native": 2962712166.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 436,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000013F3C",
+        "isin": "HK0000479912",
+        "code": "968055",
+        "mrf_name": "摩根国际债券PRC美元份额（每月派息）",
+        "mrf_english_name": "JPMorgan Global Bd (PRC) (mth) USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2019-01-23",
+        "matched_report_class": "PRC USD Class (mth)",
+        "assets_native": 78813814.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 436,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000013F3E",
+        "isin": "HK0000479870",
+        "code": "968051",
+        "mrf_name": "摩根国际债券人民币对冲派息",
+        "mrf_english_name": "JPMorgan Global Bd (PRC) (mth) RMB H",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2019-01-23",
+        "matched_report_class": "PRC RMB Hedged Class (mth)",
+        "assets_native": 290668244.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 436,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000026E1B",
+        "isin": "HK0001290698",
+        "code": "968221",
+        "mrf_name": "摩根国际债券－PRC 人民币对冲份额(icn 月派)",
+        "mrf_english_name": "JPMorgan Global Bd (PRC) (icn) RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2026-04-22",
+        "matched_report_class": null,
+        "assets_native": null,
+        "asset_currency": null,
+        "method": null,
+        "pdf_page": null,
+        "status": "not_issued_at_report_date",
+        "note": "晨星份额成立日为2026-04-22，晚于报告期末，报告未列此PRC类别；聚合贡献不适用，不将单份额规模写成0。"
+      }
+    ],
+    "mrf_net_assets_by_currency": {
+      "USD": 123858092.0,
+      "CNY": 20427994701.0
+    },
+    "mrf_complete": true,
+    "all_class_reconciliation": {
+      "status": "not_testable_without_report_fx",
+      "note": "逐类资产按各份额币种直接披露，母基金以USD列报；未找到报告折算汇率，不能跨币种直接相加作精确勾稽。"
+    },
+    "original_report_obtained": true,
+    "requested_report_obtained": true,
+    "report_status": "requested_report_obtained",
+    "expected_mrf_count": 7,
+    "covered_mrf_count": 6,
+    "not_issued_mrf_count": 1,
+    "unknown_mrf_secids": [],
+    "all_report_classes_count": 15,
+    "disclosed_mrf_subtotal_by_currency": {
+      "USD": 123858092.0,
+      "CNY": 20427994701.0
+    }
+  },
+  {
+    "fund_id": "FSUSA08BCR",
+    "fund_name": "摩根太平洋科技基金",
+    "english_name": "JPMorgan Pacific Technology Fund",
+    "report_type": "2025_annual",
+    "report_name": "JPMorgan Funds Unit Trust Range Audited annual report",
+    "period_end": "2025-09-30",
+    "publication_date": "2026-01-29",
+    "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/regulatory/annual-report/afin_jf.pdf",
+    "source_pdf": "work/mrf_reports_20261110/sources/jpm_unittrust_annual2025.pdf",
+    "total_net_assets_native": 786350880,
+    "total_currency": "USD",
+    "total_pdf_page": 821,
+    "all_classes": [
+      {
+        "class_name": "AUD Hedged Class (acc)",
+        "asset_currency": "AUD",
+        "assets": 4323918.0,
+        "pdf_page": 825,
+        "method": "direct",
+        "signature": [
+          "",
+          "AUD",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "HKD Class (acc)",
+        "asset_currency": "HKD",
+        "assets": 220286926.0,
+        "pdf_page": 825,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 264349440.0,
+        "pdf_page": 825,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 920754510.0,
+        "pdf_page": 825,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 55550429.0,
+        "pdf_page": 825,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "SGD Hedged Class (acc)",
+        "asset_currency": "SGD",
+        "assets": 41264935.0,
+        "pdf_page": 826,
+        "method": "direct",
+        "signature": [
+          "",
+          "SGD",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 418140083.0,
+        "pdf_page": 826,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class C (acc)",
+        "asset_currency": "USD",
+        "assets": 79998579.0,
+        "pdf_page": 826,
+        "method": "direct",
+        "signature": [
+          "C",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class Digital (acc)",
+        "asset_currency": "USD",
+        "assets": 3200511.0,
+        "pdf_page": 826,
+        "method": "direct",
+        "signature": [
+          "Digital",
+          "USD",
+          false,
+          "acc"
+        ]
+      }
+    ],
+    "mrf_classes": [
+      {
+        "sec_id": "F000014JRY",
+        "isin": "HK0000555760",
+        "code": "968062",
+        "mrf_name": "摩根太平洋科技人民币累计",
+        "mrf_english_name": "JPMorgan Pacific Tech (PRC) (acc) - RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2020-02-24",
+        "matched_report_class": "PRC RMB Class (acc)",
+        "assets_native": 264349440.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 825,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000014JRX",
+        "isin": "HK0000555752",
+        "code": "968061",
+        "mrf_name": "摩根太平洋科技基金(PRC) (acc) - RMBH",
+        "mrf_english_name": "JPMorgan Pacific Tech (PRC) (acc) - RMBH",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2020-02-24",
+        "matched_report_class": "PRC RMB Hedged Class (acc)",
+        "assets_native": 920754510.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 825,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000014JRZ",
+        "isin": "HK0000555778",
+        "code": "968063",
+        "mrf_name": "摩根太平洋科技基金(PRC) (acc) - USD",
+        "mrf_english_name": "JPMorgan Pacific Tech (PRC) (acc) - USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2020-02-24",
+        "matched_report_class": "PRC USD Class (acc)",
+        "assets_native": 55550429.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 825,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      }
+    ],
+    "mrf_net_assets_by_currency": {
+      "CNY": 1185103950.0,
+      "USD": 55550429.0
+    },
+    "mrf_complete": true,
+    "all_class_reconciliation": {
+      "status": "not_testable_without_report_fx",
+      "note": "逐类资产按各份额币种直接披露，母基金以USD列报；未找到报告折算汇率，不能跨币种直接相加作精确勾稽。"
+    },
+    "original_report_obtained": true,
+    "requested_report_obtained": true,
+    "report_status": "requested_report_obtained",
+    "expected_mrf_count": 3,
+    "covered_mrf_count": 3,
+    "not_issued_mrf_count": 0,
+    "unknown_mrf_secids": [],
+    "all_report_classes_count": 9,
+    "disclosed_mrf_subtotal_by_currency": {
+      "CNY": 1185103950.0,
+      "USD": 55550429.0
+    }
+  },
+  {
+    "fund_id": "FSHKG08AAC",
+    "fund_name": "摩根亚洲增长基金",
+    "english_name": "JPMorgan Asia Growth Fund",
+    "report_type": "2025_annual",
+    "report_name": "JPMorgan Funds Unit Trust Range Audited annual report",
+    "period_end": "2025-09-30",
+    "publication_date": "2026-01-29",
+    "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/regulatory/annual-report/afin_jf.pdf",
+    "source_pdf": "work/mrf_reports_20261110/sources/jpm_unittrust_annual2025.pdf",
+    "total_net_assets_native": 594441031,
+    "total_currency": "USD",
+    "total_pdf_page": 121,
+    "all_classes": [
+      {
+        "class_name": "HKD Class (acc)",
+        "asset_currency": "HKD",
+        "assets": 38319546.0,
+        "pdf_page": 125,
+        "method": "direct",
+        "signature": [
+          "",
+          "HKD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 80767253.0,
+        "pdf_page": 125,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 193569111.0,
+        "pdf_page": 125,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 27344079.0,
+        "pdf_page": 125,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 42658556.0,
+        "pdf_page": 125,
+        "method": "direct",
+        "signature": [
+          "",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 505857657.0,
+        "pdf_page": 126,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class C (acc)",
+        "asset_currency": "USD",
+        "assets": 9016152.0,
+        "pdf_page": 126,
+        "method": "direct",
+        "signature": [
+          "C",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class Digital (acc)",
+        "asset_currency": "USD",
+        "assets": 2822472.0,
+        "pdf_page": 126,
+        "method": "direct",
+        "signature": [
+          "Digital",
+          "USD",
+          false,
+          "acc"
+        ]
+      }
+    ],
+    "mrf_classes": [
+      {
+        "sec_id": "F000014XB8",
+        "isin": "HK0000584083",
+        "code": "968073",
+        "mrf_name": "摩根亚洲增长基金 acc RMB",
+        "mrf_english_name": "JPMorgan Asia Growth (PRC) (acc) - RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2020-02-03",
+        "matched_report_class": "PRC RMB Class (acc)",
+        "assets_native": 80767253.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 125,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000014XB7",
+        "isin": "HK0000584075",
+        "code": "968072",
+        "mrf_name": "摩根亚洲增长基金 acc RMB Hedged",
+        "mrf_english_name": "JPMorgan Asia Growth (PRC) (acc) - RMB H",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2020-02-03",
+        "matched_report_class": "PRC RMB Hedged Class (acc)",
+        "assets_native": 193569111.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 125,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F000014XB9",
+        "isin": "HK0000584091",
+        "code": "968074",
+        "mrf_name": "摩根亚洲增长基金 acc USD",
+        "mrf_english_name": "JPMorgan Asia Growth (PRC) (acc) - USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2020-02-03",
+        "matched_report_class": "PRC USD Class (acc)",
+        "assets_native": 27344079.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 125,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      }
+    ],
+    "mrf_net_assets_by_currency": {
+      "CNY": 274336364.0,
+      "USD": 27344079.0
+    },
+    "mrf_complete": true,
+    "all_class_reconciliation": {
+      "status": "not_testable_without_report_fx",
+      "note": "逐类资产按各份额币种直接披露，母基金以USD列报；未找到报告折算汇率，不能跨币种直接相加作精确勾稽。"
+    },
+    "original_report_obtained": true,
+    "requested_report_obtained": true,
+    "report_status": "requested_report_obtained",
+    "expected_mrf_count": 3,
+    "covered_mrf_count": 3,
+    "not_issued_mrf_count": 0,
+    "unknown_mrf_secids": [],
+    "all_report_classes_count": 8,
+    "disclosed_mrf_subtotal_by_currency": {
+      "CNY": 274336364.0,
+      "USD": 27344079.0
+    }
+  },
+  {
+    "fund_id": "FSGBR05GK2",
+    "fund_name": "摩根太平洋证券基金",
+    "english_name": "JPMorgan Pacific Securities Fund",
+    "report_type": "2025_annual",
+    "report_name": "JPMorgan Funds Unit Trust Range Audited annual report",
+    "period_end": "2025-09-30",
+    "publication_date": "2026-01-29",
+    "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/regulatory/annual-report/afin_jf.pdf",
+    "source_pdf": "work/mrf_reports_20261110/sources/jpm_unittrust_annual2025.pdf",
+    "total_net_assets_native": 651808659,
+    "total_currency": "USD",
+    "total_pdf_page": 795,
+    "all_classes": [
+      {
+        "class_name": "PRC RMB Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 115789890.0,
+        "pdf_page": 799,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC RMB Hedged Class (acc)",
+        "asset_currency": "CNY",
+        "assets": 846109365.0,
+        "pdf_page": 799,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "RMB",
+          true,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "PRC USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 83033073.0,
+        "pdf_page": 799,
+        "method": "direct",
+        "signature": [
+          "PRC",
+          "USD",
+          false,
+          "acc"
+        ]
+      },
+      {
+        "class_name": "USD Class (acc)",
+        "asset_currency": "USD",
+        "assets": 433817642.0,
+        "pdf_page": 799,
+        "method": "direct",
+        "signature": [
+          "",
+          "USD",
+          false,
+          "acc"
+        ]
+      }
+    ],
+    "mrf_classes": [
+      {
+        "sec_id": "F00001NPF2",
+        "isin": "HK0001066692",
+        "code": "968162",
+        "mrf_name": "摩根太平洋证券基金 (PRC) (acc) - RMB",
+        "mrf_english_name": "JPMorgan Pacific Sec (PRC) (acc) - RMB",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2024-10-31",
+        "matched_report_class": "PRC RMB Class (acc)",
+        "assets_native": 115789890.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 799,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F00000WYPF",
+        "isin": "HK0000259660",
+        "code": "968010",
+        "mrf_name": "摩根太平洋证券基金 PRC(acc)-RMB H",
+        "mrf_english_name": "JPMorgan Pacific Sec (PRC) (acc) - RMB H",
+        "share_currency": "CNH",
+        "inception_date_morningstar": "2016-03-08",
+        "matched_report_class": "PRC RMB Hedged Class (acc)",
+        "assets_native": 846109365.0,
+        "asset_currency": "CNY",
+        "method": "direct",
+        "pdf_page": 799,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      },
+      {
+        "sec_id": "F00000WYPG",
+        "isin": "HK0000259678",
+        "code": "968011",
+        "mrf_name": "摩根太平洋证券基金 PRC(acc)-USD",
+        "mrf_english_name": "JPMorgan Pacific Sec (PRC) (acc) - USD",
+        "share_currency": "USD",
+        "inception_date_morningstar": "2016-03-08",
+        "matched_report_class": "PRC USD Class (acc)",
+        "assets_native": 83033073.0,
+        "asset_currency": "USD",
+        "method": "direct",
+        "pdf_page": 799,
+        "status": "available",
+        "note": "按PRC法律类别、币种、对冲及累积/派息严格匹配。"
+      }
+    ],
+    "mrf_net_assets_by_currency": {
+      "CNY": 961899255.0,
+      "USD": 83033073.0
+    },
+    "mrf_complete": true,
+    "all_class_reconciliation": {
+      "status": "not_testable_without_report_fx",
+      "note": "逐类资产按各份额币种直接披露，母基金以USD列报；未找到报告折算汇率，不能跨币种直接相加作精确勾稽。"
+    },
+    "original_report_obtained": true,
+    "requested_report_obtained": true,
+    "report_status": "requested_report_obtained",
+    "expected_mrf_count": 3,
+    "covered_mrf_count": 3,
+    "not_issued_mrf_count": 0,
+    "unknown_mrf_secids": [],
+    "all_report_classes_count": 4,
+    "disclosed_mrf_subtotal_by_currency": {
+      "CNY": 961899255.0,
+      "USD": 83033073.0
+    }
+  }
+]
