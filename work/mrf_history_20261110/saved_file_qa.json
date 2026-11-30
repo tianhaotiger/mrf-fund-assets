@@ -1,0 +1,84 @@
+{
+  "file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/outputs/MRF历史规模统计_20261110/MRF基金2021年以来规模统计.xlsx",
+  "bytes": 421953,
+  "report_rows_verified": 300,
+  "share_rows_verified": 1110,
+  "fx_rows_verified": 264,
+  "formula_errors": 0,
+  "native_tables": {
+    "基金汇总": {
+      "range": "A7:L307",
+      "freeze": "C8",
+      "columns": 12,
+      "notes": 0
+    },
+    "定报底稿": {
+      "range": "A7:AH307",
+      "freeze": "D8",
+      "columns": 34,
+      "notes": 117
+    },
+    "份额底稿": {
+      "range": "A7:AB1117",
+      "freeze": "D8",
+      "columns": 28,
+      "notes": 49
+    },
+    "期末汇率": {
+      "range": "A7:H271",
+      "freeze": "D8",
+      "columns": 8,
+      "notes": 0
+    }
+  },
+  "coverage": {
+    "2021": {
+      "total_available": 45,
+      "mrf_selected": 47,
+      "mrf_positive": 35,
+      "partial": 2,
+      "not_issued": 11,
+      "fund_not_applicable": 1
+    },
+    "2022": {
+      "total_available": 49,
+      "mrf_selected": 48,
+      "mrf_positive": 35,
+      "partial": 2,
+      "not_issued": 12,
+      "fund_not_applicable": 0
+    },
+    "2023": {
+      "total_available": 50,
+      "mrf_selected": 48,
+      "mrf_positive": 36,
+      "partial": 2,
+      "not_issued": 11,
+      "fund_not_applicable": 0
+    },
+    "2024": {
+      "total_available": 50,
+      "mrf_selected": 47,
+      "mrf_positive": 37,
+      "partial": 2,
+      "not_issued": 9,
+      "fund_not_applicable": 0
+    },
+    "2025": {
+      "total_available": 50,
+      "mrf_selected": 48,
+      "mrf_positive": 39,
+      "partial": 2,
+      "not_issued": 6,
+      "fund_not_applicable": 0
+    },
+    "2026": {
+      "total_available": 49,
+      "mrf_selected": 47,
+      "mrf_positive": 41,
+      "partial": 5,
+      "not_issued": 5,
+      "fund_not_applicable": 1
+    }
+  }
+}

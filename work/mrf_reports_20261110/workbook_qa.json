@@ -1,0 +1,39 @@
+{
+  "stats": {
+    "funds": 50,
+    "share_classes": 185,
+    "report_slots": 100,
+    "class_slots": 370,
+    "reports_with_total": 94,
+    "reports_with_mrf_complete": 85,
+    "class_statuses": {
+      "近似测算": 136,
+      "报告期未发行": 48,
+      "直接披露": 120,
+      "单类规模缺失": 30,
+      "明确零余额": 10,
+      "目标期报告未取得": 24,
+      "测算勾稽待核": 1,
+      "基金终止，不适用": 1
+    },
+    "by_period": {
+      "2025年报": {
+        "total_available": 50,
+        "mrf_complete": 46
+      },
+      "2026中报": {
+        "total_available": 44,
+        "mrf_complete": 39
+      }
+    }
+  },
+  "verifiedReports": 100,
+  "verifiedShareRows": 370,
+  "inputTests": [
+    "zero",
+    "blank",
+    "FX change"
+  ],
+  "outputPath": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/outputs/MRF定报规模统计_20261110/MRF基金2026中报及2025年报规模.xlsx",
+  "formulaScan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+}

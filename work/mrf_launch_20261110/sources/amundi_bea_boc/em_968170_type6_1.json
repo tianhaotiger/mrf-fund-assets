@@ -1,0 +1,40 @@
+{
+  "Data": [
+    {
+      "FUNDCODE": "968170",
+      "TITLE": "东亚联丰投资系列-东亚联丰亚洲债券及货币基金修订《招募说明书》、《信托契约》、《产品资料概要》及刊发年度报告的公告",
+      "ShortTitle": "东亚联丰亚洲债券及货币基金A类别人民币(分派)",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-04-30T00:00:00",
+      "PUBLISHDATEDesc": "2026-04-30",
+      "ATTACHTYPE": "0",
+      "ID": "AN202604301821868797"
+    },
+    {
+      "FUNDCODE": "968170",
+      "TITLE": "东亚联丰投资系列-亚联丰亚洲债券及货币基金关于本基金修订《招募说明书》、《产品资料概要》的公告",
+      "ShortTitle": "东亚联丰亚洲债券及货币基金A类别人民币(分派)",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2025-12-30T00:00:00",
+      "PUBLISHDATEDesc": "2025-12-30",
+      "ATTACHTYPE": "0",
+      "ID": "AN202512301811350488"
+    },
+    {
+      "FUNDCODE": "968170",
+      "TITLE": "东亚联丰投资系列-东亚联丰亚洲债券及货币基金关于本基金放宽内地销售比例限制、新增在内地销售的份额类别、内地销售场所的相关安排及修改销售文件的公告",
+      "ShortTitle": "东亚联丰亚洲债券及货币基金A类别人民币(分派)",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2025-01-07T00:00:00",
+      "PUBLISHDATEDesc": "2025-01-07",
+      "ATTACHTYPE": "0",
+      "ID": "AN202501071641832281"
+    }
+  ],
+  "ErrCode": 0,
+  "ErrMsg": null,
+  "TotalCount": 3,
+  "Expansion": 6,
+  "PageSize": 100,
+  "PageIndex": 1
+}

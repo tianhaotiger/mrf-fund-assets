@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Class A USD Unhedged Acc",
+    "units": 2506683,
+    "currency": "USD",
+    "nav": 21.24,
+    "pdf_page": 8
+  },
+  {
+    "name": "Class A AUD Hedged MDis",
+    "units": 6363780,
+    "currency": "AUD",
+    "nav": 12.36,
+    "pdf_page": 8
+  },
+  {
+    "name": "Class A CAD Hedged MDis",
+    "units": 1384137,
+    "currency": "CAD",
+    "nav": 12.65,
+    "pdf_page": 8
+  },
+  {
+    "name": "Class A HKD Unhedged MDis",
+    "units": 220019433,
+    "currency": "HKD",
+    "nav": 13.68,
+    "pdf_page": 8
+  },
+  {
+    "name": "Class A NZD Hedged MDis",
+    "units": 1884865,
+    "currency": "NZD",
+    "nav": 12.41,
+    "pdf_page": 8
+  },
+  {
+    "name": "Class A RMB Hedged MDis",
+    "units": 23697398,
+    "currency": "CNH",
+    "nav": 13.16,
+    "pdf_page": 8
+  },
+  {
+    "name": "Class A RMB Unhedged MDis",
+    "units": 10573277,
+    "currency": "CNH",
+    "nav": 14.3,
+    "pdf_page": 8
+  },
+  {
+    "name": "Class A SGD Unhedged Mdis",
+    "units": 45699,
+    "currency": "SGD",
+    "nav": 11.58,
+    "pdf_page": 8
+  },
+  {
+    "name": "Class A USD Unhedged MDis",
+    "units": 15199578,
+    "currency": "USD",
+    "nav": 13.61,
+    "pdf_page": 8
+  },
+  {
+    "name": "Class A HKD Unhedged Acc",
+    "units": 11195373,
+    "currency": "HKD",
+    "nav": 21.37,
+    "pdf_page": 8
+  },
+  {
+    "name": "Class A SGD Hedged Acc",
+    "units": 160322,
+    "currency": "SGD",
+    "nav": 13.04,
+    "pdf_page": 8
+  },
+  {
+    "name": "Class X USD Unhedged Acc",
+    "units": 0,
+    "currency": null,
+    "nav": null,
+    "pdf_page": 8
+  },
+  {
+    "name": "Class UA HKD Unhedged Acc",
+    "units": 2170424,
+    "currency": "HKD",
+    "nav": 11.55,
+    "pdf_page": 8
+  },
+  {
+    "name": "– Class UA HKD Unhedged MDis",
+    "units": 19383785,
+    "currency": "HKD",
+    "nav": 11.42,
+    "pdf_page": 8
+  },
+  {
+    "name": "– Class UA USD Unhedged Acc",
+    "units": 224024,
+    "currency": "USD",
+    "nav": 11.53,
+    "pdf_page": 8
+  },
+  {
+    "name": "– Class UA USD Unhedged MDis",
+    "units": 3645396,
+    "currency": "USD",
+    "nav": 11.41,
+    "pdf_page": 8
+  }
+]

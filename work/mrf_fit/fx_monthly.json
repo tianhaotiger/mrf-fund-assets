@@ -1,0 +1,1850 @@
+[
+  {
+    "month": "2024-01",
+    "currency": "USD",
+    "cny_per_unit": 7.103899999999999,
+    "fx_date": "2024-01-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-01",
+    "currency": "EUR",
+    "cny_per_unit": 7.7153,
+    "fx_date": "2024-01-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-01",
+    "currency": "HKD",
+    "cny_per_unit": 0.90878,
+    "fx_date": "2024-01-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-01",
+    "currency": "AUD",
+    "cny_per_unit": 4.6955,
+    "fx_date": "2024-01-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-01",
+    "currency": "CAD",
+    "cny_per_unit": 5.3173,
+    "fx_date": "2024-01-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-01",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2024-01",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2024-02",
+    "currency": "USD",
+    "cny_per_unit": 7.1036,
+    "fx_date": "2024-02-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-02",
+    "currency": "EUR",
+    "cny_per_unit": 7.7249,
+    "fx_date": "2024-02-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-02",
+    "currency": "HKD",
+    "cny_per_unit": 0.90753,
+    "fx_date": "2024-02-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-02",
+    "currency": "AUD",
+    "cny_per_unit": 4.6345,
+    "fx_date": "2024-02-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-02",
+    "currency": "CAD",
+    "cny_per_unit": 5.2548,
+    "fx_date": "2024-02-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-02",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2024-02",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2024-03",
+    "currency": "USD",
+    "cny_per_unit": 7.095,
+    "fx_date": "2024-03-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-03",
+    "currency": "EUR",
+    "cny_per_unit": 7.6765,
+    "fx_date": "2024-03-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-03",
+    "currency": "HKD",
+    "cny_per_unit": 0.90655,
+    "fx_date": "2024-03-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-03",
+    "currency": "AUD",
+    "cny_per_unit": 4.6402,
+    "fx_date": "2024-03-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-03",
+    "currency": "CAD",
+    "cny_per_unit": 5.2738,
+    "fx_date": "2024-03-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-03",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2024-03",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2024-04",
+    "currency": "USD",
+    "cny_per_unit": 7.1063,
+    "fx_date": "2024-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-04",
+    "currency": "EUR",
+    "cny_per_unit": 7.6458,
+    "fx_date": "2024-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-04",
+    "currency": "HKD",
+    "cny_per_unit": 0.90805,
+    "fx_date": "2024-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-04",
+    "currency": "AUD",
+    "cny_per_unit": 4.6905,
+    "fx_date": "2024-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-04",
+    "currency": "CAD",
+    "cny_per_unit": 5.225499999999999,
+    "fx_date": "2024-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-04",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2024-04",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2024-05",
+    "currency": "USD",
+    "cny_per_unit": 7.1088,
+    "fx_date": "2024-05-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-05",
+    "currency": "EUR",
+    "cny_per_unit": 7.732200000000001,
+    "fx_date": "2024-05-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-05",
+    "currency": "HKD",
+    "cny_per_unit": 0.90927,
+    "fx_date": "2024-05-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-05",
+    "currency": "AUD",
+    "cny_per_unit": 4.7402,
+    "fx_date": "2024-05-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-05",
+    "currency": "CAD",
+    "cny_per_unit": 5.2224,
+    "fx_date": "2024-05-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-05",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2024-05",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2024-06",
+    "currency": "USD",
+    "cny_per_unit": 7.126799999999999,
+    "fx_date": "2024-06-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-06",
+    "currency": "EUR",
+    "cny_per_unit": 7.6617,
+    "fx_date": "2024-06-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-06",
+    "currency": "HKD",
+    "cny_per_unit": 0.91268,
+    "fx_date": "2024-06-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-06",
+    "currency": "AUD",
+    "cny_per_unit": 4.765,
+    "fx_date": "2024-06-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-06",
+    "currency": "CAD",
+    "cny_per_unit": 5.2274,
+    "fx_date": "2024-06-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-06",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2024-06",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2024-07",
+    "currency": "USD",
+    "cny_per_unit": 7.134600000000001,
+    "fx_date": "2024-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-07",
+    "currency": "EUR",
+    "cny_per_unit": 7.7439,
+    "fx_date": "2024-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-07",
+    "currency": "HKD",
+    "cny_per_unit": 0.91336,
+    "fx_date": "2024-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-07",
+    "currency": "AUD",
+    "cny_per_unit": 4.6893,
+    "fx_date": "2024-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-07",
+    "currency": "CAD",
+    "cny_per_unit": 5.1733,
+    "fx_date": "2024-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-07",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2024-07",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2024-08",
+    "currency": "USD",
+    "cny_per_unit": 7.1124,
+    "fx_date": "2024-08-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-08",
+    "currency": "EUR",
+    "cny_per_unit": 7.880700000000001,
+    "fx_date": "2024-08-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-08",
+    "currency": "HKD",
+    "cny_per_unit": 0.9122199999999999,
+    "fx_date": "2024-08-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-08",
+    "currency": "AUD",
+    "cny_per_unit": 4.8345,
+    "fx_date": "2024-08-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-08",
+    "currency": "CAD",
+    "cny_per_unit": 5.2732,
+    "fx_date": "2024-08-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-08",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2024-08",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2024-09",
+    "currency": "USD",
+    "cny_per_unit": 7.0074000000000005,
+    "fx_date": "2024-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-09",
+    "currency": "EUR",
+    "cny_per_unit": 7.8267,
+    "fx_date": "2024-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-09",
+    "currency": "HKD",
+    "cny_per_unit": 0.90179,
+    "fx_date": "2024-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-09",
+    "currency": "AUD",
+    "cny_per_unit": 4.8471,
+    "fx_date": "2024-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-09",
+    "currency": "CAD",
+    "cny_per_unit": 5.1868,
+    "fx_date": "2024-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-09",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2024-09",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2024-10",
+    "currency": "USD",
+    "cny_per_unit": 7.125,
+    "fx_date": "2024-10-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-10",
+    "currency": "EUR",
+    "cny_per_unit": 7.7368,
+    "fx_date": "2024-10-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-10",
+    "currency": "HKD",
+    "cny_per_unit": 0.91673,
+    "fx_date": "2024-10-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-10",
+    "currency": "AUD",
+    "cny_per_unit": 4.6831,
+    "fx_date": "2024-10-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-10",
+    "currency": "CAD",
+    "cny_per_unit": 5.123099999999999,
+    "fx_date": "2024-10-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-10",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2024-10",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2024-11",
+    "currency": "USD",
+    "cny_per_unit": 7.1876999999999995,
+    "fx_date": "2024-11-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-11",
+    "currency": "EUR",
+    "cny_per_unit": 7.6087,
+    "fx_date": "2024-11-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-11",
+    "currency": "HKD",
+    "cny_per_unit": 0.9235500000000001,
+    "fx_date": "2024-11-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-11",
+    "currency": "AUD",
+    "cny_per_unit": 4.690799999999999,
+    "fx_date": "2024-11-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-11",
+    "currency": "CAD",
+    "cny_per_unit": 5.1475,
+    "fx_date": "2024-11-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-11",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2024-11",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2024-12",
+    "currency": "USD",
+    "cny_per_unit": 7.188400000000001,
+    "fx_date": "2024-12-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-12",
+    "currency": "EUR",
+    "cny_per_unit": 7.5257000000000005,
+    "fx_date": "2024-12-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-12",
+    "currency": "HKD",
+    "cny_per_unit": 0.92604,
+    "fx_date": "2024-12-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-12",
+    "currency": "AUD",
+    "cny_per_unit": 4.507,
+    "fx_date": "2024-12-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-12",
+    "currency": "CAD",
+    "cny_per_unit": 5.0498,
+    "fx_date": "2024-12-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2024-12",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2024-12",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2025-01",
+    "currency": "USD",
+    "cny_per_unit": 7.1698,
+    "fx_date": "2025-01-27",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-01",
+    "currency": "EUR",
+    "cny_per_unit": 7.5301,
+    "fx_date": "2025-01-27",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-01",
+    "currency": "HKD",
+    "cny_per_unit": 0.9205500000000001,
+    "fx_date": "2025-01-27",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-01",
+    "currency": "AUD",
+    "cny_per_unit": 4.5306999999999995,
+    "fx_date": "2025-01-27",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-01",
+    "currency": "CAD",
+    "cny_per_unit": 5.0051,
+    "fx_date": "2025-01-27",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-01",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2025-01",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2025-02",
+    "currency": "USD",
+    "cny_per_unit": 7.1738,
+    "fx_date": "2025-02-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-02",
+    "currency": "EUR",
+    "cny_per_unit": 7.5045,
+    "fx_date": "2025-02-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-02",
+    "currency": "HKD",
+    "cny_per_unit": 0.9226000000000001,
+    "fx_date": "2025-02-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-02",
+    "currency": "AUD",
+    "cny_per_unit": 4.5100999999999996,
+    "fx_date": "2025-02-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-02",
+    "currency": "CAD",
+    "cny_per_unit": 5.0079,
+    "fx_date": "2025-02-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-02",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2025-02",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2025-03",
+    "currency": "USD",
+    "cny_per_unit": 7.1782,
+    "fx_date": "2025-03-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-03",
+    "currency": "EUR",
+    "cny_per_unit": 7.7962,
+    "fx_date": "2025-03-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-03",
+    "currency": "HKD",
+    "cny_per_unit": 0.92283,
+    "fx_date": "2025-03-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-03",
+    "currency": "AUD",
+    "cny_per_unit": 4.527,
+    "fx_date": "2025-03-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-03",
+    "currency": "CAD",
+    "cny_per_unit": 5.0375,
+    "fx_date": "2025-03-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-03",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2025-03",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2025-04",
+    "currency": "USD",
+    "cny_per_unit": 7.2014,
+    "fx_date": "2025-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-04",
+    "currency": "EUR",
+    "cny_per_unit": 8.225,
+    "fx_date": "2025-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-04",
+    "currency": "HKD",
+    "cny_per_unit": 0.92813,
+    "fx_date": "2025-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-04",
+    "currency": "AUD",
+    "cny_per_unit": 4.6177,
+    "fx_date": "2025-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-04",
+    "currency": "CAD",
+    "cny_per_unit": 5.2298,
+    "fx_date": "2025-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-04",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2025-04",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2025-05",
+    "currency": "USD",
+    "cny_per_unit": 7.1848,
+    "fx_date": "2025-05-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-05",
+    "currency": "EUR",
+    "cny_per_unit": 8.162,
+    "fx_date": "2025-05-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-05",
+    "currency": "HKD",
+    "cny_per_unit": 0.91642,
+    "fx_date": "2025-05-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-05",
+    "currency": "AUD",
+    "cny_per_unit": 4.6224,
+    "fx_date": "2025-05-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-05",
+    "currency": "CAD",
+    "cny_per_unit": 5.1959,
+    "fx_date": "2025-05-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-05",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2025-05",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2025-06",
+    "currency": "USD",
+    "cny_per_unit": 7.1586,
+    "fx_date": "2025-06-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-06",
+    "currency": "EUR",
+    "cny_per_unit": 8.4024,
+    "fx_date": "2025-06-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-06",
+    "currency": "HKD",
+    "cny_per_unit": 0.9119499999999999,
+    "fx_date": "2025-06-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-06",
+    "currency": "AUD",
+    "cny_per_unit": 4.6817,
+    "fx_date": "2025-06-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-06",
+    "currency": "CAD",
+    "cny_per_unit": 5.2358,
+    "fx_date": "2025-06-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-06",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2025-06",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2025-07",
+    "currency": "USD",
+    "cny_per_unit": 7.149400000000001,
+    "fx_date": "2025-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-07",
+    "currency": "EUR",
+    "cny_per_unit": 8.192,
+    "fx_date": "2025-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-07",
+    "currency": "HKD",
+    "cny_per_unit": 0.91079,
+    "fx_date": "2025-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-07",
+    "currency": "AUD",
+    "cny_per_unit": 4.6238,
+    "fx_date": "2025-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-07",
+    "currency": "CAD",
+    "cny_per_unit": 5.1863,
+    "fx_date": "2025-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-07",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2025-07",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2025-08",
+    "currency": "USD",
+    "cny_per_unit": 7.103,
+    "fx_date": "2025-08-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-08",
+    "currency": "EUR",
+    "cny_per_unit": 8.3008,
+    "fx_date": "2025-08-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-08",
+    "currency": "HKD",
+    "cny_per_unit": 0.91157,
+    "fx_date": "2025-08-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-08",
+    "currency": "AUD",
+    "cny_per_unit": 4.6432,
+    "fx_date": "2025-08-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-08",
+    "currency": "CAD",
+    "cny_per_unit": 5.1721,
+    "fx_date": "2025-08-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-08",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2025-08",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2025-09",
+    "currency": "USD",
+    "cny_per_unit": 7.105499999999999,
+    "fx_date": "2025-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-09",
+    "currency": "EUR",
+    "cny_per_unit": 8.3351,
+    "fx_date": "2025-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-09",
+    "currency": "HKD",
+    "cny_per_unit": 0.91298,
+    "fx_date": "2025-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-09",
+    "currency": "AUD",
+    "cny_per_unit": 4.6761,
+    "fx_date": "2025-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-09",
+    "currency": "CAD",
+    "cny_per_unit": 5.1094,
+    "fx_date": "2025-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-09",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2025-09",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2025-10",
+    "currency": "USD",
+    "cny_per_unit": 7.087999999999999,
+    "fx_date": "2025-10-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-10",
+    "currency": "EUR",
+    "cny_per_unit": 8.213799999999999,
+    "fx_date": "2025-10-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-10",
+    "currency": "HKD",
+    "cny_per_unit": 0.91227,
+    "fx_date": "2025-10-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-10",
+    "currency": "AUD",
+    "cny_per_unit": 4.6561,
+    "fx_date": "2025-10-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-10",
+    "currency": "CAD",
+    "cny_per_unit": 5.079,
+    "fx_date": "2025-10-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-10",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2025-10",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2025-11",
+    "currency": "USD",
+    "cny_per_unit": 7.0789,
+    "fx_date": "2025-11-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-11",
+    "currency": "EUR",
+    "cny_per_unit": 8.207799999999999,
+    "fx_date": "2025-11-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-11",
+    "currency": "HKD",
+    "cny_per_unit": 0.9098999999999999,
+    "fx_date": "2025-11-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-11",
+    "currency": "AUD",
+    "cny_per_unit": 4.6243,
+    "fx_date": "2025-11-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-11",
+    "currency": "CAD",
+    "cny_per_unit": 5.046,
+    "fx_date": "2025-11-28",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-11",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2025-11",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2025-12",
+    "currency": "USD",
+    "cny_per_unit": 7.0288,
+    "fx_date": "2025-12-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-12",
+    "currency": "EUR",
+    "cny_per_unit": 8.2355,
+    "fx_date": "2025-12-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-12",
+    "currency": "HKD",
+    "cny_per_unit": 0.90322,
+    "fx_date": "2025-12-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-12",
+    "currency": "AUD",
+    "cny_per_unit": 4.6892000000000005,
+    "fx_date": "2025-12-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-12",
+    "currency": "CAD",
+    "cny_per_unit": 5.1142,
+    "fx_date": "2025-12-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx"
+  },
+  {
+    "month": "2025-12",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2025-12",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2026-01",
+    "currency": "USD",
+    "cny_per_unit": 6.9677999999999995,
+    "fx_date": "2026-01-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-01",
+    "currency": "EUR",
+    "cny_per_unit": 8.3244,
+    "fx_date": "2026-01-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-01",
+    "currency": "HKD",
+    "cny_per_unit": 0.89262,
+    "fx_date": "2026-01-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-01",
+    "currency": "AUD",
+    "cny_per_unit": 4.9019,
+    "fx_date": "2026-01-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-01",
+    "currency": "CAD",
+    "cny_per_unit": 5.1577,
+    "fx_date": "2026-01-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-01",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2026-01",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2026-02",
+    "currency": "USD",
+    "cny_per_unit": 6.9228,
+    "fx_date": "2026-02-27",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-02",
+    "currency": "EUR",
+    "cny_per_unit": 8.120800000000001,
+    "fx_date": "2026-02-27",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-02",
+    "currency": "HKD",
+    "cny_per_unit": 0.88484,
+    "fx_date": "2026-02-27",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-02",
+    "currency": "AUD",
+    "cny_per_unit": 4.8776,
+    "fx_date": "2026-02-27",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-02",
+    "currency": "CAD",
+    "cny_per_unit": 5.0266,
+    "fx_date": "2026-02-27",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-02",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2026-02",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2026-03",
+    "currency": "USD",
+    "cny_per_unit": 6.9194,
+    "fx_date": "2026-03-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-03",
+    "currency": "EUR",
+    "cny_per_unit": 7.9302,
+    "fx_date": "2026-03-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-03",
+    "currency": "HKD",
+    "cny_per_unit": 0.88295,
+    "fx_date": "2026-03-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-03",
+    "currency": "AUD",
+    "cny_per_unit": 4.7382,
+    "fx_date": "2026-03-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-03",
+    "currency": "CAD",
+    "cny_per_unit": 4.9684,
+    "fx_date": "2026-03-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-03",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2026-03",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2026-04",
+    "currency": "USD",
+    "cny_per_unit": 6.8628,
+    "fx_date": "2026-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-04",
+    "currency": "EUR",
+    "cny_per_unit": 8.005700000000001,
+    "fx_date": "2026-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-04",
+    "currency": "HKD",
+    "cny_per_unit": 0.87581,
+    "fx_date": "2026-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-04",
+    "currency": "AUD",
+    "cny_per_unit": 4.8824000000000005,
+    "fx_date": "2026-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-04",
+    "currency": "CAD",
+    "cny_per_unit": 5.008500000000001,
+    "fx_date": "2026-04-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-04",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2026-04",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2026-05",
+    "currency": "USD",
+    "cny_per_unit": 6.8176,
+    "fx_date": "2026-05-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-05",
+    "currency": "EUR",
+    "cny_per_unit": 7.916,
+    "fx_date": "2026-05-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-05",
+    "currency": "HKD",
+    "cny_per_unit": 0.87029,
+    "fx_date": "2026-05-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-05",
+    "currency": "AUD",
+    "cny_per_unit": 4.8641000000000005,
+    "fx_date": "2026-05-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-05",
+    "currency": "CAD",
+    "cny_per_unit": 4.9257,
+    "fx_date": "2026-05-29",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-05",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2026-05",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2026-06",
+    "currency": "USD",
+    "cny_per_unit": 6.8109,
+    "fx_date": "2026-06-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-06",
+    "currency": "EUR",
+    "cny_per_unit": 7.7671,
+    "fx_date": "2026-06-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-06",
+    "currency": "HKD",
+    "cny_per_unit": 0.86855,
+    "fx_date": "2026-06-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-06",
+    "currency": "AUD",
+    "cny_per_unit": 4.680400000000001,
+    "fx_date": "2026-06-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-06",
+    "currency": "CAD",
+    "cny_per_unit": 4.7847,
+    "fx_date": "2026-06-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-06",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2026-06",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2026-07",
+    "currency": "USD",
+    "cny_per_unit": 6.7894000000000005,
+    "fx_date": "2026-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-07",
+    "currency": "EUR",
+    "cny_per_unit": 7.7886,
+    "fx_date": "2026-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-07",
+    "currency": "HKD",
+    "cny_per_unit": 0.86559,
+    "fx_date": "2026-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-07",
+    "currency": "AUD",
+    "cny_per_unit": 4.7441,
+    "fx_date": "2026-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-07",
+    "currency": "CAD",
+    "cny_per_unit": 4.8206,
+    "fx_date": "2026-07-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-07",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2026-07",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2026-08",
+    "currency": "USD",
+    "cny_per_unit": 6.7828,
+    "fx_date": "2026-08-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-08",
+    "currency": "EUR",
+    "cny_per_unit": 7.8344000000000005,
+    "fx_date": "2026-08-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-08",
+    "currency": "HKD",
+    "cny_per_unit": 0.8651000000000001,
+    "fx_date": "2026-08-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-08",
+    "currency": "AUD",
+    "cny_per_unit": 4.841,
+    "fx_date": "2026-08-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-08",
+    "currency": "CAD",
+    "cny_per_unit": 4.86,
+    "fx_date": "2026-08-31",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-08",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2026-08",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  },
+  {
+    "month": "2026-09",
+    "currency": "USD",
+    "cny_per_unit": 6.7351,
+    "fx_date": "2026-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-09",
+    "currency": "EUR",
+    "cny_per_unit": 7.6215,
+    "fx_date": "2026-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-09",
+    "currency": "HKD",
+    "cny_per_unit": 0.85842,
+    "fx_date": "2026-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-09",
+    "currency": "AUD",
+    "cny_per_unit": 4.6959,
+    "fx_date": "2026-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-09",
+    "currency": "CAD",
+    "cny_per_unit": 4.734100000000001,
+    "fx_date": "2026-09-30",
+    "method": "SAFE月末最后公布日人民币汇率中间价，原表100外币折人民币/100",
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?startDate=2026-01-01&endDate=2026-09-30&queryYN=true"
+  },
+  {
+    "month": "2026-09",
+    "currency": "CNY",
+    "cny_per_unit": 1.0,
+    "fx_date": null,
+    "method": "人民币本币",
+    "source_url": null
+  },
+  {
+    "month": "2026-09",
+    "currency": "CNH",
+    "cny_per_unit": null,
+    "fx_date": null,
+    "method": "待取得CNH/CNY或CNH/USD有来源历史汇率，未强制1:1",
+    "source_url": null
+  }
+]

@@ -1,0 +1,81 @@
+0.0786	0.0842	E FUND (HK) CHINA EQUITY DIVIDEND FUND
+0.0939	0.0821	(A Sub-Fund of E Fund Selection Investment Series)
+0.1219	0.0842	STATEMENT OF CASH FLOWS
+0.1498	0.0842	Year ended 31 December 2025
+0.2309	0.0862	CASH FLOWS FROM OPERATING ACTIVITIES
+0.2462	0.0862	Profit before tax
+0.2602	0.0861	Adjustments for:
+0.2741	0.0945	Dividend income
+0.2880	0.0945	Interest income on bank deposits
+0.3000	0.0945	Dividend distribution
+0.3146	0.0842	Working capital adjustments:
+0.3278	0.0945	(Increase)/decrease in financial assets at fair value through
+0.3425	0.1065	profit or loss
+0.3561	0.0986	Decrease/(Increase) in amounts due from brokers
+0.3691	0.0965	Increase in amounts due from the Manager
+0.3830	0.0945	(Decrease)/Increase in amounts due to brokers
+0.3970	0.0945	Increase/(decrease) in management fees payable
+0.4099	0.0965	Increase/(decrease) in trustee fees payable
+0.4243	0.0945	Increase/(decrease) in other payables
+0.4384	0.0882	Cash flows (used in)/generated from operations
+0.4536	0.0842	Dividend, net of tax
+0.4658	0.0862	Interest received
+0.4801	0.0861	Net cash flows generated (used in)/from operating activities
+0.5071	0.0861	CASH FLOWS FROM FINANCING ACTIVITIES
+0.5196	0.0862	Proceeds from issuance of units
+0.5339	0.0861	Payments on redemption of units
+0.5478	0.0842	Dividend distribution
+0.5623	0.0841	Net cash generated from/(used in) financing activities
+0.5895	0.0840	NET (DECREASE)/INCREASE IN CASH AND CASH
+0.6039	0.0945	EQUIVALENTS
+0.6174	0.0839	Cash and cash equivalents at beginning of the year
+0.6316	0.0842	CASH AND CASH EQUIVALENTS AT YEAR END
+0.6736	0.0842	ANALYSIS OF BALANCE OF CASH AND CASH
+0.6882	0.0965	EQUIVALENTS
+0.7022	0.0842	Cash at bank
+0.9536	0.4559	- 11 -
+0.1897	0.5647	Notes
+0.1882	0.7023	2025
+0.2020	0.7064	HKD
+0.2442	0.6445	112,014,416
+0.2718	0.6446	(14,849,581)
+0.2849	0.6755	(17,150)
+0.2994	0.6652	1,550,502
+0.3256	0.6324	(126,831,406)
+0.3539	0.6632	086 207'8
+0.3670	0.6651	(620'90z)
+0.3808	0.6427	(EZEZEOL)
+0.4084	0.6879	1867
+0.4222	0.6776	603,49ął
+0.4368	0.6444	(+L9962)
+0.4506	0.6549	14,149,330
+0.4639	0.6874	8668
+0.4782	0.6427	(15,408,246)
+0.5189	0.6448	312,714,376
+0.5596	0.6653	8,575,071
+0.6025	0.6530	(6,833,175)
+0.6148	0.6653	8,826,082
+0.6308	0.6653	1,992,907
+0.7006	0.6631	1,992,907
+0.7151	0.6653	1,992,907
+0.1882	0.8501	2024
+0.2020	0.8522	HKD
+0.2427	0.8028	23,001,530
+0.2703	0.7987	(21,059,768)
+0.2849	0.8275	(72,313)
+0.2987	0.8111	1,903,00€ź
+0.3263	0.7945	106,208,508
+0.3533	0.8047	(9,551,199łł
+0.3808	0.8008	13,012,191
+0.3939	0.8193	(193,436)
+0.4084	0.8275	(991'ZZ)
+0.4215	0.8172	(DZSLSE)
+0.4368	0.7925	112,868,839
+0.4495	0.8026	19,834,375
+0.4782	0.7926	132,774,018
+0.5182	0.8028	59,607,772
+0.5451	0.8070	(900 8061)
+0.5596	0.7863	(127,805,439)
+0.6008	0.8087	4,968,57ął
+0.7020	0.8089	8,826,082
+0.7144	0.8089	8,826,082
