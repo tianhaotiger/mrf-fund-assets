@@ -1,0 +1,74 @@
+0.0801	0.0943	E FUND (HK) CHINA EQUITY DIVIDEND FUND
+0.0950	0.0943	(A Sub-Fund of E Fund Selection Investment Series)
+0.1217	0.0943	NOTES TO THE FINANCIAL STATEMENTS
+0.1484	0.0964	31 December 2025
+0.1899	0.0943	10.
+0.1894	0.1529	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES (continued)
+0.2188	0.1530	Credit and counterparty risk (continued)
+0.2313	0.1571	Counterparty risk (continued)
+0.2559	0.1656	As at 31 December 2024
+0.2567	0.6268	HKD
+0.2568	0.6997	Credit rating
+0.2838	0.1632	Custodian
+0.2960	0.1635	Industrial and Commercial Bank of China
+0.3108	0.1656	(Asia) Limited
+0.3227	0.1614	- Financial assets at FVPL
+0.3368	0.1593	- Cash at bank
+0.3101	0.7694	A1
+0.3242	0.5680	280,933,828
+0.3361	0.5849	8,801,211
+0.3625	0.1611	QFI Custodian
+0.3761	0.1614	China Construction Bank Corporation
+0.3878	0.1611	- Cash at bank
+0.3746	0.7694	A1
+0.3872	0.6059	24,871
+0.4139	0.1613	Brokers
+0.4266	0.1614	BOCI Securities Ltd*
+0.4407	0.1593	- Amounts due from brokers
+0.4659	0.1635	BOCOM International Securities Ltd*
+0.4785	0.1614	- Amounts due from brokers
+0.4273	0.7673	A1
+0.4392	0.6057	51,870
+0.4659	0.7673	A2
+0.4792	0.5743	1,264,670
+0.5059	0.1614	China International Capital Corporation Hong
+0.5193	0.1656	Kong Securities Ltd*
+0.5304	0.1593	- Amounts due from brokers
+0.5178	0.7442	Baa1
+0.5297	0.5975	174,986
+0.5571	0.1593	Citigroup Global Markets Ltd
+0.5690	0.1593	- Amounts due from brokers
+0.5564	0.7673	A1
+0.5697	0.5827	5,959,570
+0.5957	0.1593	CMB International Securities Ltd*
+0.6098	0.1572	- Amounts due from brokers
+0.6365	0.1593	Daiwa Capital Markets Singapore Ltd*
+0.6484	0.1593	- Amounts due from brokers
+0.5957	0.7652	A2
+0.6098	0.5806	1,613,43ęîšŚ
+0.6358	0.7442	Baa1
+0.6484	0.5953	486,669
+0.2441	0.8386	Source of
+0.2574	0.8197	credit rating
+0.3093	0.8449	Moody's
+0.3754	0.8448	Moody's
+0.4273	0.8447	Moody's
+0.4666	0.8448	Moody's
+0.5178	0.8427	Moody's
+0.5571	0.8449	Moody's
+0.5965	0.8423	Moody's
+0.6350	0.8427	Moody's
+0.6908	0.1467	ẠNote: There was no credit rating for the entity; however, the Manager is of the opinion that the
+0.7033	0.1447	affiliated or holding companies are applicable and appropriate for reference. Rating represented that
+0.7181	0.1447	of Bank of China., Ltd., Bank of Communications Co., Ltd., China International Capital Corp Ltd, China
+0.7315	0.1468	Merchants Bank Co., Ltd, and Daiwa Securities Group Inc. respectively.
+0.7582	0.1468	The maximum exposure to credit risk is represented by the carrying amount of each financial asset in
+0.7715	0.1468	the statement of financial position.
+0.8116	0.0881	11.
+0.8116	0.1468	TRANSACTIONS WITH THE TRUSTEE AND MANAGER AND THEIR CONNECTED PERSONS
+0.8389	0.1467	Connected persons of the Manager are those as defined in the SFC Code. All transactions entered
+0.8531	0.1447	into during the year between the Sub-Fund and the Trustee, and the Manager and its connected
+0.8665	0.1447	persons were carried out in the normal course of business and on normal commercial terms. To the
+0.8813	0.1447	best of the Manager's knowledge, the Sub-Fund does not have any other transactions with connected
+0.8935	0.1467	persons except for those disclosed in Note 4 to the financial statements and below.
+0.9540	0.4654	- 40 -
