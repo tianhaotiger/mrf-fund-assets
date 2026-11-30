@@ -1,0 +1,18 @@
+from pathlib import Path
+import json,copy
+W=Path(__file__).parent;B=W/'sources/other';p=W/'other_history.json';d=json.load(open(p));before=copy.deepcopy(d)
+f=next(x for x in d['funds']if x['fund_id']=='FS0000CGXP');r=next(x for x in f['reports']if x['target_year']==2020)
+assert r['total_net_assets_native']in[None,25131233]
+source=Path('work/mrf_history_20261110/sources/other/csop_2022.pdf').resolve();url=json.load(open(source.with_suffix('.meta.json')))['url']
+r.update(report_type='2020年末（后续原报期初列）',report_name='CSOP Select US Dollar Bond Fund 2022-12-31 年报（取2021比较年度期初余额，等同2020年末）',report_end='2020-12-31',source_report_end='2022-12-31',source_report_type='年报',report_url=url,local_pdf=str(source),total_net_assets_native=25131233,asset_currency='USD',total_pdf_page=12,total_method='官方财报比较年度期初余额（2021年初等同2020年末）',accounting_total_net_assets_native=25131233,accounting_asset_currency='USD',accounting_total_pdf_page=12,basis='会计口径',notes='2022原年报PDF12《持有人应占净资产变动表》2021比较列期初25,131,233USD，等同2020-12-31。25,131,233+3,309,818−1,034,443=27,406,608，与2021期末精确勾稽。原PDF已视觉核实。',status='已找到官方原报告比较年度期初数',report_date_verification_status='原报2021比较年度年初余额回列2020年末，未将2022期末金额倒填',historical_opening_balance_reconciliation=dict(year=2021,opening_net_assets=25131233,net_subscriptions=3309818,operating_change=-1034443,closing_net_assets=27406608,difference=0,currency='USD',pdf_page=12))
+old={(x['fund_id'],a['target_year']):a['total_net_assets_native']for x in before['funds']for a in x['reports']}
+new={(x['fund_id'],a['target_year']):a['total_net_assets_native']for x in d['funds']for a in x['reports']}
+assert [k for k in old if old[k]!=new[k]]in[[('FS0000CGXP',2020)],[]]
+d['qa_summary']['mother_amounts_available']=sum(a['total_net_assets_native']is not None for x in d['funds']for a in x['reports']);d['qa_summary']['mother_missing']=[dict(fund_id=x['fund_id'],fund_name=x['fund_name'],year=a['target_year'],status=a['status'])for x in d['funds']for a in x['reports']if a['total_net_assets_native']is None]
+review=dict(review_date='2026-11-10',scope='富达完整英文FGIF伞基金旧年报及南方东英旧英文年报定向补取',numeric_additions=[dict(fund_id=f['fund_id'],target_year=2020,total_net_assets_native=25131233,asset_currency='USD',report_url=url,local_pdf=str(source),pdf_page=12,source_report_end='2022-12-31',method=r['total_method'],reconciliation=r['historical_opening_balance_reconciliation'])],existing_verified_numeric_values_changed=0,checks=[])
+for name in['targeted_english_http_results.json','targeted_archive_results.json','targeted_archive_round2_results.json','targeted_archive_round3_results.json','csop_archived_pdf_http.json']:
+ q=B/name
+ if q.exists():review['checks'].append(dict(file=str(q.resolve()),results=json.load(open(q))))
+review['conclusions']=[dict(fund_id='FS0000H77Z',conclusion='完整英文FGIF现行年报及香港报告入口均403，不能判定报告正文无历史表。富达国际域名截至2023公开档案4860条未有FGIF文件，香港静态FGIF档案检索504/超时。2020/2021完整原报本轮未取得，历史母规模仍保留资料缺口。'),dict(fund_id='FS0000CGXP',conclusion='官网英文入口403。公开档案610个PDF，美元债目录10个文件，已取得2017审计报告通知及2019/2020策略变更通知，均非财报正文。另e_us_dollar_bond_2773文件正文因档案端429未取得，未判断其内容。最终通过已存2022完整原报的2021比较列期初数，新增2020母规模25,131,233USD。2016—2019母规模仍无可靠原值。')]
+(W/'other_targeted_english_review.json').write_text(json.dumps(review,ensure_ascii=False,indent=2))
+d['targeted_english_review_file']=str((W/'other_targeted_english_review.json').resolve());p.write_text(json.dumps(d,ensure_ascii=False,indent=2));(W/'other_targeted_mother_increment.json').write_text(json.dumps({'funds':[{'fund_id':f['fund_id'],'fund_name':f['fund_name'],'reports':[r]}],'review':review},ensure_ascii=False,indent=2));print('mother count',d['qa_summary']['mother_amounts_available'],'new mother values',len(review['numeric_additions']))
