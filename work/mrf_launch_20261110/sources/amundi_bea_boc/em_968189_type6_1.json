@@ -1,0 +1,30 @@
+{
+  "Data": [
+    {
+      "FUNDCODE": "968189",
+      "TITLE": "关于东方汇理香港组合-灵活配置均衡基金采用摆动定价调整机制及修改基金文件的公告",
+      "ShortTitle": "东方汇理灵活配置均衡人民币累算",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-09-28T00:00:00",
+      "PUBLISHDATEDesc": "2026-09-28",
+      "ATTACHTYPE": "0",
+      "ID": "AN202609281829947957"
+    },
+    {
+      "FUNDCODE": "968189",
+      "TITLE": "关于东方汇理香港组合-灵活配置均衡基金修改基金文件的公告",
+      "ShortTitle": "东方汇理灵活配置均衡人民币累算",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-06-29T00:00:00",
+      "PUBLISHDATEDesc": "2026-06-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202606291826522770"
+    }
+  ],
+  "ErrCode": 0,
+  "ErrMsg": null,
+  "TotalCount": 2,
+  "Expansion": 6,
+  "PageSize": 100,
+  "PageIndex": 1
+}
