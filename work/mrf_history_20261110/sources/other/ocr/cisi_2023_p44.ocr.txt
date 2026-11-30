@@ -1,0 +1,38 @@
+0.0961	0.1643	CHINA CORE ASSET FUND
+0.1111	0.1622	(A SUB-FUND OF CISI SELECTION FUND SERIES)
+0.1388	0.1622	INFORMATION ON EXPOSURE ARISING FROM FINANCIAL DERIVATIVE
+0.1535	0.1622	INSTRUMENTS (UNAUDITED)
+0.1673	0.1621	FOR THE YEAR ENDED 31 DECEMBER 2023
+0.1962	0.1622	The lowest, highest and average gross exposure arising from the use of financial derivative
+0.2102	0.1622	instruments for any purpose as a proportion to the Sub-Fund's total net asset value for the year
+0.2238	0.1642	ended 31 December 2023 and 2022.
+0.2544	0.6938	2023
+0.2667	0.6632	% of NAV
+0.2529	0.8316	2022
+0.2667	0.7987	% of NAV
+0.2962	0.1641	Lowest gross exposure
+0.3111	0.1620	Highest gross exposure
+0.3254	0.1620	Average gross exposure
+0.2960	0.6918	0.00%
+0.3096	0.6920	0.00%
+0.3241	0.6920	0.00%
+0.2960	0.8212	0.00%
+0.3103	0.8275	1.19%
+0.3239	0.8230	0.06%
+0.3525	0.1622	The lowest, highest and average net exposure arising from the use of financial derivative
+0.3671	0.1621	instruments for investment purpose as a proportion to the Sub-Fund's total net asset value for the
+0.3810	0.1601	year ended 31 December 2023 and 2022.
+0.4527	0.1622	Lowest net exposure
+0.4665	0.1622	Highest net exposure
+0.4817	0.1622	Average net exposure
+0.4099	0.6940	2023
+0.4229	0.6632	% of NAV
+0.4516	0.6936	0.00%
+0.4651	0.6920	0.00%
+0.4804	0.6940	0.00%
+0.4092	0.8296	2022
+0.4230	0.8007	% of NAV
+0.4511	0.8204	0.00%
+0.4661	0.8203	0.00%
+0.4804	0.8214	0.00%
+0.9701	0.4764	- 42 -

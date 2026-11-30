@@ -1,0 +1,861 @@
+
+===PDF PAGE 1===
+Unaudited Semi-Annual Report – 31 December 2025
+JPMorgan
+SAR Hong Kong Fund
+
+===PDF PAGE 2===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+Contents                                                                            Page
+
+Statement of Financial Position                                                                    1
+
+Statement of Comprehensive Income                                                               2
+
+Statement of Changes in Net Assets Attributable to Holders of Redeemable Units                            3
+
+Statement of Cash Flows                                                                        4
+
+Notes to the Financial Statements                                                               5 - 9
+
+Investment Portfolio                                                                         10 -11
+
+Statement of Movements in Portfolio Holdings                                                       12
+
+Details of Financial Derivative Instruments                                                      13 - 14
+
+
+
+
+
+        This report does not constitute an offer of any units in the fund forming the subject matter of this
+       document (the “Fund”). Subscriptions are only valid if made on the basis of the current explanatory
+      memorandum (or equivalent), supplemented by the most recent financial report.
+
+===PDF PAGE 3===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+Statement of Financial Position
+As at 31 December 2025 (Unaudited)
+
+                                                                    Notes        31.12.2025       30.6.2025
+                                                                  HKD        HKD
+
+Assets
+Current assets
+Cash at banks                                                                             72,717,168       5,549,831
+Amounts receivable on allotment                                                               2,184,260       1,407,597
+Forward foreign exchange contracts                                                           159,073           7,946
+Investments                                                                             2,602,092,889   1,704,926,142
+Dividend and other accounts receivable                                                        3,314,456       6,895,761
+                                                                        ───────────  ───────────
+Total assets                                                                             2,680,467,846   1,718,787,277
+                                                                        -----------  -----------
+
+Liabilities
+Current liabilities
+Amounts payable on redemption                                                               5,043,980       4,589,953
+Forward foreign exchange contracts                                                             27,055           476
+Other accounts payable                                                                     762,805        626,868
+                                                                        ───────────  ───────────
+Liabilities (excluding net assets attributable to holders of redeemable units)                   5,833,840       5,217,297
+                                                                        -----------  -----------
+
+Net assets attributable to holders of redeemable units (In accordance with
+  HKFRS Accounting Standards)                                         3        2,674,634,006   1,713,569,980
+
+Adjustment for amortization of formation expenses                              3             855,837        964,665
+                                                                        ───────────  ───────────
+Net assets attributable to holders of redeemable units (In accordance with
+  the Trust Deed)                                                       3        2,675,489,843   1,714,534,645
+                                                                        ═══════════  ═══════════
+
+
+
+
+
+                         The notes on pages 5 to 9 form part of these financial statements.
+
+                                                                                     - 1 -
+
+===PDF PAGE 4===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+Statement of Comprehensive Income
+For the period ended 31 December 2025 (Unaudited)
+
+                                                               Notes             1.7.2025           1.7.2024
+                                                                                                     to                  to
+                                                                                       31.12.2025         31.12.2024
+                                                                HKD          HKD
+
+Income
+Net gains on investments and forward foreign exchange contracts             4            252,247,460        304,524,188
+Dividend income                                                                        22,916,653         69,400,412
+Interest on deposits                                                                        24,172           302,667
+Net foreign currency exchange losses                                                          (142,105)            (15,599)
+Other income                                                                             56,963                           -
+                                                                      ───────────     ───────────
+                                                                                     275,103,143        374,211,668
+                                                                      -----------     -----------
+
+Expenses
+Transaction costs                                                                 5(a), 5(b)           4,876,688          6,628,592
+Management fee                                                                5(a)              898,097          1,055,987
+Trustee’s fee                                                                    5(b)              344,885           495,089
+Safe custody and bank charges                                                 5(a)              277,010           328,901
+Auditor’s fee                                                                              71,922           127,345
+Valuation fee                                                                    5(a)               68,040            67,500
+Legal and professional expenses                                                            17,667            24,751
+Printing and publication expenses                                                              6,743              1,965
+Formation expenses                                                             2(d)                                -          1,080,000
+Registrar’s fee                                                                  5(a)                                -           132,894
+Other operating expenses                                                                     8,741              9,949
+                                                                      ───────────     ───────────
+                                                                                         6,569,793          9,952,973
+                                                                      -----------     -----------
+
+Profit before taxation                                                                 268,533,350        364,258,695
+
+Taxation                                                                                      (1,710,730)         (4,860,206)
+                                                                      ───────────     ───────────
+                                                                                     266,822,620        359,398,489
+
+Adjustment for amortization of formation expenses                                               (108,829)         1,071,720
+                                                                      ───────────     ───────────
+
+Increase in net assets attributable to holders of redeemable units and
+   total comprehensive income                                                        266,713,791        360,470,209
+                                                                      ═══════════     ═══════════
+
+
+
+
+
+                         The notes on pages 5 to 9 form part of these financial statements.
+
+                                                                                     - 2 -
+
+===PDF PAGE 5===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+Statement of Changes in Net Assets Attributable to Holders of Redeemable Units
+For the period ended 31 December 2025 (Unaudited)
+
+                                                                    Notes         1.7.2025          1.7.2024
+                                                                                                      to                 to
+                                                                                        31.12.2025        31.12.2024
+                                                                 HKD         HKD
+
+Net assets attributable to holders of redeemable units at the beginning of the
+  period                                                                              1,714,534,645     3,770,721,285
+                                                                     ------------   ------------
+
+Allotment of redeemable units                                              3        933,977,077       113,620,940
+
+Redemption of redeemable units                                            3        (239,735,670)    (1,736,066,551)
+                                                                     ────────────   ────────────
+Net allotment/(redemption)                                                             694,241,407     (1,622,445,611)
+                                                                     ------------   ------------
+
+                                                                                       2,408,776,052     2,148,275,674
+
+Increase in net assets attributable to holders of redeemable units and total
+  comprehensive income                                                              266,713,791       360,470,209
+                                                                     ────────────   ────────────
+
+Net assets attributable to holders of redeemable units at the end of the period           2,675,489,843     2,508,745,883
+                                                                     ════════════   ════════════
+
+
+
+
+
+                         The notes on pages 5 to 9 form part of these financial statements.
+
+                                                                                     - 3 -
+
+===PDF PAGE 6===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+Statement of Cash Flows
+For the period ended 31 December 2025 (Unaudited)
+
+                                                                                         1.7.2025              1.7.2024
+                                                                                                 to                    to
+                                                                                     31.12.2025           31.12.2024
+                                                               HKD            HKD
+
+Operating activities
+Purchase of investments and forward foreign exchange contracts                         (2,133,125,552)       (1,750,093,875)
+Proceeds from disposal of investments and forward foreign exchange contracts            1,488,081,717        3,275,739,267
+Dividend received                                                                     26,597,090           96,477,072
+Interest received                                                                         24,172             302,667
+Registrar’s fee paid                                                                            (65,295)             (132,894)
+Trustee’s fee paid                                                                           (317,207)             (516,122)
+Management fee paid                                                                       (869,467)            (1,031,458)
+Tax paid                                                                                   (1,710,730)            (4,860,206)
+Transaction costs paid                                                                      (4,906,649)            (6,660,741)
+Others                                                                                     (464,853)             (816,071)
+                                                                   ────────────      ────────────
+Net cash (outflow)/inflow from operating activities                                     (626,756,774)        1,608,407,639
+                                                                   ------------      ------------
+Financing activities
+Receipts on allotment of redeemable units                                              933,200,414          122,175,395
+Payments on redemption of redeemable units                                            (239,281,643)       (1,735,073,112)
+                                                                   ────────────      ────────────
+Net cash inflow/(outflow) from financing activities                                    693,918,771        (1,612,897,717)
+                                                                   ------------      ------------
+
+Increase/(decrease) in cash and cash equivalents                                      67,161,997            (4,490,078)
+Cash and cash equivalents at the beginning of the period                                    5,549,831           31,629,847
+Exchange gains/(losses) on cash and cash equivalents                                         5,340                 (5,336)
+                                                                   ────────────      ────────────
+Cash and cash equivalents at the end of the period                                    72,717,168           27,134,433
+                                                                   ════════════      ════════════
+
+Analysis of balances of cash and cash equivalents:
+
+Cash at banks                                                                        72,717,168           27,134,433
+                                                                   ════════════      ════════════
+
+
+
+
+
+                         The notes on pages 5 to 9 form part of these financial statements.
+
+                                                                                     - 4 -
+
+===PDF PAGE 7===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+Notes to the Financial Statements
+
+1  The Fund
+
+    JPMorgan SAR Hong Kong Fund (the “Fund”) was established under a Trust Deed dated 16 September 1998, as amended
+     (the “Trust Deed”) and is governed by the laws of Hong Kong. The Fund is authorized by the Securities and Futures Commission
+     of Hong Kong (the “SFC”).
+
+    The investment policy of the Fund is to provide investors with long-term capital growth in Hong Kong dollar terms through a
+     portfolio consisting primarily of securities of companies either listed, based, or operating principally in Hong Kong.
+
+    The Fund has been approved under section 6 of the Mandatory Provident Fund Schemes (General) Regulation (the “General
+     Regulation”) as an Approved Pooled Investment Fund since 31 October 2000. The Fund is also required to comply with the
+    Schedule of Conditions for Approval of Pooled Investment Funds issued by the Mandatory Provident Fund Schemes Authority
+     (the “MPFA”) to the Fund dated 31 October 2000.
+
+    The Fund is established with different classes of units to cater for different categories of investors. Currently, the Fund offers
+     five classes of units. The five classes of units are:
+
+    Class A - Available to collective investment schemes, pension plans, segregated portfolios or other types of investment vehicles
+     to which units of Class B are not made available.
+
+    Class B - Available to any schemes registered under the General Regulation for investment purpose only and collective
+    investment schemes which are authorized by the SFC, pension plans, segregated portfolios or other types of investment
+     vehicles where the Manager or its associated party acts as the manager or the investment manager of such scheme, plan,
+     portfolio or vehicle and a management fee or investment management fee is being charged by them.
+
+    Class C - Available to any schemes registered under the General Regulation for investment purpose only, designated collective
+    investment schemes, pension plans, segregated portfolios or other types of investment vehicles as determined by the Manager.
+
+    Class D - Available to the public in Hong Kong through designated distributors.
+
+    Class PRC - Available to the People's Republic of China (“PRC”) investors subject to the relevant regulatory approval  (if
+     required).
+
+      All unitholders’ rights with regard to the convening, voting or otherwise acting at any meeting of unitholders are the same.
+
+2  Summary of material accounting policies
+
+     (a) Accounting policies of interim financial statements
+
+       The accounting policies and methods of computation used in the preparation of these unaudited condensed interim financial
+        statements are consistent with those used in the annual financial statements for the year ended 30 June 2025.
+
+     (b) Investments and forward foreign exchange contracts
+
+          Classification
+
+       The Fund classifies its investments and forward foreign exchange contracts based on both the Fund’s business model for
+       managing those financial assets and the contractual cash flow characteristics of the financial assets. The portfolio of
+          financial assets is managed and performance is evaluated on a fair value basis. The Fund is primarily focused on fair value
+         information and uses that information to assess the assets’ performance and to make decisions.
+
+        Forward foreign exchange contracts that have a negative fair value are presented as liabilities at fair value through profit
+         or loss.
+
+       As such, the Fund classifies all of its investment portfolio as financial assets or liabilities at fair value through profit or loss.
+
+         Recognition, derecognition and measurement
+
+        Purchases and sales of investments and forward foreign exchange contracts are accounted for on the trade date basis.
+        Investments and forward foreign exchange contracts are initially recognized at fair value and are subsequently re-measured
+          at fair value. Realized and unrealized gains and losses on investments and forward foreign exchange contracts are
+        recognized in the Statement of Comprehensive Income. Investments and forward foreign exchange contracts are
+        derecognized when the rights to receive cash flows from the investments and forward foreign exchange contracts have
+         expired or the Fund has transferred substantially all risks and rewards of ownership.
+
+
+
+
+                                                                                     - 5 -
+
+===PDF PAGE 8===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+         Fair value estimation
+
+         Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between
+        market participants at the measurement date. The fair value of financial assets and liabilities traded in active markets are
+       based on last traded prices. When trading in the securities of an investee company is suspended, the investment is valued
+          at the Manager’s estimate of its fair value.
+
+        Forward foreign exchange contracts are valued at the forward rates ruling at the valuation date. The differences between
+         the forward rates and the contract rates are recognized in the Statement of Comprehensive Income.
+
+     (c) Foreign currency translation
+
+         Functional and presentation currency
+
+       The Fund has adopted Hong Kong dollar as its functional and presentation currency.
+
+        Transactions and balances
+
+        Foreign currency transactions are translated into the functional currency using the exchange rates prevailing at the dates
+          of the transactions.
+
+        Foreign exchange gains and losses resulting from the settlement of such transactions and from the translation of assets
+       and liabilities denominated in foreign currencies at period/year end exchange rates are recognized in the Statement of
+       Comprehensive Income.
+
+        Foreign exchange gains and losses relating to cash and cash equivalents are presented in the Statement of Comprehensive
+       Income within “Net foreign currency exchange gains/losses”. Foreign exchange gains and losses relating to the financial
+        assets and liabilities carried at fair value through profit or loss are presented in the Statement of Comprehensive Income
+         within “Net gains/losses on investments and forward foreign exchange contracts”.
+
+     (d) Formation expenses
+
+        Formation expenses are recognized as an expense in the period in which they are incurred.
+
+     (e) Proceeds and payments on allotment and redemption of units
+
+       The net asset value per unit is computed for each dealing day. The price at which units are allotted or redeemed is
+         calculated by reference to the net asset value per unit as at the close of business on the relevant dealing day in accordance
+         with the provisions of the Trust Deed which may be different from the accounting policies stated in the financial statements.
+
+         Units of the Fund are redeemable at the option of the holders of redeemable units and are classified as a financial liability
+          in the Statement of Financial Position which represents the net assets attributable to holders of redeemable units (or “net
+        asset value” or “net assets” or “NAV”) and is carried at the redemption amount that would be payable at the Statement of
+         Financial Position date if the holders of redeemable units exercised the right to redeem units of the Fund.
+
+3  Number of units in issue and net assets attributable to holders of redeemable units (per unit)
+
+    Adjustment for amortization of formation expenses
+
+   As stated in Note 2(e), units of the Fund are redeemable at the option of the holders of redeemable units and are classified as a
+     financial liability in the Statement of Financial Position which represents the net assets attributable to the holders of redeemable
+     units and is carried at the redemption amount that would be payable at the Statement of Financial Position date, if the holders
+     of redeemable units exercised the right to redeem units of the Fund. The redemption amount is determined based on the net
+    assets attributable to holders of redeemable units calculated in accordance with the provisions of the Trust Deed (“Trust Deed
+    NAV”).
+
+                                                                                          31.12.2025       30.6.2025
+                                                                    HKD         HKD
+
+    Net assets attributable to holders of redeemable units (In accordance with HKFRS
+      Accounting Standards)                                                              2,674,634,006   1,713,569,980
+
+    Adjustment for amortization of formation expenses [Note 3(a)]                                 855,837         964,665
+                                                                        ───────────  ───────────
+    Net assets attributable to holders of redeemable units (In accordance with the Trust Deed)    2,675,489,843   1,714,534,645
+                                                                        ═══════════  ═══════════
+
+
+
+
+
+                                                                                     - 6 -
+
+===PDF PAGE 9===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+    Note:
+
+     (a)  In accordance with the provisions of the Trust Deed, the formation expenses (including legal, accounting, and other
+         professional fees and expenses) or costs incidental to the establishment of Class PRC will be paid out of the assets of
+        Class PRC and amortized over five years. However, as stated in Note 2(d), the accounting policy of the Fund for the
+        purpose of compliance with HKAS 38 “Intangible Assets” and for reporting purposes is to expense the expenditure incurred
+          in the formation of the Fund in the period in which they arose. As at 31 December 2025, HKD855,837 was unamortized
+         with the remaining amortization period of 4 years (30 June 2025: HKD964,665 was unamortized with the remaining
+         amortization period of 4.5 years).
+
+    1.7.2025 to 31.12.2025
+                                                                                                          Class PRC
+                                           Class A          Class B         Class D      Class PRC      (acc) - RMB
+                                             (acc) - HKD       (acc) - HKD      (acc) - HKD      (acc) - RMB        (hedged)
+                                                  Units              Units             Units             Units             Units
+   Number of units in issue:
+
+    At the beginning of the period       2,208,249.153   18,274,333.974         776.490       2,233.910     169,734.900
+
+    Total allotments                     165,096.534    9,658,660.409                       -     606,609.400    1,044,570.890
+    Total redemptions                   (455,242.864)   (2,118,526.944)                      -      (12,935.040)    (479,802.670)
+                              ──────────── ───────────── ──────────── ────────────  ────────────
+    At the end of the period             1,918,102.823   25,814,467.439         776.490     595,908.270     734,503.120
+                              ════════════ ═════════════ ════════════ ════════════  ════════════
+
+                                         Class PRC
+                                             (acc) - USD
+                                                  Units
+   Number of units in issue:
+
+    At the beginning of the period                             -
+
+    Total allotments                      51,799.280
+    Total redemptions                       (117.720)
+                              ────────────
+    At the end of the period               51,681.560
+                              ════════════
+
+
+    1.7.2024 to 31.12.2024
+                                                                                                          Class PRC
+                                           Class A          Class B         Class D      Class PRC      (acc) - RMB
+                                             (acc) - HKD       (acc) - HKD      (acc) - HKD      (acc) - RMB        (hedged)
+                                                  Units              Units             Units             Units             Units
+   Number of units in issue:
+
+    At the beginning of the period       3,941,176.253   56,140,176.738                       -                       -                        -
+
+    Total allotments                     220,226.176    1,415,725.409         776.490        726.280     145,255.000
+    Total redemptions                   (512,590.662)  (25,410,253.520)                      -                       -                        -
+                              ──────────── ───────────── ──────────── ────────────  ────────────
+    At the end of the period             3,648,811.767   32,145,648.627         776.490        726.280     145,255.000
+                              ════════════ ═════════════ ════════════ ════════════  ════════════
+
+    31.12.2025
+                                                                                                          Class PRC
+                                           Class A          Class B         Class D      Class PRC      (acc) - RMB
+                                             (acc) - HKD       (acc) - HKD      (acc) - HKD      (acc) - RMB        (hedged)
+                                 HKD         HKD        HKD        CNY         CNY
+
+    Net assets attributable to holders
+       of redeemable units
+        (In accordance with the Trust
+      Deed)                           149,158,777    2,504,390,054          10,093       6,826,887        9,045,517
+                              ════════════ ═════════════ ════════════ ════════════  ════════════
+
+    Net assets attributable to holders
+       of redeemable units (per unit)
+        (In accordance with the Trust
+      Deed)                                 77.76            97.01           13.00           11.46           12.32
+                              ════════════ ═════════════ ════════════ ════════════  ════════════
+
+
+                                                                                     - 7 -
+
+===PDF PAGE 10===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+    31.12.2025
+                                        Class PRC
+                                             (acc) - USD
+                                 USD
+
+    Net assets attributable to holders
+       of redeemable units
+        (In accordance with the Trust
+      Deed)                              543,617
+                              ════════════
+
+    Net assets attributable to holders
+       of redeemable units (per unit)
+        (In accordance with the Trust
+      Deed)                                 10.52
+                              ════════════
+
+    30.6.2025
+                                                                                                          Class PRC
+                                           Class A          Class B         Class D      Class PRC      (acc) - RMB
+                                             (acc) - HKD       (acc) - HKD      (acc) - HKD      (acc) - RMB        (hedged)
+                                 HKD         HKD        HKD        CNY         CNY
+
+    Net assets attributable to holders
+       of redeemable units
+        (In accordance with the Trust
+      Deed)                           151,915,401    1,560,515,974           8,951          24,188        1,886,895
+                              ════════════ ═════════════ ════════════ ════════════  ════════════
+
+    Net assets attributable to holders
+       of redeemable units (per unit)
+        (In accordance with the Trust
+      Deed)                                 68.79            85.39           11.53           10.83           11.12
+                              ════════════ ═════════════ ════════════ ════════════  ════════════
+
+4  Net gains on investments and forward foreign exchange contracts
+
+                                                                                           1.7.2025           1.7.2024
+                                                                                                                 to                    to
+                                                                                       31.12.2025         31.12.2024
+                                                                  HKD          HKD
+   Change in unrealized gains/losses in value of investments and
+       forward foreign exchange contracts                                                108,450,654        349,015,844
+    Realized gains/(losses) on sale of investments and forward foreign
+      exchange contracts                                                             143,796,806         (44,491,656)
+                                                                      ───────────     ───────────
+                                                                                     252,247,460        304,524,188
+                                                                      ═══════════     ═══════════
+
+5  Transactions with the Trustee, the Manager and their Associates/Connected Persons
+
+     (a)  During the periods ended 31 December 2025 and 2024, respective amounts paid to the Manager, JPMorgan Asset
+       Management (Asia Pacific) Limited, and its Associates/Connected Persons were as follows:
+
+                                                                                           1.7.2025           1.7.2024
+                                                                                                                 to                    to
+                                                                                       31.12.2025         31.12.2024
+                                                                  HKD          HKD
+
+       Management fee                                                                898,097          1,055,987
+        Safe custody and bank charges                                                    225,538           238,702
+        Transaction costs                                                                  73,681             89,377
+         Valuation fee                                                                      68,040             67,500
+         Registrar’s fee                                                                                                                 -           132,894
+                                                                      ═══════════     ═══════════
+
+
+
+
+
+                                                                                     - 8 -
+
+===PDF PAGE 11===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+     (b)  During the periods ended 31 December 2025 and 2024, respective amounts paid to the Trustee, Cititrust Limited, and its
+        Associates/Connected Persons were as follows:
+
+                                                                                           1.7.2025           1.7.2024
+                                                                                                                 to                    to
+                                                                                       31.12.2025         31.12.2024
+                                                                  HKD          HKD
+
+         Trustee’s fee                                                                    344,885           495,089
+        Transaction costs                                                                  55,887           131,570
+                                                                      ═══════════     ═══════════
+
+6   Distribution
+
+   No distribution was made during the period (31 December 2024: nil).
+
+
+
+
+
+                                                                                     - 9 -
+
+===PDF PAGE 12===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+Investment Portfolio
+As at 31 December 2025 (Unaudited)
+
+                                                                                                             Fair    % of
+                                                                                                value         net
+                                                                           Holding        HKD      assets
+
+Listed/Quoted Investments (97.3%)
+
+(I) Equities (97.3%)
+
+China (77.1%)
+
+Basic Materials (3.7%)
+China Hongqiao Group Ltd                                                      962,000      31,380,440          1.2
+Chuangxin Industries Holdings Ltd                                                1,314,000      27,226,080          1.0
+Zijin Mining Group Co Ltd ‘H’                                                     1,172,000      41,793,520          1.5
+
+Consumer Discretionary (21.6%)
+Alibaba Group Holding                                                           1,702,900     243,174,120          9.1
+Changzhou Xingyu Automotive Lighting Systems Co Ltd ‘A’ (C1)                      186,048      25,595,121          1.0
+H World Group Limited                                                          716,100      26,424,090          1.0
+Loncin Motor Co Ltd ‘A’ (C1)                                                      1,919,638      34,485,577          1.3
+Luxshare Precision Industry ‘A’ (C2)                                               510,320      32,271,924          1.2
+Minth Group Limited                                                            962,000      30,514,640          1.1
+NetEase Inc                                                                   308,300      66,161,180          2.5
+Pop Mart International Group                                                     295,400      55,446,580          2.1
+Trip.Com Group Ltd                                                            113,750      63,017,500          2.3
+
+Energy (3.6%)
+China Petroleum & Chemical Corporation ‘H’                                       6,860,000      32,036,200          1.2
+China Shenhua Energy Company Limited ‘H’                                       680,000      26,384,000          1.0
+Petrochina Company Limited ‘H’                                                  4,582,000      38,397,160          1.4
+
+Financials (15.8%)
+China Construction Bank ‘H’                                                    18,371,520     141,276,989          5.3
+China International Capital Co ‘H’                                                 1,376,800      26,943,976          1.0
+China Merchants Bank Co Ltd ‘H’                                                 1,536,500      81,127,200          3.0
+China Minsheng Banking Corp Ltd ‘H’                                              7,451,000      29,282,430          1.1
+Citic Securities Co Ltd ‘H’                                                        1,180,500      32,345,700          1.2
+Ping An Insurance (Group) Co of China Limited ‘H’                                  1,712,500     111,569,375          4.2
+
+Health Care (2.3%)
+Genfleet Therapeutics Shanghai Inc ‘H’                                            931,200      22,143,936          0.8
+Jiangsu Hengrui Pharmaceuticals Co Ltd ‘H’                                        546,800      38,959,500          1.5
+
+Industrials (7.5%)
+Contemporary Amperex Technology Co Ltd ‘H’                                       50,600      25,578,300          0.9
+Fuyao Glass Industry Group ‘H’                                                   337,600      22,686,720          0.8
+Sany Heavy Industry Co Ltd ‘H’                                                   1,845,200      41,701,520          1.6
+Weichai Power Co Ltd ‘H’                                                        1,868,000      35,211,800          1.3
+XCMG Construction Machinery ‘A’ (C2)                                            2,095,500      27,059,442          1.0
+Zhuzhou CRRC Times Electric ‘H’                                                613,500      23,079,870          0.9
+ZTO Express Cayman Inc                                                       163,550      26,544,165          1.0
+
+Technology (17.2%)
+Avary Holding Shenzhen Co Ltd ‘A’ (C2)                                           210,800      11,889,732          0.4
+Baidu Inc                                                                     413,950      54,434,425          2.0
+Meitu Inc                                                                       3,214,500      22,501,500          0.8
+Meituan                                                                       462,800      47,807,240          1.8
+Montage Technology Co Ltd ‘A’ (C1)                                              111,188      14,605,816          0.5
+NAURA Technology Group Co ‘A’ (C2)                                              72,400      37,063,767          1.4
+Tencent Holdings Ltd                                                           422,100     252,837,900          9.6
+Will Semiconductor Co Ltd Shanghai ‘A’ (C1)                                       128,405      18,027,283          0.7
+
+
+
+
+
+                                                                                    - 10 -
+
+===PDF PAGE 13===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+Investment Portfolio (Continued)
+As at 31 December 2025 (Unaudited)
+
+                                                                                                             Fair    % of
+                                                                                                value         net
+                                                                           Holding        HKD      assets
+
+Telecommunications (5.4%)
+Foxconn Industrial Internet Co Ltd ‘A’ (C1)                                         178,800      12,371,772          0.5
+Xiaomi Corp                                                                    3,334,600     131,049,780          4.9
+
+Hong Kong (20.2%)
+
+Consumer Discretionary (1.8%)
+Sands China Ltd                                                                1,304,000      25,558,400          0.9
+Stella International Holdings Ltd                                                   1,541,000      23,053,360          0.9
+
+Financials (18.4%)
+AIA Group Ltd                                                                  1,747,400     139,617,260          5.2
+BOC Hong Kong Holdings Ltd                                                    1,033,500      40,740,570          1.5
+Hong Kong Exchanges and Clearing Ltd                                           113,788      46,379,989          1.8
+HSBC Holdings Plc                                                              2,159,600     264,335,040          9.9
+                                                                           ───────────      ────
+                                                                                            2,602,092,889        97.3
+
+(II) Forward Foreign Exchange Contracts (0.0%)                                                  132,018          0.0
+                                                                           ───────────      ────
+Total Listed/Quoted Investments                                                             2,602,224,907        97.3
+
+Other net assets                                                                              73,264,936          2.7
+                                                                           ───────────      ────
+Net assets attributable to holders of redeemable units at 31 December 2025                   2,675,489,843       100.0
+                                                                           ═══════════      ════
+
+Total investments, at cost                                                                   2,204,492,399
+                                                                           ═══════════
+
+
+
+
+
+                                                                                    - 11 -
+
+===PDF PAGE 14===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+Statement of Movements in Portfolio Holdings
+For the period ended 31 December 2025 (Unaudited)
+
+                                                        % holdings
+                                                                                                        of net assets
+
+                                                                                           31.12.2025     30.6.2025
+
+Listed/Quoted Investments
+
+Equities
+
+China
+Consumer Discretionary                                                                              21.6           21.5
+Technology                                                                                          17.2           15.4
+Financials                                                                                           15.8           13.8
+Industrials                                                                                                 7.5            4.6
+Telecommunications                                                                                       5.4            6.7
+Basic Materials                                                                                            3.7            2.1
+Energy                                                                                                    3.6            1.9
+Health Care                                                                                               2.3            3.4
+Consumer Staples                                                                                                                              -            3.1
+Real Estate                                                                                                                                       -            0.8
+Utilities                                                                                                                                             -            0.2
+
+Hong Kong
+Financials                                                                                           18.4           18.9
+Consumer Discretionary                                                                                   1.8            1.1
+Real Estate                                                                                                                                       -            2.7
+Industrials                                                                                                                                         -            1.1
+Technology                                                                                                                                       -            1.0
+Utilities                                                                                                                                             -            0.6
+
+United Kingdom
+Financials                                                                                                                                         -            0.5
+
+Forward Foreign Exchange Contracts                                                                    0.0            0.0
+                                                                               ─────       ─────
+Total Listed/Quoted Investments                                                                    97.3           99.4
+
+Other net assets                                                                                         2.7            0.6
+                                                                               ─────       ─────
+Net assets attributable to holders of redeemable units                                             100.0         100.0
+                                                                               ═════       ═════
+
+
+
+
+
+                                                                                    - 12 -
+
+===PDF PAGE 15===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+Details of Financial Derivative Instruments
+As at 31 December 2025 (Unaudited)
+
+Outstanding forward foreign exchange contracts as at 31 December 2025 were as follows:
+
+                                                                                                               Unrealized
+Contract to                          In exchange             Settlement                                           gains/(losses)
+deliver                                            for                 Date                         Counterparty        HKD
+
+As at 31.12.2025
+
+Open Contracts:
+
+HKD18,791                   CNH16,904       5 January 2026                 Citibank N.A., London            60
+HKD10,176,489              CNH9,246,982       13 January 2026          HSBC Bank Plc London        138,020
+HKD199,269                 CNH181,231       13 January 2026          HSBC Bank Plc London           2,884
+HKD223,742                 CNH202,331       13 January 2026          HSBC Bank Plc London           1,948
+HKD166,229                 CNH150,757       13 January 2026          HSBC Bank Plc London           1,932
+HKD104,748                  CNH95,095       13 January 2026          HSBC Bank Plc London           1,326
+HKD121,302                 CNH109,809       13 January 2026          HSBC Bank Plc London           1,184
+HKD102,619                  CNH92,693       13 January 2026                 Citibank N.A., London           774
+HKD90,082                   CNH81,376       13 January 2026                 Citibank N.A., London           689
+HKD54,137                   CNH48,880       13 January 2026                 Citibank N.A., London           386
+HKD14,041                   CNH12,800       13 January 2026                 Citibank N.A., London           237
+HKD29,448                   CNH26,596       13 January 2026                 Citibank N.A., London           219
+HKD14,409                   CNH13,070       13 January 2026                 Citibank N.A., London           170
+HKD8,567                     CNH7,819       13 January 2026                 Citibank N.A., London           155
+HKD12,423                   CNH11,275       13 January 2026                 Citibank N.A., London           154
+HKD12,432                   CNH11,277       13 January 2026                 Citibank N.A., London           147
+HKD13,455                   CNH12,175       13 January 2026                 Citibank N.A., London           126
+HKD11,259                   CNH10,206       13 January 2026                 Citibank N.A., London           125
+HKD8,801                     CNH7,976       13 January 2026                 Citibank N.A., London            96
+HKD3,617                     CNH3,302       13 January 2026                 Citibank N.A., London            66
+HKD2,761                     CNH2,500       13 January 2026                 Citibank N.A., London            27
+HKD1,324                     CNH1,202       13 January 2026                 Citibank N.A., London            16
+HKD2,215                     CNH2,000       13 January 2026                 Citibank N.A., London            16
+HKD10,064,597              CNH9,022,579      12 February 2026          HSBC Bank Plc London           7,552
+HKD128,406                 CNH115,620      12 February 2026 State Street Bank and Trust Company           664
+HKD18,881                   CNH17,004      12 February 2026                 Citibank N.A., London           100
+                                                                                        ────────
+                                                                                           Total unrealized gains        159,073
+                                                                                        --------
+
+CNH17,004                   HKD18,856       5 January 2026                 Citibank N.A., London            (106)
+CNH7,779                     HKD8,582       13 January 2026                 Citibank N.A., London              (95)
+CNH7,782                     HKD8,582       13 January 2026                 Citibank N.A., London              (98)
+CNH7,774                     HKD8,565       13 January 2026                 Citibank N.A., London            (107)
+CNH7,817                     HKD8,604       13 January 2026                 Citibank N.A., London            (116)
+CNH7,829                     HKD8,576       13 January 2026                 Citibank N.A., London            (158)
+CNH19,976                   HKD22,110       13 January 2026          HSBC Bank Plc London            (173)
+CNH25,641                   HKD28,286       13 January 2026                 Citibank N.A., London            (316)
+CNH19,889                   HKD21,791       13 January 2026     Standard Chartered Bank London            (394)
+CNH47,320                   HKD52,130       13 January 2026                 Citibank N.A., London            (652)
+CNH105,273                 HKD116,510       13 January 2026     Standard Chartered Bank London            (917)
+CNH80,913                   HKD89,249       13 January 2026                 Citibank N.A., London           (1,006)
+CNH129,328                 HKD143,111       13 January 2026          HSBC Bank Plc London           (1,148)
+CNH89,917                   HKD99,111       13 January 2026          HSBC Bank Plc London           (1,187)
+CNH96,962                  HKD106,936       13 January 2026          HSBC Bank Plc London           (1,219)
+CNH71,609                   HKD78,516       13 January 2026          HSBC Bank Plc London           (1,360)
+CNH222,150                 HKD243,753       13 January 2026                 Citibank N.A., London           (4,043)
+CNH360,815                 HKD395,762       13 January 2026                 Citibank N.A., London           (6,707)
+CNH9,022,579              HKD10,057,379       13 January 2026          HSBC Bank Plc London           (6,821)
+CNH7,735                     HKD8,588      12 February 2026                 Citibank N.A., London              (48)
+CNH16,904                   HKD18,805      12 February 2026                 Citibank N.A., London              (65)
+
+
+
+
+
+                                                                                    - 13 -
+
+===PDF PAGE 16===
+                                                                         Semi-annual report for the
+JPMorgan SAR Hong Kong Fund                             period ended 31 December 2025
+
+
+                                                                                                               Unrealized
+Contract to                          In exchange             Settlement                                           gains/(losses)
+deliver                                            for                 Date                         Counterparty        HKD
+
+CNH83,933                   HKD93,616      12 February 2026          HSBC Bank Plc London              (80)
+CNH63,470                   HKD70,613      12 February 2026                 Citibank N.A., London            (239)
+                                                                                        ────────
+                                                                                         Total unrealized losses         (27,055)
+                                                                                        --------
+
+                                                                               Net unrealized gains        132,018
+                                                                                        ════════
+
+
+
+
+
+                                                                                    - 14 -
+
+===PDF PAGE 17===
+am.jpmorgan.com/hk

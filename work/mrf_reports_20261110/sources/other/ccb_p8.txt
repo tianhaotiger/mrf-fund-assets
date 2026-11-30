@@ -1,0 +1,52 @@
+CCB INTERNATIONAL FUND SERIES
+  - CCB INTERNATIONAL - CHINA POLICY DRIVEN FUND
+
+STATEMENT OF NET ASSETS
+
+AS AT 31 DECEMBER 2025
+
+
+                                                     Notes            2025            2024
+                                                   HK$          HK$
+
+ASSETS
+Current Assets
+  Financial assets at fair value through profit or loss          6, 8(f)       69,825,619        59,482,860
+   Interest receivable                                                   306             3,216
+  Dividend receivable                                                 186,445          139,520
+  Amounts due from unitholders on subscription of units                      5,854            66,014
+  Prepaid expense                                                      12,000            12,000
+  Cash and cash equivalents                                   7, 8(b)    ___________3,237,479     ___________16,016,398
+
+Total assets                                                 ______________________73,267,703     ______________________75,720,008
+
+LIABILITIES
+Current Liabilities
+  Amounts due to brokers                                                                         -         1,827,117
+  Amounts due to unitholders on redemption of units                      345,854          151,868
+  Management fee payable                                   8(a)           116,045          110,889
+  Trustee fee payable                                         8(c)            63,522            62,059
+  Transaction fee payable                                     8(c)             4,669             2,135
+  Other payables                                             ___________200,417     ___________199,923
+
+Total liabilities                                               ___________730,507     ___________2,353,991
+
+Equity
+  Net assets attributable to unitholders                            ______________________72,537,196     ______________________73,366,017
+
+
+Approved by the Trustee and the Manager on 29 April 2026.
+
+
+
+
+
+.................................................................................           .................................................................................
+For and on behalf of                                For and on behalf of
+HSBC Institutional Trust Services (Asia) Limited     CCB International Asset Management Limited
+
+The accompanying notes on pages 10 to 35 are an integral part of these financial statements.
+
+
+
+                                        6

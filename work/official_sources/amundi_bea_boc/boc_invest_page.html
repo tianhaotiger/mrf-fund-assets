@@ -1,0 +1,20 @@
+<!--
+'****************************************************************************************/
+' Revamped By    : Kevin Yeung (ky704)
+' Revamped Date  : 13 Jul 2020
+' Enhancement#   : 704
+' Description    : Disable outdated navigation menu bar function at old web template and disable old MPF links.
+'****************************************************************************************/
+-->
+<script>
+    //ky704 start
+    var curr_location = document.location.toString();
+    if (curr_location.indexOf("english") != -1) {
+        window.location = "english/index.aspx";
+    }
+    else {
+        window.location = "chinese/index.aspx";
+    }
+    //window.location =  "chinese/index.aspx";
+    //ky704 end
+</script>

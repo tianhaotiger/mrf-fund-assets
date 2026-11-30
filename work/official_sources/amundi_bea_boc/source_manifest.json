@@ -1,0 +1,17 @@
+{
+  "bea_series_interim": "https://www.buim.com/images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061",
+  "bea_capital_interim": "https://www.buim.com/images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062",
+  "boc_aw_interim": "https://www.bochkam.com/attachment/Interim_Report_2024_E.pdf",
+  "boc_aw_annual": "https://www.bochkam.com/attachment/Annual_Report_2014_e.pdf",
+  "boc_invest_annual": "https://www.boci-pru.com.hk/Doc/Unit_Trust_Fund_Reports_C/BOCHK_AR.pdf",
+  "amundi_annual": "https://www.amundi.com.hk/retail/files/nuxeo/dl/1e2ecdf7-38b1-414f-83dd-86ef7046e720?inline=",
+  "amundi_lib": "https://static.amundi.com/cdn/product-sheet-lib/2.2.0/index.es.js",
+  "bea_fs_ABC": "https://www.buim.com/images/data/Fundinfo/FS/EN/BEAUI_FS_ABC_EN.pdf?m=1792743513",
+  "bea_fs_APM": "https://www.buim.com/images/data/Fundinfo/FS/EN/BEAUI_FS_APM_EN.pdf?m=1792743513",
+  "bea_fs_ASB": "https://www.buim.com/images/data/Fundinfo/FS/EN/BEAUI_FS_ASB_EN.pdf?m=1792743513",
+  "bea_fs_CHY": "https://www.buim.com/images/data/Fundinfo/FS/EN/BEAUI_FS_CHY_EN.pdf?m=1792743513",
+  "bea_fs_GLE": "https://www.buim.com/images/data/Fundinfo/FS/EN/BEAUI_FS_GLE_EN.pdf?m=1792743513",
+  "boc_fs_china_hy": "https://www.bochkam.com/attachment/FFS_BOCHK_AllWeatherRMBHighYieldBondFund_Eng.pdf",
+  "boc_fs_asian": "https://www.bochkam.com/attachment/FFS_BOCHK_AllWeatherAsianBondFund_Eng.pdf",
+  "boc_fs_hkaw": "https://www.bochkam.com/attachment/FFS_BOCHK_AllWeatherHKCNEquityFund_Eng.pdf"
+}

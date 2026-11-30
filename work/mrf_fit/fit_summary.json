@@ -1,0 +1,443 @@
+{
+  "windows": [
+    {
+      "key": "main",
+      "start": "2025-03",
+      "months": 19,
+      "funds": 22,
+      "shares": 98,
+      "mape": 0.41548532829171564,
+      "latest": {
+        "month": "2026-09",
+        "target": 1131.960991,
+        "total": 757.781065466,
+        "difference": -374.17992553399995,
+        "relative_error": -0.3305590285434138,
+        "cnh_minus_2pct_total": 744.960669466,
+        "cnh_plus_2pct_total": 770.6014614659999,
+        "holdout": true
+      },
+      "training_mape": 0.4387444113409983,
+      "holdout_mape": 0.36509064835160326,
+      "solver_gap": 0.0
+    },
+    {
+      "key": "long",
+      "start": "2024-01",
+      "months": 33,
+      "funds": 17,
+      "shares": 84,
+      "mape": 0.4374331325670111,
+      "latest": {
+        "month": "2026-09",
+        "target": 1131.960991,
+        "total": 718.455850044,
+        "difference": -413.5051409559999,
+        "relative_error": -0.3652998153149254,
+        "cnh_minus_2pct_total": 706.397044044,
+        "cnh_plus_2pct_total": 730.514656044,
+        "holdout": true
+      },
+      "training_mape": 0.44423594652857284,
+      "holdout_mape": 0.40682046973998337,
+      "solver_gap": 0.0
+    },
+    {
+      "key": "recent",
+      "start": "2026-04",
+      "months": 6,
+      "funds": 23,
+      "shares": 100,
+      "mape": 0.3387302148807501,
+      "latest": {
+        "month": "2026-09",
+        "target": 1131.960991,
+        "total": 782.917265466,
+        "difference": -349.0437255339999,
+        "relative_error": -0.30835313964807815,
+        "cnh_minus_2pct_total": 770.096869466,
+        "cnh_plus_2pct_total": 795.737661466,
+        "holdout": false
+      },
+      "training_mape": null,
+      "holdout_mape": null,
+      "solver_gap": 0.0
+    }
+  ],
+  "primary_missing_funds": [
+    {
+      "fund_id": "FS0000CFSJ",
+      "name": "东亚联丰中国债券精选基金",
+      "class_count": 1,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001CWQT"
+      ]
+    },
+    {
+      "fund_id": "FS00009JKU",
+      "name": "东亚联丰亚太区多元收益基金",
+      "class_count": 1,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F000011G0E"
+      ]
+    },
+    {
+      "fund_id": "FSUSA09JE7",
+      "name": "东亚联丰亚洲债券及货币基金",
+      "class_count": 6,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001PCBF",
+        "F00001PCBG",
+        "F00000TJIW",
+        "F000002BUB",
+        "F00000ZZPK",
+        "F00000ML4I"
+      ]
+    },
+    {
+      "fund_id": "FS0000D18L",
+      "name": "东亚联丰亚洲策略债券基金",
+      "class_count": 2,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001MFGI",
+        "F00001CWQS"
+      ]
+    },
+    {
+      "fund_id": "FS00009SFB",
+      "name": "东亚联丰环球股票基金",
+      "class_count": 2,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001MFTQ",
+        "F00001MFTR"
+      ]
+    },
+    {
+      "fund_id": "FSUSA0BBON",
+      "name": "东方汇理香港灵活配置均衡基金",
+      "class_count": 4,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001SKRI",
+        "F00001SKRH",
+        "F00001SKRK",
+        "F00001SKRJ"
+      ]
+    },
+    {
+      "fund_id": "FSUSA0BBOM",
+      "name": "东方汇理香港灵活配置平稳基金",
+      "class_count": 4,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001SKRF",
+        "F00001SKRD",
+        "F00001SKRG",
+        "F00001SKRE"
+      ]
+    },
+    {
+      "fund_id": "FS0000CMDU",
+      "name": "中银香港全天候亚洲债券基金",
+      "class_count": 3,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00000XG23",
+        "F00001N8YS",
+        "F00001N8YT"
+      ]
+    },
+    {
+      "fund_id": "FS0000ABUL",
+      "name": "中银香港全天候香港股票基金",
+      "class_count": 1,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00000UEIM"
+      ]
+    },
+    {
+      "fund_id": "FSHKG05HDB",
+      "name": "中银香港环球股票基金",
+      "class_count": 2,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001CKG1",
+        "F00001T8JH"
+      ]
+    },
+    {
+      "fund_id": "FSHKG05HDE",
+      "name": "中银香港香港股票基金",
+      "class_count": 1,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001CKG2"
+      ]
+    },
+    {
+      "fund_id": "FS0000FHCG",
+      "name": "兴证国际中国核心资产基金",
+      "class_count": 1,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001D4FK"
+      ]
+    },
+    {
+      "fund_id": "FS0000HK4V",
+      "name": "华夏精选人民币投资级别收益基金",
+      "class_count": 4,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F0000288VG",
+        "F0000288VH",
+        "F0000288VA",
+        "F0000288VF"
+      ]
+    },
+    {
+      "fund_id": "FS0000E6PF",
+      "name": "华夏精选固定收益配置基金",
+      "class_count": 3,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001CRM9",
+        "F00001CRM6",
+        "F00001CRM7"
+      ]
+    },
+    {
+      "fund_id": "FS0000CGXP",
+      "name": "南方东英精选美元债券基金",
+      "class_count": 1,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001LWDH"
+      ]
+    },
+    {
+      "fund_id": "FS0000CR48",
+      "name": "博时精选新兴市场债券基金",
+      "class_count": 4,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F0000152XW",
+        "F0000152XU",
+        "F0000152XX",
+        "F0000152XV"
+      ]
+    },
+    {
+      "fund_id": "FS0000IR58",
+      "name": "太平大中华新动力股票基金",
+      "class_count": 1,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00002K40W"
+      ]
+    },
+    {
+      "fund_id": "FS0000H77Z",
+      "name": "富达环球投资基金香港债券基金",
+      "class_count": 2,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001SZG7",
+        "F00001SZG8"
+      ]
+    },
+    {
+      "fund_id": "FSUSA09OW3",
+      "name": "建银国际国策主导基金",
+      "class_count": 1,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001ML2J"
+      ]
+    },
+    {
+      "fund_id": "FS0000DUNA",
+      "name": "弘收高收益波幅管理债券基金",
+      "class_count": 7,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001AD2C",
+        "F00001A1ZY",
+        "F00001AD2E",
+        "F00001AD2D",
+        "F00001A1ZZ",
+        "F00001A1ZW",
+        "F00001AD2B"
+      ]
+    },
+    {
+      "fund_id": "FS0000DHNC",
+      "name": "惠理亚洲股债收益基金",
+      "class_count": 4,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00002KFL5",
+        "F00002KFL6",
+        "F00002KFL4",
+        "F00002KFL3"
+      ]
+    },
+    {
+      "fund_id": "FSUSA08DY0",
+      "name": "惠理价值基金",
+      "class_count": 4,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F000013MSK",
+        "F00000WC1S",
+        "F00001MFTU",
+        "F000015CDH"
+      ]
+    },
+    {
+      "fund_id": "FS0000CIIX",
+      "name": "惠理高息股票基金",
+      "class_count": 5,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F0000156J0",
+        "F0000156J2",
+        "F000015CDG",
+        "F0000156J1",
+        "F0000156J3"
+      ]
+    },
+    {
+      "fund_id": "FS0000D6WK",
+      "name": "易方达（香港）中国股票股息基金",
+      "class_count": 1,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "拟合期间未发行",
+      "sec_ids": [
+        "F00002KKYJ"
+      ]
+    },
+    {
+      "fund_id": "FS0000D17Z",
+      "name": "易方达（香港）精选债券基金",
+      "class_count": 3,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F0000186X9",
+        "F0000186XA",
+        "F0000186XB"
+      ]
+    },
+    {
+      "fund_id": "FS0000CK75",
+      "name": "海通亚洲总收益债券基金",
+      "class_count": 3,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 2,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001CQ0V",
+        "F00001CQ10",
+        "F00001CQ0Z"
+      ]
+    },
+    {
+      "fund_id": "FS0000E1M6",
+      "name": "高腾亚洲收益基金",
+      "class_count": 6,
+      "main_selected": 0,
+      "long_selected": 0,
+      "recent_selected": 0,
+      "coverage": "缺完整份额历史",
+      "sec_ids": [
+        "F00001CNML",
+        "F00001CNMO",
+        "F00001CNMK",
+        "F00001CNMJ",
+        "F00001CNMM",
+        "F00001CNMN"
+      ]
+    }
+  ]
+}

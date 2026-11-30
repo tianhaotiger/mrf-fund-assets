@@ -1,0 +1,43 @@
+E FUND (HK) SELECT BOND FUND (previously known as E Fund Select Bond Fund)
+(A sub-fund of E Fund Selection Investment Series)
+NOTES TO THE FINANCIAL STATEMENTS
+For the year ended 31 December 2018
+2.2
+CHANGES IN ACCOUNTING POLICIES AND DISCLOSURES
+The accounting policies adopted are consistent with those of the previous year, except for the following
+amendments to the HKFRSS effective as of 1 January 2018:
+HKFRS 9 Financial Instruments: Classification and Measurement
+HKFRS15 Revenue from Contracts with Customers
+HKFRS 9 Financial Instruments
+The Sub-Fund adopted HKFRS 9 Financial Instruments on its effective date of 1 January 2018.
+HKFRS 9 replaces HKAS 39 Financial Instruments: Recognition and Measurement and introduces
+new requirements for classification and measurement, impairment and hedge accounting. HKFRS 9
+is not applicable to items that have already been derecognised at 1 January 2018, the date of initial
+application.
+(a) Classification and measurement
+The Sub-Fund has assessed the classification of financial instruments as at the date of initial
+application and has applied such classification retrospectively. Based on that assessment:
+1. All financial assets previously held at fair value continue to be measured at fair value.
+2. Debt instruments and equity instruments are acquired for the purpose of generating short-term
+profit. Therefore, they meet the held for trading criteria and are required to be measured at FVPL
+The classification of financial liabilities under HKFRS 9 remains broadly the same as under HKAS
+39. The main impact on measurement from the classification of liabilities under HKFRS 9 relates
+to the element of gains or losses for financial liabilities designated as at FVPL attributable to
+changes in credit risk. HKFRS 9 requires that such element be recognised in other comprehensive
+income, unless this treatment creates or enlarges an accounting mismatch in profit or loss, in
+which case, all gains and losses on that liability (including the effects of changes in credit risk)
+should be presented in profit or loss. The Sub-Fund has not designated any financial liabilities at
+FVPL. Therefore, this requirement has not had an impact on the Sub-Fund.
+(b) Impairment
+For financial assets carried at amortised cost, including cash at bank, margin deposits, interest
+receivable on bank deposits, interest receivable on financial assets at FVPL and amounts due from
+brokers, the expected credit loss ("ECLi) is based on the 12-month ECL. This represents the portion
+of lifetime ECL that results from default events on the financial instrument that are possible within 12
+months after the reporting date. However, when there has been a significant increase in credit risk
+since origination, the allowance will be based on the lifetime ECL. The Manager has closely monitored
+the credit qualities and the collectability of other financial assets at amortised cost and considers that
+the ECL is immaterial.
+(c) Hedge accounting
+The Sub-Fund has not applied hedge accounting under HKAS 39 nor will it apply hedge accounting
+under HKFRS 9.
+- 13 -

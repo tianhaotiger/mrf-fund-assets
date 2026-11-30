@@ -1,0 +1,19 @@
+0.0908	0.1581	INDEPENDENT AUDITOR'S REPORT (Continued)
+0.1039	0.1561	TO THE TRUSTEE OF INCOME PARTNERS MANAGED VOLATILITY HIGH YIELD
+0.1177	0.1581	BOND FUND
+0.1483	0.1581	Auditor's Responsibilities for the Audit of the Financial Statements (Continued)
+0.1770	0.1847	• Evaluate the overall presentation, structure and content of the financial statements,
+0.1919	0.2136	including the disclosures, and whether the financial statements represent the underlying
+0.2072	0.2156	transactions and events in a manner that achieves fair presentation.
+0.2420	0.1581	We communicate with the Management regarding, among other matters, the planned scope and
+0.2565	0.1581	timing of the audit and significant audit findings, including any significant deficiencies in internal
+0.2703	0.1581	control that we identify during our audit.
+0.2980	0.1581	Report on Matters under the Relevant Disclosure Provisions of the Trust Deed and
+0.3126	0.1579	Appendix E of the SFC Code
+0.3416	0.1663	n our opinion, the financial statements have been properly prepared, in all material respects, i
+0.3547	0.1684	ccordance with the relevant disclosure provisions of the Trust Deed and Appendix E of the SF
+0.4175	0.1758	Pricenaterhomneloopers
+0.4719	0.1579	PricewaterhouseCoopers
+0.4855	0.1581	Certified Public Accountants
+0.5160	0.1581	Hong Kong, 29 April 2024
+0.9653	0.5092	- 10 -

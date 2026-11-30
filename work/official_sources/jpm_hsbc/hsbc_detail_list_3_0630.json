@@ -1,0 +1,26 @@
+{
+  "title": "Benchmark Information",
+  "shortTitle": "Benchmark Information",
+  "items": [
+    {
+      "title": "Reference benchmark",
+      "value": "100% Markit iBoxx USD Asia Bond <br />",
+      "link": null,
+      "refreshFrequency": null,
+      "componentId": null
+    },
+    {
+      "title": "Note",
+      "value": "Reference Performance Benchmark: Markit iBoxx USD Asia Bond since 1 Apr 2016.</br> Prior to that, the benchmark was HSBC ADBI.</br> From 31 May 2004 - 31 Dec 2004, was 70% HSBC ADBI + 30% USD 2 year Swap rate (mark to market).</br> Before that was HSBC ADBI.</br> From 31 Dec 1999 - 31 Dec 2001 was 80% HSBC ADBI + 20% JPM ELMI+(Asia).</br> From 3 September 2026, the Reference Benchmark is valued using US end of day prices (previously Asian end of day prices).",
+      "link": null,
+      "refreshFrequency": null,
+      "componentId": null
+    }
+  ],
+  "display": true,
+  "disclaimer": {
+    "content": "",
+    "color": null
+  },
+  "messages": []
+}

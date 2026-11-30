@@ -1,0 +1,41 @@
+0.0809	0.1027	E FUND (HK) SELECT BOND FUND
+0.0943	0.1005	(A sub-fund of E Fund Selection Investment Series)
+0.1217	0.1027	NOTES TO THE FINANCIAL STATEMENTS
+0.1484	0.1006	31 December 2025
+0.1903	0.1466	AMOUNTS DUE FROM BROKERS
+0.2188	0.7085	2025
+0.2329	0.7107	USD
+0.2196	0.8574	2024
+0.2329	0.8595	USD
+0.2585	0.1591	Receivables for investments sold
+0.2730	0.1593	Margin Deposits
+0.2737	0.6623	49,625,132
+0.2886	0.6603	49,625,132
+0.2611	0.8344	680,000
+0.2752	0.8112	20,576,224
+0.2886	0.8113	21,256,224
+0.3171	0.1571	The Sub-Fund pledged its assets held with brokers as collateral for the credit facility and securities
+0.3301	0.1572	lending facility. The value of collateral pledged with these brokers as at 31 December 2025 was
+0.3443	0.1571	USD49,625,132 (2024: USD20,576,224).
+0.3835	0.0985	10. NET ASSETS ATTRIBUTABLE TO UNITHOLDERS
+0.4119	0.1571	The consideration received or paid for units issued or re-purchased respectively is based on the value
+0.4251	0.1572	of the Sub-Fund's net asset value per unit at the date of the transaction. In accordance with the
+0.4394	0.1571	provisions of the Trust Deeds, Sub-Fund investment positions are valued based on the last traded
+0.4532	0.1572	market price or closing price for the purpose of determining the trading net asset value per unit for
+0.4667	0.1550	subscriptions and redemptions. The Sub-Fund's net asset value per unit is calculated by dividing the
+0.4792	0.1570	Sub-Fund's net assets with the total number of outstanding units.
+0.5073	0.1571	Redeemable units can be issued and redeemed on each valuation day, i.e. every business day of the
+0.5205	0.1551	calendar year. The holders of redeemable units may subscribe or redeem the redeemable units on
+0.5341	0.1551	any business day by no later than 4:00p.m. (Hong Kong time) on the relevant business day. Both
+0.5474	0.1550	subscription and redemption prices are calculated by reference to the net asset value per unit of the
+0.5597	0.1529	relevant class as at the valuation day.
+0.5892	0.1530	With a view to protecting the interests of all unitholders, the Manager may limit the number of units of
+0.6025	0.1530	any Sub-Fund redeemed on any redemption day to 10% of the total number of units of the relevant
+0.6164	0.1550	Sub-Fund in issue. In this event, the limitation will apply pro rata so that all unitholders of the relevant
+0.6298	0.1529	Sub-Fund who have validly requested to redeem units of the Sub-Fund on that redemption day will
+0.6429	0.1509	redeem the same proportion of such units of the Sub-Fund.
+0.6707	0.1505	Capital management
+0.6855	0.1509	The Sub-Fund's objectives for managing capital are to invest the capital in investments in order to
+0.6996	0.1488	achieve its investment objective while maintaining sufficient liquidity to meet the expenses of the Sub-
+0.7122	0.1488	Fund, and to meet redemption requests as they arise.
+0.9399	0.4654	- 29 -

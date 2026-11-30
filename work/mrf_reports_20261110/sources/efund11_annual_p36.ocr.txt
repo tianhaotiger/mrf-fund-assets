@@ -1,0 +1,58 @@
+0.0779	0.0901	E FUND (HK) CHINA EQUITY DIVIDEND FUND
+0.0926	0.0879	(A Sub-Fund of E Fund Selection Investment Series)
+0.1209	0.0901	NOTES TO THE FINANCIAL STATEMENTS
+0.1476	0.0881	31 December 2025
+0.1899	0.0881	10.
+0.1895	0.1446	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES (continued)
+0.2174	0.1488	Market risk (continued)
+0.2315	0.1488	Foreign exchange risk
+0.2448	0.1468	Foreign exchange risk is the risk that the fair value or future cash flows of a financial instrument will
+0.2584	0.1446	fluctuate because of changes in foreign exchange rates. Since USD are pegged with HKD, the foreign
+0.2723	0.1468	currency risk of financial assets and liabilities denominated in USD is minimal.
+0.3006	0.1467	The Sub-Fund holds assets and liabilities mainly denominated in USD, SGD, HKD and RMB, other
+0.3145	0.1468	than USD, the table below summarises the Sub-Fund's exposure to RMB and SGD:
+0.3405	0.6499	2025
+0.3542	0.5719	HKD equivalent
+0.3405	0.8407	2024
+0.3543	0.7628	HKD equivalent
+0.3783	0.1698	RMB
+0.3917	0.1698	SGD
+0.3813	0.6121	4,109,739
+0.3939	0.6289	176,476
+0.3806	0.8281	32,854
+0.3932	0.8365	2,375
+0.4199	0.1488	The table below summarises the impact on net assets attributable to unitholders as a result of
+0.4340	0.1468	increases/decreases of foreign exchange rates on the exposures tabled above, to which the Sub-
+0.4471	0.1467	Fund is exposed. The analysis is based on the assumption that the foreign exchange rates had
+0.4614	0.1468	increased/decreased by the respective percentage with all other variables held constant.
+0.4837	0.7317	2024
+0.4978	0.4990	Impact on net
+0.5223	0.5007	attributable to
+0.5356	0.5199	unitholders
+0.5230	0.6205	Change in foreign
+0.5359	0.6391	exchange rates
+0.5616	0.7317	+/-
+0.5868	0.7442	5
+0.5223	0.3229	Change in foreign
+0.5359	0.3373	exchange rates
+0.5616	0.4319	+/-
+0.4978	0.7799	Impact on net
+0.5104	0.8344	assets
+0.5237	0.7778	attributable to
+0.5356	0.7966	unitholders
+0.5482	0.8449	HKD
+0.5616	0.8595	+/-
+0.5875	0.1677	RMB
+0.6009	0.1677	SGD
+0.5994	0.4423	5
+0.5890	0.5409	205,487
+0.6016	0.5577	8,824
+0.5883	0.8386	1,643
+0.6009	0.8512	119
+0.6278	0.1446	The Manager has used their view of what would be a reasonable shift in the foreign exchange rates,
+0.6432	0.1447	having regard to historical volatility of those rates, to estimate the change for use in the currency risk
+0.6562	0.1445	sensitivity analysis above.
+0.6789	0.1446	Disclosures above are shown in absolute terms, changes and impacts could be positive or negative.
+0.6929	0.1447	Changes in foreign exchange rates % are revised annually depending on the Manager's current view
+0.7070	0.1426	of market volatility and other relevant factors.
+0.9540	0.4591	- 34 -

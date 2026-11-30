@@ -1,0 +1,35 @@
+0.0719	0.1146	EY‡*
+0.1432	0.0965	INDEPENDENT AUDITOR'S REPORT (continued)
+0.1700	0.0965	To the Unitholders of E Fund (HK) China Equity Dividend Fund
+0.1854	0.0965	(A Sub-Fund of E Fund Selection Investment Series, an open-ended unit trust established as an umbrella fund
+0.1966	0.0964	under the laws of Hong Kong)
+0.2266	0.0965	Responsibilities of the Manager and Trustee for the financial statements
+0.2531	0.0965	The Manager of the Sub-Fund is responsible for the preparation of the financial statements that give a true
+0.2682	0.0945	and fair view in accordance with HKFRS Accounting Standards as issued by the HKICPA, and for such internal
+0.2811	0.0945	control as the Manager and the Trustee determine are necessary to enable the preparation of financial
+0.2945	0.0944	statements that are free from material misstatement, whether due to fraud or error.
+0.3227	0.0944	In preparing the financial statements, the Manager of the Sub-Fund is responsible for assessing the Sub-
+0.3363	0.0986	Fund's ability to continue as a going concern, disclosing, as applicable, matters related to going concern and
+0.3481	0.0986	using the going concern basis of accounting unless the Manager either intend to liquidate the Sub-Fund or to
+0.3635	0.0965	cease operations, or has no realistic alternative but to do so.
+0.3894	0.0945	In addition, the Manager of the Sub-Fund is required to ensure that the financial statements have been properly
+0.4033	0.0965	prepared in accordance with the relevant disclosure provisions of the Trust Deed dated 14 August 2014 trust
+0.4179	0.0965	deed and as amended and supplemented from time to time, (collectively, "Trust Deeds) and the relevant
+0.4310	0.0924	disclosure provisions of Appendix E of the Code on Unit Trusts and Mutual Funds (the SFC Code) issued
+0.4440	0.0945	by the Hong Kong Securities and Futures Commission.
+0.4720	0.0965	The Trustee of the Sub-Fund has fiduciary duties and is responsible for overseeing the Manager's preparation
+0.4856	0.0945	of financial statements. The Trustee is also responsible to approve the financial statements.
+0.5137	0.0924	Auditor's responsibilities for the audit of the financial statements
+0.5408	0.0945	Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free
+0.5545	0.0945	from material misstatement, whether due to fraud or error, and to issue an auditor's report that includes our
+0.5690	0.0945	opinion. Our report is made solely to you, as a body, and for no other purpose. We do not assume responsibility
+0.5816	0.0923	towards or accept liability to any other person for the contents of this report.
+0.6099	0.0945	Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in
+0.6228	0.0924	accordance with HKSAs will always detect a material misstatement when it exists. Misstatements can arise
+0.6365	0.0924	from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be
+0.6505	0.0903	expected to influence the economic decisions of users taken on the basis of these financial statements. In
+0.6648	0.0903	addition, we are required to assess whether the financial statements of the Sub-Fund have been properly
+0.6764	0.0923	prepared, in all material respects, in accordance with the relevant disclosure provisions of the Trust Deeds
+0.6910	0.0924	and the relevant disclosure provisions of Appendix E of the SFC Code.
+0.9506	0.4682	-4-
+0.9710	0.1027	A member firm of Ernst & Young Global Limited

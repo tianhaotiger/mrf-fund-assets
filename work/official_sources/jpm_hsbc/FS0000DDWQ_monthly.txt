@@ -1,0 +1,276 @@
+                                                                                           Fund center
+
+
+HSBC Investment Funds Trust
+HSBC Asian Bond Fund
+Monthly report  30 September 2026 | Share class AC-USD
+
+                                                              Share Class Details
+     Risk Disclosure                                                 Key metrics
+ • The Fund invests mainly in Asian bonds.                                        NAV per Share             USD 14.09
+ • The Fund is subject to the risk of investing in emerging markets.                                                                                                            Yield to maturity                  6.56%
+ • Non-investment grade bonds and unrated bonds are subject to additional risks and volatility.
+                                                                           Fund facts • The Fund may pay dividends out of capital or gross of expenses. Dividend is not guaranteed
+   and may result in capital erosion and reduction in net asset value.                            UCITS V compliant                 No
+ • The Fund may invest in financial derivative instruments for investment purpose which may         Dividend treatment           Accumulating
+   lead to higher volatility to its net asset value.                                                                                               Dealing frequency                      Daily
+ • The Fund’s investments may involve substantial credit, currency, volatility, liquidity, interest
+    rate, geographic concentration, tax and political risks and risks related to general debt             Share Class Base Currency          USD
+    securities, sovereign debt, Portfolio Currency Hedged class and RMB denominated class.           Domicile               Hong Kong SAR
+   Investors may suffer substantial loss of their investments in the Fund.                                                                                                    Inception date               1 June 2011
+ • Investors should not invest solely based on factsheet and should read the offering
+                                                                                  Fund Size          USD 1,600,079,474   documents for details.
+                                                                                             Reference       100% Markit iBoxx USD
+                                                                                   benchmark                     Asia Bond
+    Investment objective                                             Managers                   MingAlex CHOILeap
+The Fund seeks a reasonably high income whilst maintaining a prudent policy of capital             Fees and expenses
+conservation, through investing in fixed interest securities primarily within the Asian region.         Minimum initial            USD 1,000
+                                                                                              investment (HK)¹
+    Investment strategy                                        Maximumcharge (HK)initial                 3.000%
+ It will normally invest in a broad spread of quoted bonds. It may also invest in government bonds,     Management fee                1.000%
+other unquoted fixed-interest securities, monetary instruments and may hold cash on deposit                                                                           Codes
+pending reinvestment, if the Manager considers this course of action appropriate to the goal of
+                                                                                                 ISIN                  HK0000349503maximising capital growth. The Fund may also invest in financial derivative instruments and
+contingent convertible securities.                                                         Bloomberg ticker         HSABACU HK
+                                                                                                    ¹Please note that initial minimum subscription
+                                                                         may vary across different distributors
+
+
+
+
+
+ Past performance does not predict future returns. The figures are calculated in the share class base currency, NAV to NAV basis with
+ dividend reinvested, net of fees. If investment performance is not denominated in HKD or USD, HKD or USD based investors are
+exposed to exchange rate fluctuations. *The fund may pay dividends out of capital or gross of expenses.
+Reference Performance Benchmark: Markit iBoxx USD Asia Bond since 1 Apr 2016.
+ Prior to that, the benchmark was HSBC ADBI.
+ From 31 May 2004 - 31 Dec 2004, was 70% HSBC ADBI + 30% USD 2 year Swap rate (mark to market).
+ Before that was HSBC ADBI.
+ From 31 Dec 1999 - 31 Dec 2001 was 80% HSBC ADBI + 20% JPM ELMI+(Asia).
+ From 3 September 2026, the Reference Benchmark is valued using US end of day prices (previously Asian end of day prices).
+Fund changes that may have material impact on performance: 1 Mar 2007 – management fee reduced. 1 Jan 2011 – investment
+objective. 1 Jul 2017 - trustee fee reduced. 16 Nov 2018 - Change in the manner of charging preliminary charge / switching fee.
+ For definition of terms, please refer to the Glossary QR code.
+ Source: HSBC Asset Management, data as at 30 September 2026
+HSBC Investment Funds Trust HSBC Asian Bond Fund
+Monthly report 30 September 2026 | Share class AC-USD
+
+Performance                            Fund        Reference benchmark
+
+ to  130
+     date 125
+     120  rebased  115
+     110          starting  index  105  on
+    100 10095  Return
+      90
+                          09/16                                   09/18                                   09/20                                   09/22                                   09/24                                   09/26
+
+Performance (%)             YTD     1 month    3 months    6 months       1 year         3 years         5 years
+AC-USD                         -2.15          -2.17          -2.71          -1.37          -2.05           14.72             -5.68
+Reference benchmark                -2.01           -2.25           -2.93           -1.43           -0.94             17.53               5.20
+
+Calendar year performance (%)                      2021          2022          2023          2024          2025
+AC-USD                                                  -4.62           -15.32            5.68            2.94            7.06
+Reference benchmark                                           -0.59             -11.29              7.39              4.27              8.25
+The calendar year return of the first year is calculated between share class inception date and calendar year end of first year if the share class has less
+than 5-year history.
+Results are cumulative
+
+                                                   Reference                                                     Reference
+3-Year Risk Measures             AC-USD       benchmark   5-Year Risk Measures             AC-USD       benchmark
+Volatility                            4.91%            4.18%     Volatility                            6.01%            5.39%
+Sharpe ratio                                 -0.02                0.18   Sharpe ratio                                 -0.83                 -0.52
+Tracking error                        1.29%                            --    Tracking error                        1.55%                            --
+Information ratio                             -0.65                            --    Information ratio                             -1.41                            --
+
+
+                                                                                             Reference
+Fixed Income Characteristics                                             Fund         benchmark               Relative
+No. of holdings ex cash                                                           241                 1,032                                --
+Portfolio yield                                                               6.48%              5.87%               0.61%
+Yield to maturity                                                             6.56%              5.87%               0.69%
+Average maturity                                                                        7.47                   6.77                   0.70
+Average Credit Quality                                                      BBB/BBB-             A-/BBB+                                --
+Number of issuers                                                               137                 338                                --
+
+                                      Reference                 Maturity Breakdown                   Reference
+Credit rating (%)             Fund   benchmark       Relative    (Effective duration)          Fund   benchmark       Relative
+AAA                             0.11           1.30           -1.18    0-2 years                         0.08           0.29           -0.21
+AA                              0.92          16.23         -15.31    2-5 years                         1.07           1.40           -0.33
+A                              20.41          32.65         -12.24    5-10 years                        1.76           0.95           0.82
+BBB                           55.43          43.72         11.72   10+ years                        1.92           2.12           -0.20
+BB                            13.70           1.10         12.60    Total                         4.83         4.76         0.08
+B                                4.61           1.97           2.64
+CCC                             0.59           0.34           0.25
+C                                0.09           0.17           -0.08
+NR                              3.12           2.53           0.59
+Cash                             1.00                    --           1.00
+
+
+
+
+
+Past performance does not predict future returns. The figures are calculated in the share class base currency, NAV to NAV basis with
+dividend reinvested, net of fees. If investment performance is not denominated in HKD or USD, HKD or USD based investors are
+exposed to exchange rate fluctuations. *The fund may pay dividends out of capital or gross of expenses.
+For definition of terms, please refer to the Glossary QR code.
+Source: HSBC Asset Management, data as at 30 September 2026
+HSBC Investment Funds Trust HSBC Asian Bond Fund
+Monthly report 30 September 2026 | Share class AC-USD
+
+
+Currency Allocation                    Reference
+(%)                       Fund   benchmark       Relative
+USD                           95.69        100.00           -4.31
+CNY                             4.52                    --           4.52
+EUR                             0.28                    --           0.28
+KRW                            0.02                    --           0.02
+IDR                              0.01                    --           0.01
+PHP                             0.00                    --           0.00
+AUD                             0.00                    --           0.00
+GBP                             0.00                    --           0.00
+THB                             0.00                    --           0.00
+SGD                             0.00                    --           0.00
+Other Currencies                  -0.52                    --           -0.52
+
+Geographical Allocation (%)
+
+        IndonesiaIndonesia                                                                            15.4315.43
+                                                                                                15.5315.53
+              IndiaIndia                                                              12.2412.24
+                                                            7.027.02
+  MainlandMainland ChinaChina                                                              12.2012.20
+                                                                                                                                           24.9124.91
+ HongHong KongKong SARSAR                                                         11.1611.16
+                                                                   8.598.59
+       PhilippinesPhilippines                                          7.547.54
+                                                               7.657.65
+          AustraliaAustralia                                    6.296.29
+
+          JapanJapan                                   5.945.94
+
+         TaiwanTaiwan                             4.814.81
+                                     1.981.98
+     SouthSouth KoreaKorea                            4.564.56
+                                                                                                   16.0216.02
+       SingaporeSingapore                        3.743.74
+                                           3.373.37
+  OtherOther LocationsLocations                                                                           15.0815.08
+                                                                                              14.9214.92
+          CashCash            1.001.00
+
+                                               FundFund       ReferenceReference benchmarkbenchmark
+
+                                                                                              Reference
+Sector Allocation (%)                                                     Fund         benchmark              Relative
+Banks                                                                                17.06                  8.81                  8.24
+Government                                                                           13.94                 30.57                 -16.63
+Communications                                                                      10.21                  7.60                  2.61
+Energy                                                                                   9.23                  9.37                   -0.14
+Insurance                                                                                7.97                  2.09                  5.88
+Consumer Cyclical                                                                        7.92                  9.53                   -1.61
+Diversified Finan Serv                                                                     6.41                  7.17                   -0.76
+Utilities                                                                                  5.75                  5.42                  0.32
+Basic Materials                                                                           4.67                  2.97                  1.70
+Real Estate                                                                               4.27                  3.27                  1.00
+Other Sectors                                                                         11.59                 13.20                   -1.61
+Cash                                                                                     1.00                               --                  1.00
+
+
+
+
+
+For definition of terms, please refer to the Glossary QR code.
+Source: HSBC Asset Management, data as at 30 September 2026
+HSBC Investment Funds Trust HSBC Asian Bond Fund
+Monthly report 30 September 2026 | Share class AC-USD
+
+
+Top 10 Holdings                                 Weight (%)
+CAS CAPITAL NO2 6.250                                        2.01
+HKT CAPITAL LTD 5.125 10/06/36                                1.98
+HDFC BANK LTD 5.067 24/06/31                                 1.84
+PHILIPPINES(REP) 2.950 05/05/45                                1.79
+KIOXIA HOLDINGS 6.250 24/07/30                               1.56
+CATHAYLIFE SGP 5.500 29/04/41                                1.33
+HYUNDAI CAP AMER 5.250 21/06/33                            1.27
+OVERSEA-CHINESE 4.550 08/09/35                              1.23
+AUSTRALIAN METCO 6.250 22/10/31                            1.22
+PHILIPPINES(REP) 4.200 29/03/47                                1.21
+
+
+
+
+
+For definition of terms, please refer to the Glossary QR code.
+Source: HSBC Asset Management, data as at 30 September 2026
+HSBC Investment Funds Trust HSBC Asian Bond Fund
+Monthly report 30 September 2026 | Share class AC-USD
+
+                                                                                                     Follow us on:
+
+                                                                        HSBC Asset Management
+
+
+                                                                                                    Website:
+                                                                                          www.assetmanagement.hsbc.com/hk
+
+
+                                                                                                         Glossary
+
+
+
+
+
+                                                                                           www.assetmanagement.hsbc.com.hk/
+                                                                                                  api/v1/download/document/
+                                                                                                     lu0164865239/hk/en/glossary
+
+
+
+
+
+Index Disclaimer
+
+Neither Markit, its Affiliates or any third party data provider makes any warranty, express or
+implied, as to the accuracy, completeness or timeliness of the data contained herewith nor as
+to the results to be obtained by recipients of the data. Neither Markit, its Affiliates nor any data
+provider shall in any way be liable to any recipient of the data for any inaccuracies, errors or
+omissions in the Markit data, regardless of cause, or for any damages (whether direct or
+indirect) resulting therefrom. Markit has no obligation to update, modify or amend the data or
+to otherwise notify a recipient thereof in the event that any matter stated herein changes or
+subsequently becomes inaccurate. Without limiting the foregoing, Markit, its Affiliates, or any
+third party data provider shall have no liability whatsoever to you, whether in contract
+(including under an indemnity), in tort (including negligence), under a warranty, under statute
+or otherwise, in respect of any loss or damage suffered by you as a result of or in connection
+with any opinions, recommendations, forecasts, judgments, or any other conclusions, or any
+course of action determined, by you or any third party, whether or not based on the content,
+information or materials contained herein. Copyright © 2026, Markit Indices Limited.
+
+Important Information
+
+The material contained herein is for marketing purposes and is for your information only. This
+document is not contractually binding nor are we required to provide this to you by any
+legislative provision. It does not constitute legal, tax or investment advice or a recommendation
+to any reader of this material to buy or sell investments. You must not, therefore, rely on the
+content of this document when making any investment decisions.
+Investors should not invest in the Fund solely based on the information provided in this
+document and should read the offering document of the Fund for details.
+This document is prepared for general information purposes only and does not have any regard
+to the specific investment objectives, financial situation and the particular needs of any specific
+person who may receive it. Any views and opinions expressed are subject to change without
+notice. This document does not constitute an offering document and should not be construed
+as a recommendation, an offer to sell or the solicitation of an offer to purchase or subscribe to
+any investment. Any forecast, projection or target where provided is indicative only and is not
+guaranteed in any way. HSBC Asset Management accepts no liability for any failure to meet
+such forecast, projection or target. HSBC Asset Management has based this document on
+information obtained from sources it reasonably believes to be reliable. However, HSBC Asset
+Management does not warrant, guarantee or represent, expressly or by implication, the
+accuracy, validity or completeness of such information. Investment involves risk. Past
+performance is not indicative of future performance. Please refer to the offering document for
+further details including the risk factors. This document has not been reviewed by the
+Securities and Futures Commission. Copyright © HSBC Global Asset Management (Hong
+Kong) Limited 2026. All rights reserved. This document is issued by HSBC Global Asset
+Management (Hong Kong) Limited.
+For definition of terms, please refer to the Glossary QR code.
+Source: HSBC Asset Management, data as at 30 September 2026

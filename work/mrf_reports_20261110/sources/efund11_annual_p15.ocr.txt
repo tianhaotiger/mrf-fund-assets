@@ -1,0 +1,49 @@
+0.0799	0.0841	E FUND (HK) CHINA EQUITY DIVIDEND FUND
+0.0946	0.0842	(A Sub-Fund of E Fund Selection Investment Series)
+0.1219	0.0841	NOTES TO THE FINANCIAL STATEMENTS
+0.1503	0.0839	31 December 2025
+0.1926	0.0842	2.2
+0.1915	0.1437	CHANGES IN ACCOUNTING POLICIES AND DISCLOSURES
+0.2182	0.1437	There are no standards and amendments that are effective for annual period beginning on or after 1
+0.2325	0.1436	January 2025 which, in the opinion of the Manager and the Trustee will clearly impact the Sub-Fund
+0.2463	0.1437	and applied by the Sub-Fund for the first time. The Sub-Fund also has not early adopted any other
+0.2601	0.1437	standard or amendment that has been issued but is not yet effective.
+0.3031	0.0842	2.3
+0.3008	0.1416	ISSUED BUT NOT YET EFFECTIVE HKFRS ACCOUNTING STANDARDS
+0.3289	0.1436	The Sub-Fund has not applied any new and revised HKFRS Accounting Standards that have been
+0.3427	0.1416	issued but are not yet effective for the accounting period ended 31 December 2025 in these financial
+0.3554	0.1458	statements. Among these new and revised HKFRSs, the following are expected to be relevant to the
+0.3712	0.1437	Sub-Fund's financial statements upon becoming effective:
+0.4111	0.2010	Amendments to HKFRS 9
+0.4243	0.2156	and HKFRS 7
+0.4385	0.2011	Annual Improvements to HKFRS
+0.4536	0.2156	Accounting Standards
+0.4666	0.2012	- Volume 11
+0.3950	0.4907	Presentation and Disclosure in Financial Statements'
+0.4084	0.4908	Amendments to the Classification and Measurement
+0.4221	0.5010	of Financial Instruments!
+0.4382	0.4887	Amendments to HKFRS 1, HKFRS 7, HKFRS 9,
+0.4506	0.4987	HKFRS 10 and HKAS 71
+0.4934	0.1437	1 Effective for annual periods beginning on or after 1 January 2026
+0.5075	0.1437	2 Effective for annual/reporting periods beginning on or after 1 January 2027
+0.5478	0.1457	Further information about those HKFRS Accounting Standards that are expected to be applicable to
+0.5618	0.1437	the Sub-Fund is described below.
+0.5888	0.1436	HKFRS 18 replaces HKAS 1 Presentation of Financial Statements. While a number of sections have
+0.6028	0.1437	been brought forward from HKAS 1 with limited changes, HKFRS 18 introduces new requirements
+0.6174	0.1395	for presentation within the statement of profit or loss, including specified totals and subtotals. Entities
+0.6301	0.1436	are required to classify all income and expenses within the statement of profit or loss into one of the
+0.6443	0.1437	five categories: operating, investing, financing, income taxes and discontinued operations and to
+0.6579	0.1457	present two new defined subtotals. It also requires disclosures about management-defined
+0.6721	0.1416	performance measures in a single note and introduces enhanced requirements on the grouping
+0.6853	0.1436	(aggregation and disaggregation) and the location of information in both the primary financial
+0.6996	0.1416	statements and the notes. Some requirements previously included in HKAS 1 are moved to HKAS 8
+0.7139	0.1416	Accounting Policies, Changes in Accounting Estimates and Errors, which is renamed as HKAS 8
+0.7255	0.1457	Basis of Preparation of Financial Statements. As a consequence of the issuance of HKFRS 18,
+0.7402	0.1416	limited, but widely applicable, amendments are made to HKAS 7 Statement of Cash Flows, HKAS 33
+0.7538	0.1458	Earnings per Share and HKAS 34 Interim Financial Reporting. In addition, there are minor
+0.7667	0.1437	consequential amendments to other HKFRS Accounting Standards. HKFRS 18 and the consequential
+0.7809	0.1416	amendments to other HKFRS Accounting Standards are effective for annual periods beginning on or
+0.7946	0.1416	after 1 January 2027 with earlier application permitted. Retrospective application is required. The
+0.8076	0.1437	Sub-Fund is currently analysing the new requirements and assessing the impact of HKFRS 18 on the
+0.8207	0.1436	presentation and disclosure of the Sub-Fund's financial statements.
+0.9536	0.4579	- 13 -

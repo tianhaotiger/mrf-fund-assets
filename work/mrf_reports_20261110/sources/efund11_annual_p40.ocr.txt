@@ -1,0 +1,97 @@
+0.0794	0.0860	E FUND (HK) CHINA EQUITY DIVIDEND FUND
+0.0924	0.0880	(A Sub-Fund of E Fund Selection Investment Series)
+0.1217	0.0860	NOTES TO THE FINANCIAL STATEMENTS
+0.1476	0.0860	31 December 2025
+0.1899	0.0847	10.
+0.1899	0.1447	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES (continued)
+0.2188	0.1447	Credit and counterparty risk (continued)
+0.2315	0.1468	Credit risk (continued)
+0.2448	0.1447	Financial assets subject to HKFRS 9's impairment requirements (continued)
+0.2729	0.1445	Maximum exposure and year-end staging as at 31 December 2025
+0.2864	0.1426	The table below shows the credit quality and the maximum exposure to credit risk based on the Sub-
+0.3007	0.1446	Fund's credit policy, which is mainly based on past due information unless other information is
+0.3141	0.1446	available without undue cost or effort, and year-end staging classification as at 31 December 2025.
+0.3472	0.4382	12-
+0.3642	0.4213	expecte
+0.3791	0.4319	credit
+0.3472	0.5556	Lifetime
+0.3642	0.5511	expected
+0.3783	0.5388	credit losses
+0.4088	0.4298	Stage 1
+0.4228	0.4192	HKD'000
+0.4088	0.5199	Stage 2
+0.4228	0.5094	HKD'000
+0.4088	0.6120	Stage 3
+0.4228	0.6016	HKD'000
+0.3933	0.6957	Simplified
+0.4088	0.6959	Approach
+0.4228	0.7002	HKD'000
+0.4073	0.8386	Total
+0.4228	0.8092	HKD'000
+0.4243	0.1572	Financial assets
+0.4384	0.1593	Dividend and interest receivable
+0.4674	0.1866	- Not yet past due
+0.4822	0.1572	Amounts due from brokers
+0.4978	0.1866	- Not yet past due
+0.5133	0.1550	Amounts due from the Manager
+0.5258	0.2072	Not yet past due
+0.5386	0.1593	Subscription receivables
+0.5549	0.1824	- Not yet past due
+0.5697	0.1551	Cash at bank
+0.5861	0.1845	- Not yet past due
+0.6009	0.1551	Total
+0.4674	0.4570	460
+0.4666	0.8491	460
+0.4985	0.4444	1,143
+0.4985	0.8364	1,143
+0.5237	0.4570	206
+0.5237	0.8491	206
+0.5550	0.4338	11,417
+0.5549	0.8260	11,417
+0.5846	0.4444	1,993
+0.6001	0.4340	15,219
+0.5838	0.8365	1,993
+0.5994	0.8237	15,21ąłą
+0.6316	0.1425	Maximum exposure and year-end staging as at 31 December 2024
+0.6439	0.1447	The table below shows the credit quality and the maximum exposure to credit risk based on the Sub-
+0.6580	0.1447	Fund's credit policy, which is mainly based on past due information unless other information is
+0.6731	0.1404	available without undue cost or effort, and year-end staging classification as at 31 December 2024.
+0.7062	0.3983	12-month
+0.7213	0.4021	expected
+0.7366	0.3877	credit losses
+0.7055	0.5555	Lifetime
+0.7213	0.5512	expected
+0.7366	0.5366	credit losses
+0.7663	0.4277	Stage 1
+0.7812	0.4171	HKD'000
+0.7671	0.5177	Stage 2
+0.7804	0.5073	HKD'000
+0.7663	0.6100	Stage 3
+0.7804	0.5995	HKD'000
+0.7515	0.6938	Simplified
+0.7663	0.6938	Approach
+0.7804	0.6981	HKD'000
+0.7656	0.8365	Total
+0.7804	0.8071	HKD'000
+0.7812	0.1530	Financial assets
+0.7967	0.1551	Dividend and interest
+0.8104	0.1655	receivable
+0.8242	0.2034	Not yet past due
+0.8390	0.1551	Amounts due from brokers
+0.8546	0.1824	- Not yet past due
+0.8699	0.1550	Subscription receivables
+0.8858	0.1824	- Not yet past due
+0.8999	0.1551	Cash at bank
+0.9166	0.1968	Not yet past due
+0.8234	0.4549	313
+0.8234	0.8470	313
+0.8545	0.4408	9,551
+0.8539	0.8323	9,551
+0.8843	0.4633	43
+0.8843	0.8553	43
+0.9310	0.1530	Total
+0.9147	0.4403	8,826
+0.9310	0.4319	18,733
+0.9533	0.4611	- 38 -
+0.9146	0.8313	8,826
+0.9318	0.8218	18,733

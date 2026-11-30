@@ -1,0 +1,82 @@
+{
+  "file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/outputs/MRF历史规模统计_20261110/MRF基金2021年以来规模统计_内地首售口径.xlsx",
+  "formula_counts": {
+    "xl/worksheets/sheet1.xml": 2700,
+    "xl/worksheets/sheet2.xml": 3300,
+    "xl/worksheets/sheet3.xml": 5924,
+    "xl/worksheets/sheet4.xml": 264
+  },
+  "formula_total": 12188,
+  "formula_parse_errors": [],
+  "maximum_formula_length": [
+    254,
+    "xl/worksheets/sheet2.xml",
+    "M246"
+  ],
+  "functions": {
+    "IF(": 10140,
+    "ISNUMBER(": 11680,
+    "AND(": 4830,
+    "COUNT(": 900,
+    "SUM(": 300,
+    "COUNTIF(": 1800
+  },
+  "shared_formulas": 0,
+  "external_link_parts": [],
+  "defined_names": 0,
+  "conditional_format_candidates": [
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "range": "K8:K307",
+      "type": "containsText",
+      "text": "缺",
+      "priority": "1",
+      "dxfId": "0",
+      "issue": "Text conditional-format rule has no formula child. Possible Excel compatibility risk, not yet confirmed repair cause."
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "range": "K8:K307",
+      "type": "containsText",
+      "text": "待核",
+      "priority": "2",
+      "dxfId": "4",
+      "issue": "Text conditional-format rule has no formula child. Possible Excel compatibility risk, not yet confirmed repair cause."
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "range": "M8:M307",
+      "type": "containsText",
+      "text": "缺",
+      "priority": "1",
+      "dxfId": "1",
+      "issue": "Text conditional-format rule has no formula child. Possible Excel compatibility risk, not yet confirmed repair cause."
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "range": "N8:N1117",
+      "type": "containsText",
+      "text": "缺",
+      "priority": "1",
+      "dxfId": "2",
+      "issue": "Text conditional-format rule has no formula child. Possible Excel compatibility risk, not yet confirmed repair cause."
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "range": "F8:F271",
+      "type": "containsText",
+      "text": "缺",
+      "priority": "1",
+      "dxfId": "3",
+      "issue": "Text conditional-format rule has no formula child. Possible Excel compatibility risk, not yet confirmed repair cause."
+    }
+  ],
+  "repair_logs_found": [],
+  "schema_validation_available": false,
+  "microsoft_reference": "https://learn.microsoft.com/en-us/openspecs/office_standards/ms-xlsx/025ea6e4-ad42-43ea-a016-16f4e4688ac8",
+  "notes": [
+    "No related repair log found in current Excel container, TMPDIR, Spotlight indexes or Group Containers.",
+    "Openpyxl tokenization does not establish native Excel compatibility.",
+    "The Microsoft documentation source cited is Office2010 x14 CT_CfRule. Its description says containsText formulas implement the matching condition, but the missing-formula candidates require native-Excel confirmation."
+  ]
+}

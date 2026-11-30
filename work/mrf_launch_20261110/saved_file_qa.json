@@ -1,0 +1,107 @@
+{
+  "output": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/outputs/MRF历史规模统计_20261110/MRF基金2021年以来规模统计_内地首售口径.xlsx",
+  "bytes": 539487,
+  "reports_verified": 300,
+  "share_rows_verified": 1110,
+  "original_report_values_preserved": 1110,
+  "formula_errors": 0,
+  "unrelated_style_changes": 0,
+  "FX_preserved": true,
+  "original_notes_preserved": true,
+  "tables": {
+    "基金汇总": {
+      "range": "A7:L307",
+      "columns": 12,
+      "freeze": "C8"
+    },
+    "定报底稿": {
+      "range": "A7:AH307",
+      "columns": 34,
+      "freeze": "D8"
+    },
+    "份额底稿": {
+      "range": "A7:AL1117",
+      "columns": 38,
+      "freeze": "D8"
+    },
+    "期末汇率": {
+      "range": "A7:H271",
+      "columns": 8,
+      "freeze": "D8"
+    }
+  },
+  "stats": {
+    "funds": 50,
+    "share_classes": 185,
+    "report_slots": 300,
+    "class_slots": 1110,
+    "mainland_date_records": 185,
+    "class_statuses": {
+      "内地首售前，统计0": 281,
+      "直接披露": 312,
+      "近似测算": 374,
+      "报告确认无在外份额，统计0": 22,
+      "单类规模缺失": 39,
+      "明确零余额": 29,
+      "母基金尚未成立，内地统计0": 4,
+      "已内地发售，报告金额待核": 16,
+      "上市时点或报告金额待核": 27,
+      "公告确认尚未内地发售，统计0": 5,
+      "基金终止，不适用": 1
+    },
+    "class_changes": 355,
+    "previous_missing_to_zero": 304,
+    "previous_positive_to_zero": 7,
+    "unresolved_listing_with_positive_assets": 0,
+    "by_year": {
+      "2021": {
+        "total_available": 45,
+        "mrf_selected": 49,
+        "mrf_positive": 34,
+        "partial": 6,
+        "not_issued": 12,
+        "fund_not_applicable": 1
+      },
+      "2022": {
+        "total_available": 49,
+        "mrf_selected": 49,
+        "mrf_positive": 34,
+        "partial": 5,
+        "not_issued": 12,
+        "fund_not_applicable": 0
+      },
+      "2023": {
+        "total_available": 50,
+        "mrf_selected": 49,
+        "mrf_positive": 36,
+        "partial": 4,
+        "not_issued": 11,
+        "fund_not_applicable": 0
+      },
+      "2024": {
+        "total_available": 50,
+        "mrf_selected": 48,
+        "mrf_positive": 37,
+        "partial": 4,
+        "not_issued": 9,
+        "fund_not_applicable": 0
+      },
+      "2025": {
+        "total_available": 50,
+        "mrf_selected": 49,
+        "mrf_positive": 39,
+        "partial": 3,
+        "not_issued": 6,
+        "fund_not_applicable": 0
+      },
+      "2026": {
+        "total_available": 49,
+        "mrf_selected": 48,
+        "mrf_positive": 41,
+        "partial": 6,
+        "not_issued": 5,
+        "fund_not_applicable": 1
+      }
+    }
+  }
+}

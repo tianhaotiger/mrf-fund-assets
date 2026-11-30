@@ -1,0 +1,49 @@
+0.0853	0.0985	E FUND (HK) SELECT BOND FUND
+0.0987	0.0964	(A sub-fund of E Fund Selection Investment Series)
+0.1261	0.0985	NOTES TO THE FINANCIAL STATEMENTS
+0.1536	0.0964	31 December 2025
+0.1958	0.0964	11.
+0.1938	0.1551	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES (continued)
+0.2218	0.1572	Market risk (continued)
+0.2626	0.1551	Interest rate risk
+0.2752	0.1551	Interest rate risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate
+0.2904	0.1571	because of changes in market interest rates.
+0.3174	0.1551	As the Sub-Fund has invested in debt securities and commodity futures whose values are driven
+0.3323	0.1551	significantly by changes in interest rates, the Sub-Fund is subject to interest rate risk. Interest rate
+0.3449	0.1550	risk arises from the possibility that changes in interest rates will affect the future cash flows or fair
+0.3591	0.1551	value of financial instruments. The Manager regularly assesses the economic condition and monitor
+0.3724	0.1572	changes in interest rates outlook to control the impact of interest rate risk. In a rising interest rate
+0.3858	0.1572	environment, the Sub-Fund will acquire debts with a shorter maturity profile to minimise the negative
+0.3991	0.1551	impact to the portfolio.
+0.4258	0.1572	The majority of interest rate exposure arises on investments in debt securities and commodity futures.
+0.4399	0.1572	Most of the Sub-Fund's investments in debt securities carry fixed interest rates.
+0.4807	0.1572	The following table demonstrates the sensitivity of the Sub-Fund's profit or loss for the year ended
+0.4948	0.1572	31 December 2025 and 2024 to a reasonably possible change in interest rates, with all other variables
+0.5074	0.1551	held constant.
+0.5757	0.5471	Change in
+0.5905	0.5304	basis points
+0.5341	0.7317	Effect on profit or loss
+0.5475	0.8197	relates to
+0.5616	0.7484	change in fair value
+0.5747	0.7817	of investments
+0.5898	0.7421	(decrease)/increase
+0.6024	0.8553	USD
+0.6165	0.1551	As at 31 December 2025
+0.6440	0.1718	- Debt securities
+0.6432	0.5765	+ 100
+0.6454	0.6876	(161,772,328)/161,772,328
+0.6855	0.1509	As at 31 December 2024
+0.7129	0.1761	- Debt securities
+0.7263	0.1760	- Futures
+0.7129	0.5765	‡ 100
+0.7136	0.7044	(67,941,658)/67,941,658
+0.7263	0.5765	‡ 100
+0.7270	0.7694	(95,985)/95,985
+0.7545	0.1530	The Sub-Fund also has interest-bearing bank deposits. As the bank deposits are on demand, the
+0.7685	0.1509	Manager considers the movement in interest rates will not have significant cash flow impact on the
+0.7812	0.1509	net assets attributable to unitholders for the year ended 31 December 2025 and 2024 and therefore
+0.7953	0.1509	no sensitivity analysis on bank deposit is presented. The interest-bearing financial liabilities comprise
+0.8086	0.1509	with financial assets sold under repurchase agreements and the Manager consider the interest rate
+0.8220	0.1509	risk on these repurchase agreements is not significant as they are repayable on demand and with
+0.8353	0.1488	fixed interest rates. As a result, no sensitivity analysis on interest rate movement is required.
+0.9421	0.4653	- 38 -

@@ -1,0 +1,66 @@
+0.0812	0.0838	E FUND (HK) CHINA EQUITY DIVIDEND FUND
+0.0935	0.0839	(A Sub-Fund of E Fund Selection Investment Series)
+0.1239	0.0839	NOTES TO THE FINANCIAL STATEMENTS
+0.1506	0.0839	31 December 2025
+0.1936	0.0839	10.
+0.1921	0.1426	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES
+0.2186	0.1446	Investment in the Sub-Fund is subject to market fluctuations and other risks inherent in investing in
+0.2325	0.1446	securities and there can be no assurance that any appreciation in value will occur. The performance
+0.2470	0.1447	of the Sub-Fund will be affected by a number of risk factors, including the following:
+0.2760	0.1426	Market risk
+0.2868	0.1425	Market risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate
+0.3014	0.1446	because of changes in market variables such as interest rates, foreign exchange rates and equity
+0.3151	0.1446	prices. The maximum risk resulting from financial instruments equals their fair value.
+0.3427	0.1426	The Sub-Fund assumes market risk in trading activities. The Sub-Fund distinguishes market risk as
+0.3576	0.1426	price risk, interest rate risk, and foreign exchange risk.
+0.3843	0.1425	Price risk
+0.3976	0.1426	The Sub-Fund's market price risk is managed through diversification of the investment portfolio as
+0.4113	0.1425	well as investing in securities with strong fundamentals. The Manager considers that the table below
+0.4247	0.1425	summarises the overall market exposures of the Sub-Fund and the impact of increases/decreases
+0.4382	0.1425	from the Sub-Fund's financial assets and liabilities at FVPL on the Sub-Fund's net asset value as at
+0.4520	0.1425	31 December 2025 and 2024. The analysis is based on the assumption that the underlying
+0.4664	0.1425	investments in listed equity securities and Investee Fund increased/decreased by a reasonable
+0.4807	0.1425	possible shift, with all other variables held constant. However, this does not represent a prediction of
+0.4941	0.1426	the future movement in the corresponding key markets.
+0.5200	0.4759	Net
+0.5346	0.3853	carrying value of
+0.5326	0.7085	Shift in
+0.5475	0.3941	financial assets
+0.5185	0.8069	Estimated
+0.5334	0.8218	possible
+0.5453	0.7883	chande in net
+0.5601	0.3941	and liabilities at
+0.5742	0.3795	fair value through
+0.5898	0.4172	profit or loss
+0.5734	0.5933	% of
+0.5868	0.5534	net assets
+0.6011	0.4643	HKD
+0.5875	0.6771	(decrease)
+0.6009	0.7442	%
+0.5720	0.8155	increase/
+0.5868	0.8008	(decrease)
+0.5994	0.8470	HKD
+0.6159	0.1403	As at 31 December 2025
+0.6432	0.1447	Financial assets
+0.6573	0.1614	and liabilities at FVPL
+0.6582	0.4149	407,765,234
+0.6565	0.5888	98.18
+0.6565	0.7063	15/(15)
+0.6565	0.8027	61,164,785
+0.6706	0.7903	(61,164,785)
+0.6855	0.1405	As at 31 December 2024
+0.7122	0.1405	Financial assets
+0.7261	0.1591	and liabilities at FVPL
+0.7267	0.4150	280,933,828
+0.7248	0.5886	98.35
+0.7248	0.7064	15/(15)
+0.7248	0.7987	42,140,074/
+0.7381	0.7903	(42,140,074)
+0.7674	0.1402	Interest rate risk
+0.7797	0.1405	Interest rate risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate
+0.7945	0.1405	because of changes in market interest rates.
+0.8205	0.1426	The Sub-Fund has interest-bearing bank deposits. As the bank deposits are on demand, the Manager
+0.8340	0.1383	considers the movement in interest rates will not have significant cash flow impact on the net assets
+0.8487	0.1405	attributable to unitholders for the years ended 31 December 2025 and 2024 and theretore no
+0.8605	0.1405	sensitivity analysis on bank deposit is presented.
+0.9555	0.4612	- 33 -

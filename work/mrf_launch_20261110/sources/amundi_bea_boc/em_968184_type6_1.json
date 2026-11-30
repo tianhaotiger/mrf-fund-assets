@@ -1,0 +1,30 @@
+{
+  "Data": [
+    {
+      "FUNDCODE": "968184",
+      "TITLE": "关于东方汇理香港组合-灵活配置平稳基金采用摆动定价调整机制及修改基金文件的公告",
+      "ShortTitle": "东方汇理灵活配置平稳人民币对冲分派",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-09-28T00:00:00",
+      "PUBLISHDATEDesc": "2026-09-28",
+      "ATTACHTYPE": "0",
+      "ID": "AN202609281829947958"
+    },
+    {
+      "FUNDCODE": "968184",
+      "TITLE": "关于东方汇理香港组合-灵活配置平稳基金修改基金文件的公告",
+      "ShortTitle": "东方汇理灵活配置平稳人民币对冲分派",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-06-29T00:00:00",
+      "PUBLISHDATEDesc": "2026-06-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202606291826522772"
+    }
+  ],
+  "ErrCode": 0,
+  "ErrMsg": null,
+  "TotalCount": 2,
+  "Expansion": 6,
+  "PageSize": 100,
+  "PageIndex": 1
+}

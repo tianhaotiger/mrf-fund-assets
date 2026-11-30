@@ -1,0 +1,42 @@
+0.0697	0.1153	EY#ж
+0.1474	0.0983	Independent auditor's report (continued)
+0.1613	0.0984	To the unitholders of GaoTeng Asian Income Fund
+0.1766	0.0964	(A sub-fund of GaoTeng WeFund, an open-ended unit trust established as an umbrella fund under the laws of
+0.1899	0.1193	Hong Kong)
+0.2308	0.0943	Responsibilities of the Manager and Trustee for the financial statements
+0.2454	0.0943	The Manager of the Sub-Fund is responsible for the preparation of the financial statements that give a true
+0.2592	0.0943	and fair view in accordance with HKFRS Accounting Standards issued by the HKICPA, and for such internal
+0.2723	0.0943	control as the Manager determines is necessary to enable the preparation of financial statements that are free
+0.2846	0.0963	from material misstatement, whether due to fraud or error.
+0.3139	0.0943	In preparing the financial statements, the Manager of the Sub-Fund is responsible for assessing the Sub-
+0.3286	0.0942	Fund's ability to continue as a going concern, disclosing, as applicable, matters related to going concern and
+0.3416	0.0922	using the going concern basis of accounting unless the Manager either intends to liquidate the Sub-Fund or to
+0.3525	0.0942	cease operations or have no realistic alternative but to do so.
+0.3815	0.0943	In addition, the Manager of the Sub-Fund is required to ensure that the financial statements have been properly
+0.3959	0.0943	prepared in accordance with the relevant disclosure provisions of the trust deed dated 3 October 2018, as
+0.4084	0.0943	amended or supplemented from time to time (the "Trust Deed") and the relevant disclosure provisions of
+0.4221	0.0922	Appendix E of the Code on Unit Trusts and Mutual Funds (the "SFC Code") issued by the Hong Kong Securities
+0.4347	0.0920	and Futures Commission.
+0.4636	0.0943	The Trustee of the Sub-Fund has fiduciary duties and is responsible for overseeing the Manager's preparation
+0.4771	0.0922	of financial statements. The Trustee is also responsible to approve the financial statements.
+0.5030	0.0922	Auditor's responsibilities for the audit of the financial statements
+0.5171	0.0922	Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free
+0.5311	0.0922	from material misstatement, whether due to fraud or error, and to issue an auditor's report that includes our
+0.5451	0.0901	opinion. Our report is made solely to you, as a body, in accordance with our agreed terms of engagement, and
+0.5583	0.0901	for no other purpose. We do not assume responsibility towards or accept liability to any other person for the
+0.5709	0.0900	contents of this report.
+0.5987	0.0901	Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in
+0.6134	0.0901	accordance with HKSAs will always detect a material misstatement when it exists. Misstatements can arise
+0.6278	0.0901	from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be
+0.6403	0.0901	expected to influence the economic decisions of users taken on the basis of these financial statements. In
+0.6544	0.0901	addition, we are required to assess whether the financial statements of the Sub-Fund have been properly
+0.6685	0.0880	prepared, in all material respects, in accordance with the relevant disclosure provisions of the Trust Deed and
+0.6809	0.0879	the relevant disclosure provisions of Appendix E of the SFC Code.
+0.7100	0.0879	As part of an audit in accordance with HKSAs, we exercise professional judgement and maintain professional
+0.7389	0.1382	Identify and assess the risks of material misstatement of the financial statements, whether due to fraud
+0.7507	0.1488	or error, design and perform audit procedures responsive to those risks, and obtain audit evidence
+0.7644	0.1488	that is sufficient and appropriate to provide a basis for our opinion. The risk of not detecting a material
+0.7786	0.1488	misstatement resulting from fraud is higher than for one resulting from error, as fraud may involve
+0.7923	0.1468	collusion, forgery, intentional omissions, misrepresentations, or the override of internal control.
+0.9377	0.4675	-4 -
+0.9711	0.1027	A member firm of Ernst & Young Global Limited

@@ -1,0 +1,50 @@
+{
+  "Data": [
+    {
+      "FUNDCODE": "968171",
+      "TITLE": "关于东方汇理香港组合-灵活配置增长基金采用摆动定价调整机制及修改基金文件的公告",
+      "ShortTitle": "东方汇理灵活配置增长基金非对冲累算",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-09-28T00:00:00",
+      "PUBLISHDATEDesc": "2026-09-28",
+      "ATTACHTYPE": "0",
+      "ID": "AN202609281829947959"
+    },
+    {
+      "FUNDCODE": "968171",
+      "TITLE": "关于东方汇理香港组合-灵活配置增长基金修改基金文件的公告",
+      "ShortTitle": "东方汇理灵活配置增长基金非对冲累算",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-06-29T00:00:00",
+      "PUBLISHDATEDesc": "2026-06-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202606291826522773"
+    },
+    {
+      "FUNDCODE": "968171",
+      "TITLE": "东方汇理灵活配置增长基金：2025其他",
+      "ShortTitle": "东方汇理灵活配置增长基金非对冲累算",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2025-05-27T00:00:00",
+      "PUBLISHDATEDesc": "2025-05-27",
+      "ATTACHTYPE": "0",
+      "ID": "AN202505271679923397"
+    },
+    {
+      "FUNDCODE": "968171",
+      "TITLE": "东方汇理灵活配置增长基金：2025其他",
+      "ShortTitle": "东方汇理灵活配置增长基金非对冲累算",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2025-03-18T00:00:00",
+      "PUBLISHDATEDesc": "2025-03-18",
+      "ATTACHTYPE": "0",
+      "ID": "AN202503181644473275"
+    }
+  ],
+  "ErrCode": 0,
+  "ErrMsg": null,
+  "TotalCount": 4,
+  "Expansion": 6,
+  "PageSize": 100,
+  "PageIndex": 1
+}

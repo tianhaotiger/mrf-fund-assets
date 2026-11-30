@@ -1,0 +1,298 @@
+[
+  {
+    "confidence" : 1,
+    "h" : 0.014534883510458285,
+    "text" : "E FUND (HK) SELECT BOND FUND (previously known as E Fund Select Bond Fund)",
+    "w" : 0.65503078179071417,
+    "x" : 0.082135533021774482,
+    "y" : 0.069767441963254129
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016876923797535026,
+    "text" : "(A sub-fund of E Fund Selection Investment Series)",
+    "w" : 0.3924771507314388,
+    "x" : 0.086115256229050488,
+    "y" : 0.082020242856659209
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.013226226838316646,
+    "text" : "NOTES TO THE FINANCIAL STATEMENTS",
+    "w" : 0.34086242778189235,
+    "x" : 0.088295685378494665,
+    "y" : 0.11032028491668577
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014676099711607105,
+    "text" : "For the year ended 31 December 2018",
+    "w" : 0.29588484284061711,
+    "x" : 0.088182410671650197,
+    "y" : 0.13784526399921715
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.011627906582109437,
+    "text" : "2.2",
+    "w" : 0.028747433784024015,
+    "x" : 0.086242299432423314,
+    "y" : 0.18023255828840257
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.013081395611926894,
+    "text" : "2.3",
+    "w" : 0.028747433784024029,
+    "x" : 0.082135523251725143,
+    "y" : 0.45639534865894515
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.020169467405633634,
+    "text" : "CHANGES IN ACCOUNTING POLICIES AND DISCLOSURES (continued)",
+    "w" : 0.56504340459836411,
+    "x" : 0.1477061999576624,
+    "y" : 0.17613232168223658
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014827995255041526,
+    "text" : "HKFRS 9 Financial Instruments (continued)",
+    "w" : 0.33675563735449876,
+    "x" : 0.14784394711660243,
+    "y" : 0.20759193351265859
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.013084843772444787,
+    "text" : "Impact of adoption of HKFRS 9",
+    "w" : 0.23819302552498428,
+    "x" : 0.14784393888111114,
+    "y" : 0.22238372079300006
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.0200801319923265,
+    "text" : "In addition, the application of the ECL model under HKFRS 9 has not significantly changed the carrying",
+    "w" : 0.75384439557990768,
+    "x" : 0.1477290224179128,
+    "y" : 0.23297490556427136
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.017521067446236938,
+    "text" : "amounts of the Sub-Fund's amortised cost financial assets. No ECL allowance has been recorded",
+    "w" : 0.7558160052203492,
+    "x" : 0.14776973662457041,
+    "y" : 0.2478874286113637
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.020424952569239707,
+    "text" : "against the Sub-Fund's amounts due from brokers, interest receivable on financial at FVPL, margin",
+    "w" : 0.75587995900403726,
+    "x" : 0.14773825568682683,
+    "y" : 0.26042328508599755
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014827995255041526,
+    "text" : "deposits and cash at bank both under HKFRS 9 and HKAS 39.",
+    "w" : 0.47433266863726931,
+    "x" : 0.14784393251733854,
+    "y" : 0.27758007122379369
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016508879610652061,
+    "text" : "The carrying amounts of amortised cost instruments continued to approximate these instruments' fair",
+    "w" : 0.7578042049535969,
+    "x" : 0.14779102940016503,
+    "y" : 0.30375906025115817
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016205619662681969,
+    "text" : "values on the date of transition after transitioning to HKFRS 9.",
+    "w" : 0.47022585260788069,
+    "x" : 0.14579056437423271,
+    "y" : 0.31831395326042455
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.015837294916806854,
+    "text" : "HKFRS 15 Revenue from Contracts with Customers",
+    "w" : 0.39442830437781828,
+    "x" : 0.14571186524930754,
+    "y" : 0.34468337444173403
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014894822596938084,
+    "text" : "The Sub-Fund adopted HKFRS 15 Revenue from contracts with customers on its effective date of 1",
+    "w" : 0.75372457824297401,
+    "x" : 0.14777800673552799,
+    "y" : 0.3581582521828206
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014534883510458396,
+    "text" : "January 2018. HKFRS 15 replaces HKAS 18 Revenue and establishes a five-step model to account",
+    "w" : 0.75975359206231641,
+    "x" : 0.14373716675202411,
+    "y" : 0.37354651172718589
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.015750443808124626,
+    "text" : "for revenue arising from contracts with customers. In addition, guidance on interest and dividend",
+    "w" : 0.75579183693700192,
+    "x" : 0.1457143008645031,
+    "y" : 0.38660151027664758
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.019838421370211079,
+    "text" : "income have been moved from HKAS 18 to HKFRS 9 without significant changes to the requirements.",
+    "w" : 0.75594826512688751,
+    "x" : 0.14565741831685727,
+    "y" : 0.3978894910810431
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016234930724011609,
+    "text" : "Therefore, there was no impact of adopting HKFRS 15 for the Sub-Fund.",
+    "w" : 0.55030802272310186,
+    "x" : 0.14373715892361746,
+    "y" : 0.41399762763487469
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.015274866902814099,
+    "text" : "ISSUED BUT NOT YET EFFECTIVE HKFRSS",
+    "w" : 0.35338991920419988,
+    "x" : 0.14363639554190505,
+    "y" : 0.45424640674619643
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.017492746826027084,
+    "text" : "The Sub-Fund has not applied the following new and revised HKFRSs that has been issued but is not",
+    "w" : 0.75785192707240967,
+    "x" : 0.145706390268417,
+    "y" : 0.4824179209252446
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014827995255041415,
+    "text" : "yet effective in these financial statements.",
+    "w" : 0.32032855245090974,
+    "x" : 0.14373716095751873,
+    "y" : 0.49703440122856968
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014827995255041526,
+    "text" : "Amendments to HKAS 1 and HKAS 8 Definition of Material 1",
+    "w" : 0.45790555813168521,
+    "x" : 0.14373715927547617,
+    "y" : 0.52313167235633395
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.017061953584211698,
+    "text" : "1 Effective for annual periods beginning on or after 1 January 2020",
+    "w" : 0.49916255874121751,
+    "x" : 0.14363063213031446,
+    "y" : 0.5505580302336085
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.013277952639940693,
+    "text" : "Amendments to HKAS 1 and HKAS 8 Definition of Material",
+    "w" : 0.44763859486419882,
+    "x" : 0.14373717057681018,
+    "y" : 0.5782918149223788
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016160485300446448,
+    "text" : "Amendments to HKAS 1 and HKAS 8 provide a new definition of material. The new definition states",
+    "w" : 0.75785264392827179,
+    "x" : 0.14366560192819017,
+    "y" : 0.59151472481829503
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.018311451904007181,
+    "text" : "that information is material if omitting, misstating or obscuring it could reasonably be expected to",
+    "w" : 0.7558968563207844,
+    "x" : 0.14361280493650094,
+    "y" : 0.60488255305110072
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014827995255041526,
+    "text" : "influence decisions that the primary users of general purpose financial statements make on the basis",
+    "w" : 0.75975359206231641,
+    "x" : 0.14168377872309065,
+    "y" : 0.62040332128290854
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016987038676849031,
+    "text" : "of those financial statements. The amendments clarify that materiality will depend on the nature or",
+    "w" : 0.75786815873728497,
+    "x" : 0.14365272988325462,
+    "y" : 0.63255820827358245
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016528595667575363,
+    "text" : "magnitude of information. A misstatement of information is material if it could reasonably be expected",
+    "w" : 0.75576162658281776,
+    "x" : 0.14368324453779038,
+    "y" : 0.64651070670443889
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016014234875444844,
+    "text" : "to influence decisions made by the primary users. Effective for annual periods beginning on or after 1",
+    "w" : 0.75770020964961726,
+    "x" : 0.14168377591045864,
+    "y" : 0.66132858810800865
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.01833451430568489,
+    "text" : "January 2019. The Sub-Fund expects to adopt the amendments prospectively from 1 January 2020.",
+    "w" : 0.7578974474196466,
+    "x" : 0.14364147240119782,
+    "y" : 0.67356280284115222
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.013300366814591791,
+    "text" : "The amendments are not expected to have any significant impact on the Sub-Fund's financial",
+    "w" : 0.75564682723691801,
+    "x" : 0.14579054924317347,
+    "y" : 0.68895348823747726
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014065144042244682,
+    "text" : "statements.",
+    "w" : 0.0949112616929432,
+    "x" : 0.1415400795644477,
+    "y" : 0.70207138488431398
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.010951129284334948,
+    "text" : "- 15 -",
+    "w" : 0.049591646898512864,
+    "x" : 0.46596393006518305,
+    "y" : 0.93420466785361533
+  }
+]

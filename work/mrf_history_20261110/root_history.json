@@ -1,0 +1,1895 @@
+{
+  "query_date": "2026-11-10",
+  "status": "已完成提取",
+  "funds": [
+    {
+      "fund_id": "FS0000D17Z",
+      "fund_name": "易方达（香港）精选债券基金",
+      "reports": [
+        {
+          "target_year": 2021,
+          "target_period": "2021",
+          "period_key": "2021年度",
+          "period_end": "2021-12-31",
+          "total_net_assets_native": 1437874966,
+          "currency": "USD",
+          "total_source_page": 11,
+          "basis": "会计净资产口径",
+          "report_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20220429/易方达（香港）精选债券基金2021年年度报告.pdf",
+          "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/root/efund_bond_2021.pdf",
+          "report_title": "efund_bond_2021",
+          "status": "已完成提取",
+          "original_report_obtained": true,
+          "notes": "M人民币未在报告单类表中列示，单类金额保留缺失。全部非MRF类别已覆盖，MRF合计可用差额法核实。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F0000186X9",
+              "morningstar_name": "易方达(香港)精选债券人民币M",
+              "isin": "HK0000600731",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class MRF M",
+              "asset_currency": "USD",
+              "net_assets_native": null,
+              "method": "报告未单独列示该类别金额",
+              "source_page": 11,
+              "source_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20220429/易方达（香港）精选债券基金2021年年度报告.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F0000186XA",
+              "morningstar_name": "易方达(香港)精选债券对冲人民币M",
+              "isin": "HK0000600749",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class MRF M - Hedged",
+              "asset_currency": "USD",
+              "net_assets_native": 139249019,
+              "method": "财报直接披露",
+              "source_page": 14,
+              "source_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20220429/易方达（香港）精选债券基金2021年年度报告.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F0000186XB",
+              "morningstar_name": "易方达(香港)精选债券美元M",
+              "isin": "HK0000600756",
+              "share_currency": "USD",
+              "report_class_name": "USD Class MRF M",
+              "asset_currency": "USD",
+              "net_assets_native": 81538231,
+              "method": "财报直接披露",
+              "source_page": 14,
+              "source_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20220429/易方达（香港）精选债券基金2021年年度报告.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2021-12-31",
+          "all_classes": [
+            {
+              "name": "RMB I Hedged distribution",
+              "assets_native": 297110247,
+              "asset_currency": "USD",
+              "source_page": "13–14"
+            },
+            {
+              "name": "USD I accumulation",
+              "assets_native": 891454660,
+              "asset_currency": "USD",
+              "source_page": "13–14"
+            },
+            {
+              "name": "USD I distribution",
+              "assets_native": 23048526,
+              "asset_currency": "USD",
+              "source_page": "13–14"
+            },
+            {
+              "name": "USD A accumulation",
+              "assets_native": 4565206,
+              "asset_currency": "USD",
+              "source_page": "13–14"
+            },
+            {
+              "name": "USD A distribution",
+              "assets_native": 184070,
+              "asset_currency": "USD",
+              "source_page": "13–14"
+            },
+            {
+              "name": "HKD A accumulation",
+              "assets_native": 722120,
+              "asset_currency": "USD",
+              "source_page": "13–14"
+            },
+            {
+              "name": "HKD A distribution",
+              "assets_native": 1318,
+              "asset_currency": "USD",
+              "source_page": "13–14"
+            },
+            {
+              "name": "RMB A accumulation",
+              "assets_native": 31,
+              "asset_currency": "USD",
+              "source_page": "13–14"
+            },
+            {
+              "name": "RMB A distribution",
+              "assets_native": 1538,
+              "asset_currency": "USD",
+              "source_page": "13–14"
+            }
+          ],
+          "mrf_aggregate_complete": true,
+          "mrf_aggregate_override_native": 220787250,
+          "mrf_aggregate_override_currency": "USD",
+          "mrf_aggregate_override_method": "总净资产减完整非MRF类别净资产，全部类别同一估值口径和币种。未列单类继续保留缺失。",
+          "all_classes_reconciliation": {
+            "status": "全部非MRF类别已覆盖，非MRF加已披露MRF精确勾稽总额",
+            "non_mrf_sum": 1217087716,
+            "sum": 1437874966,
+            "difference": 0,
+            "source_pages": "13–14"
+          }
+        },
+        {
+          "target_year": 2022,
+          "target_period": "2022",
+          "period_key": "2022年度",
+          "period_end": "2022-12-31",
+          "total_net_assets_native": 1194757928,
+          "currency": "USD",
+          "total_source_page": 15,
+          "basis": "会计净资产口径",
+          "report_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20240430/易方达（香港）精选债券基金2023年年度报告.pdf",
+          "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/root/efund_bond_2023.pdf",
+          "report_title": "efund_bond_2023",
+          "status": "comparative_column_only",
+          "original_report_obtained": true,
+          "notes": "2023年报2022年末比较列。M美元与M人民币期末资产及单位数明确为零，保留明确零余额。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F0000186X9",
+              "morningstar_name": "易方达(香港)精选债券人民币M",
+              "isin": "HK0000600731",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class MRF M",
+              "asset_currency": "USD",
+              "net_assets_native": 0,
+              "method": "后续报告比较列直接披露",
+              "source_page": 14,
+              "source_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20240430/易方达（香港）精选债券基金2023年年度报告.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F0000186XA",
+              "morningstar_name": "易方达(香港)精选债券对冲人民币M",
+              "isin": "HK0000600749",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class MRF M - Hedged",
+              "asset_currency": "USD",
+              "net_assets_native": 152202025,
+              "method": "后续报告比较列直接披露",
+              "source_page": 15,
+              "source_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20240430/易方达（香港）精选债券基金2023年年度报告.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F0000186XB",
+              "morningstar_name": "易方达(香港)精选债券美元M",
+              "isin": "HK0000600756",
+              "share_currency": "USD",
+              "report_class_name": "USD Class MRF M",
+              "asset_currency": "USD",
+              "net_assets_native": 0,
+              "method": "后续报告比较列直接披露",
+              "source_page": 14,
+              "source_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20240430/易方达（香港）精选债券基金2023年年度报告.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2023-12-31"
+        },
+        {
+          "target_year": 2023,
+          "target_period": "2023",
+          "period_key": "2023年度",
+          "period_end": "2023-12-31",
+          "total_net_assets_native": 1639979110,
+          "currency": "USD",
+          "total_source_page": 15,
+          "basis": "会计净资产口径",
+          "report_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20240430/易方达（香港）精选债券基金2023年年度报告.pdf",
+          "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/root/efund_bond_2023.pdf",
+          "report_title": "efund_bond_2023",
+          "status": "已完成提取",
+          "original_report_obtained": true,
+          "notes": "",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F0000186X9",
+              "morningstar_name": "易方达(香港)精选债券人民币M",
+              "isin": "HK0000600731",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class MRF M",
+              "asset_currency": "USD",
+              "net_assets_native": 81270140,
+              "method": "财报直接披露",
+              "source_page": 14,
+              "source_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20240430/易方达（香港）精选债券基金2023年年度报告.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F0000186XA",
+              "morningstar_name": "易方达(香港)精选债券对冲人民币M",
+              "isin": "HK0000600749",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class MRF M - Hedged",
+              "asset_currency": "USD",
+              "net_assets_native": 335781355,
+              "method": "财报直接披露",
+              "source_page": 15,
+              "source_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20240430/易方达（香港）精选债券基金2023年年度报告.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F0000186XB",
+              "morningstar_name": "易方达(香港)精选债券美元M",
+              "isin": "HK0000600756",
+              "share_currency": "USD",
+              "report_class_name": "USD Class MRF M",
+              "asset_currency": "USD",
+              "net_assets_native": 0,
+              "method": "财报直接披露",
+              "source_page": 14,
+              "source_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20240430/易方达（香港）精选债券基金2023年年度报告.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2023-12-31"
+        },
+        {
+          "target_year": 2024,
+          "target_period": "2024",
+          "period_key": "2024年度",
+          "period_end": "2024-12-31",
+          "total_net_assets_native": 2014572572,
+          "currency": "USD",
+          "total_source_page": 8,
+          "basis": "会计净资产口径",
+          "report_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20250430/易方达（香港）精选债券基金2024年年度报告.pdf",
+          "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/root/efund_bond_2024.pdf",
+          "report_title": "efund_bond_2024",
+          "status": "已完成提取",
+          "original_report_obtained": true,
+          "notes": "",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F0000186X9",
+              "morningstar_name": "易方达(香港)精选债券人民币M",
+              "isin": "HK0000600731",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class MRF M",
+              "asset_currency": "USD",
+              "net_assets_native": 642809950,
+              "method": "财报直接披露",
+              "source_page": 12,
+              "source_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20250430/易方达（香港）精选债券基金2024年年度报告.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F0000186XA",
+              "morningstar_name": "易方达(香港)精选债券对冲人民币M",
+              "isin": "HK0000600749",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class MRF M - Hedged",
+              "asset_currency": "USD",
+              "net_assets_native": 312219652,
+              "method": "财报直接披露",
+              "source_page": 13,
+              "source_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20250430/易方达（香港）精选债券基金2024年年度报告.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F0000186XB",
+              "morningstar_name": "易方达(香港)精选债券美元M",
+              "isin": "HK0000600756",
+              "share_currency": "USD",
+              "report_class_name": "USD Class MRF M",
+              "asset_currency": "USD",
+              "net_assets_native": 42711138,
+              "method": "财报直接披露",
+              "source_page": 12,
+              "source_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20250430/易方达（香港）精选债券基金2024年年度报告.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2024-12-31"
+        },
+        {
+          "period_key": "2025年报",
+          "period_end": "2025-12-31",
+          "report_title": "E Fund (HK) Select Bond Fund Annual Report, year ended 31 December 2025",
+          "report_url": "https://www.efunds.com.hk/uploadfiles/files/2026_04_29/sPf0qb7Yeb8.pdf",
+          "total_net_assets_native": 3899591660,
+          "currency": "USD",
+          "total_source_page": 8,
+          "basis": "会计净资产口径",
+          "original_report_obtained": true,
+          "status": "原报告已取得",
+          "mrf_classes": [
+            {
+              "sec_id": "F0000186X9",
+              "morningstar_name": "易方达(香港)精选债券人民币M",
+              "isin": "HK0000600731",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class MRF M",
+              "asset_currency": "USD",
+              "net_assets_native": 1698274286,
+              "method": "财报直接披露",
+              "source_page": 12,
+              "units": null,
+              "nav": null,
+              "candidate_assets_native": null,
+              "notes": ""
+            },
+            {
+              "sec_id": "F0000186XA",
+              "morningstar_name": "易方达(香港)精选债券对冲人民币M",
+              "isin": "HK0000600749",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class MRF M - Hedged",
+              "asset_currency": "USD",
+              "net_assets_native": 1040579253,
+              "method": "财报直接披露",
+              "source_page": 13,
+              "units": null,
+              "nav": null,
+              "candidate_assets_native": null,
+              "notes": ""
+            },
+            {
+              "sec_id": "F0000186XB",
+              "morningstar_name": "易方达(香港)精选债券美元M",
+              "isin": "HK0000600756",
+              "share_currency": "USD",
+              "report_class_name": "USD Class MRF M",
+              "asset_currency": "USD",
+              "net_assets_native": 51957432,
+              "method": "财报直接披露",
+              "source_page": 12,
+              "units": null,
+              "nav": null,
+              "candidate_assets_native": null,
+              "notes": ""
+            }
+          ],
+          "all_classes": [
+            {
+              "name": "HKD Class A accumulation",
+              "assets_native": 12073411,
+              "asset_currency": "USD"
+            },
+            {
+              "name": "HKD Class A distribution",
+              "assets_native": 2622738,
+              "asset_currency": "USD"
+            },
+            {
+              "name": "USD Class A accumulation",
+              "assets_native": 11898352,
+              "asset_currency": "USD"
+            },
+            {
+              "name": "USD Class A distribution",
+              "assets_native": 6798583,
+              "asset_currency": "USD"
+            },
+            {
+              "name": "RMB Class A accumulation",
+              "assets_native": 12822170,
+              "asset_currency": "USD"
+            },
+            {
+              "name": "RMB Class A distribution",
+              "assets_native": 5941583,
+              "asset_currency": "USD"
+            },
+            {
+              "name": "USD Class I accumulation",
+              "assets_native": 359224322,
+              "asset_currency": "USD"
+            },
+            {
+              "name": "USD Class I2 distribution",
+              "assets_native": 697399530,
+              "asset_currency": "USD"
+            },
+            {
+              "name": "USD Class MRF M",
+              "assets_native": 51957432,
+              "asset_currency": "USD"
+            },
+            {
+              "name": "RMB Class MRF M",
+              "assets_native": 1698274286,
+              "asset_currency": "USD"
+            },
+            {
+              "name": "RMB Class MRF M Hedged",
+              "assets_native": 1040579253,
+              "asset_currency": "USD"
+            }
+          ],
+          "all_classes_reconciliation": {
+            "sum": 3899591660,
+            "reported_total": 3899591660,
+            "difference": 0,
+            "currency": "USD",
+            "status": "全部类别会计净资产精确勾稽"
+          },
+          "target_year": 2025,
+          "target_period": "2025",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年"
+        }
+      ]
+    },
+    {
+      "fund_id": "FS0000E1M6",
+      "fund_name": "高腾亚洲收益基金",
+      "reports": [
+        {
+          "target_year": 2021,
+          "target_period": "2021",
+          "period_key": "2021年度",
+          "period_end": "2021-12-31",
+          "total_net_assets_native": 251828779,
+          "currency": "USD",
+          "total_source_page": 10,
+          "basis": "会计净资产口径",
+          "report_url": "https://www.zofund.com/tempdir/minisite/20230428/ef945dfd-2df6-4144-a452-af7906aad553_1682648958419.pdf",
+          "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/root/gaoteng_2022.pdf",
+          "report_title": "gaoteng_2022",
+          "status": "comparative_column_only",
+          "original_report_obtained": true,
+          "notes": "部分派息类未单列金额，单类保留缺失。报告完整非MRF类别可与总额勾稽，MRF合计采用差额法。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CNML",
+              "morningstar_name": "高腾亚洲收益基金 M CNH Inc H",
+              "isin": "HK0000752656",
+              "share_currency": "CNH",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": null,
+              "method": "报告未单独列示该类别金额",
+              "source_page": 10,
+              "source_url": "https://www.zofund.com/tempdir/minisite/20230428/ef945dfd-2df6-4144-a452-af7906aad553_1682648958419.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMO",
+              "morningstar_name": "高腾亚洲收益基金 M USD Inc",
+              "isin": "HK0000752672",
+              "share_currency": "USD",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": null,
+              "method": "报告未单独列示该类别金额",
+              "source_page": 10,
+              "source_url": "https://www.zofund.com/tempdir/minisite/20230428/ef945dfd-2df6-4144-a452-af7906aad553_1682648958419.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMK",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币) – 派息",
+              "isin": "HK0000752631",
+              "share_currency": "CNH",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": 0,
+              "method": "后续报告比较列直接披露",
+              "source_page": 33,
+              "source_url": "https://www.zofund.com/tempdir/minisite/20230428/ef945dfd-2df6-4144-a452-af7906aad553_1682648958419.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMJ",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币) – 累积",
+              "isin": "HK0000752623",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class M (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 1454098,
+              "method": "后续报告比较列直接披露",
+              "source_page": 33,
+              "source_url": "https://www.zofund.com/tempdir/minisite/20230428/ef945dfd-2df6-4144-a452-af7906aad553_1682648958419.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMM",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币对冲) –累积",
+              "isin": "HK0000752649",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class M - Hedged (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 17662608,
+              "method": "后续报告比较列直接披露",
+              "source_page": 33,
+              "source_url": "https://www.zofund.com/tempdir/minisite/20230428/ef945dfd-2df6-4144-a452-af7906aad553_1682648958419.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMN",
+              "morningstar_name": "高腾亚洲收益基金M 类(美元) – 累积",
+              "isin": "HK0000752664",
+              "share_currency": "USD",
+              "report_class_name": "USD Class M (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 14469318,
+              "method": "后续报告比较列直接披露",
+              "source_page": 33,
+              "source_url": "https://www.zofund.com/tempdir/minisite/20230428/ef945dfd-2df6-4144-a452-af7906aad553_1682648958419.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2022-12-31",
+          "all_classes": [
+            {
+              "name": "HKD A Hedged accumulation",
+              "assets_native": 14258735,
+              "asset_currency": "USD",
+              "source_page": "33"
+            },
+            {
+              "name": "HKD A Hedged distribution",
+              "assets_native": 12325965,
+              "asset_currency": "USD",
+              "source_page": "33"
+            },
+            {
+              "name": "USD A accumulation",
+              "assets_native": 17199449,
+              "asset_currency": "USD",
+              "source_page": "33"
+            },
+            {
+              "name": "USD A distribution",
+              "assets_native": 16008228,
+              "asset_currency": "USD",
+              "source_page": "33"
+            },
+            {
+              "name": "USD B accumulation",
+              "assets_native": 67509784,
+              "asset_currency": "USD",
+              "source_page": "33"
+            },
+            {
+              "name": "CNH I Hedged accumulation",
+              "assets_native": 37832,
+              "asset_currency": "USD",
+              "source_page": "33"
+            },
+            {
+              "name": "USD I accumulation",
+              "assets_native": 68204295,
+              "asset_currency": "USD",
+              "source_page": "33"
+            },
+            {
+              "name": "USD I distribution",
+              "assets_native": 22698467,
+              "asset_currency": "USD",
+              "source_page": "33"
+            }
+          ],
+          "mrf_aggregate_complete": true,
+          "mrf_aggregate_override_native": 33586024,
+          "mrf_aggregate_override_currency": "USD",
+          "mrf_aggregate_override_method": "总净资产减完整非MRF类别净资产，全部类别同一估值口径和币种。未列单类继续保留缺失。",
+          "all_classes_reconciliation": {
+            "status": "全部非MRF类别已覆盖，非MRF加已披露MRF精确勾稽总额",
+            "non_mrf_sum": 218242755,
+            "sum": 251828779,
+            "difference": 0,
+            "source_pages": "33"
+          }
+        },
+        {
+          "target_year": 2022,
+          "target_period": "2022",
+          "period_key": "2022年度",
+          "period_end": "2022-12-31",
+          "total_net_assets_native": 77081313,
+          "currency": "USD",
+          "total_source_page": 10,
+          "basis": "会计净资产口径",
+          "report_url": "https://www.zofund.com/tempdir/minisite/20230428/ef945dfd-2df6-4144-a452-af7906aad553_1682648958419.pdf",
+          "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/root/gaoteng_2022.pdf",
+          "report_title": "gaoteng_2022",
+          "status": "已完成提取",
+          "original_report_obtained": true,
+          "notes": "部分派息类未单列金额，单类保留缺失。报告完整非MRF类别可与总额勾稽，MRF合计采用差额法。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CNML",
+              "morningstar_name": "高腾亚洲收益基金 M CNH Inc H",
+              "isin": "HK0000752656",
+              "share_currency": "CNH",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": null,
+              "method": "报告未单独列示该类别金额",
+              "source_page": 10,
+              "source_url": "https://www.zofund.com/tempdir/minisite/20230428/ef945dfd-2df6-4144-a452-af7906aad553_1682648958419.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMO",
+              "morningstar_name": "高腾亚洲收益基金 M USD Inc",
+              "isin": "HK0000752672",
+              "share_currency": "USD",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": null,
+              "method": "报告未单独列示该类别金额",
+              "source_page": 10,
+              "source_url": "https://www.zofund.com/tempdir/minisite/20230428/ef945dfd-2df6-4144-a452-af7906aad553_1682648958419.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMK",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币) – 派息",
+              "isin": "HK0000752631",
+              "share_currency": "CNH",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": 0,
+              "method": "财报直接披露",
+              "source_page": 33,
+              "source_url": "https://www.zofund.com/tempdir/minisite/20230428/ef945dfd-2df6-4144-a452-af7906aad553_1682648958419.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMJ",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币) – 累积",
+              "isin": "HK0000752623",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class M (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 1212424,
+              "method": "财报直接披露",
+              "source_page": 33,
+              "source_url": "https://www.zofund.com/tempdir/minisite/20230428/ef945dfd-2df6-4144-a452-af7906aad553_1682648958419.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMM",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币对冲) –累积",
+              "isin": "HK0000752649",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class M - Hedged (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 1780044,
+              "method": "财报直接披露",
+              "source_page": 33,
+              "source_url": "https://www.zofund.com/tempdir/minisite/20230428/ef945dfd-2df6-4144-a452-af7906aad553_1682648958419.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMN",
+              "morningstar_name": "高腾亚洲收益基金M 类(美元) – 累积",
+              "isin": "HK0000752664",
+              "share_currency": "USD",
+              "report_class_name": "USD Class M (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 0,
+              "method": "财报直接披露",
+              "source_page": 33,
+              "source_url": "https://www.zofund.com/tempdir/minisite/20230428/ef945dfd-2df6-4144-a452-af7906aad553_1682648958419.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2022-12-31",
+          "all_classes": [
+            {
+              "name": "HKD A Hedged accumulation",
+              "assets_native": 6173679,
+              "asset_currency": "USD",
+              "source_page": "33"
+            },
+            {
+              "name": "HKD A Hedged distribution",
+              "assets_native": 7187352,
+              "asset_currency": "USD",
+              "source_page": "33"
+            },
+            {
+              "name": "USD A accumulation",
+              "assets_native": 6870179,
+              "asset_currency": "USD",
+              "source_page": "33"
+            },
+            {
+              "name": "USD A distribution",
+              "assets_native": 8698394,
+              "asset_currency": "USD",
+              "source_page": "33"
+            },
+            {
+              "name": "USD B accumulation",
+              "assets_native": 21037159,
+              "asset_currency": "USD",
+              "source_page": "33"
+            },
+            {
+              "name": "CNH I Hedged accumulation",
+              "assets_native": 280196,
+              "asset_currency": "USD",
+              "source_page": "33"
+            },
+            {
+              "name": "USD I accumulation",
+              "assets_native": 23841886,
+              "asset_currency": "USD",
+              "source_page": "33"
+            },
+            {
+              "name": "USD I distribution",
+              "assets_native": 0,
+              "asset_currency": "USD",
+              "source_page": "33"
+            }
+          ],
+          "mrf_aggregate_complete": true,
+          "mrf_aggregate_override_native": 2992468,
+          "mrf_aggregate_override_currency": "USD",
+          "mrf_aggregate_override_method": "总净资产减完整非MRF类别净资产，全部类别同一估值口径和币种。未列单类继续保留缺失。",
+          "all_classes_reconciliation": {
+            "status": "全部非MRF类别已覆盖，非MRF加已披露MRF精确勾稽总额",
+            "non_mrf_sum": 74088845,
+            "sum": 77081313,
+            "difference": 0,
+            "source_pages": "33"
+          }
+        },
+        {
+          "target_year": 2023,
+          "target_period": "2023",
+          "period_key": "2023年度",
+          "period_end": "2023-12-31",
+          "total_net_assets_native": 39506264,
+          "currency": "USD",
+          "total_source_page": 9,
+          "basis": "会计净资产口径",
+          "report_url": "https://www.zofund.com/upload2010/2024/04/30/053007485_375_04b81709-a3a4-3636-aa14-4144ffe02732.pdf",
+          "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/root/gaoteng_2023.pdf",
+          "report_title": "gaoteng_2023",
+          "status": "已完成提取",
+          "original_report_obtained": true,
+          "notes": "部分派息类未单列金额，单类保留缺失。报告完整非MRF类别可与总额勾稽，MRF合计采用差额法。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CNML",
+              "morningstar_name": "高腾亚洲收益基金 M CNH Inc H",
+              "isin": "HK0000752656",
+              "share_currency": "CNH",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": null,
+              "method": "报告未单独列示该类别金额",
+              "source_page": 9,
+              "source_url": "https://www.zofund.com/upload2010/2024/04/30/053007485_375_04b81709-a3a4-3636-aa14-4144ffe02732.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMO",
+              "morningstar_name": "高腾亚洲收益基金 M USD Inc",
+              "isin": "HK0000752672",
+              "share_currency": "USD",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": null,
+              "method": "报告未单独列示该类别金额",
+              "source_page": 9,
+              "source_url": "https://www.zofund.com/upload2010/2024/04/30/053007485_375_04b81709-a3a4-3636-aa14-4144ffe02732.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMK",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币) – 派息",
+              "isin": "HK0000752631",
+              "share_currency": "CNH",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": 0,
+              "method": "财报直接披露",
+              "source_page": 29,
+              "source_url": "https://www.zofund.com/upload2010/2024/04/30/053007485_375_04b81709-a3a4-3636-aa14-4144ffe02732.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMJ",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币) – 累积",
+              "isin": "HK0000752623",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class M (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 1244052,
+              "method": "财报直接披露",
+              "source_page": 29,
+              "source_url": "https://www.zofund.com/upload2010/2024/04/30/053007485_375_04b81709-a3a4-3636-aa14-4144ffe02732.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMM",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币对冲) –累积",
+              "isin": "HK0000752649",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class M - Hedged (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 0,
+              "method": "财报直接披露",
+              "source_page": 29,
+              "source_url": "https://www.zofund.com/upload2010/2024/04/30/053007485_375_04b81709-a3a4-3636-aa14-4144ffe02732.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMN",
+              "morningstar_name": "高腾亚洲收益基金M 类(美元) – 累积",
+              "isin": "HK0000752664",
+              "share_currency": "USD",
+              "report_class_name": "USD Class M (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 0,
+              "method": "财报直接披露",
+              "source_page": 29,
+              "source_url": "https://www.zofund.com/upload2010/2024/04/30/053007485_375_04b81709-a3a4-3636-aa14-4144ffe02732.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2023-12-31",
+          "all_classes": [
+            {
+              "name": "HKD A Hedged accumulation",
+              "assets_native": 5667004,
+              "asset_currency": "USD",
+              "source_page": "29"
+            },
+            {
+              "name": "HKD A Hedged distribution",
+              "assets_native": 5713038,
+              "asset_currency": "USD",
+              "source_page": "29"
+            },
+            {
+              "name": "USD A accumulation",
+              "assets_native": 5346454,
+              "asset_currency": "USD",
+              "source_page": "29"
+            },
+            {
+              "name": "USD A distribution",
+              "assets_native": 6915681,
+              "asset_currency": "USD",
+              "source_page": "29"
+            },
+            {
+              "name": "USD B accumulation",
+              "assets_native": 5109460,
+              "asset_currency": "USD",
+              "source_page": "29"
+            },
+            {
+              "name": "CNH I Hedged accumulation",
+              "assets_native": 272809,
+              "asset_currency": "USD",
+              "source_page": "29"
+            },
+            {
+              "name": "USD I accumulation",
+              "assets_native": 9237766,
+              "asset_currency": "USD",
+              "source_page": "29"
+            },
+            {
+              "name": "USD I distribution",
+              "assets_native": 0,
+              "asset_currency": "USD",
+              "source_page": "29"
+            }
+          ],
+          "mrf_aggregate_complete": true,
+          "mrf_aggregate_override_native": 1244052,
+          "mrf_aggregate_override_currency": "USD",
+          "mrf_aggregate_override_method": "总净资产减完整非MRF类别净资产，全部类别同一估值口径和币种。未列单类继续保留缺失。",
+          "all_classes_reconciliation": {
+            "status": "全部非MRF类别已覆盖，非MRF加已披露MRF精确勾稽总额",
+            "non_mrf_sum": 38262212,
+            "sum": 39506264,
+            "difference": 0,
+            "source_pages": "29"
+          }
+        },
+        {
+          "target_year": 2024,
+          "target_period": "2024",
+          "period_key": "2024年度",
+          "period_end": "2024-12-31",
+          "total_net_assets_native": 51462845,
+          "currency": "USD",
+          "total_source_page": 13,
+          "basis": "会计净资产口径",
+          "report_url": "https://cdn.gaotengtech.com/website/841778275368828928.pdf",
+          "report_file": "work/mrf_reports_20261110/sources/gaoteng_annual_2025.pdf",
+          "report_title": "GaoTeng Asian Income Fund Annual Report 2025",
+          "status": "comparative_column_only",
+          "original_report_obtained": true,
+          "notes": "部分派息类未单列金额，单类保留缺失。报告完整非MRF类别可与总额勾稽，MRF合计采用差额法。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CNML",
+              "morningstar_name": "高腾亚洲收益基金 M CNH Inc H",
+              "isin": "HK0000752656",
+              "share_currency": "CNH",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": null,
+              "method": "报告未单独列示该类别金额",
+              "source_page": 13,
+              "source_url": "https://cdn.gaotengtech.com/website/841778275368828928.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMO",
+              "morningstar_name": "高腾亚洲收益基金 M USD Inc",
+              "isin": "HK0000752672",
+              "share_currency": "USD",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": null,
+              "method": "报告未单独列示该类别金额",
+              "source_page": 13,
+              "source_url": "https://cdn.gaotengtech.com/website/841778275368828928.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMK",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币) – 派息",
+              "isin": "HK0000752631",
+              "share_currency": "CNH",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": null,
+              "method": "报告未单独列示该类别金额",
+              "source_page": 11,
+              "source_url": "https://cdn.gaotengtech.com/website/841778275368828928.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMJ",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币) – 累积",
+              "isin": "HK0000752623",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class M (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 20871362,
+              "method": "后续报告比较列直接披露",
+              "source_page": 11,
+              "source_url": "https://cdn.gaotengtech.com/website/841778275368828928.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMM",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币对冲) –累积",
+              "isin": "HK0000752649",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class M - Hedged (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 1100350,
+              "method": "后续报告比较列直接披露",
+              "source_page": 12,
+              "source_url": "https://cdn.gaotengtech.com/website/841778275368828928.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMN",
+              "morningstar_name": "高腾亚洲收益基金M 类(美元) – 累积",
+              "isin": "HK0000752664",
+              "share_currency": "USD",
+              "report_class_name": "USD Class M (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 0,
+              "method": "后续报告比较列直接披露",
+              "source_page": 13,
+              "source_url": "https://cdn.gaotengtech.com/website/841778275368828928.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2025-12-31",
+          "all_classes": [
+            {
+              "name": "HKD A Hedged accumulation",
+              "assets_native": 3504826,
+              "asset_currency": "USD",
+              "source_page": "10–13"
+            },
+            {
+              "name": "HKD A Hedged distribution",
+              "assets_native": 4898836,
+              "asset_currency": "USD",
+              "source_page": "10–13"
+            },
+            {
+              "name": "USD A accumulation",
+              "assets_native": 5561867,
+              "asset_currency": "USD",
+              "source_page": "10–13"
+            },
+            {
+              "name": "USD A distribution",
+              "assets_native": 3718786,
+              "asset_currency": "USD",
+              "source_page": "10–13"
+            },
+            {
+              "name": "USD B accumulation",
+              "assets_native": 4514619,
+              "asset_currency": "USD",
+              "source_page": "10–13"
+            },
+            {
+              "name": "CNH I Hedged accumulation",
+              "assets_native": 275264,
+              "asset_currency": "USD",
+              "source_page": "10–13"
+            },
+            {
+              "name": "USD I accumulation",
+              "assets_native": 7016935,
+              "asset_currency": "USD",
+              "source_page": "10–13"
+            },
+            {
+              "name": "USD I distribution",
+              "assets_native": 0,
+              "asset_currency": "USD",
+              "source_page": "10–13"
+            }
+          ],
+          "mrf_aggregate_complete": true,
+          "mrf_aggregate_override_native": 21971712,
+          "mrf_aggregate_override_currency": "USD",
+          "mrf_aggregate_override_method": "总净资产减完整非MRF类别净资产，全部类别同一估值口径和币种。未列单类继续保留缺失。",
+          "all_classes_reconciliation": {
+            "status": "全部非MRF类别已覆盖，非MRF加已披露MRF精确勾稽总额",
+            "non_mrf_sum": 29491133,
+            "sum": 51462845,
+            "difference": 0,
+            "source_pages": "10–13"
+          }
+        },
+        {
+          "period_key": "2025年报",
+          "period_end": "2025-12-31",
+          "report_title": "GaoTeng Asian Income Fund 2025年报",
+          "report_url": "https://cdn.gaotengtech.com/website/841778275368828928.pdf",
+          "total_net_assets_native": 872289868,
+          "currency": "USD",
+          "total_source_page": 9,
+          "basis": "会计净资产口径",
+          "original_report_obtained": true,
+          "status": "原报告已取得",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CNML",
+              "morningstar_name": "高腾亚洲收益基金 M CNH Inc H",
+              "isin": "HK0000752656",
+              "share_currency": "CNH",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": null,
+              "method": "未单列",
+              "source_page": "全部类别会计余额表",
+              "units": null,
+              "nav": null,
+              "candidate_assets_native": null,
+              "notes": "MRF清单中的M派息类别未在报告逐类余额表列示。个别金额保持未知，MRF合计由基金总净资产减全部非MRF已披露类别校验。"
+            },
+            {
+              "sec_id": "F00001CNMO",
+              "morningstar_name": "高腾亚洲收益基金 M USD Inc",
+              "isin": "HK0000752672",
+              "share_currency": "USD",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": null,
+              "method": "未单列",
+              "source_page": "全部类别会计余额表",
+              "units": null,
+              "nav": null,
+              "candidate_assets_native": null,
+              "notes": "MRF清单中的M派息类别未在报告逐类余额表列示。个别金额保持未知，MRF合计由基金总净资产减全部非MRF已披露类别校验。"
+            },
+            {
+              "sec_id": "F00001CNMK",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币) – 派息",
+              "isin": "HK0000752631",
+              "share_currency": "CNH",
+              "report_class_name": null,
+              "asset_currency": "USD",
+              "net_assets_native": null,
+              "method": "未单列",
+              "source_page": "全部类别会计余额表",
+              "units": null,
+              "nav": null,
+              "candidate_assets_native": null,
+              "notes": "MRF清单中的M派息类别未在报告逐类余额表列示。个别金额保持未知，MRF合计由基金总净资产减全部非MRF已披露类别校验。"
+            },
+            {
+              "sec_id": "F00001CNMJ",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币) – 累积",
+              "isin": "HK0000752623",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class M (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 444748696,
+              "method": "财报直接披露",
+              "source_page": 11,
+              "units": null,
+              "nav": null,
+              "candidate_assets_native": null,
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMM",
+              "morningstar_name": "高腾亚洲收益基金M 类(人民币对冲) –累积",
+              "isin": "HK0000752649",
+              "share_currency": "CNH",
+              "report_class_name": "RMB Class M - Hedged (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 248367463,
+              "method": "财报直接披露",
+              "source_page": 12,
+              "units": null,
+              "nav": null,
+              "candidate_assets_native": null,
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CNMN",
+              "morningstar_name": "高腾亚洲收益基金M 类(美元) – 累积",
+              "isin": "HK0000752664",
+              "share_currency": "USD",
+              "report_class_name": "USD Class M (accumulation)",
+              "asset_currency": "USD",
+              "net_assets_native": 0,
+              "method": "财报明确零余额",
+              "source_page": 13,
+              "units": null,
+              "nav": null,
+              "candidate_assets_native": null,
+              "notes": ""
+            }
+          ],
+          "mrf_aggregate_override_native": 693116159,
+          "mrf_aggregate_override_currency": "USD",
+          "mrf_aggregate_override_method": "全部非MRF正余额类别覆盖，基金总净资产减非MRF类别；与3个已披露M类别之和一致",
+          "mrf_aggregate_complete": true,
+          "all_classes_reconciliation": {
+            "sum": 872289868,
+            "reported_total": 872289868,
+            "difference": 0,
+            "currency": "USD",
+            "non_mrf_sum": 179173709,
+            "status": "全类别会计净资产精确勾稽，MRF合计可由差额法确认"
+          },
+          "notes": "全部非MRF类别均为A/B/I类，报告所列净资产统一USD。3个未列M派息类别不硬填零，MRF合计使用全部非MRF类别已覆盖的差额法。",
+          "target_year": 2025,
+          "target_period": "2025",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年"
+        }
+      ]
+    },
+    {
+      "fund_id": "FS0000CK75",
+      "fund_name": "海通亚洲总收益债券基金",
+      "reports": [
+        {
+          "target_year": 2021,
+          "target_period": "2021",
+          "period_key": "2021年度",
+          "period_end": "2021-12-31",
+          "total_net_assets_native": 254489178,
+          "currency": "USD",
+          "total_source_page": 9,
+          "basis": "原版招募说明书交易净资产口径",
+          "report_url": "https://e.ccb.com/chn/attachDir/2023/04/2023042716123432051.pdf",
+          "report_file": "work/mrf_history_20261110/sources/root/haitong_2022.pdf",
+          "report_title": "海通亚洲高收益债券基金2022年度报告",
+          "status": "comparative_column_only",
+          "original_report_obtained": true,
+          "notes": "旧名海通亚洲高收益债券基金。类别资产来自报告业绩记录的历史直接披露，统一美元。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CQ0V",
+              "morningstar_name": "海通亚洲总收益债券基金 H 人民币",
+              "isin": "HK0000504206",
+              "share_currency": "CNY",
+              "report_class_name": "H类（人民币）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 10036473,
+              "method": "后续报告比较列直接披露",
+              "source_page": 53,
+              "source_url": "https://e.ccb.com/chn/attachDir/2023/04/2023042716123432051.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CQ10",
+              "morningstar_name": "海通亚洲总收益债券基金 H类 人民币对冲",
+              "isin": "HK0000716669",
+              "share_currency": "CNY",
+              "report_class_name": "H类（人民币对冲）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 25298911,
+              "method": "后续报告比较列直接披露",
+              "source_page": 53,
+              "source_url": "https://e.ccb.com/chn/attachDir/2023/04/2023042716123432051.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CQ0Z",
+              "morningstar_name": "海通亚洲总收益债券基金 H类 美元",
+              "isin": "HK0000716677",
+              "share_currency": "USD",
+              "report_class_name": "H类（美元）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 76,
+              "method": "后续报告比较列直接披露",
+              "source_page": 53,
+              "source_url": "https://e.ccb.com/chn/attachDir/2023/04/2023042716123432051.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2022-12-31",
+          "trading_total_net_assets_native": 254489178,
+          "trading_asset_currency": "USD"
+        },
+        {
+          "target_year": 2022,
+          "target_period": "2022",
+          "period_key": "2022年度",
+          "period_end": "2022-12-31",
+          "total_net_assets_native": 36460705,
+          "currency": "USD",
+          "total_source_page": 9,
+          "basis": "原版招募说明书交易净资产口径",
+          "report_url": "https://e.ccb.com/chn/attachDir/2023/04/2023042716123432051.pdf",
+          "report_file": "work/mrf_history_20261110/sources/root/haitong_2022.pdf",
+          "report_title": "海通亚洲高收益债券基金2022年度报告",
+          "status": "已完成提取",
+          "original_report_obtained": true,
+          "notes": "旧名海通亚洲高收益债券基金。类别资产来自报告业绩记录的历史直接披露，统一美元。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CQ0V",
+              "morningstar_name": "海通亚洲总收益债券基金 H 人民币",
+              "isin": "HK0000504206",
+              "share_currency": "CNY",
+              "report_class_name": "H类（人民币）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 1936200,
+              "method": "财报直接披露",
+              "source_page": 53,
+              "source_url": "https://e.ccb.com/chn/attachDir/2023/04/2023042716123432051.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CQ10",
+              "morningstar_name": "海通亚洲总收益债券基金 H类 人民币对冲",
+              "isin": "HK0000716669",
+              "share_currency": "CNY",
+              "report_class_name": "H类（人民币对冲）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 3022886,
+              "method": "财报直接披露",
+              "source_page": 53,
+              "source_url": "https://e.ccb.com/chn/attachDir/2023/04/2023042716123432051.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CQ0Z",
+              "morningstar_name": "海通亚洲总收益债券基金 H类 美元",
+              "isin": "HK0000716677",
+              "share_currency": "USD",
+              "report_class_name": "H类（美元）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 60,
+              "method": "财报直接披露",
+              "source_page": 53,
+              "source_url": "https://e.ccb.com/chn/attachDir/2023/04/2023042716123432051.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2022-12-31",
+          "trading_total_net_assets_native": 36460705,
+          "trading_asset_currency": "USD"
+        },
+        {
+          "target_year": 2023,
+          "target_period": "2023",
+          "period_key": "2023年度",
+          "period_end": "2023-12-31",
+          "total_net_assets_native": 15952103,
+          "currency": "USD",
+          "total_source_page": 12,
+          "basis": "原版招募说明书交易净资产口径",
+          "report_url": "https://ccb.com/chn/attachDir/2026/04/2026043017393043120.pdf",
+          "report_file": "work/mrf_reports_20261110/sources/haitong_annual_2025.pdf",
+          "report_title": "海通亚洲总收益债券基金2025年度报告",
+          "status": "comparative_column_only",
+          "original_report_obtained": true,
+          "notes": "旧名海通亚洲高收益债券基金。类别资产来自报告业绩记录的历史直接披露，统一美元。2023母总额对应2025年报变动表2024-01-01期初结转，并与PDF62各类2023-12-31资产合计精确勾稽。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CQ0V",
+              "morningstar_name": "海通亚洲总收益债券基金 H 人民币",
+              "isin": "HK0000504206",
+              "share_currency": "CNY",
+              "report_class_name": "H类（人民币）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 1663417,
+              "method": "后续报告比较列直接披露",
+              "source_page": 62,
+              "source_url": "https://ccb.com/chn/attachDir/2026/04/2026043017393043120.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CQ10",
+              "morningstar_name": "海通亚洲总收益债券基金 H类 人民币对冲",
+              "isin": "HK0000716669",
+              "share_currency": "CNY",
+              "report_class_name": "H类（人民币对冲）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 8873,
+              "method": "后续报告比较列直接披露",
+              "source_page": 62,
+              "source_url": "https://ccb.com/chn/attachDir/2026/04/2026043017393043120.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CQ0Z",
+              "morningstar_name": "海通亚洲总收益债券基金 H类 美元",
+              "isin": "HK0000716677",
+              "share_currency": "USD",
+              "report_class_name": "H类（美元）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 55,
+              "method": "后续报告比较列直接披露",
+              "source_page": 62,
+              "source_url": "https://ccb.com/chn/attachDir/2026/04/2026043017393043120.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2025-12-31",
+          "trading_total_net_assets_native": 15952103,
+          "trading_asset_currency": "USD"
+        },
+        {
+          "target_year": 2024,
+          "target_period": "2024",
+          "period_key": "2024年度",
+          "period_end": "2024-12-31",
+          "total_net_assets_native": 14051170,
+          "currency": "USD",
+          "total_source_page": 10,
+          "basis": "原版招募说明书交易净资产口径",
+          "report_url": "https://ccb.com/chn/attachDir/2026/04/2026043017393043120.pdf",
+          "report_file": "work/mrf_reports_20261110/sources/haitong_annual_2025.pdf",
+          "report_title": "海通亚洲总收益债券基金2025年度报告",
+          "status": "comparative_column_only",
+          "original_report_obtained": true,
+          "notes": "旧名海通亚洲高收益债券基金。类别资产来自报告业绩记录的历史直接披露，统一美元。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CQ0V",
+              "morningstar_name": "海通亚洲总收益债券基金 H 人民币",
+              "isin": "HK0000504206",
+              "share_currency": "CNY",
+              "report_class_name": "H类（人民币）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 1755485,
+              "method": "后续报告比较列直接披露",
+              "source_page": 62,
+              "source_url": "https://ccb.com/chn/attachDir/2026/04/2026043017393043120.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CQ10",
+              "morningstar_name": "海通亚洲总收益债券基金 H类 人民币对冲",
+              "isin": "HK0000716669",
+              "share_currency": "CNY",
+              "report_class_name": "H类（人民币对冲）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 7971,
+              "method": "后续报告比较列直接披露",
+              "source_page": 62,
+              "source_url": "https://ccb.com/chn/attachDir/2026/04/2026043017393043120.pdf",
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CQ0Z",
+              "morningstar_name": "海通亚洲总收益债券基金 H类 美元",
+              "isin": "HK0000716677",
+              "share_currency": "USD",
+              "report_class_name": "H类（美元）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 60,
+              "method": "后续报告比较列直接披露",
+              "source_page": 62,
+              "source_url": "https://ccb.com/chn/attachDir/2026/04/2026043017393043120.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2025-12-31",
+          "trading_total_net_assets_native": 14051170,
+          "trading_asset_currency": "USD"
+        },
+        {
+          "period_key": "2025年报",
+          "period_end": "2025-12-31",
+          "report_title": "海通亚洲总收益债券基金报告及财务报表 2025-12-31",
+          "report_url": "https://ccb.com/chn/attachDir/2026/04/2026043017393043120.pdf",
+          "total_net_assets_native": 608237656,
+          "currency": "USD",
+          "total_source_page": 10,
+          "basis": "会计净资产口径",
+          "original_report_obtained": true,
+          "status": "原报告已取得",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CQ0V",
+              "morningstar_name": "海通亚洲总收益债券基金 H 人民币",
+              "isin": "HK0000504206",
+              "share_currency": "CNY",
+              "report_class_name": "H类（人民币）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 299001723,
+              "method": "财报直接披露",
+              "source_page": 62,
+              "units": null,
+              "nav": null,
+              "candidate_assets_native": null,
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CQ10",
+              "morningstar_name": "海通亚洲总收益债券基金 H类 人民币对冲",
+              "isin": "HK0000716669",
+              "share_currency": "CNY",
+              "report_class_name": "H类（人民币对冲）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 141831574,
+              "method": "财报直接披露",
+              "source_page": 62,
+              "units": null,
+              "nav": null,
+              "candidate_assets_native": null,
+              "notes": ""
+            },
+            {
+              "sec_id": "F00001CQ0Z",
+              "morningstar_name": "海通亚洲总收益债券基金 H类 美元",
+              "isin": "HK0000716677",
+              "share_currency": "USD",
+              "report_class_name": "H类（美元）收益分配份额",
+              "asset_currency": "USD",
+              "net_assets_native": 0,
+              "method": "财报明确零余额",
+              "source_page": 62,
+              "units": null,
+              "nav": null,
+              "candidate_assets_native": null,
+              "notes": ""
+            }
+          ],
+          "all_classes_reconciliation": {
+            "sum": 608237656,
+            "reported_total": 608237656,
+            "difference": 0,
+            "currency": "USD",
+            "status": "业绩表现记录全部类别精确勾稽"
+          },
+          "notes": "财报统一USD列示各类别净资产，份额计价币种另列。2025年度原文在部分公告平台误标2026年年度报告，采用封面真实截止日。",
+          "target_year": 2025,
+          "target_period": "2025",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年"
+        }
+      ]
+    },
+    {
+      "fund_id": "FS0000D6WK",
+      "fund_name": "易方达（香港）中国股票股息基金",
+      "reports": [
+        {
+          "target_year": 2021,
+          "target_period": "2021",
+          "period_key": "2021年度",
+          "period_end": "2021-12-31",
+          "total_net_assets_native": 1089783567,
+          "currency": "HKD",
+          "total_source_page": 13,
+          "basis": "会计净资产口径",
+          "report_url": "https://www.efunds.com.hk/uploadfiles/file/20230428181835_7189.pdf",
+          "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/root/efund_equity_2022.pdf",
+          "report_title": "efund_equity_2022",
+          "status": "comparative_column_only",
+          "original_report_obtained": true,
+          "notes": "当前MRF清单仅M人民币累积类，2026-10-20首发，历史单类规模不适用，汇总贡献为0。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00002KKYJ",
+              "morningstar_name": "易方达（香港）中国股票股息基金 M RMB Acc",
+              "isin": "HK0001355012",
+              "share_currency": "CNH",
+              "report_class_name": "Class M RMB Accumulation",
+              "asset_currency": "HKD",
+              "net_assets_native": null,
+              "method": "截至报告期尚未发行",
+              "source_page": 13,
+              "source_url": "https://www.efunds.com.hk/uploadfiles/file/20230428181835_7189.pdf",
+              "notes": "M人民币累积类2026-10-20发行，历史不适用。",
+              "applicable": false,
+              "not_issued": true,
+              "status": "报告期未发行",
+              "status_evidence_url": "https://www.efunds.com.hk/uploadfiles/file/20230428181835_7189.pdf",
+              "status_evidence_pdf_page": 13
+            }
+          ],
+          "actual_source_report_period_end": "2022-12-31"
+        },
+        {
+          "target_year": 2022,
+          "target_period": "2022",
+          "period_key": "2022年度",
+          "period_end": "2022-12-31",
+          "total_net_assets_native": 628275060,
+          "currency": "HKD",
+          "total_source_page": 13,
+          "basis": "会计净资产口径",
+          "report_url": "https://www.efunds.com.hk/uploadfiles/file/20230428181835_7189.pdf",
+          "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/root/efund_equity_2022.pdf",
+          "report_title": "efund_equity_2022",
+          "status": "已完成提取",
+          "original_report_obtained": true,
+          "notes": "当前MRF清单仅M人民币累积类，2026-10-20首发，历史单类规模不适用，汇总贡献为0。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00002KKYJ",
+              "morningstar_name": "易方达（香港）中国股票股息基金 M RMB Acc",
+              "isin": "HK0001355012",
+              "share_currency": "CNH",
+              "report_class_name": "Class M RMB Accumulation",
+              "asset_currency": "HKD",
+              "net_assets_native": null,
+              "method": "截至报告期尚未发行",
+              "source_page": 13,
+              "source_url": "https://www.efunds.com.hk/uploadfiles/file/20230428181835_7189.pdf",
+              "notes": "M人民币累积类2026-10-20发行，历史不适用。",
+              "applicable": false,
+              "not_issued": true,
+              "status": "报告期未发行",
+              "status_evidence_url": "https://www.efunds.com.hk/uploadfiles/file/20230428181835_7189.pdf",
+              "status_evidence_pdf_page": 13
+            }
+          ],
+          "actual_source_report_period_end": "2022-12-31"
+        },
+        {
+          "target_year": 2023,
+          "target_period": "2023",
+          "period_key": "2023年度",
+          "period_end": "2023-12-31",
+          "total_net_assets_native": 388971531,
+          "currency": "HKD",
+          "total_source_page": 12,
+          "basis": "会计净资产口径",
+          "report_url": "https://www.efunds.com.hk/uploadfiles/files/2026_04_30/cr2Cyp9T18o.pdf",
+          "report_file": "work/official_sources/root/efund11_annual.pdf",
+          "report_title": "E Fund (HK) China Equity Dividend Fund Annual Report 2025",
+          "status": "comparative_column_only",
+          "original_report_obtained": true,
+          "notes": "当前MRF清单仅M人民币累积类，2026-10-20首发，历史单类规模不适用，汇总贡献为0。2023期末母基金净资产采用2025年报变动表所列2024-01-01期初结转余额388,971,531港元，期初余额对应上年度结转，已明确标记取数方式。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00002KKYJ",
+              "morningstar_name": "易方达（香港）中国股票股息基金 M RMB Acc",
+              "isin": "HK0001355012",
+              "share_currency": "CNH",
+              "report_class_name": "Class M RMB Accumulation",
+              "asset_currency": "HKD",
+              "net_assets_native": null,
+              "method": "截至报告期尚未发行",
+              "source_page": 12,
+              "source_url": "https://www.efunds.com.hk/uploadfiles/files/2026_04_30/cr2Cyp9T18o.pdf",
+              "notes": "M人民币累积类2026-10-20发行，历史不适用。",
+              "applicable": false,
+              "not_issued": true,
+              "status": "报告期未发行",
+              "status_evidence_url": "https://www.efunds.com.hk/uploadfiles/files/2026_04_30/cr2Cyp9T18o.pdf",
+              "status_evidence_pdf_page": 12
+            }
+          ],
+          "actual_source_report_period_end": "2025-12-31",
+          "source_notes": "后续报告期初结转余额。2025年报PDF53明确列2023-12-31历史类别记录，使用交易估值口径，与会计结转金额差71,493港元，本表保持会计基准。"
+        },
+        {
+          "target_year": 2024,
+          "target_period": "2024",
+          "period_key": "2024年度",
+          "period_end": "2024-12-31",
+          "total_net_assets_native": 285652233,
+          "currency": "HKD",
+          "total_source_page": 8,
+          "basis": "会计净资产口径",
+          "report_url": "https://www.efunds.com.hk/uploadfiles/files/2026_04_30/cr2Cyp9T18o.pdf",
+          "report_file": "work/official_sources/root/efund11_annual.pdf",
+          "report_title": "E Fund (HK) China Equity Dividend Fund Annual Report 2025",
+          "status": "comparative_column_only",
+          "original_report_obtained": true,
+          "notes": "当前MRF清单仅M人民币累积类，2026-10-20首发，历史单类规模不适用，汇总贡献为0。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00002KKYJ",
+              "morningstar_name": "易方达（香港）中国股票股息基金 M RMB Acc",
+              "isin": "HK0001355012",
+              "share_currency": "CNH",
+              "report_class_name": "Class M RMB Accumulation",
+              "asset_currency": "HKD",
+              "net_assets_native": null,
+              "method": "截至报告期尚未发行",
+              "source_page": 8,
+              "source_url": "https://www.efunds.com.hk/uploadfiles/files/2026_04_30/cr2Cyp9T18o.pdf",
+              "notes": "M人民币累积类2026-10-20发行，历史不适用。",
+              "applicable": false,
+              "not_issued": true,
+              "status": "报告期未发行",
+              "status_evidence_url": "https://www.efunds.com.hk/uploadfiles/files/2026_04_30/cr2Cyp9T18o.pdf",
+              "status_evidence_pdf_page": 8
+            }
+          ],
+          "actual_source_report_period_end": "2025-12-31"
+        },
+        {
+          "period_key": "2025年报",
+          "period_end": "2025-12-31",
+          "report_title": "E Fund (HK) China Equity Dividend Fund 2025年报",
+          "report_url": "https://www.efunds.com.hk/uploadfiles/files/2026_04_30/cr2Cyp9T18o.pdf",
+          "total_net_assets_native": 415301791,
+          "currency": "HKD",
+          "total_source_page": 8,
+          "basis": "会计净资产口径",
+          "original_report_obtained": true,
+          "status": "原报告已取得",
+          "mrf_classes": [
+            {
+              "sec_id": "F00002KKYJ",
+              "morningstar_name": "易方达（香港）中国股票股息基金 M RMB Acc",
+              "isin": "HK0001355012",
+              "share_currency": "CNH",
+              "report_class_name": "Class M RMB Accumulation",
+              "asset_currency": "HKD",
+              "net_assets_native": null,
+              "method": "截至报告期尚未发行",
+              "source_page": "全份额表；晨星份额成立日",
+              "units": null,
+              "nav": null,
+              "candidate_assets_native": null,
+              "notes": "晨星当前MRF类别成立日为2026-10-20。两份报告列出的期末类别不含M；按报告期尚未发行列示0。",
+              "applicable": false,
+              "not_issued": true,
+              "status": "报告期未发行"
+            }
+          ],
+          "notes": "以当前MRF清单回溯，M份额在两个报告期后成立。",
+          "target_year": 2025,
+          "target_period": "2025",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年"
+        }
+      ]
+    },
+    {
+      "fund_id": "FS0000D4JG",
+      "fund_name": "瑞银（香港）中国机会股票基金（美元）",
+      "reports": [
+        {
+          "target_year": 2021,
+          "target_period": "2021",
+          "period_key": "2021年度",
+          "period_end": "2021-12-31",
+          "total_net_assets_native": 61911402,
+          "currency": "USD",
+          "total_source_page": 11,
+          "basis": "会计净资产口径",
+          "report_url": "https://cdn-thweb.tianhongjijin.com.cn/fundnotice/瑞银（香港）基金系列2022年年度报告.pdf",
+          "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/root/ubs_2022_candidate.pdf",
+          "report_title": "ubs_2022_candidate",
+          "status": "comparative_column_only",
+          "original_report_obtained": true,
+          "notes": "采用会计净资产。2021年M人民币类交易资产为99,786美元，会计资产为99,781美元，本表采用后者。",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CIBO",
+              "morningstar_name": "瑞银(香港)中国机会股票基金(美元) M 类人民币-acc",
+              "isin": "HK0000755477",
+              "share_currency": "CNH",
+              "report_class_name": "M类人民币-acc",
+              "asset_currency": "USD",
+              "net_assets_native": 99781,
+              "method": "后续报告比较列直接披露",
+              "source_page": 34,
+              "source_url": "https://cdn-thweb.tianhongjijin.com.cn/fundnotice/瑞银（香港）基金系列2022年年度报告.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2022-12-31"
+        },
+        {
+          "target_year": 2022,
+          "target_period": "2022",
+          "period_key": "2022年度",
+          "period_end": "2022-12-31",
+          "total_net_assets_native": 46909652,
+          "currency": "USD",
+          "total_source_page": 11,
+          "basis": "会计净资产口径",
+          "report_url": "https://cdn-thweb.tianhongjijin.com.cn/fundnotice/瑞银（香港）基金系列2022年年度报告.pdf",
+          "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/root/ubs_2022_candidate.pdf",
+          "report_title": "ubs_2022_candidate",
+          "status": "已完成提取",
+          "original_report_obtained": true,
+          "notes": "",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CIBO",
+              "morningstar_name": "瑞银(香港)中国机会股票基金(美元) M 类人民币-acc",
+              "isin": "HK0000755477",
+              "share_currency": "CNH",
+              "report_class_name": "M类人民币-acc",
+              "asset_currency": "USD",
+              "net_assets_native": 79544,
+              "method": "财报直接披露",
+              "source_page": 33,
+              "source_url": "https://cdn-thweb.tianhongjijin.com.cn/fundnotice/瑞银（香港）基金系列2022年年度报告.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2022-12-31"
+        },
+        {
+          "target_year": 2023,
+          "target_period": "2023",
+          "period_key": "2023年度",
+          "period_end": "2023-12-31",
+          "total_net_assets_native": 42439651,
+          "currency": "USD",
+          "total_source_page": 13,
+          "basis": "会计净资产口径",
+          "report_url": "https://pdf.dfcfw.com/pdf/H2_AN202404301632048624_1.pdf",
+          "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/root/ubs_2023.pdf",
+          "report_title": "ubs_2023",
+          "status": "已完成提取",
+          "original_report_obtained": true,
+          "notes": "",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CIBO",
+              "morningstar_name": "瑞银(香港)中国机会股票基金(美元) M 类人民币-acc",
+              "isin": "HK0000755477",
+              "share_currency": "CNH",
+              "report_class_name": "M类人民币-acc",
+              "asset_currency": "USD",
+              "net_assets_native": 55856,
+              "method": "财报直接披露",
+              "source_page": 37,
+              "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202404301632048624_1.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2023-12-31"
+        },
+        {
+          "target_year": 2024,
+          "target_period": "2024",
+          "period_key": "2024年度",
+          "period_end": "2024-12-31",
+          "total_net_assets_native": 45284459,
+          "currency": "USD",
+          "total_source_page": 13,
+          "basis": "会计净资产口径",
+          "report_url": "https://pdf.dfcfw.com/pdf/H2_AN202504301664928884_1.pdf",
+          "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/root/ubs_2024.pdf",
+          "report_title": "ubs_2024",
+          "status": "已完成提取",
+          "original_report_obtained": true,
+          "notes": "",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CIBO",
+              "morningstar_name": "瑞银(香港)中国机会股票基金(美元) M 类人民币-acc",
+              "isin": "HK0000755477",
+              "share_currency": "CNH",
+              "report_class_name": "M类人民币-acc",
+              "asset_currency": "USD",
+              "net_assets_native": 83966,
+              "method": "财报直接披露",
+              "source_page": 38,
+              "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202504301664928884_1.pdf",
+              "notes": ""
+            }
+          ],
+          "actual_source_report_period_end": "2024-12-31"
+        },
+        {
+          "period_key": "2025年报",
+          "period_end": "2025-12-31",
+          "report_title": "瑞银（香港）基金系列中国机会股票基金（美元）2025年度报告及经审计财务报表",
+          "report_url": "https://cdn-thweb.tianhongjijin.com.cn/fundnotice/瑞银（香港）中国机会股票基金（美元）2025年年度报告.pdf",
+          "total_net_assets_native": 56310798,
+          "currency": "USD",
+          "total_source_page": 11,
+          "basis": "会计净资产口径",
+          "original_report_obtained": true,
+          "status": "原报告已取得",
+          "mrf_classes": [
+            {
+              "sec_id": "F00001CIBO",
+              "morningstar_name": "瑞银(香港)中国机会股票基金(美元) M 类人民币-acc",
+              "isin": "HK0000755477",
+              "share_currency": "CNH",
+              "report_class_name": "M类人民币-acc",
+              "asset_currency": "USD",
+              "net_assets_native": 193906,
+              "method": "财报直接披露",
+              "source_page": 36,
+              "units": 15014.46,
+              "nav": 12.915,
+              "candidate_assets_native": null,
+              "notes": ""
+            }
+          ],
+          "all_classes_reconciliation": {
+            "sum": 56310798,
+            "reported_total": 56310798,
+            "difference": 0,
+            "currency": "USD",
+            "status": "年报附注9全部4类别精确勾稽"
+          },
+          "target_year": 2025,
+          "target_period": "2025",
+          "selection_reason": "当年实际财报期末最晚，按实际日期归年"
+        }
+      ]
+    }
+  ]
+}

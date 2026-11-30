@@ -1,0 +1,32 @@
+0.1241	0.0983	GAOTENG ASIAN INCOME FUND
+0.1378	0.0962	(A sub-fund of GaoTeng WeFund)
+0.1665	0.0962	ADMINISTRATION AND MANAGEMENT
+0.2077	0.0985	MANAGER
+0.2234	0.0984	GaoTeng Global Asset Management Limited
+0.2389	0.0964	Unit 2105-07, 21/F Man Yee Building
+0.2515	0.0985	68 Des Voeux Road Central
+0.2676	0.0960	Central, Hong Kong
+0.2962	0.0942	DIRECTORS OF THE MANAGER
+0.3108	0.0943	Wanying Bi
+0.3249	0.0943	Yu Li
+0.3850	0.0964	SOLICITORS TO THE MANAGER
+0.4001	0.0940	Deacons
+0.4154	0.0922	5/F, Alexandra House
+0.4287	0.0941	18 Chater Road
+0.4447	0.0940	Central, Hong Kong
+0.2111	0.4861	TRUSTEE, REGISTRAR AND TRANSFER AGENT
+0.2260	0.4840	ICBC (Asia) Trustee Company Limited
+0.2411	0.4863	33/F, ICBC Tower
+0.2545	0.4843	3 Garden Road
+0.2700	0.4843	Central, Hong Kong
+0.2982	0.4842	CUSTODIAN
+0.3144	0.4820	Industrial and Commercial Bank of China (Asia) Limited
+0.3301	0.4842	33/F, ICBC Tower
+0.3435	0.4822	3 Garden Road
+0.3588	0.4838	Central, Hong Kong
+0.3872	0.4822	AUDITOR
+0.4012	0.4840	Ernst & Young
+0.4169	0.4822	27/F, One Taikoo Place
+0.4313	0.4819	979 King's Road
+0.4481	0.4822	Quarry Bay, Hong Kong
+0.9028	0.4654	- 1 -

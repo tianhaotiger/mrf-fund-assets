@@ -1,0 +1,64 @@
+0.8350	0.0842	E FUND (HK) CHINA EQUITY DIVIDEND FUND
+0.8241	0.1016	(A Sub-Fund of E Fund Selection Investment Series)
+0.8801	0.1807	Year ended 31 December 2025
+0.7456	0.2505	Note
+0.9186	0.3039	At 1 January 2024
+0.9142	0.3203	Subscription of units
+0.9157	0.3326	Redemption of units
+0.9251	0.3491	Net redemption
+0.8815	0.3676	Increase in net assets attributable to
+0.8888	0.3819	unitholders during the year
+0.8685	0.4106	At 31 December 2024 and 1 January 2025
+0.9142	0.4456	Subscription of units
+0.9150	0.4600	Redemption of units
+0.8953	0.4743	Net subscription/(redemption)
+0.8808	0.4949	Increase in net assets attributable to
+0.8881	0.5092	unitholders during the year
+0.9113	0.5380	At 31 December 2025
+0.9179	0.6057	At 1 January 2024
+0.9142	0.6201	Subscription of units
+0.9135	0.6366	Redemption of units
+0.8677	0.6653	At 31 December 2024 and 1 January 2025
+0.9135	0.6961	Subscription of units
+0.9135	0.7146	Redemption of units
+0.9106	0.7433	At 31 December 2025
+0.6286	0.5708	Unit
+0.6410	0.6961	96,266.01
+0.6453	0.7125	(188,257.10)
+0.6416	0.7393	228.823.42
+0.5116	0.2197	Class A
+0.5269	0.2361	(accumulation)
+0.5087	0.2505	(HKD)
+0.5058	0.2669	HKD
+0.5024	0.5693	Unit
+0.5196	0.6653	944,040.77
+0.5218	0.6940	1,089,745.91
+0.5233	0.7125	(1,054,565.10)
+0.5174	0.7433	979.221.58
+0.5145	0.9055	- 8 -
+0.3823	0.2669	HKD
+0.3786	0.5708	Unit
+0.4004	0.6653	1,580,241.44
+0.3975	0.6940	1,256,748.72
+0.3975	0.7075	(1,186,539.25)_
+0.3975	0.7433	1,650,450.91
+0.2580	0.2197	Class l
+0.2696	0.2361	(distribution)
+0.2565	0.2505	(HKD)
+0.2544	0.2649	HKD
+0.2667	0.2998	1,547,001
+0.2631	0.3326	(482,580)
+0.2631	0.3491	(482,580)
+0.2594	0.3799	18,328
+0.2660	0.4107	1,082,749
+0.2594	0.5047	391,704ł
+0.2624	0.5380	1,474,453
+0.2500	0.5708	Unit
+0.2653	0.6016	15.195.07
+0.2623	0.6312	(4,754.48)
+0.2645	0.6653	10,440.59
+0.2616	0.7433	10,440.59
+0.1214	0.5708	Unit
+0.1374	0.6016	22,350.86
+0.1366	0.6653	22,350.86
+0.1366	0.7125	(22,350.86)

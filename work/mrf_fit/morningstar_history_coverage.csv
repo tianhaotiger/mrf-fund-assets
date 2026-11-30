@@ -1,0 +1,186 @@
+sec_id,fund_id,fund_name,name,status,status_raw,currency,inception_date,share_observations,first_share_date,last_share_date,share_observations_since_2024,fund_observations,first_fund_date,last_fund_date,duplicate_dates,source_url
+F00001R5VL,FS0000CQAY,百达策略收益基金,瑞士百达策略收益M每月派息人民币,存续,Active,CNH,2025-07-04,16,2025-07-31,2026-10-31,16,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001R5VL/sizes
+F00001R5VK,FS0000CQAY,百达策略收益基金,百达香港 - 瑞士百达策略收益 HM dm RMB,存续,Active,CNH,2025-07-04,16,2025-07-31,2026-10-31,16,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001R5VK/sizes
+F00001MIEZ,FS0000CQAY,百达策略收益基金,百达香港 - 瑞士百达策略收益 M RMB,存续,Active,CNH,2025-01-16,21,2025-01-31,2026-09-30,21,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001MIEZ/sizes
+F000014WSE,FS0000CQAY,百达策略收益基金,百达香港-瑞士百达策略收益 M美元,存续,Active,USD,2024-06-07,28,2024-06-30,2026-09-30,28,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WSE/sizes
+F000015ISE,FS0000CQAY,百达策略收益基金,百达香港-瑞士百达策略收益-HM 人民币,存续,Active,CNH,2020-07-28,76,2020-07-31,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000015ISE/sizes
+F00001TIKK,FSGBR06FMW,摩根亚洲股票高息基金,摩根亚洲股票高息 - PRC人民币对冲份额(累计),存续,Active,CNH,2026-04-13,7,2026-04-30,2026-10-31,7,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001TIKK/sizes
+F00001TIKR,FSGBR06FMW,摩根亚洲股票高息基金,摩根亚洲股票高息 - PRC美元份额(每月派息),存续,Active,USD,2026-04-13,7,2026-04-30,2026-10-31,7,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001TIKR/sizes
+F00001TIKP,FSGBR06FMW,摩根亚洲股票高息基金,摩根亚洲股票高息基金 PRC (MTH) - RMB,存续,Active,CNH,2026-04-13,7,2026-04-30,2026-10-31,7,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001TIKP/sizes
+F00001TIKM,FSGBR06FMW,摩根亚洲股票高息基金,摩根亚洲股票高息基金 PRC (MTH) - RMB (hedged),存续,Active,CNH,2026-04-13,7,2026-04-30,2026-10-31,7,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001TIKM/sizes
+F00001TIKO,FSGBR06FMW,摩根亚洲股票高息基金,摩根亚洲股票高息基金 PRC (acc) - RMB,存续,Active,CNH,2026-04-13,7,2026-04-30,2026-10-31,7,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001TIKO/sizes
+F00001TIKQ,FSGBR06FMW,摩根亚洲股票高息基金,摩根亚洲股票高息基金 PRC (acc) - USD,存续,Active,USD,2026-04-13,7,2026-04-30,2026-10-31,7,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001TIKQ/sizes
+F00002JJE0,FSGBR06FMW,摩根亚洲股票高息基金,摩根亚洲股票高息－PRC人民币对冲份额(icn月派),存续,Active,CNH,2026-06-15,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00002JJE0/sizes
+F0000125UB,FS00008Z98,摩根亚洲股息基金,JF 亚洲焦点基金 (PRC) acc USD,存续,Active,USD,2019-01-24,92,2019-03-31,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000125UB/sizes
+F0000125UA,FS00008Z98,摩根亚洲股息基金,JF 亚洲焦点基金 (PRC) mth RMB,存续,Active,CNH,2019-01-24,92,2019-03-31,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000125UA/sizes
+F0000125U9,FS00008Z98,摩根亚洲股息基金,摩根亚洲股息-PRC人民币份额（累计）,存续,Active,CNH,2019-01-24,92,2019-03-31,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000125U9/sizes
+F0000125UE,FS00008Z98,摩根亚洲股息基金,摩根亚洲股息-PRC人民币对冲份额（每月派息）,存续,Active,CNH,2019-01-24,92,2019-03-31,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000125UE/sizes
+F0000125UD,FS00008Z98,摩根亚洲股息基金,摩根亚洲股息-PRC人民币对冲份额（累计）,存续,Active,CNH,2019-01-24,92,2019-03-31,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000125UD/sizes
+F000026E19,FS00008Z98,摩根亚洲股息基金,摩根亚洲股息PRC (icn) - RMB (hedged),存续,Active,CNH,2026-04-22,7,2026-04-30,2026-10-31,7,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000026E19/sizes
+F0000125UC,FS00008Z98,摩根亚洲股息基金,摩根亚洲股息PRC美元份额（每月派息）,存续,Active,USD,2019-01-24,92,2019-03-31,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000125UC/sizes
+F00001NPED,FSUSA0BGJK,施罗德亚洲高息股债基金,施罗德亚洲高息股债基金 M Accumulation RMB,存续,Active,CNY,2024-11-25,24,2024-11-30,2026-10-31,24,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001NPED/sizes
+F00001NPEC,FSUSA0BGJK,施罗德亚洲高息股债基金,施罗德亚洲高息股债基金M类别(人民币对冲派息),存续,Active,CNY,2024-11-25,24,2024-11-30,2026-10-31,24,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001NPEC/sizes
+F00000ZCSJ,FSUSA0BGJK,施罗德亚洲高息股债基金,施罗德亚洲高息股债基金M类别(人民币对冲累积),存续,Active,CNH,2015-12-18,96,2018-10-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00000ZCSJ/sizes
+F00001NPEE,FSUSA0BGJK,施罗德亚洲高息股债基金,施罗德亚洲高息股债基金M类别(人民币派息),存续,Active,CNY,2024-11-25,24,2024-11-30,2026-10-31,24,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001NPEE/sizes
+F00000WR74,FSGBR06GP7,摩根亚洲总收益债券基金,摩根亚洲总收益债券 PRC USD Acc,存续,Active,USD,2016-01-11,114,2017-05-31,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00000WR74/sizes
+F00000WR73,FSGBR06GP7,摩根亚洲总收益债券基金,摩根亚洲总收益债券PRC人民币对冲份额（每月派息）现金红利,存续,Active,CNH,2016-01-11,114,2017-05-31,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00000WR73/sizes
+F00000WR72,FSGBR06GP7,摩根亚洲总收益债券基金,摩根亚洲总收益债券PRC人民币对冲份额（累计）,存续,Active,CNH,2016-01-11,114,2017-05-31,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00000WR72/sizes
+F00000WR75,FSGBR06GP7,摩根亚洲总收益债券基金,摩根亚洲总收益债券PRC美元份额（每月派息）,存续,Active,USD,2016-01-11,114,2017-05-31,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00000WR75/sizes
+F00001NPF0,FSGBR06GP7,摩根亚洲总收益债券基金,摩根亚洲总收益债券基金 (PRC) (acc) - RMB,存续,Active,CNH,2024-10-31,22,2024-12-31,2026-09-30,22,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001NPF0/sizes
+F00001NPF1,FSGBR06GP7,摩根亚洲总收益债券基金,摩根亚洲总收益债券基金 (PRC) (mth) - RMB,存续,Active,CNH,2024-10-31,22,2024-12-31,2026-09-30,22,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001NPF1/sizes
+F000026E1A,FSGBR06GP7,摩根亚洲总收益债券基金,摩根亚洲总收益债券基金－PRC 人民币对冲份额(icn 月派),存续,Active,CNH,2026-04-22,7,2026-04-30,2026-10-31,7,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000026E1A/sizes
+F0000186X9,FS0000D17Z,易方达（香港）精选债券基金,易方达(香港)精选债券人民币M,存续,Active,CNH,2021-05-17,2,2026-01-31,2026-02-28,2,44,2023-01-31,2026-08-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000186X9/sizes
+F0000186XA,FS0000D17Z,易方达（香港）精选债券基金,易方达(香港)精选债券对冲人民币M,存续,Active,CNH,2021-05-17,2,2026-01-31,2026-02-28,2,44,2023-01-31,2026-08-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000186XA/sizes
+F0000186XB,FS0000D17Z,易方达（香港）精选债券基金,易方达(香港)精选债券美元M,存续,Active,USD,2021-05-17,2,2026-01-31,2026-02-28,2,44,2023-01-31,2026-08-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000186XB/sizes
+F000013F3B,FSGBR06FME,摩根国际债券基金,摩根国际债券 USD Accumulation,存续,Active,USD,2019-01-23,91,2019-04-30,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000013F3B/sizes
+F000013F3A,FSGBR06FME,摩根国际债券基金,摩根国际债券PRC人民币份额（每月派息）,存续,Active,CNH,2019-01-23,91,2019-04-30,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000013F3A/sizes
+F000013F39,FSGBR06FME,摩根国际债券基金,摩根国际债券PRC人民币份额（累积）,存续,Active,CNH,2019-01-23,91,2019-04-30,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000013F39/sizes
+F000013F3D,FSGBR06FME,摩根国际债券基金,摩根国际债券PRC人民币对冲份额（累计）,存续,Active,CNH,2019-01-23,91,2019-04-30,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000013F3D/sizes
+F000013F3C,FSGBR06FME,摩根国际债券基金,摩根国际债券PRC美元份额（每月派息）,存续,Active,USD,2019-01-23,91,2019-04-30,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000013F3C/sizes
+F000013F3E,FSGBR06FME,摩根国际债券基金,摩根国际债券人民币对冲派息,存续,Active,CNH,2019-01-23,91,2019-04-30,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000013F3E/sizes
+F000026E1B,FSGBR06FME,摩根国际债券基金,摩根国际债券－PRC 人民币对冲份额(icn 月派),存续,Active,CNH,2026-04-22,7,2026-04-30,2026-10-31,7,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000026E1B/sizes
+F00001MFTQ,FS00009SFB,东亚联丰环球股票基金,东亚联丰环球股票基金 Class R(2) USD Acc,存续,Active,USD,2025-01-06,0,,,0,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001MFTQ/sizes
+F00001MFTR,FS00009SFB,东亚联丰环球股票基金,东亚联丰环球股票基金 Class R(3) RMB Acc,存续,Active,CNH,2024-11-19,0,,,0,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001MFTR/sizes
+F000014JRY,FSUSA08BCR,摩根太平洋科技基金,摩根太平洋科技人民币累计,存续,Active,CNH,2020-02-24,80,2020-02-29,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014JRY/sizes
+F000014JRX,FSUSA08BCR,摩根太平洋科技基金,摩根太平洋科技基金(PRC) (acc) - RMBH,存续,Active,CNH,2020-02-24,80,2020-02-29,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014JRX/sizes
+F000014JRZ,FSUSA08BCR,摩根太平洋科技基金,摩根太平洋科技基金(PRC) (acc) - USD,存续,Active,USD,2020-02-24,80,2020-02-29,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014JRZ/sizes
+F0000288VG,FS0000HK4V,华夏精选人民币投资级别收益基金,华夏精选基金-华夏精选人民币投资级别收益基金 RA RMB Acc,存续,Active,CNY,2026-05-11,0,,,0,28,2024-06-30,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F0000288VG/sizes
+F0000288VH,FS0000HK4V,华夏精选人民币投资级别收益基金,华夏精选基金-华夏精选人民币投资级别收益基金 RA USD AccH,存续,Active,USD,2026-05-11,0,,,0,28,2024-06-30,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F0000288VH/sizes
+F0000288VA,FS0000HK4V,华夏精选人民币投资级别收益基金,华夏精选基金-华夏精选人民币投资级别收益基金 RI RMB Acc,存续,Active,CNY,2026-05-11,0,,,0,28,2024-06-30,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F0000288VA/sizes
+F0000288VF,FS0000HK4V,华夏精选人民币投资级别收益基金,华夏精选基金-华夏精选人民币投资级别收益基金RA类美元基金份额(累积),存续,Active,USD,2026-06-04,0,,,0,28,2024-06-30,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F0000288VF/sizes
+F0000156J0,FS0000CIIX,惠理高息股票基金,惠理高息股票基金 P RMB Acc,存续,Active,CNY,2020-05-06,12,2024-12-31,2025-11-30,12,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000156J0/sizes
+F0000156J2,FS0000CIIX,惠理高息股票基金,惠理高息股票基金 P RMB Hedged Acc,存续,Active,CNY,2020-05-06,12,2024-12-31,2025-11-30,12,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000156J2/sizes
+F000015CDG,FS0000CIIX,惠理高息股票基金,惠理高息股票基金 P USD Acc,存续,Active,USD,2024-09-27,12,2024-12-31,2025-11-30,12,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000015CDG/sizes
+F0000156J1,FS0000CIIX,惠理高息股票基金,惠理高息股票基金-P每月派息人民币,存续,Active,CNY,2020-05-06,12,2024-12-31,2025-11-30,12,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000156J1/sizes
+F0000156J3,FS0000CIIX,惠理高息股票基金,惠理高息股票基金-P每月派息人民币对冲,存续,Active,CNY,2020-05-06,12,2024-12-31,2025-11-30,12,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000156J3/sizes
+F000014WN7,FS0000DDWQ,汇丰亚洲债券基金,汇丰亚洲债券基金 BM3H类-加元,当前存续待核,,CAD,2020-05-11,0,,,0,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WN7/sizes
+F000014WMX,FS0000DDWQ,汇丰亚洲债券基金,汇丰亚洲债券基金 BM3H类-欧元,当前存续待核,,EUR,2020-05-11,0,,,0,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WMX/sizes
+F000014WN3,FS0000DDWQ,汇丰亚洲债券基金,汇丰亚洲债券基金-人民币对冲-每月派息,存续,Active,CNH,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WN3/sizes
+F000014WN1,FS0000DDWQ,汇丰亚洲债券基金,汇丰亚洲债券基金-人民币对冲-累计,存续,Active,CNH,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WN1/sizes
+F000014WN2,FS0000DDWQ,汇丰亚洲债券基金,汇丰亚洲债券基金-人民币非对冲-每月派息,存续,Active,CNH,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WN2/sizes
+F000014WN0,FS0000DDWQ,汇丰亚洲债券基金,汇丰亚洲债券基金-人民币非对冲-累计,存续,Active,CNH,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WN0/sizes
+F000014WN5,FS0000DDWQ,汇丰亚洲债券基金,汇丰亚洲债券基金-港元-每月派息,存续,Active,HKD,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WN5/sizes
+F000014WN4,FS0000DDWQ,汇丰亚洲债券基金,汇丰亚洲债券基金-港元-累计,存续,Active,HKD,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WN4/sizes
+F000014WN6,FS0000DDWQ,汇丰亚洲债券基金,汇丰亚洲债券基金-澳元对冲-每月派息,存续,Active,AUD,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WN6/sizes
+F000014WMZ,FS0000DDWQ,汇丰亚洲债券基金,汇丰亚洲债券基金-美元-每月派息,存续,Active,USD,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WMZ/sizes
+F000014WMY,FS0000DDWQ,汇丰亚洲债券基金,汇丰亚洲债券基金-美元-累计,存续,Active,USD,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WMY/sizes
+F00001CRM9,FS0000E6PF,华夏精选固定收益配置基金,华夏精选固定收益配置基金 R RMB Acc,存续,Active,CNY,2022-04-22,0,,,0,84,2019-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CRM9/sizes
+F00001CRM6,FS0000E6PF,华夏精选固定收益配置基金,华夏精选固定收益配置基金 R RMB H Acc,存续,Active,CNY,2021-09-24,0,,,0,84,2019-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CRM6/sizes
+F00001CRM7,FS0000E6PF,华夏精选固定收益配置基金,华夏精选固定收益配置基金 R USD Acc,存续,Active,USD,2021-07-20,0,,,0,84,2019-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CRM7/sizes
+F000013MSK,FSUSA08DY0,惠理价值基金,惠理价值基金P类人民币对冲,存续,Active,CNY,2019-03-18,12,2024-12-31,2025-11-30,12,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000013MSK/sizes
+F00000WC1S,FSUSA08DY0,惠理价值基金,惠理价值基金P类人民币非对冲,存续,Active,CNY,2019-03-18,12,2024-12-31,2025-11-30,12,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00000WC1S/sizes
+F00001MFTU,FSUSA08DY0,惠理价值基金,惠理价值基金P类港元,存续,Active,HKD,2025-04-03,3,2025-09-30,2025-11-30,3,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001MFTU/sizes
+F000015CDH,FSUSA08DY0,惠理价值基金,惠理价值基金P类美元,存续,Active,USD,2022-02-08,12,2024-12-31,2025-11-30,12,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000015CDH/sizes
+F00002KFL5,FS0000DHNC,惠理亚洲股债收益基金,惠理亚洲股债收益基金 P MDis RMB,存续,Active,CNY,2026-09-30,0,,,0,108,2017-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00002KFL5/sizes
+F00002KFL6,FS0000DHNC,惠理亚洲股债收益基金,惠理亚洲股债收益基金 P MDis RMB Hedged,存续,Active,CNY,2026-09-30,0,,,0,108,2017-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00002KFL6/sizes
+F00002KFL4,FS0000DHNC,惠理亚洲股债收益基金,惠理亚洲股债收益基金P累积人民币对冲类别,存续,Active,CNY,2026-09-30,0,,,0,108,2017-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00002KFL4/sizes
+F00002KFL3,FS0000DHNC,惠理亚洲股债收益基金,惠理亚洲股债收益基金P累积人民币类别,存续,Active,CNY,2026-09-30,0,,,0,108,2017-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00002KFL3/sizes
+F000014XB8,FSHKG08AAC,摩根亚洲增长基金,摩根亚洲增长基金 acc RMB,存续,Active,CNH,2020-02-03,78,2020-04-30,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014XB8/sizes
+F000014XB7,FSHKG08AAC,摩根亚洲增长基金,摩根亚洲增长基金 acc RMB Hedged,存续,Active,CNH,2020-02-03,78,2020-04-30,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014XB7/sizes
+F000014XB9,FSHKG08AAC,摩根亚洲增长基金,摩根亚洲增长基金 acc USD,存续,Active,USD,2020-02-03,78,2020-04-30,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014XB9/sizes
+F00001CNML,FS0000E1M6,高腾亚洲收益基金,高腾亚洲收益基金 M CNH Inc H,存续,Active,CNH,2021-07-26,0,,,0,56,2022-03-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CNML/sizes
+F00001CNMO,FS0000E1M6,高腾亚洲收益基金,高腾亚洲收益基金 M USD Inc,存续,Active,USD,2021-08-12,0,,,0,56,2022-03-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CNMO/sizes
+F00001CNMK,FS0000E1M6,高腾亚洲收益基金,高腾亚洲收益基金M 类(人民币) – 派息,存续,Active,CNH,2021-07-26,0,,,0,56,2022-03-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CNMK/sizes
+F00001CNMJ,FS0000E1M6,高腾亚洲收益基金,高腾亚洲收益基金M 类(人民币) – 累积,存续,Active,CNH,2021-07-26,5,2022-03-31,2022-07-31,0,56,2022-03-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CNMJ/sizes
+F00001CNMM,FS0000E1M6,高腾亚洲收益基金,高腾亚洲收益基金M 类(人民币对冲) –累积,存续,Active,CNH,2021-07-26,5,2022-03-31,2022-07-31,0,56,2022-03-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CNMM/sizes
+F00001CNMN,FS0000E1M6,高腾亚洲收益基金,高腾亚洲收益基金M 类(美元) – 累积,存续,Active,USD,2021-08-12,3,2022-03-31,2022-05-31,0,56,2022-03-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CNMN/sizes
+F00001NPF2,FSGBR05GK2,摩根太平洋证券基金,摩根太平洋证券基金 (PRC) (acc) - RMB,存续,Active,CNH,2024-10-31,22,2024-12-31,2026-09-30,22,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001NPF2/sizes
+F00000WYPF,FSGBR05GK2,摩根太平洋证券基金,摩根太平洋证券基金 PRC(acc)-RMB H,存续,Active,CNH,2016-03-08,114,2017-05-31,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00000WYPF/sizes
+F00000WYPG,FSGBR05GK2,摩根太平洋证券基金,摩根太平洋证券基金 PRC(acc)-USD,存续,Active,USD,2016-03-08,112,2017-07-31,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00000WYPG/sizes
+F00000XG23,FS0000CMDU,中银香港全天候亚洲债券基金,中银香港全天候亚洲债券基金 A7 RMB H,存续,Active,CNY,2016-08-30,0,,,0,69,2021-01-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00000XG23/sizes
+F00001N8YS,FS0000CMDU,中银香港全天候亚洲债券基金,中银香港全天候亚洲债券基金 C3 RMB-H,存续,Active,CNY,2024-12-20,0,,,0,68,2021-01-31,2026-08-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001N8YS/sizes
+F00001N8YT,FS0000CMDU,中银香港全天候亚洲债券基金,中银香港全天候亚洲债券基金C4(人民币)类,存续,Active,CNY,2024-09-23,0,,,0,68,2021-01-31,2026-08-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001N8YT/sizes
+F000014WNH,FS0000DDWS,汇丰亚洲高收益债券基金,汇丰亚洲高收益债券基金 BM3H类-加元,当前存续待核,,CAD,2020-05-11,0,,,0,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WNH/sizes
+F000014WNI,FS0000DDWS,汇丰亚洲高收益债券基金,汇丰亚洲高收益债券基金 BM3H类-欧元,当前存续待核,,EUR,2020-05-11,0,,,0,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WNI/sizes
+F000014WND,FS0000DDWS,汇丰亚洲高收益债券基金,汇丰亚洲高收益债券基金-人民币对冲-每月派息,存续,Active,CNH,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WND/sizes
+F000014WNB,FS0000DDWS,汇丰亚洲高收益债券基金,汇丰亚洲高收益债券基金-人民币对冲-累计,存续,Active,CNH,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WNB/sizes
+F000014WNC,FS0000DDWS,汇丰亚洲高收益债券基金,汇丰亚洲高收益债券基金-人民币非对冲-每月派息,存续,Active,CNH,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WNC/sizes
+F000014WNA,FS0000DDWS,汇丰亚洲高收益债券基金,汇丰亚洲高收益债券基金-人民币非对冲-累计,存续,Active,CNH,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WNA/sizes
+F000014WNF,FS0000DDWS,汇丰亚洲高收益债券基金,汇丰亚洲高收益债券基金-港元-每月派息,存续,Active,HKD,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WNF/sizes
+F000014WNE,FS0000DDWS,汇丰亚洲高收益债券基金,汇丰亚洲高收益债券基金-港元-累计,存续,Active,HKD,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WNE/sizes
+F000014WNG,FS0000DDWS,汇丰亚洲高收益债券基金,汇丰亚洲高收益债券基金-澳元对冲-每月派息,存续,Active,AUD,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WNG/sizes
+F000014WN9,FS0000DDWS,汇丰亚洲高收益债券基金,汇丰亚洲高收益债券基金-美元-每月派息,存续,Active,USD,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WN9/sizes
+F000014WN8,FS0000DDWS,汇丰亚洲高收益债券基金,汇丰亚洲高收益债券基金-美元-累计,存续,Active,USD,2020-02-03,77,2020-05-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014WN8/sizes
+F00001LWDH,FS0000CGXP,南方东英精选美元债券基金,南方东英精选美元债券基金(M类人民币份额),存续,Active,CNY,2023-11-22,0,,,0,78,2020-01-31,2026-06-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001LWDH/sizes
+F00001CKG1,FSHKG05HDB,中银香港环球股票基金,中银香港环球股票基金 A RMB Acc,存续,Active,CNY,2015-06-29,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CKG1/sizes
+F00001T8JH,FSHKG05HDB,中银香港环球股票基金,中银香港环球股票基金A类 – 人民币(对冲),存续,Active,CNY,2025-12-18,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001T8JH/sizes
+F00001CQ0V,FS0000CK75,海通亚洲总收益债券基金,海通亚洲总收益债券基金 H 人民币,存续,Active,CNY,2019-08-22,7,2026-04-30,2026-10-31,7,93,2019-02-28,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CQ0V/sizes
+F00001CQ10,FS0000CK75,海通亚洲总收益债券基金,海通亚洲总收益债券基金 H类 人民币对冲,存续,Active,CNY,2021-03-30,7,2026-04-30,2026-10-31,7,93,2019-02-28,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CQ10/sizes
+F00001CQ0Z,FS0000CK75,海通亚洲总收益债券基金,海通亚洲总收益债券基金 H类 美元,存续,Active,USD,2021-07-02,0,,,0,93,2019-02-28,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CQ0Z/sizes
+F00000WS9W,FSHKG05H9Y,恒生指数基金,恒生指数基金M类人民币（对冲）份额,存续,Active,CNH,2018-07-30,28,2024-07-31,2026-10-31,28,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00000WS9W/sizes
+F00001MFGI,FS0000D18L,东亚联丰亚洲策略债券基金,东亚联丰亚洲策略债券基金 A RMB Acc,存续,Active,CNY,2024-08-01,0,,,0,115,2017-03-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001MFGI/sizes
+F00001CWQS,FS0000D18L,东亚联丰亚洲策略债券基金,东亚联丰亚洲策略债券基金A RMB H Acc,存续,Active,CNY,2021-11-01,0,,,0,116,2017-03-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CWQS/sizes
+F0000144BO,FS0000D067,汇丰亚洲高入息债券基金,汇丰亚洲高入息债券基金-人民币对冲-每月派息,存续,Active,CNH,2020-02-03,78,2020-04-30,2026-09-30,33,116,2017-02-28,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F0000144BO/sizes
+F000014VM0,FS0000D067,汇丰亚洲高入息债券基金,汇丰亚洲高入息债券基金-人民币对冲-累计,存续,Active,CNH,2020-02-03,78,2020-04-30,2026-09-30,33,116,2017-02-28,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014VM0/sizes
+F0000144BM,FS0000D067,汇丰亚洲高入息债券基金,汇丰亚洲高入息债券基金-人民币非对冲-每月派息,存续,Active,CNH,2020-02-03,78,2020-04-30,2026-09-30,33,116,2017-02-28,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F0000144BM/sizes
+F0000144BJ,FS0000D067,汇丰亚洲高入息债券基金,汇丰亚洲高入息债券基金-人民币非对冲-累计,存续,Active,CNH,2020-02-03,78,2020-04-30,2026-09-30,33,116,2017-02-28,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F0000144BJ/sizes
+F0000144BL,FS0000D067,汇丰亚洲高入息债券基金,汇丰亚洲高入息债券基金-港元-每月派息,存续,Active,HKD,2020-02-03,78,2020-04-30,2026-09-30,33,116,2017-02-28,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F0000144BL/sizes
+F0000144BI,FS0000D067,汇丰亚洲高入息债券基金,汇丰亚洲高入息债券基金-港元-累计,存续,Active,HKD,2020-02-03,78,2020-04-30,2026-09-30,33,116,2017-02-28,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F0000144BI/sizes
+F000014VM1,FS0000D067,汇丰亚洲高入息债券基金,汇丰亚洲高入息债券基金-澳元对冲-每月派息,存续,Active,AUD,2020-02-03,78,2020-04-30,2026-09-30,33,116,2017-02-28,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F000014VM1/sizes
+F0000144BN,FS0000D067,汇丰亚洲高入息债券基金,汇丰亚洲高入息债券基金-美元-每月派息,存续,Active,USD,2020-02-03,78,2020-04-30,2026-09-30,33,116,2017-02-28,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F0000144BN/sizes
+F0000144BK,FS0000D067,汇丰亚洲高入息债券基金,汇丰亚洲高入息债券基金-美元-累计,存续,Active,USD,2020-02-03,78,2020-04-30,2026-09-30,33,116,2017-02-28,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F0000144BK/sizes
+F00001QTC7,FS0000E82B,汇丰亚洲多元资产高入息基金,汇丰亚洲多元资产高入息BC类-人民币,存续,Active,CNY,2025-09-26,14,2025-09-30,2026-10-31,14,70,2021-01-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001QTC7/sizes
+F00001QTC5,FS0000E82B,汇丰亚洲多元资产高入息基金,汇丰亚洲多元资产高入息BC类-美元,存续,Active,USD,2025-09-26,14,2025-09-30,2026-10-31,14,70,2021-01-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001QTC5/sizes
+F00001QTC6,FS0000E82B,汇丰亚洲多元资产高入息基金,汇丰亚洲多元资产高入息BM2类-美元,存续,Active,USD,2025-09-26,14,2025-09-30,2026-10-31,14,70,2021-01-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001QTC6/sizes
+F00001QTCA,FS0000E82B,汇丰亚洲多元资产高入息基金,汇丰亚洲多元资产高入息BM3O类-人民币,存续,Active,CNY,2025-09-26,14,2025-09-30,2026-10-31,14,70,2021-01-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001QTCA/sizes
+F00001QTC8,FS0000E82B,汇丰亚洲多元资产高入息基金,汇丰亚洲多元资产高入息基金 Class BCO-RMB,存续,Active,CNY,2025-09-26,14,2025-09-30,2026-10-31,14,70,2021-01-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001QTC8/sizes
+F00001QTC9,FS0000E82B,汇丰亚洲多元资产高入息基金,汇丰亚洲多元资产高入息基金 Class BM2-RMB,存续,Active,CNY,2025-09-26,14,2025-09-30,2026-10-31,14,70,2021-01-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001QTC9/sizes
+F00001CKG2,FSHKG05HDE,中银香港香港股票基金,中银香港香港股票基金,存续,Active,CNY,2015-06-29,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CKG2/sizes
+F00001RFX1,FSHKG0897G,摩根宜安香港基金,摩根宜安香港基金 - PRC美元份额(累计),存续,Active,USD,2025-08-27,15,2025-08-31,2026-10-31,15,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001RFX1/sizes
+F00001O6LS,FSHKG0897G,摩根宜安香港基金,摩根宜安香港－PRC人民币份额(累计),存续,Active,CNH,2024-12-18,19,2025-03-31,2026-09-30,19,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001O6LS/sizes
+F00001O6LT,FSHKG0897G,摩根宜安香港基金,摩根宜安香港－PRC人民币对冲份额(累计),存续,Active,CNH,2024-12-17,19,2025-03-31,2026-09-30,19,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001O6LT/sizes
+F00001SKRI,FSUSA0BBON,东方汇理香港灵活配置均衡基金,东方汇理香港组合-灵活配置均衡基金M人民币(对冲)-分派,存续,Active,CNH,2025-11-19,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001SKRI/sizes
+F00001SKRH,FSUSA0BBON,东方汇理香港灵活配置均衡基金,东方汇理香港组合-灵活配置均衡基金M人民币(对冲)-累算,存续,Active,CNH,2025-11-19,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001SKRH/sizes
+F00001SKRK,FSUSA0BBON,东方汇理香港灵活配置均衡基金,东方汇理香港组合-灵活配置均衡基金M人民币-分派,存续,Active,CNH,2025-11-24,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001SKRK/sizes
+F00001SKRJ,FSUSA0BBON,东方汇理香港灵活配置均衡基金,东方汇理香港组合-灵活配置均衡基金M人民币-累算,存续,Active,CNH,2025-11-20,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001SKRJ/sizes
+F00001SZG7,FS0000H77Z,富达环球投资基金香港债券基金,富达环球投资基金 - 香港债券基金R类别–人民币,存续,Active,CNH,2026-08-10,0,,,0,30,2024-05-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001SZG7/sizes
+F00001SZG8,FS0000H77Z,富达环球投资基金香港债券基金,富达环球投资基金 - 香港债券基金R类别–人民币(对冲),存续,Active,CNH,2026-08-10,0,,,0,30,2024-05-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001SZG8/sizes
+F00001PCBF,FSUSA09JE7,东亚联丰亚洲债券及货币基金,东亚联丰亚洲债券及货币基金 A RMB Acc,存续,Active,CNH,2025-01-06,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001PCBF/sizes
+F00001PCBG,FSUSA09JE7,东亚联丰亚洲债券及货币基金,东亚联丰亚洲债券及货币基金 A RMB Dis,存续,Active,CNH,2025-01-06,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001PCBG/sizes
+F00000TJIW,FSUSA09JE7,东亚联丰亚洲债券及货币基金,东亚联丰亚洲债券及货币基金 A RMB H Di,存续,Active,CNH,2014-05-30,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00000TJIW/sizes
+F000002BUB,FSUSA09JE7,东亚联丰亚洲债券及货币基金,东亚联丰亚洲债券及货币基金 A 累积,存续,Active,USD,2008-08-28,17,2008-08-31,2009-12-31,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000002BUB/sizes
+F00000ZZPK,FSUSA09JE7,东亚联丰亚洲债券及货币基金,东亚联丰亚洲债券及货币基金 Class A - RMB Hedged (Acc),存续,Active,CNH,2018-03-28,0,,,0,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00000ZZPK/sizes
+F00000ML4I,FSUSA09JE7,东亚联丰亚洲债券及货币基金,东亚联丰亚洲债券及货币美元派息,存续,Active,USD,2008-08-28,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00000ML4I/sizes
+F000011G0E,FS00009JKU,东亚联丰亚太区多元收益基金,东亚联丰亚太区多元收益基金 A RMB Hedged Acc,存续,Active,CNH,2018-12-27,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000011G0E/sizes
+F00001Q87X,FS0000D311,东方汇理香港创新动力股票基金,东方汇理香港组合 - 创新动力股票基金 Classic M RMB Acc,存续,Active,CNH,2025-06-11,0,,,0,103,2018-04-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001Q87X/sizes
+F000015COU,FS0000D311,东方汇理香港创新动力股票基金,东方汇理香港组合 - 创新动力股票基金 Classic M RMB H Acc,存续,Active,CNH,2020-02-03,20,2025-03-31,2026-10-31,20,103,2018-04-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000015COU/sizes
+F000015COV,FS0000D311,东方汇理香港创新动力股票基金,东方汇理香港组合 - 创新动力股票基金 Classic M RMB H Inc,存续,Active,CNH,2020-07-08,20,2025-03-31,2026-10-31,20,103,2018-04-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000015COV/sizes
+F00001Q87Y,FS0000D311,东方汇理香港创新动力股票基金,东方汇理香港组合 - 创新动力股票基金 Classic M RMB Inc,存续,Active,CNH,2025-05-20,0,,,0,103,2018-04-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001Q87Y/sizes
+F00001AD2C,FS0000DUNA,弘收高收益波幅管理债券基金,弘收高收益波幅管理债券基金 2XAIncUSD,存续,Active,USD,2021-09-09,0,,,0,100,2018-07-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001AD2C/sizes
+F00001A1ZY,FS0000DUNA,弘收高收益波幅管理债券基金,弘收高收益波幅管理债券基金 2XB AccRMB,存续,Active,CNY,2024-08-01,0,,,0,100,2018-07-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001A1ZY/sizes
+F00001AD2E,FS0000DUNA,弘收高收益波幅管理债券基金,弘收高收益波幅管理债券基金 2XGIncUSDH,存续,Active,USD,2021-09-09,0,,,0,100,2018-07-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001AD2E/sizes
+F00001AD2D,FS0000DUNA,弘收高收益波幅管理债券基金,弘收高收益波幅管理债券基金2XB类（分派）份额（人民币）,存续,Active,CNY,2021-09-09,0,,,0,100,2018-07-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001AD2D/sizes
+F00001A1ZZ,FS0000DUNA,弘收高收益波幅管理债券基金,弘收高收益波幅管理债券基金2XG类(累积)份额(美元对冲),存续,Active,USD,2021-07-14,0,,,0,100,2018-07-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001A1ZZ/sizes
+F00001A1ZW,FS0000DUNA,弘收高收益波幅管理债券基金,弘收高收益波幅管理债券基金2X类(累积)份额(人民币)(美元风险),存续,Active,CNH,2024-12-30,0,,,0,100,2018-07-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001A1ZW/sizes
+F00001AD2B,FS0000DUNA,弘收高收益波幅管理债券基金,弘收高收益波幅管理债券基金2X类（分派）份额（人民币）（美元风险）,存续,Active,CNH,2021-09-09,0,,,0,100,2018-07-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001AD2B/sizes
+F00001SKRF,FSUSA0BBOM,东方汇理香港灵活配置平稳基金,东方汇理香港组合 –灵活配置平稳基金M人民币(对冲)-分派,存续,Active,CNH,2025-11-18,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001SKRF/sizes
+F00001SKRD,FSUSA0BBOM,东方汇理香港灵活配置平稳基金,东方汇理香港组合 –灵活配置平稳基金M人民币(对冲)-累算,存续,Active,CNH,2025-11-18,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001SKRD/sizes
+F00001SKRG,FSUSA0BBOM,东方汇理香港灵活配置平稳基金,东方汇理香港组合 –灵活配置平稳基金M人民币-分派,存续,Active,CNH,2025-11-18,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001SKRG/sizes
+F00001SKRE,FSUSA0BBOM,东方汇理香港灵活配置平稳基金,东方汇理香港组合 –灵活配置平稳基金M人民币-累算,存续,Active,CNH,2025-11-21,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001SKRE/sizes
+F00002KKYJ,FS0000D6WK,易方达（香港）中国股票股息基金,易方达（香港）中国股票股息基金 M RMB Acc,存续,Active,CNH,2026-10-20,0,,,0,33,2023-12-31,2026-08-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00002KKYJ/sizes
+F00001QBVM,FSUSA0BBOO,东方汇理香港灵活配置增长基金,东方汇理灵活配置增长基金非对冲分派,存续,Active,CNH,2025-06-17,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001QBVM/sizes
+F00001QBVL,FSUSA0BBOO,东方汇理香港灵活配置增长基金,东方汇理香港组合 - 灵活配置增长基金 Classic M RMB Acc,存续,Active,CNH,2025-06-30,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001QBVL/sizes
+F000011SIZ,FSUSA0BBOO,东方汇理香港灵活配置增长基金,东方汇理香港组合 - 灵活配置增长基金 Classic M RMB H Acc,存续,Active,CNH,2018-11-14,20,2025-03-31,2026-10-31,20,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000011SIZ/sizes
+F000011SIY,FSUSA0BBOO,东方汇理香港灵活配置增长基金,东方汇理香港组合 - 灵活配置增长基金 Classic M RMB H Inc,存续,Active,CNH,2019-01-03,20,2025-03-31,2026-10-31,20,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000011SIY/sizes
+F00002K40W,FS0000IR58,太平大中华新动力股票基金,太平大中华新动力股票基金R类人民币,存续,Active,CNH,2026-08-18,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00002K40W/sizes
+F0HKG05BXX,FSHKG05HFI,恒生中国企业指数基金,恒生中国企业指数基金 - A Acc,存续,Active,HKD,2003-07-31,28,2024-07-31,2026-10-31,28,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0HKG05BXX/sizes
+F00000WRNB,FSHKG05HFI,恒生中国企业指数基金,恒生中国企业指数基金 - M RMB H Acc,存续,Active,CNH,2016-02-29,28,2024-07-31,2026-10-31,28,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00000WRNB/sizes
+F00001CIBO,FS0000D4JG,瑞银（香港）中国机会股票基金（美元）,瑞银(香港)中国机会股票基金(美元) M 类人民币-acc,存续,Active,CNH,2021-10-18,61,2021-10-31,2026-10-31,34,116,2017-03-31,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CIBO/sizes
+F00000QDL7,FS0000ABUM,中银香港全天候中国高息债券基金,中银香港全天候中国高息债券基金A1,存续,Active,CNH,2013-03-22,120,2016-10-31,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00000QDL7/sizes
+F00001D4FK,FS0000FHCG,兴证国际中国核心资产基金,兴证国际核心精选系列-中国核心资产基金 M RMB,存续,Active,CNH,2021-09-29,0,,,0,83,2019-08-31,2026-06-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00001D4FK/sizes
+F00000Z60Q,FS0000BOCN,汇丰亚太股票（日本除外）波幅基金,汇丰亚太股票(日本除外)专注波幅基金 BC RMB,存续,Active,CNH,2019-02-12,92,2019-02-28,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00000Z60Q/sizes
+F000010ZVT,FS0000BOCN,汇丰亚太股票（日本除外）波幅基金,汇丰亚太股票(日本除外)专注波幅基金 BM2 HKD,存续,Active,HKD,2019-02-12,93,2019-02-28,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000010ZVT/sizes
+F00000Z60P,FS0000BOCN,汇丰亚太股票（日本除外）波幅基金,汇丰亚太股票(日本除外)专注波幅基金BC 类 – 港元,存续,Active,HKD,2019-02-12,92,2019-02-28,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00000Z60P/sizes
+F00000Z60O,FS0000BOCN,汇丰亚太股票（日本除外）波幅基金,汇丰亚太股票(日本除外)专注波幅基金BC 类 – 美元,存续,Active,USD,2019-02-12,92,2019-02-28,2026-09-30,33,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00000Z60O/sizes
+F000010ZVS,FS0000BOCN,汇丰亚太股票（日本除外）波幅基金,汇丰亚太股票(日本除外)专注波幅基金BM2 类 – 人民币,存续,Active,CNH,2019-02-12,93,2019-02-28,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000010ZVS/sizes
+F000010ZVR,FS0000BOCN,汇丰亚太股票（日本除外）波幅基金,汇丰亚太股票(日本除外)专注波幅基金BM2 类 – 美元,存续,Active,USD,2019-02-12,93,2019-02-28,2026-10-31,34,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F000010ZVR/sizes
+F00000UEIM,FS0000ABUL,中银香港全天候香港股票基金,中银香港全天候香港股票基金 A7 RMB-H,存续,Active,CNH,2014-07-23,0,,,0,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00000UEIM/sizes
+F00000ZWDB,FS0000AFJQ,东方汇理香港亚太新动力股息基金,东方汇理亚太新动力股息基金(M 人民币(对冲)-累算),存续,Active,CNY,2018-01-02,19,2025-03-31,2026-09-30,19,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00000ZWDB/sizes
+F00000ZWDC,FS0000AFJQ,东方汇理香港亚太新动力股息基金,东方汇理香港组合 - 亚太新动力股息基金(M 人民币(对冲)-分派),存续,Active,CNY,2018-01-04,19,2025-03-31,2026-09-30,19,120,2016-10-31,2026-09-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00000ZWDC/sizes
+F0000152XW,FS0000CR48,博时精选新兴市场债券基金,博时精选新兴市场债券基金-A-人民币,存续,Active,CNY,2020-04-13,0,,,0,106,2017-04-30,2026-01-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000152XW/sizes
+F0000152XU,FS0000CR48,博时精选新兴市场债券基金,博时精选新兴市场债券基金-A-美元,存续,Active,USD,2020-04-14,0,,,0,106,2017-04-30,2026-01-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000152XU/sizes
+F0000152XX,FS0000CR48,博时精选新兴市场债券基金,博时精选新兴市场债券基金-I-人民币,存续,Active,CNY,2020-04-14,0,,,0,106,2017-04-30,2026-01-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000152XX/sizes
+F0000152XV,FS0000CR48,博时精选新兴市场债券基金,博时精选新兴市场债券基金-I-美元,存续,Active,USD,2020-05-08,0,,,0,106,2017-04-30,2026-01-31,[],https://www.morningstar.cn/cn-api/v2/funds/F0000152XV/sizes
+F00001CWQT,FS0000CFSJ,东亚联丰中国债券精选基金,东亚联丰中国高收益入息基金A RMB H A,存续,Active,CNY,2021-11-01,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001CWQT/sizes
+F00001ML2J,FSUSA09OW3,建银国际国策主导基金,建银国际-国策主导基金,存续,Active,CNY,2016-02-17,0,,,0,120,2016-11-30,2026-10-31,[],https://www.morningstar.cn/cn-api/v2/funds/F00001ML2J/sizes
+F00000WOUA,FSUSA0B1PF,行健宏扬中国基金,行健宏扬中国基金 CNY H,已失效（合并或清盘）,Obsolete(Merged or Liquidated),CNH,2014-05-30,0,,,0,120,2013-12-31,2023-11-30,[],https://www.morningstar.cn/cn-api/v2/funds/F00000WOUA/sizes

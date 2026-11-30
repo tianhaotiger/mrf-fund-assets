@@ -1,0 +1,42 @@
+0.0823	0.0985	E FUND (HK) SELECT BOND FUND
+0.0964	0.0964	(A sub-fund of E Fund Selection Investment Series)
+0.1231	0.0985	NOTES TO THE FINANCIAL STATEMENTS
+0.1506	0.0964	31 December 2025
+0.1921	0.0964	10.
+0.1914	0.1551	NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (continued)
+0.2188	0.1572	Capital management (continued)
+0.3283	0.1570	HKD Class A (accumulation) units
+0.3420	0.1761	Net assets attributable to unitholders per unit
+0.3709	0.1614	HKD Class A (distribution) units
+0.3842	0.1781	Net assets attributable to unitholders per unit
+0.4132	0.1593	USD Class A (accumulation) units
+0.4258	0.1782	Net assets attributable to unitholders per unit
+0.4562	0.1593	USD Class A (distribution) units
+0.4702	0.1781	Net assets attributable to unitholders per unit
+0.4985	0.1593	RMB Class A (accumulation) units
+0.5111	0.1761	Net assets attributable to unitholders per unit
+0.5415	0.1593	RMB Class A (distribution) units
+0.5527	0.1740	Net assets attributable to unitholders per unit
+0.5831	0.1572	USD Class I (accumulation) units
+0.5957	0.1740	Net assets attributable to unitholders per unit
+0.6269	0.1572	USD Class I2 (distribution) units
+0.6395	0.1740	Net assets attributable to unitholders per unit
+0.6706	0.1551	RMB Class I - Hedged (distribution) units
+0.6840	0.1719	Net assets attributable to unitholders per unit
+0.7114	0.1572	USD Class MRF M units
+0.7255	0.1719	Net assets attributable to unitholders per unit
+0.7545	0.1551	RMB Class MRF M units
+0.7691	0.1718	Net assets attributable to unitholders per unit
+0.7990	0.1551	RMB Class MRF M - Hedged units
+0.8107	0.1738	Net assets attributable to unitholders per unit
+0.9377	0.4654	-Z8-
+0.2448	0.6918	31 December 2024
+0.2589	0.6728	Unit price
+0.2724	0.6475	(per financial
+0.2723	0.7881	Published unit
+0.2871	0.6560	statements)
+0.2878	0.8553	price
+0.3427	0.6562	HKD101.3€łą
+0.3427	0.8050	HKD101.3śł
+0.6395	0.6622	Ziziasn
+0.6395	0.8134	Ziziasn

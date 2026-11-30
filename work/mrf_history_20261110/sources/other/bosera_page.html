@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html class="" lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width">
+<meta name="copyright" content="æ¬é¡µçæå½ä¸­å½åæ¶åºéææãall rights reserved">
+<meta name="version" content="2017ç">
+<meta name="author" content="BOSERA FUNDS">
+<meta name="apple-itunes-app" content="app-id=672198904">
+<link rel="shortcut icon" href="/static/images/favicon.ico">
+		<title>åæ¶åºé-åæ¶ç²¾éæ°å´å¸åºåºå¸åºéPRCç±»å«Aäººæ°å¸</title>
+		<meta name="keywords" content="968057,åæ¶ç²¾éæ°å´å¸åºåºå¸åºéPRCç±»å«Aäººæ°å¸,åæ¶ç²¾éæ°å´å¸åºåºå¸åºéPRCç±»å«Aäººæ°å¸">
+		<meta name="description" content="968057,åæ¶ç²¾éæ°å´å¸åºåºå¸åºéPRCç±»å«Aäººæ°å¸,åæ¶ç²¾éæ°å´å¸åºåºå¸åºéPRCç±»å«Aäººæ°å¸">
+		<meta name="WT.cg_n" content="000200020003" /> 
+		<meta name="WT.cg_s" content="000200020003_FUND_OPEN" /> 
+		<meta name="WT.cg_3" content="000200020003_FUND_OPEN_1113" /> 
+		<meta name="WT.cg_4" content="000200020003_FUND_OPEN_1113_968057" />
+<script src="/static/js/rev-manifest-b0e63394e1.js" charset="utf-8"></script>
+<script src="/static/js/assetsLoader-4acf7e81fe.js" charset="utf-8"></script>
+<!--[if IE 8]>
+<script>
+  window.BROWSER_IE8 = true;
+</script>
+<![endif]-->
+<script>
+  var __devConfig = {
+    debug: true,
+    jsBase: 'http://localhost:9000',
+    cssBase: 'http://localhost:8899/css'
+  };
+  var __revConfig = {
+    jsBase: '/static/js',
+    cssBase: '/static/css'
+  };
+  assetsLoader.setDefault(__revConfig);
+  assetsLoader({
+    css: [
+      'icon.css',
+      'main.css',
+      'ui.css'
+    ],
+    js: [
+      'boot.js',
+      'vendor.js',
+      'commons.js',
+      'ui.js',
+      'validate.methods.js',
+      'plugin.js',
+      'init.js'
+    ]
+  });
+</script>
+<script>
+	assetsLoader({
+		css : ['fund/fundDetail.css'],
+		js : []
+	});
+</script>
+</head>
+<body>
+	<div class="g-top">
+		<div class="container">
+			<div class="external-nav">
+				<a class="external-nav_link" href="http://capital.bosera.com/index.html" target="_blank"
+					rel="noopener">åæ¶èµæ¬</a>
+				<a class="external-nav_link" href="https://www.boserawealth.com/index" target="_blank"
+					rel="noopener">åæ¶è´¢å¯</a>
+				<a class="external-nav_link" href="/english/index.html" target="_blank">English</a>
+			</div>
+			<div class="assistant-nav">
+				<span id="userNotice" data-trade-host="https://trade.bosera.com/indi/api/www/" style="display: none">
+					æ¬¢è¿åæ¥ï¼<span id="userName"></span>&nbsp;&nbsp;
+					<span class="assistant-nav_link assistant-nav_link--highlight" id="logoutBtn">å®å¨éåº</span>
+				</span>
+				<a class="assistant-nav_link" href="/column/index.do?classid=00020002001100001" target="_blank">å¸®å©ä¸­å¿</a>
+				<a class="assistant-nav_link last" id="onlineService" href="/service/webchat/robot.jsp"
+					target="_blank">å¨çº¿å®¢æ</a>
+			</div>
+		</div>
+	</div>
+<div class="g-header">
+	<div class="container">
+		<h1 class="logo-wrap">
+		  <a class="logo" href="/index.html" title="åæ¶åºé">åæ¶åºé</a>
+		</h1>
+    <div class="nav-wrap" style="width: 930px;">
+      <ul class="nav" id="topNav" data-focus-id="fund">
+        <li><a class="nav_link" id="indexMenu" href="/index.html">é¦é¡µ</a></li
+          ><li><a class="nav_link" id="fundMenu" href="/fund/index.html">åºéäº§å</a></li
+          ><li><a class="nav_link" href="https://trade.bosera.com/indi/pension/index" target="_blank" rel="noopener">å»èä¸åº</a></li
+          >
+          <!-- <li><a class="nav_link" href="https://trade.bosera.com/indi/specialfund/index" target="_blank" rel="noopener">é«ç«¯çè´¢</a></li> -->
+          <li><a class="nav_link" href="https://trade.bosera.com/indi/fundportfolio/propaganda" target="_blank" rel="noopener">åä¹æºæ</a></li
+          ><li class="dropdown-nav J_dropdownNav">
+            <span class="nav_link J_rootNav">&nbsp;ä¼ä¸çè´¢&nbsp;</span>
+          <ul class="sub-nav">
+            <li><a class="sub-nav_link" href="https://trade.bosera.com/corp/asset/share/list" target="_blank">ä¼ä¸æ³äºº</a></li>
+            <li><a class="sub-nav_link last-child" href="https://trade.bosera.com/pro/asset/share/list" target="_blank">ä¸ä¸æèµè</a></li>
+          </ul>
+        </li
+        ><li class="dropdown-nav J_dropdownNav">
+          <span class="nav_link J_rootNav">ä¸æ·ä¸å»èé</span>
+          <ul class="sub-nav">
+            <li><a class="sub-nav_link" id="netAccountMenu" href="/column/index.do?classid=00020002000700010004">ä¸æ·çè´¢</a></li>
+            <li><a class="sub-nav_link last-child" id="pensionFundMenu" href="/column/index.do?classid=00020002000600090001">å»èåºé</a></li>
+          </ul>
+        </li
+        ><li><a class="nav_link" id="aboutMenu" href="/column/index.do?classid=00020002000200010001" >å³äºåæ¶</a></li>
+      </ul>
+      <div class="account-nav" id="accountNav" style="display: none">
+        <a class="btn-primary btn--middle" href="https://trade.bosera.com/indi/api/www/myaccturl.do">æçè´¦æ·</a>
+      </div>
+      <div class="header-action" id="headerAction" style="display: none">
+        <a class="btn-primary btn--middle" href="https://trade.bosera.com/indi/login" target="_blank">ç»å½</a>
+        <a class="btn-default btn--middle" href="https://trade.bosera.com/indi/openacct/mobilenoform" target="_blank">æ³¨å</a>
+      </div>
+    </div>
+    <!-- .nav-wrap -->
+  </div>
+  <!-- .container -->
+</div>
+<!-- .g-header -->
+	<div class="main" id="main">
+		<div class="container">
+<div id="topAdBanner" style="margin-bottom: 25px;">
+	<a href="/minisite/hehuib/index.html?id=001" 
+		target="_blank" 
+		style="position: relative;display: block;max-width:1180px;height: 70px;text-align: center;background: url(/static/images/promos/hehuib_20261026_1180x70.jpg) center no-repeat;">
+		  <div style="padding-top: 0;">
+		    <span style="display: inline-block;margin-left: 300px;color: #f5dbb2;font-size: 30px;"><span>1.253</span>%</span>
+		    <span style="display: inline-block;color: #fff;font-size: 12px;line-height: 14px;text-align: right;">7æ¥å¹´åæ¶çç<br><span>2026-11-09</span></span>
+		  </div>
+		<span class="J_adCloseBtn" data-target-selector="#topAdBanner" title="å³é­"
+      		style="position: absolute;z-index: 1;top: 0;right: 0;"><i class="icon" style="width:25px;height:25px;background: url(/static/images/promos/icon_close_25x25.png) center no-repeat;"></i></span>
+  </a>
+</div>
+<style>
+ .fund-essential_item { width: 30% }
+</style>
+<div class="fund-essential">
+  <div class="fund-essential_brief">
+    <div class="fund-essential_head">
+      <h2 class="name">åæ¶ç²¾éæ°å´å¸åºåºå¸åºéPRCç±»å«Aäººæ°å¸</h2>
+      <span class="code">968057</span>
+      <span id="favoriteBtn" data-fund-code="968057" data-favorite="false" title="æ·»å èªé">
+        <i class="icon icon-favorite" style="margin-top: -3px"></i>
+      </span>
+    </div>
+    <ul class="fund-essential_list" style="min-height: 68px">
+      <li class="fund-essential_item">åç±»ï¼<em>äºè®¤åºé</em></li>
+      <li class="fund-essential_item">é£é©ç­çº§ï¼<em>ä¸­</em></li>
+      <br />
+		<li class="fund-essential_item">èµåæ¶é¿ï¼<span>7å¤©(å·¥ä½æ¥)&nbsp;</span>
+		 <i class="icon icon-info J_tooltip" data-content="èµåæ¶é¿ä¸ºèµéååºæ¶é´ï¼å·ä½å°è´¦æ¶é´ä»¥é¶è¡å¥è´¦æ¶é´ä¸ºåã" style="margin-top: -3px"></i>
+		</li>
+				<li class="fund-essential_item">èµ·æéé¢ï¼<em>10å
+						</em></li>
+    </ul>
+  </div>
+  <div class="fund-essential_toolbox">
+        <div class="fund-essential_return">
+          <span class="num">
+            0.7232
+            <small>(--)</small>
+          </span>
+          <span class="text">åä½åå¼ / æ¥æ¶¨å¹ (2026-11-05)</span>
+        </div>
+    <div class="fund-essential_action">
+	      <a class="btn-primary" href="https://trade.bosera.com/indi/api/www/buyfundurl.do?fundCode=968057">æè¦è´­ä¹°</a>
+          <span class="btn-default disabled">å®æ</span>
+    </div>
+  </div>
+</div>
+<!-- .fund-essential end -->
+<ul class="fund-info-nav" id="fundInfoNav">
+  <li class="highlight"><a class="fund-info-nav_link J_anchorNav" href="#fundNetValue">åºéåå¼</a></li>
+    <li><a class="fund-info-nav_link J_anchorNav" href="#fundReturn">æèµåæ¥</a></li>
+  <li><a class="fund-info-nav_link J_anchorNav" href="#fundInfo">åºéä¿¡æ¯</a></li>
+  <li><a class="fund-info-nav_link J_anchorNav" href="#fundManager">åºéç»ç</a></li>
+  <li><a class="fund-info-nav_link J_anchorNav" href="#fundDividend">åçº¢ä¿¡æ¯</a></li>
+  <li><a class="fund-info-nav_link J_anchorNav" href="#fundFeeStructure">è´¹çç»æ</a></li>
+  <li><a class="fund-info-nav_link J_anchorNav" href="#fundPortfolio">æèµç»å</a></li>
+  <li><a class="fund-info-nav_link" href="/column/index.do?classid=0002000200030004&fundCode=968057" target="_blank">æ³å¾æä»¶</a></li>
+  <li><a class="fund-info-nav_link" href="/column/index.do?classid=0002000200030005&fundCode=968057" target="_blank">åºéå¬å</a></li>
+  <li><a class="fund-info-nav_link" href="/service/fundSalesOrg.do?fundCode=968057" target="_blank">éå®æºæ</a></li>
+  <li><a class="fund-info-nav_link" href="/column/index.do?classid=0002000200030006&fundCode=968057" target="_blank">ä¸é¢æ¥é</a></li>
+</ul>
+<!-- .fund-info-nav end -->
+<div class="panel" id="fundNetValue">
+  <h3 class="h3"><span class="h3-title">åºéåå¼</span></h3>
+  <div>
+        <span class="fund-net-value_type highlight J_netValueType" data-value="NETVALUEPER">åä½åå¼</span>
+    <label class="form-label">
+      <select class="J_selectSmall" id="fundNetValueYear" name="year" style="width: 100px">
+          <option value="2026">2026å¹´</option>
+          <option value="2025">2025å¹´</option>
+          <option value="2024">2024å¹´</option>
+          <option value="2023">2023å¹´</option>
+      </select>
+    </label>
+  </div>
+  <div 
+  	class="fund-net-value_chart"
+  	id="fundNetValueChart"
+  	data-fund-code="968057"
+      data-net-value-type="NETVALUEPER"
+  	data-url="/fund/fundNetValue.json"
+  	style="height: 360px">
+  </div>
+  <div id="fundHisCon">
+    <form id="fundHisForm" action="/fund/fundHisDetail.json" method="post" novalidate style="margin-bottom: 25px">
+      <input id="fundHisPageNo" type="hidden" name="pageNo" value="1">
+      <input type="hidden" name="pageSize" value="10">
+      <input type="hidden" name="fundCode" value="968057">
+      <span class="form-label date-range">åå²æç»ï¼
+        <input class="form-text form-text--small J_startDate" data-max-date-range="365" type="text" name="startDate" value="2026-08-10" readonly>
+        <span class="divider">-</span>
+        <input class="form-text form-text--small J_endDate" type="text" name="endDate" value="2026-11-10" readonly>&nbsp;
+        <button class="btn-info btn--small" type="submit">æ¥è¯¢</button>
+      </span>
+    </form>
+	      <table class="table-default table--border table--small">
+	        <thead class="thead-default">
+	          <tr>
+	            <td>æ¥æ</td>
+	            <td>åä½åå¼ï¼åï¼</td>
+	            <td>æ¥æ¶¨è·</td>
+	            <td>æè¿7å¤©çæ¶çç</td>
+	            <td>æè¿30æ¥çæ¶çç </td>
+	            <td>ä»å¹´ä»¥æ¥çæ¶çç</td>
+	            <td>æç«ä»¥æ¥çæ¶çç</td>
+	            <td>ç´¯è®¡åå¼ï¼åï¼</td>
+	            <td>èµäº§åå¼ï¼åï¼</td>
+	          </tr>
+	        </thead>
+	        <tbody class="tbody-default J_dataGrid" data-form="#fundHisForm" data-tpl="#fundHisTpl" data-mask="#fundHisCon" data-empty="#fundHisEmpty" data-paginator="#fundHisPaginator" data-page="#fundHisPageNo">
+	          <tr id="fundHisEmpty" style="display: none">
+	                <td class="col-empty" colspan="9">ææ æ°æ®</td>
+	          </tr>
+	        </tbody>
+	      </table>
+	      <div class="paginator J_paginator" id="fundHisPaginator" data-form="#fundHisForm" data-async="Y"></div>
+	      <script id="fundHisTpl" type="text/template">
+        {{#resultList}}
+          <tr class="J_render">
+            <td>{{date}}</td>
+            <td>{{netValuePer}}</td>
+            <td>{{#rate}}{{rate}}%{{/rate}}{{^rate}}--{{/rate}}</td>
+            <td>{{#weekYield}}{{weekYield}}%{{/weekYield}}{{^weekYield}}--{{/weekYield}}</td>
+            <td>{{#monthYield}}{{monthYield}}%{{/monthYield}}{{^monthYield}}--{{/monthYield}}</td>
+            <td>{{#thisYearYield}}{{thisYearYield}}%{{/thisYearYield}}{{^thisYearYield}}--{{/thisYearYield}}</td>
+            <td>{{#totalYield}}{{totalYield}}%{{/totalYield}}{{^totalYield}}--{{/totalYield}}</td>
+            <td>{{#totalNetValue}}{{totalNetValue}}{{/totalNetValue}}{{^totalNetValue}}--{{/totalNetValue}}</td>
+            <td>--</td>
+          </tr>
+        {{/resultList}}
+      </script>
+  </div>
+  <!-- #fundHisCon -->
+</div>
+<!-- #fundNav end -->
+	<div class="panel" id="fundReturn">
+	  <h3 class="h3"><span class="h3-title">æèµåæ¥</span><span class="h3-toolbox">é£é©æç¤ºï¼åºéçè¿å¾ä¸ç»©å¹¶ä¸é¢ç¤ºå¶æªæ¥è¡¨ç°</span></h3>
+	  <table class="table-default table--border">
+	    <thead class="thead-default">
+	      <tr>
+	        <td>æè¿ä¸å¤©</td>
+	        <td>æè¿ä¸ä¸ªæ</td>
+	        <td>æè¿åå¹´</td>
+	        <td>ä»å¹´ä»¥æ¥</td>
+	        <td>æè¿ä¸å¹´</td>
+	        <td>æç«ä»¥æ¥</td>
+	      </tr>
+	    </thead>
+	    <tbody class="tbody-default">
+	      <tr>
+	        <td>
+	          --
+	        </td>
+	        <td>
+	          --
+	        </td>
+	        <td>
+	          --
+	        </td>
+	        <td>
+	          --
+	        </td>
+	        <td>
+	          --
+	        </td>
+	        <td>
+	          --
+	        </td>
+	      </tr>
+	    </tbody>
+	  </table>
+	</div>
+	<!-- #fundReturn end -->
+<div class="panel" id="fundInfo">
+  <h3 class="h3"><span class="h3-title">åºéä¿¡æ¯</span></h3>
+  <table class="table-default table--border table--fund">
+    <tbody class="tbody-default tbody--left">
+      <tr>
+        <td style="width: 150px">åºéåç§°</td>
+        <td>åæ¶ç²¾éæ°å´å¸åºåºå¸åºé</td>
+      </tr>
+      <tr>
+        <td>åºéç®ç§°</td>
+        <td>åæ¶ç²¾éæ°å´å¸åºåºå¸åºé</td>
+      </tr>
+      <tr>
+        <td>åºéä»£ç </td>
+        <td>Aç±»ä»½é¢:968231;Aç±»ç¾åä»½é¢:968058;Aç±»äººæ°å¸ä»½é¢:968057;Iç±»ä»½é¢:968232;Iç±»ç¾åä»½é¢:968060;Iç±»äººæ°å¸ä»½é¢:968059</td>
+      </tr>
+      <tr>
+        <td>åºéç±»å</td>
+        <td>åºå¸å</td>
+      </tr>
+      <tr>
+        <td>æç«çææ¥æ</td>
+        <td>Aç±»2026å¹´08æ17æ¥,Aç±»ç¾å2020å¹´04æ09æ¥,Aç±»äººæ°å¸2020å¹´04æ09æ¥,Iç±»2026å¹´08æ17æ¥,Iç±»ç¾å2020å¹´04æ09æ¥,Iç±»äººæ°å¸2020å¹´04æ09æ¥</td>
+      </tr>
+      <tr>
+        <td>åºéå­ç»­æé</td>
+        <td>ä¸å®æ</td>
+      </tr>
+      <tr>
+        <td>
+		       	 åå®é¦æ¥ç³è´­ä»·
+        </td>
+        <td>æ¯ä»½åºéåå§é¢å¼ä¸º1.00åäººæ°å¸</td>
+      </tr>
+      <tr>
+        <td>æèµç®æ </td>
+        <td>å­åºéçæèµç®æ æ¯éè¿ä¸»è¦æèµäºå¨çæ°å´å¸åºåºå¸åæ°å´å¸åºè´§å¸ï¼ä»¥åå¾æ¶å¥åèµæ¬å¢å¼ãæ¦ä¸ä¿è¯å­åºéå°å®ç°å¶æèµç®æ ã</td>
+      </tr>
+      <tr>
+        <td>æèµèå´</td>
+        <td>å­åºéæéè¿ææå°70%çèµäº§åå¼æèµäºç±å±äºæ°å´å¸åºçå½å®¶/å°åºçæ¿åºãæ¿åºæ¯ææºææä¼ä¸åè¡çåºå¸åæ°å´å¸åºè´§å¸ï¼ä»¥è¾¾ææèµç®æ ãæ°å´å¸åºåæ¬ä½ä¸éäºäºæ´²ãæä¸ç¾æ´²ãéæ´²ãä¸æ¬§åä¸­ä¸çå¸åºãå­åºéè¿å¯ä»¥ææå¤20%çèµäº§åå¼æèµäºåä¸ä¸»æåè¡äººï¼åæ¬æ¿åºãå¬å±æºææå°æ¹æºå³ï¼æåè¡åï¼ææä¿çå±äºæèµçº§å«ä»¥ä¸åï¼ææ è¯çº§çåºå¸ãæå³æèµæ ¹æ®åºéç®¡çäººåï¼ææ¬¡ç®¡çäººçä¸ä¸å¤æ­ä½åºï¼å¶æèµçç±å¯è½åæ¬ä¸»æåè¡äººççæ³åæ¯ãè¯çº§çåçº§æ½åä»¥åæå³æèµä»·å¼å è¯çº§ååèé¢æä¼åºç°çåå¨ã å­åºéçå¶ä½èµäº§åå¼å¯æèµäºå­åºéææä¸»è¦å°ååèµäº§ç±»å«ä»¥å¤çèµäº§ï¼åæ¬åè¾¾å¸åºååå±ä¸­å¸åºçåºå¡å·¥å·ï¼å¦ç¾å½å½åºå¸ãä¼ä¸åºå¸ãè´§å¸å¸åºå·¥å·åå­æ¬¾ï¼ãåºéåç°éç­ä»·ç©ãå­åºéè¿å¯æèµäºéèè¡çå·¥å·ä»¥ç¨ä½å¯¹å²ææèµç®çï¼ä½ç¸å³æèµé¡»å¨ãå®åãåæ¬åºéè¯´æä¹¦ä¸­çæèµéå¶æå®¹è®¸çèå´åï¼å°½ç®¡å¦æ­¤ï¼è¡çå·¥å·ä¸ä¼è¢«å¹¿æ³å°ç¨äºæèµç¨éï¼è¿è¡ãå­åºéçæèµå°ä¼åéäºãå®åãç¬¬7ç« è½½åçéå¶ã å­åºéçæèµæµç¨æ¶åæ ¹æ®å¯¹å¨çå®è§ç»æµå¨æä»¥åè´§å¸æ¿ç­çé¢æçéå½å®¶ï¼å°åºï¼ç±äºæ¯ä¸ªå½å®¶ï¼å°åºçæåµåæä¸åï¼å­åºéä¼è¿ç¨åºæ¬é¢ãç¸å¯¹ä»·å¼ä»¥åç»æâ±ææ¯åæåæå¸åºéä»·ãå­åºéçæèµç»åå°å¼é¡¾åä¸ªå¸åºï¼ä½åæ¶æ¿æç§¯æç®¡çé£é©ï¼ä»¥æ­¤è¾¾æå¶æèµç®æ ã å­åºéå¹¶æ ä¹å¡å¨ä»»ä½æå®æ¶é´æèµäºä»»ä½å½å®¶ï¼å°åºï¼èµäº§åå¼æèµæ¯ä¾ä¹ä¸åä»»ä½éå¶ï¼å¯æèµäºä»»ä½åä¸å½å®¶æå°åºï¼ä½æ¯æèµäºåå°çæ¯ä¾ä¸å¾å¤äºèµäº§åå¼ç20%ãå­åºéææåºå¡å·¥å·ä¹æ²¡æä»»ä½ä¿¡ç¨è¯çº§éå¶ï¼å æ­¤å¯æææ è¯çº§æè¾ä½è¯çº§è¯å¸ï¼ï¼èæèµäºæ è¯çº§æè¾ä½è¯çº§è¯å¸çèµäº§åå¼æ¯ä¾äº¦ä¸åä»»ä½éå¶ãåä¹ï¼å­åºéå°æ ¹æ®åºæ¬é¢åæç¡®å®æ¯å¦å¯è½è¿çº¦ãè´§å¸å¯¹å²åææºæ§è´§å¸æä»å°æ ¹æ®ç­ç¥äºä»¥èéï¼æç¨ä»¥å¨å­ç»­æå¸å¼åæ¬ ä½³æåºå¸æèµé¾ä»¥å®ç°çå½å®¶/å°åºä¸­è·å¾æèµæºä¼ãåæ¥è¡¨ç°å·æå¸å¼åæå¯¹åæ£å­åºéçæèµç»åææå¸®å©çæ¶ççæ²çº¿æä»ä¹å¨èèèå´åãæèµç»åä¸­å½å®¶åºå¡åè´§å¸æä»çç¸å¯¹æéå°åæ æèµä¿¡å¿ä»¥åå¯¹åæå³æä»æèµç»åæ´ä½é£é©çå½±åã å¯¹åå°è¯å¸çæèµå°ä»¥åºéç®¡çäººçRQFIIèº«ä»½ãæ ¹æ®RQFIIè§å®è¿è¡ï¼å¹¶éè¿å¢å¤æèµæºå¶å/æåºå¸éè¿è¡ãæå³è¿ä¸æ­¥è¯¦æï¼è¯·åéä¸æâRQFIIå¶åº¦âãâéè¿å¢å¤æèµæºå¶æèµäºåå°é¶è¡é´åºå¸å¸åºâåâéè¿åºå¸éååéæèµäºåå°é¶è¡é´åºå¸å¸åºâç­åèã å­åºéä¸ä¼æèµäºèµäº§æ¯æè¯å¸ï¼åæ¬èµäº§æ¯æåä¸ç¥¨æ®ï¼ãå­åºéä¹ä¸ä¼åä¸è¯å¸èèµäº¤ææå¶ä»ç±»ä¼¼åºå¤äº¤æãå­åºéä¸ä¼å¯»æ±å¯¹ä»»ä½è¡æ¬è¯å¸è¿è¡æèµï¼æä»¥å å¯è½¬æ¢åºå¸çè½¬æ¢èä½¿å¾å­åºéçæèµç»åææçä»»ä½è¡æ¬è¯å¸å°ä»ä¸ºéå¸¦çãè¢«å¨æ§çãææä»»ä½ç¸å³è¡æ¬åä¸ºææ¶æ§çï¼å­åºéå°æå½æ¶å¸åµå¨åå®å¯è¡æåµä¸å°½å¿«åºå®ææçæå³è¡æ¬ã</td>
+      </tr>
+      <tr>
+        <td>ä¸ç»©æ¯è¾åºå</td>
+        <td>ææ æç¡®åºå</td>
+      </tr>
+      <tr>
+        <td>éå®å¯¹è±¡</td>
+        <td>æ¬åºéçåå°éå®å¯¹è±¡ä¸ºç¬¦ååå°æ³å¾æ³è§è§å®å¯ä»¥æèµäºåºéçèªç¶äººãä¼ä¸æ³äººãäºä¸æ³äººãç¤¾ä¼å¢ä½æå¶ä»ç»ç»ï¼ä½ä»½é¢ä¸å¯è¢«ä¿¡æå¥çº¦è§å®çä»¥ä¸ä»»ä½äººå£«(âåéå¶äººå£«â)ç´æ¥ãé´æ¥ãå®çè´­ä¹°æææï¼ ï¼1ï¼ä¸åæ ¼æèµè(æä»»ä½å±äºç¾å½äººçäººå£«ãå¬å¸æå¶ä»å®ä½ï¼ä¸ºæ­¤ï¼ç¾å½äººå®ä¹ä¸ºï¼(i)èº«ä¸ºç¾å½å¬æ°ãç¾å½ç»¿å¡ææäººæå°±ç¾å½èé¦æå¾ç¨ç®ççå®çç¾å½å±æ°çä¸ªäººï¼(ii)æ ¹æ®ç¾å½æå¶ä»»ä½æ¿æ²»ååºçæ³å¾ç»å»ºçå¬å¸æåä¼ä¼ä¸ï¼æ(iii)å¶æ¶å¥é¡»ç¼´çº³ç¾å½èé¦æå¾ç¨çéäº§æä¿¡æ(ä¸è®ºæ¥æºå¦ä½))ï¼æï¼2ï¼å­å¨ç¹å®æåµ(ä¸è®ºç´æ¥æé´æ¥å½±åè¯¥ç­äººå£«ï¼ä¸è®ºåºäºè¯¥ç­äººå£«åç¬æä¸å¶ä»ä»»ä½äººå£«(ä¸è®ºä»ä»¬æ¯å¦å­å¨å³è)ä¸åèèï¼æä»»ä½å¶ä»å¯¹åºéç®¡çäººèè¨ç¸å³çæåµ)ï¼åºéç®¡çäººè®¤ä¸ºï¼è¯¥ç­æåµå¯è½å¯¼è´åºéç®¡çäººãåæäººææ¬åºéæè´æé¢ä¸´ä»»ä½ç¨å¡è´£ä»»æé­åä»»ä½å¶ä»æ½å¨æå®éçéé±æå¤±ï¼æä»¤åºéç®¡çäººãåæäººææ¬åºéé¡»éµå¾ªä»»ä½é¢å¤æ³è§ï¼èåºéç®¡çäººãåæäººææ¬åºéæ¬æ éæè´ãé¢ä¸´æéµå¾ªè¯¥ç­è´£ä»»ãæå¤±ææ³è§ï¼æï¼3ï¼è¿åä»»ä½å½å®¶ææ¿åºæºæçéç¨æ³å¾æéç¨è¦æ±</td>
+      </tr>
+      <tr>
+        <td>åºéç»ç</td>
+        <td>
+        </td>
+      </tr>
+      <tr>
+        <td>ç®¡çäºº</td>
+        <td>åæ¶åºé(å½é)æéå¬å¸</td>
+      </tr>
+      <tr>
+        <td>æ³¨åç»è®°äºº</td>
+        <td>ä¸­å½è¯å¸ç»è®°ç»ç®æéè´£ä»»å¬å¸æ·±å³åå¬å¸</td>
+      </tr>
+      <tr>
+        <td>
+		       	åæäºº
+        </td>
+        <td>æ±ä¸°é¦æ¸¯</td>
+      </tr>
+      <tr>
+        <td>éå®æºæ</td>
+        <td>åæ¶åºéç®¡çæéå¬å¸ã<a href="/service/fundSalesOrg.do?fundCode=968057" target="_blank">ä»£éæºæåè¡¨</a></td>
+      </tr>
+      <tr>
+        <td>å®¢æçµè¯</td>
+        <td>95105568(åé¿éè¯è´¹)</td>
+      </tr>
+      <tr>
+        <td>é£é©æ¶çç¹å¾</td>
+        <td>æ¬åºéä¸ºä¸­é£é©</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<!-- #fundInfo end -->
+<div class="panel fund-manager" id="fundManager">
+  <h3 class="h3"><span class="h3-title">åºéç»ç</span></h3>
+  <div class="box fund-manager_content">
+    <!-- cyclic list fund manager -->
+  </div>
+</div>
+<!-- #fundManager end -->
+<div class="panel" id="fundDividend">
+  <h3 class="h3"><span class="h3-title">åçº¢ä¿¡æ¯</span></h3>
+      <table class="table-default table--border">
+        <thead class="thead-default">
+          <tr>
+            <td>æçç»è®°æ¥</td>
+            <td>é¤æ¯æ¥</td>
+            <td>çº¢å©åæ¾æ¥</td>
+            <td>æ¯10ä»½åçº¢ï¼åï¼</td>
+          </tr>
+        </thead>
+        <tbody class="tbody-default">
+            <tr>
+              <td class="col-empty" colspan="4">æ²¡ææ¥è¯¢å°åçº¢ä¿¡æ¯</td>
+            </tr>
+        </tbody>
+      </table>
+</div>
+<!-- #fundDividend end -->
+<div class="panel" id="fundFeeStructure">
+  <h3 class="h3"><span class="h3-title">è´¹çç»æ</span></h3>
+  <div class="box fee-structure">
+      <p><b>ç³è´­è´¹ç¨</b></p><p>ç³è´­éé¢ç2%ãå°±PRCç±»å«Aèè¨ï¼åºéç®¡çäººæææç³è´­éé¢çæé«5%æ¶åç³è´­è´¹ï¼å°±PRCç±»å«Ièè¨ï¼åºéç®¡çäººæææç³è´­éé¢çæé«3%æ¶åç³è´­è´¹ã</p><p><b>ç®¡çè´¹ãæç®¡è´¹åéå®æå¡è´¹</b></p><table width='100%'><tbody><tr><td bgcolor='#efebef' width='50%'>ç®¡çè´¹</td><td bgcolor='#ffffff' width='50%'>1.00%</td></tr><tr><td bgcolor='#efebef' width='50%'>æç®¡è´¹</td><td bgcolor='#ffffff' width='50%'>0.12%</td></tr></tbody></table>
+  </div>
+</div>
+<!-- #fundFeeStructure end -->
+<div class="panel fund-portfolio" id="fundPortfolio">
+  <h3 class="h3">
+    <span class="h3-title">æèµç»å</span>
+  </h3>
+  <div class="box fund-portfolio_con" id="fundPortfolioCon"></div>
+  <script id="fundPortfolioTpl" type="text/template">
+    <p><b>1.æèµç»å</b></p>
+    <table class="table-default table--border">
+      <thead class="thead-default">
+        <tr>
+          <th style="width: 33.33%;">é¡¹ç®</th>
+          <th style="width: 33.33%;">éé¢ï¼åï¼</th>
+          <th>å åºéæ»èµäº§çæ¯ä¾ï¼%ï¼</th>
+        </tr>
+      </thead>
+      <tbody class="tbody-default tbody--left">
+        {{#investGroupList}}
+          <tr>
+            <td>{{name}}</td>
+            <td>{{value}}</td>
+            <td>{{rate}}</td>
+          </tr>
+        {{/investGroupList}}
+      </tbody>
+    </table>
+    <p><b>2.æè¡ä¸åç±»çè¡ç¥¨æèµç»å</b></p>
+    <table class="table-default table--border">
+      <thead class="thead-default">
+        <tr>
+          <th style="width: 33.33%;">åç±»</th>
+          <th style="width: 33.33%;">å¸å¼(å)</th>
+          <th>å åå¼æ¯ä¾(%)</th>
+        </tr>
+      </thead>
+      <tbody class="tbody-default tbody--left">
+        {{#stockGroupList}}
+          <tr>
+            <td>{{classification}}</td>
+            <td>{{marketValue}}</td>
+            <td>{{ratioInNv}}</td>
+          </tr>
+        {{/stockGroupList}}
+      </tbody>
+    </table>
+    <p><b>3.åºéæèµåååè¡ç¥¨æç»</b></p>
+    <table class="table-default table--border">
+      <thead class="thead-default">
+        <tr>
+          <th style="width: 25%;">è¡ç¥¨ä»£ç </th>
+          <th style="width: 25%;">è¡ç¥¨åç§°</th>
+          <th style="width: 25%;">å¸å¼ï¼åï¼</th>
+          <th>åå¼æ¯ä¾ï¼%ï¼</th>
+        </tr>
+      </thead>
+      <tbody class="tbody-default tbody--left">
+        {{#stockDetailList}}
+          <tr>
+            <td>{{stockCode}}</td>
+            <td>{{stockName}}</td>
+            <td>{{marketValue}}</td>
+            <td>{{ratioInNv}}</td>
+          </tr>
+        {{/stockDetailList}}
+      </tbody>
+    </table>
+    <p><b>4.æå¸ç§åç±»çåºå¸æèµç»å</b></p>
+    <table class="table-default table--border">
+      <thead class="thead-default">
+        <tr>
+          <th style="width: 33.33%;">åç§°</th>
+          <th style="width: 33.33%;">ææ«å¸å¼(å)</th>
+          <th>å¸å¼å åºéèµäº§åå¼æ¯ä¾(%)</th>
+        </tr>
+      </thead>
+      <tbody class="tbody-default tbody--left">
+        {{#bondGroupList}}
+          <tr>
+            <td>{{bondName}}</td>
+            <td>{{marketValue}}</td>
+            <td>{{ratioInNv}}</td>
+          </tr>
+        {{/bondGroupList}}
+      </tbody>
+    </table>
+    <p><b>5.æå¸å¼å åºéèµäº§åå¼æ¯ä¾å¤§å°æåºçåäºååºå¸æç»</b></p>
+    <table class="table-default table--border">
+      <thead class="thead-default">
+        <tr>
+          <th style="width: 33.33%;">åºå¸åç§°</th>
+          <th style="width: 33.33%;">ææ«å¸å¼(å)</th>
+          <th>å¸å¼å åºéèµäº§åå¼æ¯ä¾(%)</th>
+        </tr>
+      </tbody>
+      <tbody class="tbody-default tbody--left">
+        {{#bondDetailList}}
+          <tr>
+            <td>{{bondName}}</td>
+            <td>{{marketValue}}</td>
+            <td>{{ratioInNv}}</td>
+          </tr>
+        {{/bondDetailList}}
+      </tbody>
+    </table>
+  </script>
+</div>
+<!-- #fundPortfolio end -->
+<script>
+  assetsLoader({
+    js: ['echarts.js', 'fund/fundDetail.js']
+  });
+</script>
+		</div>
+	</div>
+<div class="g-footer">
+  <div class="container">
+    <div class="footer-nav-wrap">
+      <div class="footer-nav">
+        <dl class="footer-nav_list">
+          <dt>æ°ææå</dt>
+          <dd><a class="footer-nav_link" href="https://trade.bosera.com/indi/openacct/mobilenoform" target="_blank">ä¸ªäººå¼æ·</a></dd>
+          <dd><a class="footer-nav_link" href="/column/index.do?classid=00020002000500030001" target="_blank">æèµèæè²</a></dd>
+        </dl>
+        <dl class="footer-nav_list">
+          <dt>äº¤æé¡»ç¥</dt>
+          <dd><a class="footer-nav_link" href="/column/index.do?classid=0002000200100001" target="_blank">ä¸å¡è§å</a></dd>
+          <dd><a class="footer-nav_link" href="/column/index.do?classid=00020002001100002" target="_blank">è´¹çä¼æ </a></dd>
+          <dd><a class="footer-nav_link" href="/column/infoDetail.do?infoid=1415734&classid=000200020011000050001" target="_blank">é£é©æç¤º</a></dd>
+          <dd><a class="footer-nav_link" href="/column/infoDetail.do?infoid=1415742&classid=000200020011000050001" target="_blank">æçé¡»ç¥</a></dd>
+        </dl>
+        <dl class="footer-nav_list">
+          <dt>æ³å¾æ¡æ¬¾</dt>
+          <dd><a class="footer-nav_link" href="/column/infoDetail.do?infoid=1415741&classid=000200020011000050001" target="_blank">åè´£æ¡æ¬¾</a></dd>
+          <dd><a class="footer-nav_link" href="/column/index.do?classid=000200020005000300030001" target="_blank">åæ´é±ä¸æ </a></dd>
+          <dd><a class="footer-nav_link" href="/column/index.do?classid=000200020005000300040001" target="_blank">é²èè¯å¸æ¬ºè¯æ´»å¨</a></dd>
+          <dd><a class="footer-nav_link" href="/column/infoDetail.do?infoid=2737595&classid=000200020011000050001" target="_blank">éç§æ¿ç­</a></dd>
+        </dl>
+        <dl class="footer-nav_list">
+          <dt>å®¢æ·æå¡</dt>
+          <dd><a class="footer-nav_link" href="https://bosera.hotjob.cn" target="_blank">å å¥æä»¬</a></dd>
+          <dd><a class="footer-nav_link" href="/column/index.do?classid=00020002001100003" target="_blank">ä¸è½½ä¸­å¿</a></dd>
+          <dd><a class="footer-nav_link" href="/column/index.do?classid=0002000200020004" target="_blank">èç³»æä»¬</a></dd>
+          <dd><a class="footer-nav_link" href="/column/infoDetail.do?infoid=12398&classid=0002000200110002" target="_blank">åºæ¥å¤çæç¤º</a></dd>
+        </dl>
+      </div>
+      <div class="footer-qr">
+        <ul class="footer-qr_tab" id="footerQrTab">
+          <li class="text-primary" data-target="#footerAppQr">APP</li
+          ><li data-target="#footerWechatQr">å¾®ä¿¡</li>
+        </ul>
+        <div class="footer-qr_con"><img class="footer-qr_img" id="footerAppQr" src="/static/images/common/app_qr_code.png?v=20180124"><img class="footer-qr_img" id="footerWechatQr" src="/static/images/common/wechat_qr_code.png" style="display:none"></div>
+      </div>
+      <!-- .footer-qr end -->
+    </div>
+    <!-- .footer-nav-wrap end -->
+    <div class="footer-copyright">
+      <p>å®¢æç­çº¿ï¼95105568ãå®¢æé®ç®±ï¼service@bosera.com&nbsp;&nbsp;
+        <span
+          class="J_popover"
+          data-placement="top-left"
+          data-width="156"
+          data-content="&lt;a class=&quot;footer-qr_popover-item&quot; href=&quot;http://www.weibo.com/bosera&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;/static/images/common/weibo_qr_code.png&quot;&gt;ç¹å»å³æ³¨å¾®å&lt;/a&gt;"
+          ><i class="icon icon-weibo"></i></span>&nbsp;&nbsp;
+        <span
+          class="J_popover"
+          data-placement="top-left"
+          data-width="300"
+          data-content="&lt;span class=&quot;footer-qr_popover-item&quot;&gt;&lt;img src=&quot;/static/images/common/wechat_qr_code.png&quot;&gt;åæ¶æå¡å·&lt;/span&gt;&lt;span class=&quot;footer-qr_popover-item&quot;&gt;&lt;img src=&quot;/static/images/common/wechat_tzh_qr_code.png&quot;&gt;åæ¶æèµæ±&lt;/span&gt;"
+          ><i class="icon icon-wechat"></i></span>
+      </p>
+      <p>äººå·¥æå¡æ¶é´ï¼å·¥ä½æ¥9ï¼00ï¼21ï¼00ï¼å¬ä¼æ¥åæ³å®èåæ¥ï¼åä¸åæ¥èé¤å¤ï¼9ï¼00ï¼17ï¼00<p>
+	    <p><a class="footer-nav_link" target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44030402003685"><img src="/static/images/common/beian.png"/>ç²¤å¬ç½å®å¤ 44030402003685å·</a> &copy;2026 åæ¶åºéç®¡çæéå¬å¸ çæææ <a class="footer-nav_link" href="https://beian.miit.gov.cn/#/Integrated/index" target="_blank" title="ç²¤ICPå¤10063309å·">ç²¤ICPå¤10063309å·</a>&nbsp;æ¬ç½ç«æ¯æIPv6</p>
+    </div>
+  </div>
+</div>
+<div class="container" id="sideToolbarContainer">
+  <div class="side-toolbar" id="sideToolbar">
+    <ul class="side-toolbar_list">
+      <li class="side-toolbar_item">
+        <span class="side-toolbar_link side-toolbar_link--qr" id="sideToolbarQr" title="æ«æä¸è½½ææºAPP">
+	        <span class="side-toolbar_qr">
+	          <span class="side-toolbar_qr-title">æ«æä¸è½½ææºAPP</span>
+	          <img src="/static/images/common/app_qr_code.png?v=20180124">
+	        </span>
+        </span>
+      </li>
+      <li class="side-toolbar_item">
+        <a class="side-toolbar_link side-toolbar_link--service" id="sideToolbarService" href="/service/webchat/robot.jsp" title="å¨çº¿å®¢æ" target="_blank">å¨çº¿å®¢æ</a>
+      </li>
+      <li class="side-toolbar_item">
+        <span class="side-toolbar_link side-toolbar_link--backtop" id="sideToolbarBackTop" title="è¿åé¡¶é¨">è¿åé¡¶é¨</span>
+      </li>
+    </ul>
+  </div>
+</div>
+<script>
+  // ç¾åº¦ç»è®¡ä»£ç 
+  var _hmt = _hmt || [];
+  (function() {
+    var hm = document.createElement("script");
+    hm.src = "//hm.baidu.com/hm.js?3c5b5c9332a21f25e5643038564d17c1";
+    var s = document.getElementsByTagName("script")[0]; 
+    s.parentNode.insertBefore(hm, s);
+  })();
+</script>
+</body>
+</html>
+

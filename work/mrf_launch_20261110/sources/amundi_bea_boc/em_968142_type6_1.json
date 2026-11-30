@@ -1,0 +1,30 @@
+{
+  "Data": [
+    {
+      "FUNDCODE": "968142",
+      "TITLE": "东亚联丰投资系列-东亚联丰中国高收益入息基金关于本基金刊发中期报告的公告",
+      "ShortTitle": "东亚联丰中国高收益入息基金A类别人民币(对冲)(累积)",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2022-08-31T00:00:00",
+      "PUBLISHDATEDesc": "2022-08-31",
+      "ATTACHTYPE": "0",
+      "ID": "AN202208311577870450"
+    },
+    {
+      "FUNDCODE": "968142",
+      "TITLE": "关于投资者对东亚联丰中国高收益入息基金业务申请因非交易日(2022年8月25日)影响延后确认的提示性公告",
+      "ShortTitle": "东亚联丰中国高收益入息基金A类别人民币(对冲)(累积)",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2022-08-25T00:00:00",
+      "PUBLISHDATEDesc": "2022-08-25",
+      "ATTACHTYPE": "0",
+      "ID": "AN202208251577639972"
+    }
+  ],
+  "ErrCode": 0,
+  "ErrMsg": null,
+  "TotalCount": 2,
+  "Expansion": 6,
+  "PageSize": 100,
+  "PageIndex": 1
+}

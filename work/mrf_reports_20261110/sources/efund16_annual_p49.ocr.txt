@@ -1,0 +1,60 @@
+0.8650	0.0898	E FUND (HK) SELECT BOND FUND
+0.8271	0.1093	(A sub-fund of E Fund Selection Investment Series)
+0.8449	0.1476	NOTES TO THE FINANCIAL STATEMENTS
+0.9124	0.1864	31 December 2025
+0.9525	0.2474	11.
+0.7099	0.2404	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES (continued)
+0.6588	0.2829	Offsetting and amounts subject to master netting arrangements and similar agreements (continued)
+0.8494	0.4193	As at 31 December 2024
+0.8694	0.4568	Financial assets
+0.8732	0.4757	Margin deposits
+0.8702	0.4948	Derivative assets
+0.8576	0.5198	Debt securities under
+0.8361	0.5409	agreements to repurchase
+0.9013	0.5577	Total
+0.8620	0.5973	Financial liabilities
+0.8620	0.6165	Derivative Liabilities
+0.8509	0.6392	Accounts payable under
+0.8450	0.6573	repurchase agreement
+0.9006	0.6751	Total
+0.6780	0.3836	Gross carrying
+0.6810	0.4004	amounts before
+0.6632	0.4176	offsetting
+0.6506	0.4382	USD
+0.6662	0.4780	20,576,224
+0.6595	0.4990	100,245
+0.6684	0.5385	164,738,408
+0.6684	0.5597	185,414,877
+0.6632	0.6205	6,372,650
+0.6692	0.6580	141,413,63ął
+0.6684	0.6792	147,786,289
+0.5148	0.4403	USD
+0.3985	0.3848	presented in
+0.2537	0.3480	not meet criteria for
+0.2433	0.3663	offsetting in the
+0.2678	0.4046	position - cash and non-
+0.3769	0.4423	asn
+0.3939	0.4801	20,576,224
+0.3843	0.5002	100,245
+0.2107	0.4444	asn
+0.2278	0.4805	(6,272,405)
+0.2233	0.5031	(100,245)
+0.3961	0.5430	164,738,40₴îš
+0.3961	0.5639	185,414,877
+0.2344	0.5451	(141,413,639)
+0.2344	0.5660	(147,786,289)
+0.3895	0.6226	6,372,650
+0.2285	0.6247	(6,372,650)
+0.3961	0.6625	141,413,639
+0.3961	0.6813	147,786,289
+0.2344	0.6625	(141,413,639)
+0.2344	0.6834	(147,786,289)
+0.0927	0.4444	asn
+0.1091	0.4843	14,303,819
+0.1091	0.5472	23,324,76šîšęŘ
+0.1083	0.5660	37,628,588
+0.4970	0.7179	As at 31 December 2025, all the accounts payable under repurchase agreements are repayable on demand and with pre-agreed fixed interest rates ranging from
+0.4970	0.7352	1.25% to 4% (2024: 4.25% to 4.83%) for arranging each agreement. For the fair value of the pledged financial assets at fair value through profit or loss with the
+0.6543	0.7581	accounts payable under repurchase agreements, please refer to note 8 of these financial statements.
+0.5534	0.7946	As at 31 December 2025 and 2024, the carrying value of the accounts payable under repurchase agreements approximates their fair value.
+0.5178	0.8910	- 47 -

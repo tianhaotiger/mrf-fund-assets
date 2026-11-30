@@ -1,0 +1,28 @@
+[
+  {
+    "key": "csop_annual_archive",
+    "url": "https://web.archive.org/cdx/search/cdx?url=csopasset.com/*&output=json&filter=urlkey:.*annual.*&filter=mimetype:application/pdf&filter=statuscode:200&collapse=urlkey&to=2023",
+    "status": 200,
+    "bytes": 1503,
+    "excerpt": "[[\"urlkey\",\"timestamp\",\"original\",\"mimetype\",\"statuscode\",\"digest\",\"length\"],\n[\"com,csopasset)/asset"
+  },
+  {
+    "key": "csop_usdb_archive",
+    "url": "https://web.archive.org/cdx/search/cdx?url=csopasset.com/assets/pdf/resources/us_dollar_bond/*&output=json&filter=statuscode:200&collapse=urlkey&to=2023",
+    "status": 200,
+    "bytes": 3121,
+    "excerpt": "[[\"urlkey\",\"timestamp\",\"original\",\"mimetype\",\"statuscode\",\"digest\",\"length\"],\n[\"com,csopasset)/asset"
+  },
+  {
+    "key": "fidelity_fgif_archive",
+    "url": "https://web.archive.org/cdx/search/cdx?url=*.fidelityinternational.com/legal/documents/FGIF/*&output=json&filter=statuscode:200&collapse=urlkey&to=2023",
+    "status": 200,
+    "bytes": 1305339,
+    "excerpt": "[[\"urlkey\",\"timestamp\",\"original\",\"mimetype\",\"statuscode\",\"digest\",\"length\"],\n[\"com,fidelityinternat"
+  },
+  {
+    "key": "fidelity_hk_annual_archive",
+    "url": "https://web.archive.org/cdx/search/cdx?url=*.fidelity.com.hk/*&output=json&filter=urlkey:.*fgif.*&filter=statuscode:200&collapse=urlkey&to=2023",
+    "error": "The read operation timed out"
+  }
+]

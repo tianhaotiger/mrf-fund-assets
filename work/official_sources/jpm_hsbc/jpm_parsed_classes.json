@@ -1,0 +1,872 @@
+[
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "AUD Hedged Class (mth)",
+    "asset_currency": "AUD",
+    "assets_original": 79842414,
+    "assets_date": "2026-03-31",
+    "pdf_page": 123,
+    "printed_page": 120
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "CAD Hedged Class (mth)",
+    "asset_currency": "CAD",
+    "assets_original": 78896568,
+    "assets_date": "2026-03-31",
+    "pdf_page": 123,
+    "printed_page": 120
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "GBP Hedged Class (mth)",
+    "asset_currency": "GBP",
+    "assets_original": 18581054,
+    "assets_date": "2026-03-31",
+    "pdf_page": 123,
+    "printed_page": 120
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "HKD Class (icp)",
+    "asset_currency": "HKD",
+    "assets_original": 16158544,
+    "assets_date": "2026-03-31",
+    "pdf_page": 123,
+    "printed_page": 120
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "HKD Class (mth)",
+    "asset_currency": "HKD",
+    "assets_original": 2054652177,
+    "assets_date": "2026-03-31",
+    "pdf_page": 123,
+    "printed_page": 120
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "NZD Hedged Class (mth)",
+    "asset_currency": "NZD",
+    "assets_original": 42598589,
+    "assets_date": "2026-03-31",
+    "pdf_page": 123,
+    "printed_page": 120
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "PRC RMB Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 3108748337,
+    "assets_date": "2026-03-31",
+    "pdf_page": 123,
+    "printed_page": 120
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "PRC RMB Class (mth)",
+    "asset_currency": "CNY",
+    "assets_original": 759182856,
+    "assets_date": "2026-03-31",
+    "pdf_page": 123,
+    "printed_page": 120
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "PRC RMB Hedged Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 4455462646,
+    "assets_date": "2026-03-31",
+    "pdf_page": 123,
+    "printed_page": 120
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "PRC RMB Hedged Class (mth)",
+    "asset_currency": "CNY",
+    "assets_original": 678136181,
+    "assets_date": "2026-03-31",
+    "pdf_page": 123,
+    "printed_page": 120
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "PRC USD Class (acc)",
+    "asset_currency": "USD",
+    "assets_original": 117373885,
+    "assets_date": "2026-03-31",
+    "pdf_page": 124,
+    "printed_page": 121
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "PRC USD Class (mth)",
+    "asset_currency": "USD",
+    "assets_original": 83552355,
+    "assets_date": "2026-03-31",
+    "pdf_page": 124,
+    "printed_page": 121
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "RMB Hedged Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 28020286,
+    "assets_date": "2026-03-31",
+    "pdf_page": 124,
+    "printed_page": 121
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "RMB Hedged Class (mth)",
+    "asset_currency": "CNY",
+    "assets_original": 1249373466,
+    "assets_date": "2026-03-31",
+    "pdf_page": 124,
+    "printed_page": 121
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "USD Class (acc)",
+    "asset_currency": "USD",
+    "assets_original": 95463205,
+    "assets_date": "2026-03-31",
+    "pdf_page": 124,
+    "printed_page": 121
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "USD Class (icp)",
+    "asset_currency": "USD",
+    "assets_original": 1836794,
+    "assets_date": "2026-03-31",
+    "pdf_page": 124,
+    "printed_page": 121
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "USD Class (mth)",
+    "asset_currency": "USD",
+    "assets_original": 241633173,
+    "assets_date": "2026-03-31",
+    "pdf_page": 124,
+    "printed_page": 121
+  },
+  {
+    "group_id": 1,
+    "fund_name": "JPMorgan Asian Total Return Bond Fund",
+    "class_name": "USD Class X (acc)",
+    "asset_currency": "USD",
+    "assets_original": 249934758,
+    "assets_date": "2026-03-31",
+    "pdf_page": 124,
+    "printed_page": 121
+  },
+  {
+    "group_id": 4,
+    "fund_name": "JPMorgan Pacific Securities Fund",
+    "class_name": "PRC RMB Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 302630543,
+    "assets_date": "2026-03-31",
+    "pdf_page": 437,
+    "printed_page": 434
+  },
+  {
+    "group_id": 4,
+    "fund_name": "JPMorgan Pacific Securities Fund",
+    "class_name": "PRC RMB Hedged Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 1023922013,
+    "assets_date": "2026-03-31",
+    "pdf_page": 437,
+    "printed_page": 434
+  },
+  {
+    "group_id": 4,
+    "fund_name": "JPMorgan Pacific Securities Fund",
+    "class_name": "PRC USD Class (acc)",
+    "asset_currency": "USD",
+    "assets_original": 79993197,
+    "assets_date": "2026-03-31",
+    "pdf_page": 437,
+    "printed_page": 434
+  },
+  {
+    "group_id": 4,
+    "fund_name": "JPMorgan Pacific Securities Fund",
+    "class_name": "USD Class (acc)",
+    "asset_currency": "USD",
+    "assets_original": 416395186,
+    "assets_date": "2026-03-31",
+    "pdf_page": 437,
+    "printed_page": 434
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "AUD Hedged Class (mth)",
+    "asset_currency": "AUD",
+    "assets_original": 132217465,
+    "assets_date": "2026-03-31",
+    "pdf_page": 38,
+    "printed_page": 35
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "CAD Hedged Class (mth)",
+    "asset_currency": "CAD",
+    "assets_original": 47289247,
+    "assets_date": "2026-03-31",
+    "pdf_page": 38,
+    "printed_page": 35
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "EUR Hedged Class (mth)",
+    "asset_currency": "EUR",
+    "assets_original": 26031947,
+    "assets_date": "2026-03-31",
+    "pdf_page": 38,
+    "printed_page": 35
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "GBP Hedged Class (mth)",
+    "asset_currency": "GBP",
+    "assets_original": 32947141,
+    "assets_date": "2026-03-31",
+    "pdf_page": 38,
+    "printed_page": 35
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "HKD Class (acc)",
+    "asset_currency": "HKD",
+    "assets_original": 53526358,
+    "assets_date": "2026-03-31",
+    "pdf_page": 38,
+    "printed_page": 35
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "HKD Class (mth)",
+    "asset_currency": "HKD",
+    "assets_original": 2141097492,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "NZD Hedged Class (mth)",
+    "asset_currency": "NZD",
+    "assets_original": 37839456,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "PRC RMB Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 2835146681,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "PRC RMB Class (mth)",
+    "asset_currency": "CNY",
+    "assets_original": 1586835703,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "PRC RMB Hedged Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 2707001466,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "PRC RMB Hedged Class (mth)",
+    "asset_currency": "CNY",
+    "assets_original": 606646767,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "PRC USD Class (acc)",
+    "asset_currency": "USD",
+    "assets_original": 187064899,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "PRC USD Class (mth)",
+    "asset_currency": "USD",
+    "assets_original": 77835474,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "RMB Hedged Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 69567412,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "RMB Hedged Class (icn)",
+    "asset_currency": "CNY",
+    "assets_original": 1297682,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "RMB Hedged Class (mth)",
+    "asset_currency": "CNY",
+    "assets_original": 898637624,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "SGD Hedged Class (mth)",
+    "asset_currency": "SGD",
+    "assets_original": 6743019,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "USD Class (acc)",
+    "asset_currency": "USD",
+    "assets_original": 22638849,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "USD Class (mth)",
+    "asset_currency": "USD",
+    "assets_original": 461265392,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "USD Class C (acc)",
+    "asset_currency": "USD",
+    "assets_original": 947,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "USD Class C (div)",
+    "asset_currency": "USD",
+    "assets_original": 69932213,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 17,
+    "fund_name": "JPMorgan Asia Equity Dividend Fund",
+    "class_name": "USD Class C (mth)",
+    "asset_currency": "USD",
+    "assets_original": 38195678,
+    "assets_date": "2026-03-31",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "AUD Hedged Class (mth)",
+    "asset_currency": "AUD",
+    "assets_original": 70357644,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "CAD Hedged Class (mth)",
+    "asset_currency": "CAD",
+    "assets_original": 63710941,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "HKD Class (mth)",
+    "asset_currency": "HKD",
+    "assets_original": 2229085889,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "NZD Hedged Class (mth)",
+    "asset_currency": "NZD",
+    "assets_original": 41914251,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "PRC RMB Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 4270430319,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "PRC RMB Class (mth)",
+    "asset_currency": "CNY",
+    "assets_original": 1752946789,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "PRC RMB Hedged Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 4497848793,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "PRC RMB Hedged Class (mth)",
+    "asset_currency": "CNY",
+    "assets_original": 198448392,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "PRC USD Class (acc)",
+    "asset_currency": "USD",
+    "assets_original": 40680633,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "PRC USD Class (mth)",
+    "asset_currency": "USD",
+    "assets_original": 72268295,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "RMB Hedged Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 9948399,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "RMB Hedged Class (mth)",
+    "asset_currency": "CNY",
+    "assets_original": 531093863,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "USD Class (mth)",
+    "asset_currency": "USD",
+    "assets_original": 421969773,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "USD Class (san)",
+    "asset_currency": "USD",
+    "assets_original": 25927550,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "USD Class X (acc)",
+    "asset_currency": "USD",
+    "assets_original": 142232582,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 18,
+    "fund_name": "JPMorgan Global Bond Fund",
+    "class_name": "USD Class X (mth)",
+    "asset_currency": "USD",
+    "assets_original": 134327744,
+    "assets_date": "2026-03-31",
+    "pdf_page": 231,
+    "printed_page": 228
+  },
+  {
+    "group_id": 21,
+    "fund_name": "JPMorgan Pacific Technology Fund",
+    "class_name": "AUD Hedged Class (acc)",
+    "asset_currency": "AUD",
+    "assets_original": 2898077,
+    "assets_date": "2026-03-31",
+    "pdf_page": 450,
+    "printed_page": 447
+  },
+  {
+    "group_id": 21,
+    "fund_name": "JPMorgan Pacific Technology Fund",
+    "class_name": "HKD Class (acc)",
+    "asset_currency": "HKD",
+    "assets_original": 331490038,
+    "assets_date": "2026-03-31",
+    "pdf_page": 450,
+    "printed_page": 447
+  },
+  {
+    "group_id": 21,
+    "fund_name": "JPMorgan Pacific Technology Fund",
+    "class_name": "PRC RMB Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 289269565,
+    "assets_date": "2026-03-31",
+    "pdf_page": 450,
+    "printed_page": 447
+  },
+  {
+    "group_id": 21,
+    "fund_name": "JPMorgan Pacific Technology Fund",
+    "class_name": "PRC RMB Hedged Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 924316532,
+    "assets_date": "2026-03-31",
+    "pdf_page": 450,
+    "printed_page": 447
+  },
+  {
+    "group_id": 21,
+    "fund_name": "JPMorgan Pacific Technology Fund",
+    "class_name": "PRC USD Class (acc)",
+    "asset_currency": "USD",
+    "assets_original": 61628839,
+    "assets_date": "2026-03-31",
+    "pdf_page": 450,
+    "printed_page": 447
+  },
+  {
+    "group_id": 21,
+    "fund_name": "JPMorgan Pacific Technology Fund",
+    "class_name": "SGD Hedged Class (acc)",
+    "asset_currency": "SGD",
+    "assets_original": 36593481,
+    "assets_date": "2026-03-31",
+    "pdf_page": 450,
+    "printed_page": 447
+  },
+  {
+    "group_id": 21,
+    "fund_name": "JPMorgan Pacific Technology Fund",
+    "class_name": "USD Class (acc)",
+    "asset_currency": "USD",
+    "assets_original": 407805378,
+    "assets_date": "2026-03-31",
+    "pdf_page": 450,
+    "printed_page": 447
+  },
+  {
+    "group_id": 21,
+    "fund_name": "JPMorgan Pacific Technology Fund",
+    "class_name": "USD Class C (acc)",
+    "asset_currency": "USD",
+    "assets_original": 200997525,
+    "assets_date": "2026-03-31",
+    "pdf_page": 450,
+    "printed_page": 447
+  },
+  {
+    "group_id": 21,
+    "fund_name": "JPMorgan Pacific Technology Fund",
+    "class_name": "USD Class Digital (acc)",
+    "asset_currency": "USD",
+    "assets_original": 3967817,
+    "assets_date": "2026-03-31",
+    "pdf_page": 450,
+    "printed_page": 447
+  },
+  {
+    "group_id": 23,
+    "fund_name": "JPMorgan Asia Growth Fund",
+    "class_name": "HKD Class (acc)",
+    "asset_currency": "HKD",
+    "assets_original": 49515481,
+    "assets_date": "2026-03-31",
+    "pdf_page": 75,
+    "printed_page": 72
+  },
+  {
+    "group_id": 23,
+    "fund_name": "JPMorgan Asia Growth Fund",
+    "class_name": "PRC RMB Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 132225440,
+    "assets_date": "2026-03-31",
+    "pdf_page": 75,
+    "printed_page": 72
+  },
+  {
+    "group_id": 23,
+    "fund_name": "JPMorgan Asia Growth Fund",
+    "class_name": "PRC RMB Hedged Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 328279906,
+    "assets_date": "2026-03-31",
+    "pdf_page": 75,
+    "printed_page": 72
+  },
+  {
+    "group_id": 23,
+    "fund_name": "JPMorgan Asia Growth Fund",
+    "class_name": "PRC USD Class (acc)",
+    "asset_currency": "USD",
+    "assets_original": 30460764,
+    "assets_date": "2026-03-31",
+    "pdf_page": 75,
+    "printed_page": 72
+  },
+  {
+    "group_id": 23,
+    "fund_name": "JPMorgan Asia Growth Fund",
+    "class_name": "RMB Hedged Class (acc)",
+    "asset_currency": "CNY",
+    "assets_original": 44492946,
+    "assets_date": "2026-03-31",
+    "pdf_page": 75,
+    "printed_page": 72
+  },
+  {
+    "group_id": 23,
+    "fund_name": "JPMorgan Asia Growth Fund",
+    "class_name": "USD Class (acc)",
+    "asset_currency": "USD",
+    "assets_original": 477587691,
+    "assets_date": "2026-03-31",
+    "pdf_page": 76,
+    "printed_page": 73
+  },
+  {
+    "group_id": 23,
+    "fund_name": "JPMorgan Asia Growth Fund",
+    "class_name": "USD Class C (acc)",
+    "asset_currency": "USD",
+    "assets_original": 471343,
+    "assets_date": "2026-03-31",
+    "pdf_page": 76,
+    "printed_page": 73
+  },
+  {
+    "group_id": 23,
+    "fund_name": "JPMorgan Asia Growth Fund",
+    "class_name": "USD Class Digital (acc)",
+    "asset_currency": "USD",
+    "assets_original": 3267167,
+    "assets_date": "2026-03-31",
+    "pdf_page": 76,
+    "printed_page": 73
+  },
+  {
+    "group_id": 46,
+    "fund_name": "JPMorgan Asia Equity High Income Fund",
+    "class_name": "AUD Class (acc)",
+    "asset_currency": "AUD",
+    "assets_original": 9693435,
+    "assets_date": "2026-03-31",
+    "pdf_page": 61,
+    "printed_page": 58
+  },
+  {
+    "group_id": 46,
+    "fund_name": "JPMorgan Asia Equity High Income Fund",
+    "class_name": "AUD Hedged Class (mth)",
+    "asset_currency": "AUD",
+    "assets_original": 138762346,
+    "assets_date": "2026-03-31",
+    "pdf_page": 61,
+    "printed_page": 58
+  },
+  {
+    "group_id": 46,
+    "fund_name": "JPMorgan Asia Equity High Income Fund",
+    "class_name": "CAD Hedged Class (mth)",
+    "asset_currency": "CAD",
+    "assets_original": 61359709,
+    "assets_date": "2026-03-31",
+    "pdf_page": 61,
+    "printed_page": 58
+  },
+  {
+    "group_id": 46,
+    "fund_name": "JPMorgan Asia Equity High Income Fund",
+    "class_name": "GBP Hedged Class (mth)",
+    "asset_currency": "GBP",
+    "assets_original": 41820054,
+    "assets_date": "2026-03-31",
+    "pdf_page": 61,
+    "printed_page": 58
+  },
+  {
+    "group_id": 46,
+    "fund_name": "JPMorgan Asia Equity High Income Fund",
+    "class_name": "HKD Class (mth)",
+    "asset_currency": "HKD",
+    "assets_original": 7321943640,
+    "assets_date": "2026-03-31",
+    "pdf_page": 61,
+    "printed_page": 58
+  },
+  {
+    "group_id": 46,
+    "fund_name": "JPMorgan Asia Equity High Income Fund",
+    "class_name": "RMB Hedged Class",
+    "asset_currency": "CNY",
+    "assets_original": 1300397,
+    "assets_date": "2026-03-31",
+    "pdf_page": 61,
+    "printed_page": 58
+  },
+  {
+    "group_id": 46,
+    "fund_name": "JPMorgan Asia Equity High Income Fund",
+    "class_name": "RMB Hedged (icn) Class",
+    "asset_currency": "CNY",
+    "assets_original": 882882636,
+    "assets_date": "2026-03-31",
+    "pdf_page": 61,
+    "printed_page": 58
+  },
+  {
+    "group_id": 46,
+    "fund_name": "JPMorgan Asia Equity High Income Fund",
+    "class_name": "(mth) USD Class",
+    "asset_currency": "USD",
+    "assets_original": 45661154,
+    "assets_date": "2026-03-31",
+    "pdf_page": 61,
+    "printed_page": 58
+  },
+  {
+    "group_id": 46,
+    "fund_name": "JPMorgan Asia Equity High Income Fund",
+    "class_name": "(acc) USD Class",
+    "asset_currency": "USD",
+    "assets_original": 1110561976,
+    "assets_date": "2026-03-31",
+    "pdf_page": 61,
+    "printed_page": 58
+  },
+  {
+    "group_id": 46,
+    "fund_name": "JPMorgan Asia Equity High Income Fund",
+    "class_name": "USD Class I2 (mth)",
+    "asset_currency": "USD",
+    "assets_original": 2471926,
+    "assets_date": "2026-03-31",
+    "pdf_page": 61,
+    "printed_page": 58
+  }
+]

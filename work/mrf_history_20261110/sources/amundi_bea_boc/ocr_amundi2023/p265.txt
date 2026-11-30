@@ -1,0 +1,16 @@
+The Sub-Fund held options as shown below:    AS AT 31 DECEMBER 2023 (CONTINUED)    DEFENSIVE BALANCED FUND (UNAUDITED)    DETAILS IN RESPECT OF FINANCIAL DERIVATIVE INSTRUMENTS - AMUNDI HK -    AMUNDI HK PORTFOLIOS
+15/03/2024 4450    PUT S&P 500 INDEX    15/03/2024 4050    PUT S&P 500 INDEX    23/02/2024 110.5    PUT US 10YR FUT OPTN    As at 31 December 2023
+S&P 500    S&P 500    T' note    US 10YR    assets    Underlying Position Notional
+- 262 -    Long    Long
+Short    held
+value
+(15,491) Goldman Sachs
+48,041 Goldman Sachs    26,250 Goldman Sachs
+US$
+Counterparty
+Fair value
+(14,245)
+773,953
+73,220ł    43,750
+43,715
+US$

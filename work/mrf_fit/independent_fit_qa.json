@@ -1,0 +1,63 @@
+{
+  "source_checks": {
+    "safe_months_parsed_directly_from_official_pdf_text": 129,
+    "rates_rebuilt_from_original_excel_and_2026_html": true,
+    "raw_share_series_files_recomputed": 180,
+    "panel_cells_verified": 5940,
+    "missing_after_inception_preserved": 1928,
+    "documented_pre_inception_zeros": 1289
+  },
+  "windows": [
+    {
+      "key": "main",
+      "funds": 22,
+      "shares": 98,
+      "months": 19,
+      "all_months_below_target": true,
+      "cnh_plus_2pct_all_months_below_target": true,
+      "independent_mape": 0.4154853282917156,
+      "latest": {
+        "month": "2026-09",
+        "total": 757.781065466,
+        "target": 1131.960991,
+        "relative_error": -0.33055902854341385
+      }
+    },
+    {
+      "key": "long",
+      "funds": 17,
+      "shares": 84,
+      "months": 33,
+      "all_months_below_target": true,
+      "cnh_plus_2pct_all_months_below_target": true,
+      "independent_mape": 0.4374331325670111,
+      "latest": {
+        "month": "2026-09",
+        "total": 718.455850044,
+        "target": 1131.960991,
+        "relative_error": -0.36529981531492545
+      }
+    },
+    {
+      "key": "recent",
+      "funds": 23,
+      "shares": 100,
+      "months": 6,
+      "all_months_below_target": true,
+      "cnh_plus_2pct_all_months_below_target": true,
+      "independent_mape": 0.33873021488075006,
+      "latest": {
+        "month": "2026-09",
+        "total": 782.917265466,
+        "target": 1131.960991,
+        "relative_error": -0.3083531396480782
+      }
+    }
+  ],
+  "all_49_constraint_satisfied": false,
+  "primary_uncovered_funds": 27,
+  "mathematical_optimality": "Every class asset value is nonnegative and the all-class total remains below SAFE in every included month. Consequently each positive-contribution class reduces both absolute and relative L1 error when added. All-inclusion is globally optimal within each observed subset. It does not repair missing funds.",
+  "inappropriate_missing_to_zero_found": false,
+  "cnh_assumption": "CNH/CNY is set to nominal 1:1, not an observed exchange rate. The disclosed +/-2% sensitivity does not alter the below-target conclusion.",
+  "validation_array_inconsistencies": []
+}

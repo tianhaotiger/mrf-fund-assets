@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="zh-hans" dir="ltr">
+
+<head>
+  <link rel="profile" href="http://www.w3.org/1999/xhtml/vocab" />
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge" />
+  <meta name="renderer" content="webkit">
+  <meta name="viewport" content="width=device-width,height=device-height,minimum-scale=0,maximum-scale=1.0,user-scalable=yes">
+  <style type="text/css">
+    #moduleBox {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        background: rgba(0,0,0,.6);
+        display: none;
+        z-index: 20000;
+    }
+
+    .moduleContent {
+        width: 500px;
+        height: 350px;
+        position: absolute;
+        top: 50%;
+        margin-top: -175px;
+        left: 50%;
+        margin-left: -250px;
+        background: #fff;
+    }
+
+    .module-title {
+        width: 500px;
+        height: 20px;
+        margin: 16px auto;
+        font-size: 16px;
+        color: #000;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    .module-subtitle {
+        width: 450px;
+        font-size: 16px;
+        color: #000;
+        line-height: 24px;
+        margin: 0 auto 20px;
+    }
+
+    .app-ewm {
+        width: 150px;
+        height: 150px;
+        display: block;
+        margin: 0 auto 10px;
+    }
+
+    .module-notice {
+        width: 500px;
+        font-size: 16px;
+        color: #000;
+        line-height: 16px;
+        text-align: center;
+    }
+
+    .module-close {
+        position: absolute;
+        right: 8px;
+        top: 0;
+        font-size: 20px;
+        color: #000;
+        cursor: pointer;
+    }
+
+    .marquee {
+      width: 100%;
+      overflow: hidden;
+      white-space: nowrap;
+      box-sizing: border-box;
+      background: #e60012;
+      padding: 5px 0;
+      font-size: 14px;
+      color: #fff;
+    }
+
+    .marquee-content {
+      display: inline-block;
+      padding-left: 100%; /* 从右侧开始 */
+      animation: marquee 30s linear infinite;
+    }
+
+    .marquee-content:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes marquee {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-100%);
+      }
+    }
+
+  </style>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="shortcut icon" href="https://www.thfund.com.cn/sites/all/themes/thfund/favicon.ico" type="image/vnd.microsoft.icon" />
+  <title>页面未找到 | 天弘基金管理有限公司</title>
+  <style>
+@import url("https://www.thfund.com.cn/modules/system/system.base.css?tnplz4");
+</style>
+<style>
+@import url("https://www.thfund.com.cn/sites/all/modules/contrib/date/date_api/date.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/modules/contrib/date/date_popup/themes/datepicker.1.7.css?tnplz4");
+@import url("https://www.thfund.com.cn/modules/field/theme/field.css?tnplz4");
+@import url("https://www.thfund.com.cn/modules/node/node.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/modules/contrib/extlink/extlink.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/modules/contrib/views/css/views.css?tnplz4");
+</style>
+<style>
+@import url("https://www.thfund.com.cn/sites/all/modules/contrib/ctools/css/ctools.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/libraries/ueditor/third-party/SyntaxHighlighter/shCoreDefault.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/modules/contrib/webform/css/webform.css?tnplz4");
+</style>
+<link type="text/css" rel="stylesheet" href="/sites/all/themes/thfund/css/bootstrap-d.css" media="all" />
+<style>
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/fonts/font-awesome/css/font-awesome.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/fonts/fontello/css/fontello.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/plugins/rs-plugin/css/settings.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/plugins/rs-plugin/css/extralayers.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/plugins/magnific-popup/magnific-popup.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/css/animations.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/plugins/owl-carousel/owl.carousel.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/css/bootstrap_reset.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/css/style.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/css/skin_red.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/css/color-font.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/css/common.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/css/header.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/css/footer.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/css/custom.css?tnplz4");
+@import url("https://www.thfund.com.cn/sites/all/themes/thfund/css/thfund.css?tnplz4");
+</style>
+<style>.header-top.thfund-header-top-wrapper .thfund-header-top .sub-navbar ul.sub-nav > li:nth-child(3),
+.header-top.thfund-header-top-wrapper .thfund-header-top .sub-navbar ul.sub-nav > li:nth-child(4){
+  display: none !important;
+}</style>
+    <script src="//g.alicdn.com/frontend-lib/frontend-lib/2.3.74/antidom.js"></script><script src="//o.alicdn.com/frontend-lib/common-lib/jquery.min.js"></script><!--[if lte IE 8]>
+          <noscript>
+               <style>.html5-wrappers{display:none!important;}</style>
+               <div class="ie-noscript-warning">您的浏览器版本过于陈旧，无法正常浏览本网站，建议尽快升级.
+               </div>
+          </noscript>
+  <![endif]-->
+  <!--[if lt IE 9]>
+	      <script type="text/javascript" src="/sites/all/themes/thfund/js/html5shiv-printshiv.js"></script>
+	      <script type="text/javascript" src="/sites/all/themes/thfund/js/selectivizr.js"></script>
+	      <script type="text/javascript" src="/sites/all/themes/thfund/js/respond.min.js"></script>
+  <![endif]-->
+  <script src="https://www.thfund.com.cn/sites/all/modules/jquery_update/replace/jquery/1.9/jquery.min.js?v=1.9.1"></script>
+<script src="https://www.thfund.com.cn/misc/jquery-extend-3.4.0.js?v=1.9.1"></script>
+<script src="https://www.thfund.com.cn/misc/jquery.once.js?v=1.2"></script>
+<script src="https://www.thfund.com.cn/misc/drupal.js?tnplz4"></script>
+<script src="https://cdn-thweb.tianhongjijin.com.cn/bootstrap.js"></script>
+<script src="https://www.thfund.com.cn/sites/all/modules/contrib/extlink/extlink.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/libraries/ueditor/third-party/SyntaxHighlighter/shCore.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/default/files/languages/zh-hans_C2URG7vGSGYUkpY1_ZjCDanu6PlZgBY9IrFtUrokePY.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/modules/contrib/webform/js/webform.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/themes/thfund/plugins/modernizr.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/themes/thfund/plugins/rs-plugin/js/jquery.themepunch.tools.min.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/themes/thfund/plugins/rs-plugin/js/jquery.themepunch.revolution.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/themes/thfund/js/jquery.SuperSlide.2.1.1.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/themes/thfund/plugins/highslide-with-html.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/themes/thfund/plugins/isotope/isotope.pkgd.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/themes/thfund/plugins/owl-carousel/owl.carousel.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/themes/thfund/plugins/magnific-popup/jquery.magnific-popup.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/themes/thfund/plugins/jquery.appear.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/themes/thfund/plugins/jquery.countTo.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/themes/thfund/plugins/jquery.parallax-1.1.3.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/themes/thfund/plugins/jquery.validate.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/themes/thfund/js/template.js?tnplz4"></script>
+<script src="https://www.thfund.com.cn/sites/all/themes/thfund/js/custom.js?tnplz4"></script>
+<script>jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","ajaxPageState":{"theme":"thfund","theme_token":"-pHscWINzhtyIo5bvE-zwpGMKqWzp_Eko4FEhJuWAOw","js":{"0":1,"sites\/all\/themes\/bootstrap\/js\/bootstrap.js":1,"sites\/all\/modules\/jquery_update\/replace\/jquery\/1.9\/jquery.min.js":1,"misc\/jquery-extend-3.4.0.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"https:\/\/cdn-thweb.tianhongjijin.com.cn\/bootstrap.js":1,"sites\/all\/modules\/contrib\/extlink\/extlink.js":1,"sites\/all\/libraries\/ueditor\/third-party\/SyntaxHighlighter\/shCore.js":1,"public:\/\/languages\/zh-hans_C2URG7vGSGYUkpY1_ZjCDanu6PlZgBY9IrFtUrokePY.js":1,"sites\/all\/modules\/contrib\/webform\/js\/webform.js":1,"sites\/all\/themes\/thfund\/plugins\/modernizr.js":1,"sites\/all\/themes\/thfund\/plugins\/rs-plugin\/js\/jquery.themepunch.tools.min.js":1,"sites\/all\/themes\/thfund\/plugins\/rs-plugin\/js\/jquery.themepunch.revolution.js":1,"sites\/all\/themes\/thfund\/js\/jquery.SuperSlide.2.1.1.js":1,"sites\/all\/themes\/thfund\/plugins\/highslide-with-html.js":1,"sites\/all\/themes\/thfund\/plugins\/isotope\/isotope.pkgd.js":1,"sites\/all\/themes\/thfund\/plugins\/owl-carousel\/owl.carousel.js":1,"sites\/all\/themes\/thfund\/plugins\/magnific-popup\/jquery.magnific-popup.js":1,"sites\/all\/themes\/thfund\/plugins\/jquery.appear.js":1,"sites\/all\/themes\/thfund\/plugins\/jquery.countTo.js":1,"sites\/all\/themes\/thfund\/plugins\/jquery.parallax-1.1.3.js":1,"sites\/all\/themes\/thfund\/plugins\/jquery.validate.js":1,"sites\/all\/themes\/thfund\/js\/template.js":1,"sites\/all\/themes\/thfund\/js\/custom.js":1},"css":{"modules\/system\/system.base.css":1,"sites\/all\/modules\/contrib\/date\/date_api\/date.css":1,"sites\/all\/modules\/contrib\/date\/date_popup\/themes\/datepicker.1.7.css":1,"modules\/field\/theme\/field.css":1,"modules\/node\/node.css":1,"sites\/all\/modules\/contrib\/extlink\/extlink.css":1,"sites\/all\/modules\/contrib\/views\/css\/views.css":1,"sites\/all\/modules\/contrib\/ctools\/css\/ctools.css":1,"sites\/all\/libraries\/ueditor\/third-party\/SyntaxHighlighter\/shCoreDefault.css":1,"sites\/all\/modules\/contrib\/webform\/css\/webform.css":1,"\/sites\/all\/themes\/thfund\/css\/bootstrap-d.css":1,"sites\/all\/themes\/thfund\/fonts\/font-awesome\/css\/font-awesome.css":1,"sites\/all\/themes\/thfund\/fonts\/fontello\/css\/fontello.css":1,"sites\/all\/themes\/thfund\/plugins\/rs-plugin\/highslide.css":1,"sites\/all\/themes\/thfund\/plugins\/rs-plugin\/css\/settings.css":1,"sites\/all\/themes\/thfund\/plugins\/rs-plugin\/css\/extralayers.css":1,"sites\/all\/themes\/thfund\/plugins\/magnific-popup\/magnific-popup.css":1,"sites\/all\/themes\/thfund\/css\/animations.css":1,"sites\/all\/themes\/thfund\/plugins\/owl-carousel\/owl.carousel.css":1,"sites\/all\/themes\/thfund\/css\/bootstrap_reset.css":1,"sites\/all\/themes\/thfund\/css\/style.css":1,"sites\/all\/themes\/thfund\/css\/skin_red.css":1,"sites\/all\/themes\/thfund\/css\/color-font.css":1,"sites\/all\/themes\/thfund\/css\/common.css":1,"sites\/all\/themes\/thfund\/css\/header.css":1,"sites\/all\/themes\/thfund\/css\/footer.css":1,"sites\/all\/themes\/thfund\/css\/custom.css":1,"sites\/all\/themes\/thfund\/css\/thfund.css":1,"0":1}},"urlIsAjaxTrusted":{"\/?q=hongkong\/":true},"extlink":{"extTarget":0,"extClass":0,"extLabel":"(link is external)","extImgClass":0,"extSubdomains":1,"extExclude":"","extInclude":"","extCssExclude":"","extCssExplicit":"","extAlert":0,"extAlertText":"This link will take you to an external web site.","mailtoClass":"mailto","mailtoLabel":"(link sends e-mail)"},"bootstrap":{"anchorsFix":"0","anchorsSmoothScrolling":"0","formHasError":1,"popoverEnabled":1,"popoverOptions":{"animation":1,"html":0,"placement":"right","selector":"","trigger":"click","triggerAutoclose":1,"title":"","content":"","delay":0,"container":"body"},"tooltipEnabled":1,"tooltipOptions":{"animation":1,"html":0,"placement":"auto left","selector":"","trigger":"hover focus","delay":0,"container":"body"}}});</script>
+</head>
+<body class="html not-front not-logged-in no-sidebars page-hongkong">
+  <div id="skip-link">
+    <a href="#main-content" class="element-invisible element-focusable">跳转到主要内容</a>
+  </div>
+    <!-- <div class="scrollToTop"><i class="icon-up-open-big"></i></div> -->
+  <script type="text/javascript">
+    jQuery(function(){
+      jQuery('.scrollToTop').remove();
+    });
+  </script>
+  <div class="page-wrapper">
+      <div class="marquee">
+          <div class="marquee-content">
+           尊敬的投资者：天弘基金全国统一客服热线于2025年12月1日起变更为 400-986-8888。原热线95046已于2026年1月1日停用。&nbsp;&nbsp;&nbsp;天弘基金管理有限公司发布关于防范不法分子冒用公司名义进行诈骗活动的风险提示（详情请关注公司公告）
+	  </div>
+      </div>
+
+    <style>
+    .newScrollToTop{
+        /* font-family:  */
+    }
+    
+    .width_1170px{
+        width:1170px;
+    }
+    .min-width-1170{
+        min-width:1170px;
+    }
+    .margin_right{
+        margin-right:0 ;
+    }
+    
+    .newScrollToTop {
+        color: #fff;
+        position: fixed;
+        bottom: 50%;
+        right: 5px;
+        width: 50px;
+        height: 150px;
+        text-align: center;
+        cursor: pointer;
+        z-index: 1006;
+        line-height: 17px;
+        font-family: "方正兰亭黑简体(精简1)","方正兰亭黑简体(精简2)","方正兰亭黑简体";
+        font-weight: 400;
+        display: none;
+    }
+
+    .suspendLogin,
+    .suspendCustomer {
+        /*    color: #fff;*/
+        position: relative;
+        margin: 8px;
+        width: 40px;
+        height: 40px;
+        text-align: center;
+        background-color: #E60012;
+        /*border-radius: 5px;*/
+        /*box-shadow: 2px 3px 6px 0px rgba(0, 0, 0, 0.2);*/
+        /* display: flex;
+        align-items: center; */
+    }
+
+    .suspendApp {
+        /*color: #fff;*/
+        position: relative;
+        margin: 8px;
+        width: 40px;
+        height: 40px;
+        text-align: center;
+        background-color: #E60012;
+        /*border-radius: 5px;*/
+        /*box-shadow: 2px 3px 6px 0px rgba(0, 0, 0, 0.2);*/
+        /* display: flex;
+        align-items: center; */
+
+    }
+
+    .suspendLogin p,
+    .suspendCustomer p,
+    .suspendApp p,
+    .suspendScrollToTop p {
+        margin: 0 auto;
+        width: 40px;
+        display: none;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        font-size: 16px;
+        margin-top: 1px;
+    }
+
+    .app_qrcode_pop {
+        display: none;
+    }
+
+    .suspendScrollToTop {
+        color: #fff;
+        margin: 8px;
+        position: relative;
+        width: 40px;
+        height: 40px;
+        text-align: center;
+        background-color: #E60012;
+        /*border-radius: 5px;*/
+        /*box-shadow: 2px 3px 6px 0px rgba(0, 0, 0, 0.2);*/
+        /* display: flex;
+        align-items: center; */
+
+    }
+
+    .suspendstImg {
+        width: 24px;
+        height: 24px;
+        margin: 0 auto;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        /* margin-top: 5px;
+        margin-left: 7px; */
+        /* text-align: center; */
+    }
+
+    .app_qrcode_pop {
+        position: fixed;
+        bottom: 46%;
+        right: 50px;
+        width: 130px;
+        height: 155px;
+        text-align: center;
+        cursor: pointer;
+        z-index: 1007;
+        font-size: 12px;
+        font-family: "方正兰亭黑简体(精简1)","方正兰亭黑简体(精简2)","方正兰亭黑简体";
+        font-weight: 400;
+        color: rgba(153, 153, 153, 1);
+        line-height: 17px;
+        background-color: white;
+    }
+
+    .app_qrcode_pop div {
+        width: 130px;
+        height: 130px;
+        /*border: 1px solid rgba(204, 204, 204, 1);*/
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        position: absolute;
+        z-index: 1008;
+        /*top: 17px;*/
+        /*left: 19px;*/
+        background-color: white;
+    }
+
+    .app_qrcode_pop div img {
+        width: 130px;
+        height: 130px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        position: flex;
+    }
+    .app_qrcode_pop .pop_bg{
+        height:150px;
+        position:absolute;
+        top: 0px;
+        left: 5px;
+    }
+
+    .app_qrcode_pop p {
+        width: 130px;
+        height: 13px;
+        z-index: 1008;
+        position: absolute;
+        bottom: 8px;
+        /*left: 18px;*/
+        font-size: 14px;
+        font-family: "方正兰亭中黑简体(精简1)","方正兰亭中黑简体(精简2)","方正兰亭中黑简体";
+        color: #2A2A2A;
+    }
+
+    .suspendLogin:hover img,
+    .suspendCustomer:hover img,
+    .suspendApp:hover img,
+    .suspendScrollToTop:hover img {
+        display: none;
+    }
+
+    .suspendLogin:hover p,
+    .suspendCustomer:hover p,
+    .suspendScrollToTop:hover p {
+        display: block;
+    }
+
+    .suspendApp:hover p {
+        display: block;
+    }
+
+    .img1 {
+        width: 20px;
+        height: 20px;
+        margin-right: 10px;
+        display: inline-block;
+    }
+
+    .icon2 {
+        padding-top: 8px;
+        width: 20px;
+        height: 20px;
+        margin-right: 5px;
+        display: block;
+        margin-left: 18px;
+    }
+
+    .icon3 {
+        padding-top: 8px;
+        width: 20px;
+        height: 20px;
+        margin-right: 10px;
+        display: block;
+    }
+
+    .dropdown-toggle:nth-child(1) {
+        padding-left: 0px;
+    }
+
+    .fwIcon4 {
+        width: 16px;
+        height: 16px;
+        display: inline-block;
+        margin-top: 10px;
+    }
+
+    .service>li {
+        position: relative;
+        border: none;
+    }
+
+    .service {
+        width: 152px;
+        /* transform:translateY(20px); */
+    }
+
+    /* .service>li{
+        position:absolute;
+    }       */
+    .fwIcon {
+        width: 16px;
+        height: 16px;
+        position: absolute;
+        top: 10px;
+        left: 25px;
+    }
+
+    .fw-text {
+        padding-left: 20px;
+    }
+
+    .appleApp {}
+
+    .app-fr {}
+
+    .appTitle-box {
+        position: relative;
+        /* margin-left: 13px;
+        margin-right: 24px; */
+
+    }
+
+    .sppTitle-box button {}
+
+    .app-title {
+        position: absolute;
+        top: 0;
+        left: 0;
+        margin-left: 20px;
+        font-size: 16px;
+        /* font-weight: 400; */
+        color: rgba(51, 51, 51, 1);
+
+    }
+
+    .appleApp {
+        position: absolute;
+        top: 40px;
+        left: 40px;
+        width: 24px;
+        height: 24px;
+        background-color: #fff;
+        border: none;
+    }
+
+    .androidApp {
+        position: absolute;
+        top: 40px;
+        right: 35px;
+        width: 24px;
+        height: 24px;
+        background-color: #fff;
+        border: none;
+    }
+
+    .appleApp img {}
+
+    /* .app-title{
+        height:16px;
+        font-size:16px;
+        width:100px;
+        font-weight:400;
+        margin-top:0px;
+    } */
+    .app-text {
+        font-size: 12px;
+        font-weight: 400;
+        color: rgba(153, 153, 153, 1);
+        position: absolute;
+        top: 70px;
+        padding-left:5px;
+    }
+
+    .header-top1 {
+        background-color: #fff;
+    }
+
+    .navbar-nav>li>.dropdown-menu {
+        margin-left: -20px;
+    }
+
+    .btn-group-right {
+        margin-right: 10px;
+    }
+
+    .top-fw-icon {
+        padding-left: 24px;
+    }
+
+    .vline {
+        padding-left: 10px;
+        padding-right: 10px;
+        /* margin: 0; */
+    }
+
+    .sanjiao {
+        width: 0;
+        height: 0;
+        border-style: solid;
+        border-width: 0 5px 5px;
+        border-color: transparent transparent #FFFFFF;
+        position: relative;
+        top: -5px;
+        left: 39px;
+    }
+
+    .b_radius {
+        border-radius: 4px;
+        border: none;
+        box-shadow: 2px 3px 6px 0 rgba(0, 0, 0, 0.24);
+        position: absolute;
+        top: 90%;
+    }
+
+    .min_w {
+        min-width: 279px;
+        /* position: relative; */
+    }
+
+    .m_left {
+        margin-left: 83px;
+    }
+
+    .app-line {
+        /* position: absolute; */
+        /* bottom: 0; */
+        /* bottom: 10px; */
+        width: 215px;
+        margin-left: 32px;
+        margin-top: 110px;
+        margin-bottom: 20px;
+        height: 1px;
+        text-align: center;
+        background: rgba(204, 204, 204, 1);
+    }
+
+    .download_box {
+        margin-left: 25px;
+    }
+
+    .download_box img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .download_box .box {
+        width: 70px;
+        height: 70px;
+        float: left;
+        margin-right: 10px;
+        position: relative;
+        margin-bottom: 30px;
+    }
+    .download_box .box:last-child p{
+        width: 74px;
+        position: absolute;
+        left: -3px;
+    }
+
+    .download_box .box p {
+        position: absolute;
+        bottom: -30px;
+        left: 9px;
+        font-size: 12px;
+        font-weight: 400;
+        color: rgba(153, 153, 153, 1);
+    }
+
+    /* .download_box .box p:last-child {
+        width: 73px;
+    } */
+    .margin_left{
+        margin-left:0px;
+    }
+    .top_btn:hover{
+        text-decoration: none;
+        color: #CC2E33;
+
+    }
+    .top_btn{
+        color: #999;
+    }
+    .header-top-dropdown .dropdown>button{
+        color:rgba(153,153,153,1);
+    }
+    .header-top-dropdown .dropdown.btn-group > .btn{
+        float: none;
+        font-weight: normal;
+    }
+    /* .EngBtn{
+        float: right;
+    } */
+    .kfTime{
+        line-height: normal;
+    }
+    .kfLine{
+        width: 90px;
+        display: block;
+        height: 1px;
+        background: rgba(204, 204, 204, 1);
+        margin: 10px 31px;
+        margin-top: 17px;
+    }
+    .dropdown-menu li:nth-last-child(1){
+        margin-bottom: 18px;
+    }
+    .thfund-header-top-kefufuwu-list.dropdown-menu{
+        background-color: #fff;
+    }
+    .thfund-header-top-kefufuwu-list.dropdown-menu>li>a{
+        border-bottom: none;
+    }
+    .thfund-header-top-kefufuwu, .thfund-header-top-yidonglicai, .header-top-thfund-innovation-btn .btn{
+        font-weight: normal !important;
+    }
+    .padding_right_2{
+        padding-right: 2px;
+    }
+    .padding_left_12{
+        padding-left: 12px;
+    }
+    .top_btn:hover{
+        text-decoration: none;
+        color: #CC2E33;
+        
+
+    }
+    .top_btn{
+        color: #999;
+    }
+</style>
+<!-- header-top start -->
+<div class="header-top thfund-header-top-wrapper">
+    <div class="container padding-clear" style="width:1240px;">
+        <div class="row margin_right">
+            <div class="padding_right_2">
+                <!-- header-top-second start -->
+                <div class="main-navigation animated thfund-header-top">
+
+                    <nav class="navbar sub-navbar" role="navigation">
+
+                        <ul class="nav navbar-nav sub-nav margin_left">
+                            <li>
+                                <a href="https://etrade.thfund.com.cn/webtrade/page/index.html" target="_blank">登录</a>
+                            </li>
+                            <li class="thfund-header-top-vline">|</li>
+                            <li>
+                                <a onclick="showModelBox()">开户</a>
+                            </li>
+                            <li class="thfund-header-top-vline">|</li>
+                                                        <li class="dropdown animated top-fw-text">
+                                <a href="/help" class="dropdown-toggle thfund-header-top-kefufuwu" data-toggle="dropdown">客户服务</a>
+                                <ul class="dropdown-menu follow-thfund service b_radius thfund-header-top-kefufuwu-list">
+                                    <!-- <div class="sanjiao"></div> -->
+                                    <!-- <li class="header-top header-top1">
+                                        <img src="/sites/all/themes/thfund/images/fwIcon/customer_icon1.png" class="fwIcon">
+                                        <div style="font-size: 16px;line-height: 33px; height: 30px;color: #151515;padding-left: 24px;">客服热线</div>
+                                        <div style="font-size: 16px;line-height: 17px;color: #151515;padding-left: 24px;">400-986-8888</div>
+                                        <div class="kfTime" style="color: #999FB2;padding-left: 24px;">9:00-17:30</div>
+                                        <span class="kfLine"></span> 
+                                    </li> -->
+                                    <li>
+                                        <a href="https://onlineservice.thfund.com.cn/im-client/" target="_blank"><span class="fw-text">在线咨询</span></a>
+                                        <img src="/sites/all/themes/thfund/images/fwIcon/customer_icon2.png" class="fwIcon">
+                                    </li>
+                                    <!-- <li>
+                                        <a href="/qa_list"><span class="fw-text">常见问题</span></a>
+                                        <img src="/sites/all/themes/thfund/images/fwIcon/customer_icon3.png" class="fwIcon">
+                                    </li>
+                                    <li>
+                                        <a href="/qa_list?pc=49&sc=50"><span class="fw-text">新手入门</span></a>
+                                        <img src="/sites/all/themes/thfund/images/fwIcon/customer_icon4.png" class="fwIcon">
+                                    </li>
+                                    <li>
+                                        <a href="/qa_list?pc=17&sc=80"><span class="fw-text">表单下载</span></a>
+                                        <img src="/sites/all/themes/thfund/images/fwIcon/customer_icon5.png" class="fwIcon">
+                                    </li>
+                                    <li>
+                                        <a href="/qa_list?pc=17&sc=54"><span class="fw-text">直销中心</span></a>
+                                        <img src="/sites/all/themes/thfund/images/fwIcon/customer_icon6.png" class="fwIcon">
+                                    </li>
+                                    <li>
+                                        <a href="/about/contact"><span class="fw-text">联系我们</span></a>
+                                        <img src="/sites/all/themes/thfund/images/fwIcon/customer_icon7.png" alt="" class="fwIcon">
+                                    </li>
+                                    <li>
+                                        <a href="/qa_list?pc=145&sc=146"><span class="fw-text">投诉与建议</span></a>
+                                        <img src="/sites/all/themes/thfund/images/fwIcon/customer_icon8.png" alt="" class="fwIcon">
+                                    </li> -->
+                                    <li>
+                                        <a href="/help"><span class="fw-text">客服中心</span></a>
+                                        <img src="/sites/all/themes/thfund/images/fwIcon/customer_icon9.png" alt="" class="fwIcon">
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="thfund-header-top-vline">|</li>
+                            <li>
+                                <a href="javascript:void(0)" style="cursor: default;">客服热线:400-986-8888</a>
+                            </li>
+                            <li class="thfund-header-top-vline">|</li>
+                            <li>
+                                <a href="https://edu.thfund.com.cn" target="_blank">投教基地</a>
+                            </li>
+                            <li class="thfund-header-top-vline">|</li>
+                            <li>
+                                <a href="/thfund_innovation">天弘创新</a>
+                            </li>
+                                                    </ul>
+                    </nav>
+                </div>
+                <!-- header-top-second end -->
+            </div>
+        </div>
+    </div>
+</div>
+<div id="moduleBox">
+    <div class="moduleContent">
+        <div class="module-title">温馨提示</div>
+        <div class="module-subtitle">由于系统升级，官网开户功能暂时关闭，开放时间待定。欢迎扫描下方二维码，注册并下载天弘基金APP进行开户，
+            给您带来的不便，敬请谅解。</div>
+        <img src=" /sites/all/themes/thfund/images/front/app-qrcode.png" alt="" class="app-ewm">
+        <div class="module-notice">扫码注册下载天弘基金APP</div>
+        <div class="module-close" onclick="hideModelBox()">×</div>
+    </div>
+</div>
+
+<!-- 滑动至顶部控件 -->
+<div class="newScrollToTop">
+    <div class="suspendLogin">
+        <img class="suspendstImg" src="/sites/all/themes/thfund/images/icon/login@2x.png" style="width: 24px;height: 29px;" />
+        <p>登录账户</p>
+    </div>
+    <div class="suspendCustomer">
+        <img class="suspendstImg" src="/sites/all/themes/thfund/images/icon/customer@2x.png" style="width: 30px;height: 33px;" />
+        <p>客户服务</p>
+    </div>
+    <div class="suspendApp">
+        <img class="suspendstImg" src="/sites/all/themes/thfund/images/icon/qrcode@2x.png" style="width: 28px;height: 28px;" />
+        <p>手机理财</p>
+    </div>
+    <div class="suspendScrollToTop">
+        <img class="suspendstImg" src="/sites/all/themes/thfund/images/icon/go-top@2x.png" style="width: 30px;height: 24px;" />
+        <p>官网置顶</p>
+    </div>
+
+</div>
+<div class="app_qrcode_pop">
+    <!-- <img src="/sites/all/themes/thfund/images/pop_bg@2x.png"  class="pop_bg"/> -->
+    <div>
+        <img src="/sites/all/themes/thfund/images/icon/qrcode.png" class="pop_alc" />
+    </div>
+    <p>登录天弘基金APP</p>
+</div>
+
+
+
+
+<!-- header-top end -->
+<script type="text/javascript">
+    function showModelBox() {
+        var moduleBox = document.getElementById('moduleBox');
+        moduleBox.style.display = "block";
+    }
+
+    function hideModelBox() {
+        var moduleBox = document.getElementById('moduleBox');
+        moduleBox.style.display = "none";
+    }
+
+    jQuery(function () {
+        jQuery('.suspendApp').hover(function () {
+            //移入
+            jQuery('.app_qrcode_pop').show();
+            jQuery('.app_qrcode_pop').css('top', jQuery(".suspendApp").offset().top - jQuery(window)
+                .scrollTop() + jQuery('.suspendApp').height() / 2 - 20);
+        }, function () {
+            //移出
+            jQuery('.app_qrcode_pop').hide();
+        });
+
+        jQuery('.suspendCustomer').on("click", function () {
+
+            window.open('_blank').location = 'https://onlineservice.thfund.com.cn/im-client/';
+        });
+
+        jQuery('.suspendScrollToTop').on("click", function () {
+            jQuery("body,html").animate({
+                scrollTop: 0
+            }, 800);
+        });
+
+        jQuery(document).scroll(function () {
+            if (jQuery(document).scrollTop() != 0) {
+                jQuery(".newScrollToTop").fadeIn();
+            } else {
+                jQuery(".newScrollToTop").fadeOut();
+            }
+        });
+
+        var thfund_current_url = window.location.pathname;
+        var thfund_innovation = 'thfund_innovation';
+        if ((thfund_current_url === '/'+thfund_innovation) || (thfund_current_url === '/'+thfund_innovation+'/')) {
+          jQuery('.header-top-thfund-innovation-btn').attr('href', '/');
+        }
+
+        jQuery('.suspendLogin').on('click', function(){
+            window.open('_blank').location = 'https://etrade.thfund.com.cn/webtrade/page/index.html';
+        });
+
+    });
+</script>
+<style type="text/css">
+    .thfund-query-dropdown{
+        background-color: white;
+        padding: 0 12px;
+        width: 176px;
+        /*height: 171px;*/
+        left: -80px;
+    }
+    .thfund-query-dropdown >li > a{
+        /*height: 54px;*/
+        text-align: right;
+        border-bottom: 1px solid #E1E1E1;
+        padding: 5px 0 !important;
+        color: #151515;
+
+        /*border-bottom: none;*/
+    }
+    .thfund-query-dropdown >li > a:hover,
+    .thfund-query-dropdown-selected{
+        color: #E60012;
+    }
+    .thfund-query-dropdown >li:last-child a{
+        border-bottom: none;
+    }
+    .thfund-query-dropdown >li > a > span{
+      white-space: normal;
+      word-break: break-all;
+    }
+    .thfund-query-dropdown.dropdown-menu li:nth-last-child(1){
+        margin-bottom: 0px;
+    }
+    .thfund-header-top li > a{
+        font-size: 16px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+    .thfund-header-top li > a:focus {
+        background-color: transparent;
+    }
+    .thfund-header-top{
+        float: right;
+    }
+    .thfund-header-top-vline{
+        color: #878787;
+    }
+    .thfund-header-top .dropdown-toggle{
+        padding-left: 12px;
+    }
+    .thfund-header-top-kefufuwu-list.dropdown-menu>li>a{
+        color: #151515;
+    }
+    .thfund-header-top .kfLine{
+        margin-top: 5px;
+        width: 66px;
+        margin-left: 44px;
+        margin-bottom: 0px;
+    }
+    .thfund-header-top-kefufuwu-list{
+        left: 14px;
+        width: 128px;
+    }
+    .thfund-header-top-kefufuwu-list >li > a:hover{
+        color: #E60012;
+    }
+    .thfund-header-top-kefufuwu-list >li > a:hover:before{
+        content: '';
+        background-image: url(/sites/all/themes/thfund/images/sanjiao@2x.png);
+        background-size: 5px 10px;
+        width: 5px;
+        height: 10px;
+        display: block;
+        position: absolute;
+        top: 10px;
+        left: 8px;
+    }
+    .thfund-header-top .dropdown-menu li:nth-last-child(1){
+        margin-bottom: 0;
+    }
+    .thfund-header-top .follow-thfund > li > a{
+        padding-top: 6px;
+        padding-bottom: 6px;
+        padding-left: 18px;
+    }
+    .thfund-header-top .fwIcon{
+        top: 8px;
+        left: 20px;
+    }
+    .thfund-header-top > .navbar > ul > li:last-child > a{
+        padding-right: 0px;
+    }
+    .thfund-header-top > .navbar > ul > li > a{
+        letter-spacing: 3.52px;
+    }
+    .thfund-header-top-wrapper{
+        background-color: white;
+    }
+    .thfund-header-top > .navbar > ul > li > a:hover{
+        background-color: white;
+    }
+    .thfund-header-top-wrapper{
+        height: 19px;
+    }
+    .thfund-header-top-wrapper > .container{
+        position: absolute;
+        left: calc(50% - 620px);
+        z-index: 999;
+    }
+    .thfund-header-top-chaxun:after,
+    .thfund-header-top-kefufuwu:after {
+        content: '';
+        display: inline-block;
+        background-image: url(/sites/all/themes/thfund/images/sanjiao@2x.png);
+        background-size: 5px 10px;
+        transform: rotate(90deg);
+        -ms-transform:rotate(90deg); /* IE 9 */
+        -webkit-transform:rotate(90deg); /* Safari and Chrome */
+        width: 5px;
+        height: 10px;
+        margin-left: 6px;
+    }
+</style>
+
+
+
+<style>
+.m_left{
+    margin-left:83px;
+}
+.licai_mr{
+    position: absolute;
+    left: 237px;
+    margin-right: -140px;
+}
+/* .width_1366px{
+    width:1366px;
+} */
+
+</style>
+<header role="banner" class="header fixed header-small clearfix thfund-header">
+    <div class="container padding-clear" style="width: 1240px;">
+        <div class="row">
+            <div class="col-md-2 col-xs-2 padding-clear" style="width: 242px;">
+                <!-- header-left start -->
+                <!-- ================ -->
+                <div class="header-left clearfix">
+                    <!-- logo -->
+                                        <div class="logo">
+                        <a href="/"><img id="logo" src="/sites/all/themes/thfund/images/logo.png" onerror="this.src='/sites/all/themes/thfund/logo_new.png'" alt="iDea" style="width: auto;height: 60px;margin-top: -7px;"></a>
+                    </div>
+                                        <!-- <div class="site-slogan">
+                        稳健理财 值得信赖
+                    </div> -->
+                </div>
+                <!-- header-left end -->
+            </div>
+            <div class="col-md-10 col-xs-10 padding-clear" style="width: 998px;">
+                <!-- header-right start -->
+                <!-- ================ -->
+                <div class="header-right clearfix">
+                    <!-- main-navigation start -->
+                    <!-- ================ -->
+                    <div class="main-navigation animated">
+                        <nav class="navbar navbar-default" role="navigation">
+                            <div class="container-fluid padding-clear">
+                                <!-- Toggle get grouped for better mobile display -->
+<!--                                 <div class="navbar-header">
+                                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-collapse-1">
+                                        <span class="sr-only"></span>
+                                        <span class="icon-bar"></span>
+                                        <span class="icon-bar"></span>
+                                        <span class="icon-bar"></span>
+                                    </button>
+                                </div> -->
+                                <!-- Collect the nav links, forms, and other content for toggling -->
+                                <div class="navbar-collapse" id="navbar-collapse-1">
+                                                                                                        </div>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<script type="text/javascript" src="/sites/all/themes/thfund/js/thfund-header.js?tnplz4"></script><div class="page-intro">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12"></div>
+        </div>
+    </div>
+</div>
+<div class="main-container container">
+  <div class="row">
+    <section class="col-sm-12">
+      <a id="main-content"></a>
+      <h1 class="page-header">页面未找到</h1>
+      <div class="region region-content">
+        <section id="block-system-main" class="block block-system clearfix">
+          无法找到请求的页面。
+        </section>
+      </div>
+    </section>   
+  </div>
+</div>  <script>SyntaxHighlighter.all();</script>
+<script src="https://www.thfund.com.cn/sites/all/themes/bootstrap/js/bootstrap.js?tnplz4"></script>
+  </div>
+  <!-- .footer start -->
+<footer>
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 col-xs-8 padding-clear">
+                    <div class="footer-content">
+                        <div class="row">
+                            <div class="col-md-12">
+                                <div class="footer-logo">
+                                    <img src="/sites/all/themes/thfund/images/footer/footer-logo.png" alt="">
+                                </div>
+                                <nav>
+                                    <ul class="nav list-footer inline-block">
+                                        <li class="space-top"><a href="/about/company">关于天弘 <b>|</b></a></li>
+                                        <li class="space-top"><a href="https://app.mokahr.com/social-recruitment/thfund/46218" target="_blank">人才招聘 <b>|</b></a></li>
+                                        <li class="space-top"><a href="/about/contact">联系我们 <b>|</b></a></li>
+                                        <li class="space-top"><a href="/about/person_publicity">人员查询 <b>|</b></a></li>
+                                        <li class="space-top"><a href="/third_party_platforms">第三方互联网平台合作信息 <b>|</b></a></li>
+                                        <li class="space-top"><a href="/vote">持有人大会投票 <b></b></a></li>
+                                    </ul>
+                                    <ul class="nav list-footer inline-block">
+                                        <li class="space-top"><a href="/content/6310">风险提示函 <b>|</b></a></li>
+                                        <li class="space-top"><a href="/node/3784">风险免责条款 <b>|</b></a></li>
+                                        <li class="space-top"><a href="/anti_commercial_bribery">反商业贿赂 <b>|</b></a></li>
+                                        <li class="space-top"><a href="/aml_special">反洗钱专栏 <b>|</b></a></li>
+                                        <li class="space-top"><a href="/Investor_Education_Protection">投资者保护专栏 <b>|</b></a></li>
+                                        <li class="space-top"><a href="https://etrade.thfund.com.cn/webtrade/page/agreement/upa.htm">用户隐私政策及应急处理提示 <b></b></a></li>
+                                    </ul>
+                                </nav>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-12 ">
+                                <p class="footer-copyright"> Copyright © 2016 天弘基金  <a class="thfund-icp" href="https://beian.miit.gov.cn">津ICP备14001249号-<span id="thfund-footer-icp-no"></span></a> 本网站支持<span class="IPv6-tips">IPv6</span>访问</p>
+                                <div style="width:300px;padding:20px 0;">
+                                    <a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=12010302001402" style="display:inline-block;text-decoration:none;height:20px;line-height:20px;"><img src="/sites/all/themes/thfund/images/footer/record.png" style="float:left;"/><p style="float:left;height:20px;line-height:20px;margin: 0px 0px 0px 5px; color:#939393;">津公网安备 12010302001402号</p></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-bottom hidden-lg hidden-xs"></div>
+
+                <div class="col-md-4 col-xs-4 padding-right-0">
+                    <div class="footer-content">
+
+
+
+                        <div class="footer-scan-container-top">
+                            <!--西边部分-->
+                            <div style="margin-right: 20px">
+                                <div style="margin-bottom: 15px;width:150px;height:40px;display:flex; align-items:center; justify-content:flex-start;;font-size: 18px;color:#ffffff"><img src="/sites/all/themes/thfund/images/footer/small-phone.png" style="width:14px;height: 24px;margin-right: 10px"  alt="">官方理财平台</div>
+                                <div>
+                                    <img src="/sites/all/themes/thfund/images/footer/qrcode.png"  style="width:90px;height: 90px" alt="天弘基金APP扫描图片">
+                                </div>
+                                <div style="padding-left: 10px">天弘基金APP</div>
+                            </div>
+                            <!--东边部分-->
+                            <div style="padding-left: 30px;border-left: 1px solid #cacaca">
+                                <div style="margin-bottom: 15px;height: 40px;display:flex; align-items:center; justify-content:flex-start;font-size: 18px;color:#ffffff">关注我们</div>
+                                <div class="footer-scan-container-east">
+                                    <div class="footer-scan-tab-control">
+                                        <ul>
+                                            <li style="background-image: url(/sites/all/themes/thfund/images/footer/small-weixin.png);background-repeat: no-repeat;padding-left: 30px "><a href="javascript:void(0)">官方微信</a></li>
+                                            <li style="background-image: url(/sites/all/themes/thfund/images/footer/small-weibo.png);background-repeat: no-repeat;padding-left: 30px "><a href="javascript:void(0)">官方微博</a></li>
+                                            <li style="background-image: url(/sites/all/themes/thfund/images/footer/small-zhifubao.png);background-repeat: no-repeat;padding-left: 30px "><a href="javascript:void(0)">支付宝财富号</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="footer-scan-tab-content">
+                                        <div id="footer-scan-item1" class="footer-scan-item"><img src="/sites/all/themes/thfund/images/footer/weixin.png"  style="width:90px;height: 90px"  alt="微信扫描图片"></div>
+                                        <div id="footer-scan-item2" class="footer-scan-item"><img src="/sites/all/themes/thfund/images/footer/weibo.png"  style="width:90px;height: 90px"  alt="微博扫描图片"></div>
+                                        <div id="footer-scan-item3" class="footer-scan-item"><img src="/sites/all/themes/thfund/images/footer/zhifubao.jpg"  style="width:90px;height: 90px"  alt="支付宝财富号扫描图片"></div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+
+                    </div>
+                </div>
+            </div>
+            <div class="row margin-top-50">
+                <div class="col-md-12 padding-clear">
+                    <div class="links-box">
+                        <h6>友情链接</h6>
+                        <nav>
+                            <ul class="nav list-footer inline-block">
+                                <li class="space-top"><a href="http://www.ttyfund.com/">天天盈  </a></li>
+                                <li class="space-top"><a href="http://www.allinpay.com/">通联支付  </a></li>
+                                <li class="space-top"><a href="http://www.baofen.cn">宝粉网 </a></li>
+
+                                <li class="space-top"><a href=" http://www.cs.com.cn/">中国证券报  </a></li>
+                                <li class="space-top"><a href="http://www.cnstock.com/ ">上海证券报  </a></li>
+                                <li class="space-top"><a href=" http://www.stcn.com/">证券时报网 </a></li>
+
+                                <li class="space-top"><a href="http://funds.hexun.com/">和讯基金  </a></li>
+                                <li class="space-top"><a href="http://finance.sina.com.cn/">新浪财经纵横  </a></li>
+                                <li class="space-top"><a href="http://www.howbuy.com/">好买基金网  </a></li>
+                                <li class="space-top"><a href="http://www.p5w.net/">全景基金  </a></li>
+                                <li class="space-top"><a href="http://www.cnfund.cn/">中国基金网 </a></li>
+                                <li class="space-top"><a href="http://www.jnlc.com/">金牛理财网 </a></li>
+                                <li class="space-top"><a href="http://www.bankcomm.com/BankCommSite/default.shtml">交通银行  </a></li>
+                                <li class="space-top"><a href="http://www.cib.com.cn/cn/index.html">兴业银行  </a></li>
+                                <li class="space-top"><a href="http://www.icbc.com.cn/icbc/">中国工商银行  </a></li>
+                                <li class="space-top"><a href="http://www.ccb.com/cn/home/indexv3.html">中国建设银行 </a></li>
+
+                                <li class="space-top"><a href="http://www.cmbchina.com/">招商银行 </a></li>
+                                <li class="space-top"><a href="https://www.citicbank.com/">中信银行 </a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+            <div class="space-bottom hidden-lg hidden-xs"></div>
+        </div>
+    </div>
+</footer>
+<!-- .footer end -->
+<script type="text/javascript" src="/sites/all/themes/thfund/js/thfund-icp.js?tnplz4"></script><!-- baidu -->
+<script type="text/javascript">
+    var _bdhmProtocol = (("https:" == document.location.protocol) ? " https://" : " http://");
+    document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3Fb1796b2aefaf130c5f0a5b40de4d342b' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<!-- <script type="text/javascript">
+    function checkCurrentChannel(n, sum) {
+        for (var i = 1; i <= sum; i++) {
+            document.getElementById("nav" + i).className = "nav" + i;
+        }
+        document.getElementById("nav" + n).className = "nav" + n + " fonu";
+    }
+</script> -->
+<!-- baidu end-->
+<!-- GA -->
+<!-- <script>
+    (function (i, s, o, g, r, a, m) {
+        i['GoogleAnalyticsObject'] = r;
+        i[r] = i[r] || function () {
+            (i[r].q = i[r].q || []).push(arguments)
+        },
+                i[r].l = 1 * new Date();
+        a = s.createElement(o),
+                m = s.getElementsByTagName(o)[0];
+        a.async = 1;
+        a.src = g;
+        m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+    ga('create', 'UA-54535176-2', 'thfund.com.cn');
+    ga('send', 'pageview');
+</script> -->
+<!-- GA end-->
+
+<style type="text/css">
+  .IPv6-tips{
+    color: #d2d2d2;
+    border: 1px solid #d2d2d2;
+    border-radius: 8px;
+    padding: 0 4px;
+    margin: 0 3px;
+  }
+  .footer-scan-tab-content{
+    position: relative;
+  }
+  .footer-scan-tab-content > div{
+    position: absolute;
+    top: 0;
+    display: none;
+  }
+  .footer-scan-tab-content > div:first-child{
+    display: block;
+  }
+  .thfund-icp,
+  .thfund-icp:focus{
+    color: #a0a0a0;
+    text-decoration: none;
+  }
+  .thfund-icp:hover{
+    text-decoration: none;
+  }
+</style>
+<script type="text/javascript">
+    jQuery(function(){
+        jQuery('.footer-scan-tab-control > ul > li').hover(function(){
+            var index = jQuery(this).index();
+            jQuery('.footer-scan-tab-content > div').hide().eq(index).show();
+        })
+    });
+</script></body>
+</html>

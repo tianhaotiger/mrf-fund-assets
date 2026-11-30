@@ -1,0 +1,587 @@
+{
+  "fundInformation": {
+    "title": "HSBC Asian Bond Fund",
+    "shortTitle": "HSBC Asian Bond Fund",
+    "logo": ""
+  },
+  "shareClasses": {
+    "label": "Share class",
+    "items": [
+      {
+        "label": "AC-USD",
+        "url": "/en/individual-investor/fund-centre/HK0000349503",
+        "id": "HK0000349503",
+        "selected": false
+      },
+      {
+        "label": "AM2-HKD",
+        "url": "/en/individual-investor/fund-centre/HK0000349511",
+        "id": "HK0000349511",
+        "selected": true
+      },
+      {
+        "label": "AM2-USD",
+        "url": "/en/individual-investor/fund-centre/HK0000349529",
+        "id": "HK0000349529",
+        "selected": false
+      },
+      {
+        "label": "AM3H-AUD",
+        "url": "/en/individual-investor/fund-centre/HK0000349537",
+        "id": "HK0000349537",
+        "selected": false
+      },
+      {
+        "label": "AM3H-CAD",
+        "url": "/en/individual-investor/fund-centre/HK0000349784",
+        "id": "HK0000349784",
+        "selected": false
+      },
+      {
+        "label": "AM3H-EUR",
+        "url": "/en/individual-investor/fund-centre/HK0000349461",
+        "id": "HK0000349461",
+        "selected": false
+      },
+      {
+        "label": "AM3H-GBP",
+        "url": "/en/individual-investor/fund-centre/HK0000349792",
+        "id": "HK0000349792",
+        "selected": false
+      },
+      {
+        "label": "AM3H-RMB",
+        "url": "/en/individual-investor/fund-centre/HK0000349776",
+        "id": "HK0000349776",
+        "selected": false
+      }
+    ]
+  },
+  "search": {
+    "placeholder": "Search for ISIN or Fund name",
+    "label": "",
+    "submit": ""
+  },
+  "performance": {
+    "label": "Performance currency",
+    "selected": "HKD",
+    "items": [
+      {
+        "name": "Base Currency",
+        "options": [
+          {
+            "label": "HKD",
+            "id": "HKD"
+          }
+        ]
+      }
+    ]
+  },
+  "exchange": {
+    "label": "Exchange",
+    "currencyLabel": "Price currency",
+    "items": [
+      {
+        "label": "--",
+        "id": "Not Applicable",
+        "selected": "0P0001BFG7",
+        "currency": [
+          {
+            "name": "Base Currency",
+            "options": [
+              {
+                "label": "HKD",
+                "id": "0P0001BFG7"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "selected": "Not Applicable"
+  },
+  "tabs": [
+    {
+      "title": "Overview",
+      "sections": [
+        {
+          "type": "List",
+          "payload": {
+            "id": "d5f00680-03e6-4b83-9606-5b5589e9ffb3",
+            "reportingDate": null
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/list",
+            "id": "e0Y0NzVEOEVFLTU0MTQtNEEzRS1CNTRCLTlEQjgyM0UwQTNFMX0="
+          }
+        },
+        {
+          "type": "List",
+          "payload": {
+            "id": "189d0436-e0d5-48d2-930e-7179b287615a",
+            "reportingDate": null
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/list",
+            "id": "e0Y0NzVEOEVFLTU0MTQtNEEzRS1CNTRCLTlEQjgyM0UwQTNFMX0="
+          }
+        },
+        {
+          "type": "List",
+          "payload": {
+            "id": "a6971fdf-9e53-4a18-921b-c94ad0c724c6",
+            "reportingDate": null
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/list",
+            "id": "e0Y0NzVEOEVFLTU0MTQtNEEzRS1CNTRCLTlEQjgyM0UwQTNFMX0="
+          }
+        },
+        {
+          "type": "List",
+          "payload": {
+            "id": "26349bce-2493-45ee-a7de-1aa922e48710",
+            "reportingDate": null
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/list",
+            "id": "e0Y0NzVEOEVFLTU0MTQtNEEzRS1CNTRCLTlEQjgyM0UwQTNFMX0="
+          }
+        }
+      ]
+    },
+    {
+      "title": "Details",
+      "sections": [
+        {
+          "type": "List",
+          "payload": {
+            "id": "82aaa0ea-cb99-4e2a-b82c-f2b159cad02c",
+            "reportingDate": null
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/list",
+            "id": "e0Y0NzVEOEVFLTU0MTQtNEEzRS1CNTRCLTlEQjgyM0UwQTNFMX0="
+          }
+        },
+        {
+          "type": "List",
+          "payload": {
+            "id": "8a322cc5-8756-434b-9a5a-e61a42217ec3",
+            "reportingDate": null
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/list",
+            "id": "e0Y0NzVEOEVFLTU0MTQtNEEzRS1CNTRCLTlEQjgyM0UwQTNFMX0="
+          }
+        }
+      ]
+    },
+    {
+      "title": "Performance",
+      "sections": [
+        {
+          "type": "PerformanceTable",
+          "payload": {
+            "id": "df0b1f55-60a2-487a-a973-ca9965e5d2af",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/performance-table",
+            "id": "e0U5OURFNzE0LTgzRTctNENBMS1BNjlDLTA1NkE5RUFBRDUyMX0="
+          }
+        },
+        {
+          "type": "PerformanceTable",
+          "payload": {
+            "id": "55bb3a2d-3336-4575-9ebe-d675f212b193",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/performance-table",
+            "id": "e0U5OURFNzE0LTgzRTctNENBMS1BNjlDLTA1NkE5RUFBRDUyMX0="
+          }
+        },
+        {
+          "type": "PerformanceTable",
+          "payload": {
+            "id": "06ba8711-02da-4b56-90ea-0a3cdaa08e65",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/performance-table",
+            "id": "e0U5OURFNzE0LTgzRTctNENBMS1BNjlDLTA1NkE5RUFBRDUyMX0="
+          }
+        },
+        {
+          "type": "PerformanceTable",
+          "payload": {
+            "id": "78aaddec-be3b-4f06-beec-70b3df5fb78b",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/performance-table",
+            "id": "e0U5OURFNzE0LTgzRTctNENBMS1BNjlDLTA1NkE5RUFBRDUyMX0="
+          }
+        }
+      ]
+    },
+    {
+      "title": "Prices and fees",
+      "sections": [
+        {
+          "type": "LineGraph",
+          "payload": {
+            "id": "bc3604e7-10d3-4ba6-84b1-c354c8eb8580",
+            "reportingDate": null
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/line-chart",
+            "id": "ezA5MkRFMDQ2LTNDMjMtNDQ0Ny05MkQwLUMzMTkzMzhENTdDOH0="
+          }
+        },
+        {
+          "type": "List",
+          "payload": {
+            "id": "df0c0222-cbab-4a01-a127-20df06cc0fbc",
+            "reportingDate": null
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/list",
+            "id": "e0Y0NzVEOEVFLTU0MTQtNEEzRS1CNTRCLTlEQjgyM0UwQTNFMX0="
+          }
+        },
+        {
+          "type": "List",
+          "payload": {
+            "id": "09e11eff-e5f7-49b7-a906-cf182e4b40d4",
+            "reportingDate": null
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/list",
+            "id": "e0Y0NzVEOEVFLTU0MTQtNEEzRS1CNTRCLTlEQjgyM0UwQTNFMX0="
+          }
+        }
+      ]
+    },
+    {
+      "title": "Dividends",
+      "sections": [
+        {
+          "type": "List",
+          "payload": {
+            "id": "2929ee10-edad-4491-8ca8-b4ec472e226f",
+            "reportingDate": null
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/list",
+            "id": "e0Y0NzVEOEVFLTU0MTQtNEEzRS1CNTRCLTlEQjgyM0UwQTNFMX0="
+          }
+        },
+        {
+          "type": "ExposureTable",
+          "payload": {
+            "id": "fe5fb76e-6d57-4a7f-af65-cedbc20a8f4a",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/exposure-table",
+            "id": "ezA1OEQ1QzQwLTM4ODktNEI3Ri04ODE3LTIzMEJDQzdENEEwN30="
+          }
+        }
+      ]
+    },
+    {
+      "title": "Portfolio",
+      "sections": [
+        {
+          "type": "List",
+          "payload": {
+            "id": "6184fa11-139a-408a-983b-e7547164e2fb",
+            "reportingDate": null
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/list",
+            "id": "e0Y0NzVEOEVFLTU0MTQtNEEzRS1CNTRCLTlEQjgyM0UwQTNFMX0="
+          }
+        },
+        {
+          "type": "List",
+          "payload": {
+            "id": "c3f3f266-c77e-46d2-b803-975f5f7987c8",
+            "reportingDate": null
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/list",
+            "id": "e0Y0NzVEOEVFLTU0MTQtNEEzRS1CNTRCLTlEQjgyM0UwQTNFMX0="
+          }
+        },
+        {
+          "type": "BarChart",
+          "payload": {
+            "id": "f3d3c74a-058c-4c3c-b523-084e10172099",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/bar-chart",
+            "id": "ezU4QUJBMUY1LTUzMzQtNDA4My04NDYxLTFBNEJCQTlCRUQwQn0="
+          }
+        },
+        {
+          "type": "BarChart",
+          "payload": {
+            "id": "ce0b88ad-8330-4d66-8b99-ccc07db3d729",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/bar-chart",
+            "id": "ezU4QUJBMUY1LTUzMzQtNDA4My04NDYxLTFBNEJCQTlCRUQwQn0="
+          }
+        },
+        {
+          "type": "BarChart",
+          "payload": {
+            "id": "b4c02f7d-61c1-4b27-a2b3-814d46bfc96c",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/bar-chart",
+            "id": "ezU4QUJBMUY1LTUzMzQtNDA4My04NDYxLTFBNEJCQTlCRUQwQn0="
+          }
+        },
+        {
+          "type": "BarChart",
+          "payload": {
+            "id": "cc7697cc-94b1-41e9-beed-a368f1e7a4d9",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/bar-chart",
+            "id": "ezU4QUJBMUY1LTUzMzQtNDA4My04NDYxLTFBNEJCQTlCRUQwQn0="
+          }
+        },
+        {
+          "type": "BarChart",
+          "payload": {
+            "id": "033d407a-9eee-47e6-9753-d20ce86dfab4",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/bar-chart",
+            "id": "ezU4QUJBMUY1LTUzMzQtNDA4My04NDYxLTFBNEJCQTlCRUQwQn0="
+          }
+        },
+        {
+          "type": "BarChart",
+          "payload": {
+            "id": "7dd391c9-2fe8-4c41-be18-9f858f327a89",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/bar-chart",
+            "id": "ezU4QUJBMUY1LTUzMzQtNDA4My04NDYxLTFBNEJCQTlCRUQwQn0="
+          }
+        },
+        {
+          "type": "BarChart",
+          "payload": {
+            "id": "3c2a010b-c611-4574-90a3-26f375a21727",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/bar-chart",
+            "id": "ezU4QUJBMUY1LTUzMzQtNDA4My04NDYxLTFBNEJCQTlCRUQwQn0="
+          }
+        },
+        {
+          "type": "BarChart",
+          "payload": {
+            "id": "af474836-419c-41a6-a627-235dfa861da9",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/bar-chart",
+            "id": "ezU4QUJBMUY1LTUzMzQtNDA4My04NDYxLTFBNEJCQTlCRUQwQn0="
+          }
+        },
+        {
+          "type": "BarChart",
+          "payload": {
+            "id": "a4e487be-110c-4994-8115-804487779c40",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/bar-chart",
+            "id": "ezU4QUJBMUY1LTUzMzQtNDA4My04NDYxLTFBNEJCQTlCRUQwQn0="
+          }
+        },
+        {
+          "type": "BarChart",
+          "payload": {
+            "id": "c6fcefad-f416-4dca-ba8a-5e7054fd6be7",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/bar-chart",
+            "id": "ezU4QUJBMUY1LTUzMzQtNDA4My04NDYxLTFBNEJCQTlCRUQwQn0="
+          }
+        },
+        {
+          "type": "BarChart",
+          "payload": {
+            "id": "3cd6a22f-dc52-45d8-abe1-d32379e05f88",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/bar-chart",
+            "id": "ezU4QUJBMUY1LTUzMzQtNDA4My04NDYxLTFBNEJCQTlCRUQwQn0="
+          }
+        },
+        {
+          "type": "BarChart",
+          "payload": {
+            "id": "246acc4c-b200-47f6-946c-7e9f6a173d23",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/bar-chart",
+            "id": "ezU4QUJBMUY1LTUzMzQtNDA4My04NDYxLTFBNEJCQTlCRUQwQn0="
+          }
+        },
+        {
+          "type": "BarChart",
+          "payload": {
+            "id": "9145df1d-5f92-4bbf-897f-3612b94f92d5",
+            "reportingDate": "2026-09-30"
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/bar-chart",
+            "id": "ezU4QUJBMUY1LTUzMzQtNDA4My04NDYxLTFBNEJCQTlCRUQwQn0="
+          }
+        }
+      ]
+    },
+    {
+      "title": "Documents",
+      "sections": [
+        {
+          "type": "DocumentsTable",
+          "payload": {
+            "id": "97df7be6-c6d5-469f-ac86-33d8635c3038",
+            "reportingDate": null
+          },
+          "requestUrl": {
+            "url": "https://www.assetmanagement.hsbc.com.hk/api/v1/detail/documents-table",
+            "id": "ezIzQThGMENBLTA1REEtNDc1Mi1BMEM5LTcyNEQ1MEYxRTc3RX0="
+          }
+        }
+      ]
+    }
+  ],
+  "importantInformation": {
+    "title": "Important Information",
+    "content": "The material contained herein is for marketing purposes and is for your information only. This document is not contractually binding nor are we required to provide this to you by any legislative provision. It does not constitute legal, tax or investment advice or a recommendation to any reader of this material to buy or sell investments. You must not, therefore, rely on the content of this document when making any investment decisions.<p></p> <br/>Investors should not invest in the Fund solely based on the information provided in this document and should read the offering document of the Fund for details.<p></p> \n\nThis document is prepared for general information purposes only and does not have any regard to the specific investment objectives, financial situation and the particular needs of any specific person who may receive it. Any views and opinions expressed are subject to change without notice. This document does not constitute an offering document and should not be construed as a recommendation, an offer to sell or the solicitation of an offer to purchase or subscribe to any investment. Any forecast, projection or target where provided is indicative only and is not guaranteed in any way. HSBC Asset Management accepts no liability for any failure to meet such forecast, projection or target. HSBC Asset Management has based this document on information obtained from sources it reasonably believes to be reliable. However, HSBC Asset Management does not warrant, guarantee or represent, expressly or by implication, the accuracy, validity or completeness of such information. Investment involves risk. Past performance is not indicative of future performance. Please refer to the offering document for further details including the risk factors. This document has not been reviewed by the Securities and Futures Commission. Copyright © HSBC Global Asset Management (Hong Kong) Limited 2026. All rights reserved. This document is issued by HSBC Global Asset Management (Hong Kong) Limited.<p></p> <br/><p></p>Neither Markit, its Affiliates or any third party data provider makes any warranty, express or implied, as to the accuracy, completeness or timeliness of the data contained herewith nor as to the results to be obtained by recipients of the data. Neither Markit, its Affiliates nor any data provider shall in any way be liable to any recipient of the data for any inaccuracies, errors or omissions in the Markit data, regardless of cause, or for any damages (whether direct or indirect) resulting therefrom. Markit has no obligation to update, modify or amend the data or to otherwise notify a recipient thereof in the event that any matter stated herein changes or subsequently becomes inaccurate. Without limiting the foregoing, Markit, its Affiliates, or any third party data provider shall have no liability whatsoever to you, whether in contract (including under an indemnity), in tort (including negligence), under a warranty, under statute or otherwise, in respect of any loss or damage suffered by you as a result of or in connection with any opinions, recommendations, forecasts, judgments, or any other conclusions, or any course of action determined, by you or any third party, whether or not based on the content, information or materials contained herein. Copyright © 2026, Markit Indices Limited.<p></p> <br/>",
+    "display": true,
+    "color": null
+  },
+  "riskWarning": {
+    "title": "Risk warning",
+    "content": "<li> The Fund invests mainly in Asian bonds.</li>\n<li> The Fund is subject to the risk of investing in emerging markets.</li>\n<li> Non-investment grade bonds and unrated bonds are subject to additional risks and volatility.</li>\n<li> The Fund may pay dividends out of capital or gross of expenses. Dividend is not guaranteed and may result in capital erosion and reduction in net asset value.</li>\n<li> The Fund may invest in financial derivative instruments for investment purpose which may lead to higher volatility to its net asset value.</li>\n<li> The Fund’s investments may involve substantial credit, currency, volatility, liquidity, interest rate, geographic concentration, tax and political risks and risks related to general debt securities, sovereign debt, Portfolio Currency Hedged class and RMB denominated class. Investors may suffer substantial loss of their investments in the Fund.</li>\n<li> Investors should not invest solely based on factsheet and should read the offering documents for details.</li>\n\n ",
+    "display": true,
+    "showOnTop": true,
+    "color": null
+  },
+  "lineChart": {
+    "months": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "weekdays": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "shortMonths": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "rangeSelectorZoom": "Zoom",
+    "rangeSelectorFrom": "from",
+    "rangeSelectorTo": "to",
+    "button1Month": "1 month",
+    "button3Months": "3 months",
+    "button6Months": "6 months",
+    "buttonYtd": "YTD",
+    "button1Year": "1 year",
+    "buttonAll": "All data"
+  },
+  "breadcrumb": {
+    "items": [
+      {
+        "title": "Home",
+        "shortTitle": "",
+        "url": "/en/individual-investor",
+        "position": 0
+      },
+      {
+        "title": "Funds",
+        "shortTitle": "",
+        "url": "/en/individual-investor/fund-centre",
+        "position": 1
+      },
+      {
+        "title": "HSBC Asian Bond Fund",
+        "shortTitle": "HSBC Asian Bond Fund",
+        "url": "/en/individual-investor/fund-centre/,-w-,",
+        "position": 2
+      }
+    ]
+  },
+  "accessibility": {
+    "spinnerLoadingText": "",
+    "openFundDetailPageText": "",
+    "spinnerLoadedText": "",
+    "isin": ""
+  },
+  "importantAnnouncement": {
+    "title": "Important notice",
+    "content": "",
+    "display": true
+  },
+  "documentDownload": {
+    "errorMessage": "DocumentNotFound",
+    "errorTitle": "NotFound",
+    "cancel": "Cancel"
+  },
+  "settings": {
+    "decimalSeparator": ".",
+    "thousandSeparator": ","
+  },
+  "primaryIdentifierId": "{88D0C4F2-A144-4528-94F0-B6CF01E0F5FC}",
+  "keyInformationId": "{0EF0D53F-3C38-4850-88B7-8EDF6B038C52}",
+  "messages": []
+}

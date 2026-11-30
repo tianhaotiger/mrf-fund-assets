@@ -1,0 +1,73 @@
+財務報表附註(續)
+ 11 已發行單位數目和每單位資產淨值
+
+   於2022年12月31日及2021年12月31日，已發行單位數目和每單位資產淨值如下:
+                                                                                                                                                                                                                                                      2022                                              2021
+
+
+
+                                                                                     單位類別             貨幣    已發行單位數目    每單位資產淨值     已發行單位數目     每單位資產淨值
+                                                                                                                                                                                                           Class of units                            Currency                Units in issue    Net Asset Value per unit                    Units in issue      Net Asset Value per unit
+
+   恒生環球平穩增長基金
+     Hang Seng Global Conservative Fund                                                                                                                    A 類單位 Class A Unit              美元USD                  161,187                     24.70                      172,835                       29.95
+   恒生環球均衡增長基金                                                                                                                           A 類單位 Class A Unit              美元USD                  586,378                     27.33                      623,634                       33.82
+     Hang Seng Global Balanced Fund                                                                                                          D 類單位 Class D HKD Unit              美元USD                12,244,359                   0.1344                   15,616,155                      0.1663
+   恒生環球高增長基金                                                                                                                      A 類美元單位 Class A USD Unit              美元USD                  379,277                     28.72                      389,658                       38.24
+     Hang Seng Global High Growth Fund                                                                                                        D 類單位 Class D HKD Unit              美元USD                15,494,651                   0.1413                   19,657,663                      0.1882
+                                                                                                                                                 A 類人民幣(對沖)單位              美元USD                   11,469                       1.11                        498                         1.61
+                                                                                                                                                                                              Class A RMB (Hedged) Unit
+   恒生環球債券基金                                                            派息單位 - A 類單位 Income unit - Class A Unit              美元USD                     5,406                     10.06                        8,176                       11.84
+     Hang Seng Global Bond Fund                                                    累積收益單位 - A 類單位 Accumulation unit - Class A Unit              美元USD                  227,951                     15.17                      235,273                       17.66
+                                                                累積收益單位 - D 類單位 Accumulation unit - Class D HKD Unit              美元USD                 2,785,895                   0.1118                     4,245,249                      0.1302
+   恒生亞洲債券基金*                                                       派息單位 - A 類美元單位 Income unit - Class A USD Unit              美元USD                 1,795,048                       6.91                     2,015,703                         8.30
+     Hang Seng Asian Bond Fund*                                                累積收益單位 - A 類美元單位 Accumulation unit - Class A USD Unit              美元USD                   55,856                     23.09                       70,291                       26.25
+                                                            派息單位 - A 類澳元(對沖)單位 Income unit - Class A AUD (Hedged) Unit              美元USD                   13,776                       6.02                                            -                                          -
+                                                                  派息單位 - A 類港元單位 Income unit - Class A HKD Unit              美元USD                  650,587                       1.16                                            -                                          -
+                                                           派息單位 - A 類人民幣(對沖)單位 Income unit - Class A RMB (Hedged) Unit              美元USD                     8,676                       1.16                                            -                                          -
+
+   恒生環球科技基金
+     Hang Seng Global Technology Fund                                                                                                                     A 類單位 Class A Unit              美元USD                  375,594                     15.53                      366,903                       24.88
+   恒生指數基金                                                              派息單位 - A 類單位 Income unit - Class A Unit              港元HKD              112,118,668                     23.32                   82,932,086                       27.53
+     Hang Seng Index Fund                                                      累積收益單位 - A1 類單位 Accumulation unit - Class A1 Unit              港元HKD                 7,681,003                       8.26                     4,591,592                         9.58
+                                                                累積收益單位 - D 類單位 Accumulation unit - Class D HKD Unit              港元HKD                14,256,968                   0.8574                   10,033,683                      0.9948
+                                                                          累積收益單位 - A 類澳元(對沖)單位              港元HKD                 2,498,713                     51.62                      659,742                       65.78
+                                                                                                                                                                           Accumulation unit - Class A AUD (Hedged) Unit
+                                                                         累積收益單位 - A 類人民幣(對沖)單位              港元HKD                 3,233,920                     13.60                     1,917,639                       17.33
+                                                                                                                                                                           Accumulation unit - Class A RMB (Hedged) Unit
+                                                                         累積收益單位 - M 類人民幣(對沖)單位              港元HKD                32,411,270                   0.8492                   22,071,530                      1.0822
+                                                                                                                                                                           Accumulation unit - Class M RMB (Hedged) Unit
+   恒生中型股指數基金                                                           派息單位 - A 類單位 Income unit - Class A Unit              港元HKD                     7,881                     25.65                        7,881                       31.67
+     Hang Seng MidCap Index Fund                                                    累積收益單位 - A 類單位 Accumulation unit - Class A Unit              港元HKD                  386,278                     36.09                      381,668                       43.71
+   恒生中國指數基金                                                            派息單位 - A 類單位 Income unit - Class A Unit              港元HKD                   13,501                     28.99                       13,501                       37.05
+     Hang Seng China Index Fund                                                    累積收益單位 - A 類單位 Accumulation unit - Class A Unit              港元HKD                 1,138,214                     38.56                      875,667                       48.29
+   恒生中國企業指數基金                                                          派息單位 - A 類單位 Income unit - Class A Unit              港元HKD                  284,267                     22.46                      287,497                       27.60
+     Hang Seng China Enterprises Index Fund                                                累積收益單位 - A 類單位 Accumulation unit - Class A Unit              港元HKD                 6,897,541                     29.91                     6,356,815                       35.62
+                                                                 累積收益單位 - A1 類單位 Accumulation unit - Class A1 Unit              港元HKD                 5,443,988                       7.34                     4,092,907                         8.74
+                                                                累積收益單位 - D 類單位 Accumulation unit - Class D HKD Unit              港元HKD                 7,321,187                   0.7564                     5,425,035                      0.9009
+                                                                          累積收益單位 - A 類澳元(對沖)單位              港元HKD                  469,586                     40.01                      174,380                       52.38
+                                                                                                                                                                           Accumulation unit - Class A AUD (Hedged) Unit
+                                                                         累積收益單位 - A 類人民幣(對沖)單位              港元HKD                  804,609                     10.40                      425,047                       13.62
+                                                                                                                                                                           Accumulation unit - Class A RMB (Hedged) Unit
+                                                                         累積收益單位 - M 類人民幣(對沖)單位              港元HKD                53,842,231                   1.2086                   50,654,030                      1.5862
+                                                                                                                                                                           Accumulation unit - Class M RMB (Hedged) Unit
+
+   恒生神州50指數基金
+     Hang Seng China 50 Index Fund                                                                                                                       A 類單位 Class A Unit              港元HKD                 5,022,597                     11.73                     5,292,215                       14.67
+
+   恒生可持續發展企業指數基金
+     Hang Seng Corporate Sustainability Index Fund                                                                                                             A 類單位 Class A Unit              港元HKD                 2,746,544                     12.59                     1,390,646                       13.40
+                                                                             累積收益單位 - D 類港元單位 Accumulation unit - Class D HKD Unit              港元HKD                 6,893,780                   1.1250                     8,352,224                      1.1976
+
+   恒生美國指數基金
+     Hang Seng American Index Fund                                                                                                                       A 類單位 Class A Unit              美元USD                  602,616                     29.02                      597,135                       36.14
+                                                                                                                                 D 類港元單位 Class D HKD Unit              美元USD                25,314,066                   0.1366                   31,057,208                      0.1698
+
+   恒生英國指數基金
+     Hang Seng UK Index Fund                                                                                                                           A 類單位 Class A Unit              美元USD                  145,536                     13.46                      158,734                       14.48
+
+
+          * 從2022年2月7日起，恒生環球高收益債券基金更名為恒生亞洲債券基金。
+          * With effect from 7 February 2022, Hang Seng Global High Yield Bond Fund is renamed as Hang Seng Asian Bond Fund.
+
+                                                                                        114

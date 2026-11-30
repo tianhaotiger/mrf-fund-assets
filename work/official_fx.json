@@ -1,0 +1,3470 @@
+[
+  {
+    "date": "2026-11-09",
+    "rates": {
+      "USD": 6.7188,
+      "EUR": 7.4681,
+      "JPY": 0.042378,
+      "HKD": 0.8571899999999999,
+      "GBP": 8.9564,
+      "AUD": 4.6035,
+      "NZD": 3.7264,
+      "SGD": 5.2269000000000005,
+      "CHF": 8.1802,
+      "CAD": 4.747
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-11-06",
+    "rates": {
+      "USD": 6.716799999999999,
+      "EUR": 7.5191,
+      "JPY": 0.042534,
+      "HKD": 0.85712,
+      "GBP": 9.0152,
+      "AUD": 4.6417,
+      "NZD": 3.7472000000000003,
+      "SGD": 5.2413,
+      "CHF": 8.218200000000001,
+      "CAD": 4.7782
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-11-05",
+    "rates": {
+      "USD": 6.715599999999999,
+      "EUR": 7.524299999999999,
+      "JPY": 0.042283,
+      "HKD": 0.8560099999999999,
+      "GBP": 9.023,
+      "AUD": 4.6898,
+      "NZD": 3.765,
+      "SGD": 5.2373,
+      "CHF": 8.203,
+      "CAD": 4.7909
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-11-04",
+    "rates": {
+      "USD": 6.718,
+      "EUR": 7.5043,
+      "JPY": 0.042276999999999995,
+      "HKD": 0.8562000000000001,
+      "GBP": 8.9904,
+      "AUD": 4.6666,
+      "NZD": 3.7430000000000003,
+      "SGD": 5.2273000000000005,
+      "CHF": 8.1687,
+      "CAD": 4.7805
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-11-03",
+    "rates": {
+      "USD": 6.715,
+      "EUR": 7.476,
+      "JPY": 0.042357,
+      "HKD": 0.8558100000000001,
+      "GBP": 8.959299999999999,
+      "AUD": 4.6752,
+      "NZD": 3.7525,
+      "SGD": 5.224500000000001,
+      "CHF": 8.1685,
+      "CAD": 4.7743
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-11-02",
+    "rates": {
+      "USD": 6.714600000000001,
+      "EUR": 7.465,
+      "JPY": 0.042423999999999996,
+      "HKD": 0.85595,
+      "GBP": 8.9562,
+      "AUD": 4.7002999999999995,
+      "NZD": 3.762,
+      "SGD": 5.2334000000000005,
+      "CHF": 8.117,
+      "CAD": 4.7844
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-30",
+    "rates": {
+      "USD": 6.7138,
+      "EUR": 7.4792,
+      "JPY": 0.042419000000000005,
+      "HKD": 0.8559399999999999,
+      "GBP": 8.9476,
+      "AUD": 4.695,
+      "NZD": 3.7624,
+      "SGD": 5.2259,
+      "CHF": 8.125499999999999,
+      "CAD": 4.777699999999999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-29",
+    "rates": {
+      "USD": 6.714700000000001,
+      "EUR": 7.457000000000001,
+      "JPY": 0.042453000000000005,
+      "HKD": 0.85596,
+      "GBP": 8.9101,
+      "AUD": 4.7162,
+      "NZD": 3.7609,
+      "SGD": 5.221900000000001,
+      "CHF": 8.0799,
+      "CAD": 4.7785
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-28",
+    "rates": {
+      "USD": 6.7165,
+      "EUR": 7.4499,
+      "JPY": 0.042434,
+      "HKD": 0.8562099999999999,
+      "GBP": 8.9097,
+      "AUD": 4.7077,
+      "NZD": 3.8031,
+      "SGD": 5.2264,
+      "CHF": 8.0832,
+      "CAD": 4.7631
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-27",
+    "rates": {
+      "USD": 6.7171,
+      "EUR": 7.4803999999999995,
+      "JPY": 0.042518,
+      "HKD": 0.8563,
+      "GBP": 8.9349,
+      "AUD": 4.698,
+      "NZD": 3.8072000000000004,
+      "SGD": 5.2280999999999995,
+      "CHF": 8.0952,
+      "CAD": 4.7762
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-26",
+    "rates": {
+      "USD": 6.7162,
+      "EUR": 7.504700000000001,
+      "JPY": 0.042662000000000005,
+      "HKD": 0.85634,
+      "GBP": 8.9505,
+      "AUD": 4.7046,
+      "NZD": 3.8137,
+      "SGD": 5.2385,
+      "CHF": 8.1235,
+      "CAD": 4.7732
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-23",
+    "rates": {
+      "USD": 6.718,
+      "EUR": 7.513999999999999,
+      "JPY": 0.042793,
+      "HKD": 0.8569599999999999,
+      "GBP": 8.9749,
+      "AUD": 4.6982,
+      "NZD": 3.8057999999999996,
+      "SGD": 5.2458,
+      "CHF": 8.171,
+      "CAD": 4.7804
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-22",
+    "rates": {
+      "USD": 6.7195,
+      "EUR": 7.524400000000001,
+      "JPY": 0.042381,
+      "HKD": 0.8564,
+      "GBP": 8.9719,
+      "AUD": 4.7062,
+      "NZD": 3.8173000000000004,
+      "SGD": 5.245,
+      "CHF": 8.1302,
+      "CAD": 4.7666
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-21",
+    "rates": {
+      "USD": 6.7192,
+      "EUR": 7.5197,
+      "JPY": 0.042354,
+      "HKD": 0.85619,
+      "GBP": 8.9562,
+      "AUD": 4.6936,
+      "NZD": 3.8007,
+      "SGD": 5.243099999999999,
+      "CHF": 8.1167,
+      "CAD": 4.7596
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-20",
+    "rates": {
+      "USD": 6.72,
+      "EUR": 7.5159,
+      "JPY": 0.042327000000000004,
+      "HKD": 0.85628,
+      "GBP": 8.9187,
+      "AUD": 4.678,
+      "NZD": 3.7963,
+      "SGD": 5.2375,
+      "CHF": 8.109,
+      "CAD": 4.7482999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-19",
+    "rates": {
+      "USD": 6.7208000000000006,
+      "EUR": 7.5237,
+      "JPY": 0.042480000000000004,
+      "HKD": 0.85642,
+      "GBP": 8.9362,
+      "AUD": 4.67,
+      "NZD": 3.7901,
+      "SGD": 5.2410000000000005,
+      "CHF": 8.1377,
+      "CAD": 4.7452
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-16",
+    "rates": {
+      "USD": 6.722,
+      "EUR": 7.5228,
+      "JPY": 0.042439,
+      "HKD": 0.85658,
+      "GBP": 8.9037,
+      "AUD": 4.6416,
+      "NZD": 3.7710000000000004,
+      "SGD": 5.2335,
+      "CHF": 8.1099,
+      "CAD": 4.7261
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-15",
+    "rates": {
+      "USD": 6.7253,
+      "EUR": 7.506799999999999,
+      "JPY": 0.042472,
+      "HKD": 0.85702,
+      "GBP": 8.8709,
+      "AUD": 4.6794,
+      "NZD": 3.7593,
+      "SGD": 5.2262,
+      "CHF": 8.0588,
+      "CAD": 4.718
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-14",
+    "rates": {
+      "USD": 6.7249,
+      "EUR": 7.5165,
+      "JPY": 0.042412,
+      "HKD": 0.85688,
+      "GBP": 8.8956,
+      "AUD": 4.686,
+      "NZD": 3.7664,
+      "SGD": 5.244199999999999,
+      "CHF": 8.0613,
+      "CAD": 4.718
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-13",
+    "rates": {
+      "USD": 6.7298,
+      "EUR": 7.4935,
+      "JPY": 0.042411000000000004,
+      "HKD": 0.85753,
+      "GBP": 8.870700000000001,
+      "AUD": 4.6708,
+      "NZD": 3.7506,
+      "SGD": 5.243200000000001,
+      "CHF": 8.0536,
+      "CAD": 4.7009
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-12",
+    "rates": {
+      "USD": 6.7313,
+      "EUR": 7.5258,
+      "JPY": 0.042506,
+      "HKD": 0.85768,
+      "GBP": 8.8913,
+      "AUD": 4.6912,
+      "NZD": 3.7695999999999996,
+      "SGD": 5.2455,
+      "CHF": 8.0939,
+      "CAD": 4.7077
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-09",
+    "rates": {
+      "USD": 6.733,
+      "EUR": 7.5323,
+      "JPY": 0.042571000000000005,
+      "HKD": 0.85798,
+      "GBP": 8.8872,
+      "AUD": 4.6746,
+      "NZD": 3.7634,
+      "SGD": 5.246,
+      "CHF": 8.0821,
+      "CAD": 4.720400000000001
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-10-08",
+    "rates": {
+      "USD": 6.7367,
+      "EUR": 7.5404,
+      "JPY": 0.042642,
+      "HKD": 0.8584900000000001,
+      "GBP": 8.8972,
+      "AUD": 4.6852,
+      "NZD": 3.7693,
+      "SGD": 5.261,
+      "CHF": 8.0849,
+      "CAD": 4.720899999999999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-30",
+    "rates": {
+      "USD": 6.7351,
+      "EUR": 7.6215,
+      "JPY": 0.042727,
+      "HKD": 0.85842,
+      "GBP": 8.8918,
+      "AUD": 4.6959,
+      "NZD": 3.7899000000000003,
+      "SGD": 5.260700000000001,
+      "CHF": 8.0608,
+      "CAD": 4.734100000000001
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-29",
+    "rates": {
+      "USD": 6.7411,
+      "EUR": 7.649400000000001,
+      "JPY": 0.04275,
+      "HKD": 0.8593500000000001,
+      "GBP": 8.917200000000001,
+      "AUD": 4.7197000000000005,
+      "NZD": 3.81,
+      "SGD": 5.2673000000000005,
+      "CHF": 8.0914,
+      "CAD": 4.7449
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-28",
+    "rates": {
+      "USD": 6.7399000000000004,
+      "EUR": 7.6564,
+      "JPY": 0.042685,
+      "HKD": 0.85923,
+      "GBP": 8.9007,
+      "AUD": 4.7181999999999995,
+      "NZD": 3.8051,
+      "SGD": 5.2620000000000005,
+      "CHF": 8.1123,
+      "CAD": 4.751
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-24",
+    "rates": {
+      "USD": 6.7489,
+      "EUR": 7.663099999999999,
+      "JPY": 0.04259,
+      "HKD": 0.86054,
+      "GBP": 8.9153,
+      "AUD": 4.7387,
+      "NZD": 3.8219,
+      "SGD": 5.2598,
+      "CHF": 8.1662,
+      "CAD": 4.7735
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-23",
+    "rates": {
+      "USD": 6.7467999999999995,
+      "EUR": 7.6935,
+      "JPY": 0.042754,
+      "HKD": 0.86015,
+      "GBP": 8.968,
+      "AUD": 4.7795,
+      "NZD": 3.8453,
+      "SGD": 5.2723,
+      "CHF": 8.193,
+      "CAD": 4.7756
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-22",
+    "rates": {
+      "USD": 6.745900000000001,
+      "EUR": 7.705900000000001,
+      "JPY": 0.042794,
+      "HKD": 0.8597400000000001,
+      "GBP": 8.9863,
+      "AUD": 4.785,
+      "NZD": 3.8376,
+      "SGD": 5.2687,
+      "CHF": 8.1925,
+      "CAD": 4.7871
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-21",
+    "rates": {
+      "USD": 6.7487,
+      "EUR": 7.7192,
+      "JPY": 0.042898,
+      "HKD": 0.8602500000000001,
+      "GBP": 9.0044,
+      "AUD": 4.7891,
+      "NZD": 3.8459,
+      "SGD": 5.272,
+      "CHF": 8.180900000000001,
+      "CAD": 4.8023
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-18",
+    "rates": {
+      "USD": 6.7521,
+      "EUR": 7.725700000000001,
+      "JPY": 0.043173,
+      "HKD": 0.8606199999999999,
+      "GBP": 8.995800000000001,
+      "AUD": 4.7860000000000005,
+      "NZD": 3.8545,
+      "SGD": 5.2791,
+      "CHF": 8.1683,
+      "CAD": 4.8088
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-17",
+    "rates": {
+      "USD": 6.757999999999999,
+      "EUR": 7.735,
+      "JPY": 0.043252,
+      "HKD": 0.86154,
+      "GBP": 9.0289,
+      "AUD": 4.7841000000000005,
+      "NZD": 3.8612,
+      "SGD": 5.2805,
+      "CHF": 8.1745,
+      "CAD": 4.819599999999999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-16",
+    "rates": {
+      "USD": 6.7627999999999995,
+      "EUR": 7.7762,
+      "JPY": 0.043419,
+      "HKD": 0.8621,
+      "GBP": 9.083,
+      "AUD": 4.8043000000000005,
+      "NZD": 3.8767,
+      "SGD": 5.2951,
+      "CHF": 8.236699999999999,
+      "CAD": 4.8391
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-15",
+    "rates": {
+      "USD": 6.767,
+      "EUR": 7.7811,
+      "JPY": 0.043592000000000006,
+      "HKD": 0.8626999999999999,
+      "GBP": 9.0992,
+      "AUD": 4.8091,
+      "NZD": 3.8933,
+      "SGD": 5.306799999999999,
+      "CHF": 8.2526,
+      "CAD": 4.8453
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-14",
+    "rates": {
+      "USD": 6.7698,
+      "EUR": 7.8149,
+      "JPY": 0.043799000000000005,
+      "HKD": 0.8632500000000001,
+      "GBP": 9.118500000000001,
+      "AUD": 4.8231,
+      "NZD": 3.9156999999999997,
+      "SGD": 5.3212,
+      "CHF": 8.2608,
+      "CAD": 4.8594
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-11",
+    "rates": {
+      "USD": 6.774299999999999,
+      "EUR": 7.8366999999999996,
+      "JPY": 0.043614,
+      "HKD": 0.86384,
+      "GBP": 9.121,
+      "AUD": 4.833,
+      "NZD": 3.9192,
+      "SGD": 5.322,
+      "CHF": 8.3072,
+      "CAD": 4.8751
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-10",
+    "rates": {
+      "USD": 6.776599999999999,
+      "EUR": 7.844600000000001,
+      "JPY": 0.043808999999999994,
+      "HKD": 0.86413,
+      "GBP": 9.1362,
+      "AUD": 4.8613,
+      "NZD": 3.9392,
+      "SGD": 5.3311,
+      "CHF": 8.333400000000001,
+      "CAD": 4.881600000000001
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-09",
+    "rates": {
+      "USD": 6.7769,
+      "EUR": 7.839700000000001,
+      "JPY": 0.043774,
+      "HKD": 0.8641800000000001,
+      "GBP": 9.1308,
+      "AUD": 4.861000000000001,
+      "NZD": 3.9474,
+      "SGD": 5.3304,
+      "CHF": 8.3399,
+      "CAD": 4.8867
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-08",
+    "rates": {
+      "USD": 6.780399999999999,
+      "EUR": 7.841900000000001,
+      "JPY": 0.043705999999999995,
+      "HKD": 0.86482,
+      "GBP": 9.1349,
+      "AUD": 4.8616,
+      "NZD": 3.9633999999999996,
+      "SGD": 5.3287,
+      "CHF": 8.3418,
+      "CAD": 4.8809
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-07",
+    "rates": {
+      "USD": 6.7795000000000005,
+      "EUR": 7.8337,
+      "JPY": 0.043098,
+      "HKD": 0.86465,
+      "GBP": 9.1158,
+      "AUD": 4.853899999999999,
+      "NZD": 3.9638,
+      "SGD": 5.323099999999999,
+      "CHF": 8.3329,
+      "CAD": 4.8713
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-04",
+    "rates": {
+      "USD": 6.7787,
+      "EUR": 7.839700000000001,
+      "JPY": 0.04313500000000001,
+      "HKD": 0.86458,
+      "GBP": 9.1195,
+      "AUD": 4.8487,
+      "NZD": 3.9627,
+      "SGD": 5.3227,
+      "CHF": 8.3501,
+      "CAD": 4.8849
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-03",
+    "rates": {
+      "USD": 6.7807,
+      "EUR": 7.8208,
+      "JPY": 0.042495000000000005,
+      "HKD": 0.86476,
+      "GBP": 9.1004,
+      "AUD": 4.8344,
+      "NZD": 3.9482999999999997,
+      "SGD": 5.3119000000000005,
+      "CHF": 8.3077,
+      "CAD": 4.8716
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-02",
+    "rates": {
+      "USD": 6.7829,
+      "EUR": 7.8267,
+      "JPY": 0.042218,
+      "HKD": 0.86497,
+      "GBP": 9.1278,
+      "AUD": 4.8246,
+      "NZD": 3.9789,
+      "SGD": 5.305,
+      "CHF": 8.3256,
+      "CAD": 4.857200000000001
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-09-01",
+    "rates": {
+      "USD": 6.7809,
+      "EUR": 7.840599999999999,
+      "JPY": 0.042301000000000005,
+      "HKD": 0.8649800000000001,
+      "GBP": 9.143099999999999,
+      "AUD": 4.8373,
+      "NZD": 3.9928,
+      "SGD": 5.3115,
+      "CHF": 8.353200000000001,
+      "CAD": 4.8687000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-31",
+    "rates": {
+      "USD": 6.7828,
+      "EUR": 7.8344000000000005,
+      "JPY": 0.042285,
+      "HKD": 0.8651000000000001,
+      "GBP": 9.152999999999999,
+      "AUD": 4.841,
+      "NZD": 3.9994,
+      "SGD": 5.303999999999999,
+      "CHF": 8.3603,
+      "CAD": 4.86
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-28",
+    "rates": {
+      "USD": 6.7811,
+      "EUR": 7.8683000000000005,
+      "JPY": 0.042428,
+      "HKD": 0.8649800000000001,
+      "GBP": 9.1819,
+      "AUD": 4.855,
+      "NZD": 4.0207999999999995,
+      "SGD": 5.3142,
+      "CHF": 8.4056,
+      "CAD": 4.8716
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-27",
+    "rates": {
+      "USD": 6.784,
+      "EUR": 7.8739,
+      "JPY": 0.042491,
+      "HKD": 0.86535,
+      "GBP": 9.1859,
+      "AUD": 4.8488,
+      "NZD": 4.0177,
+      "SGD": 5.314400000000001,
+      "CHF": 8.3987,
+      "CAD": 4.8652
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-26",
+    "rates": {
+      "USD": 6.7829,
+      "EUR": 7.880700000000001,
+      "JPY": 0.04245,
+      "HKD": 0.8652299999999999,
+      "GBP": 9.2127,
+      "AUD": 4.8351,
+      "NZD": 4.0323,
+      "SGD": 5.32,
+      "CHF": 8.4252,
+      "CAD": 4.8744
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-25",
+    "rates": {
+      "USD": 6.7852,
+      "EUR": 7.879099999999999,
+      "JPY": 0.042518,
+      "HKD": 0.86587,
+      "GBP": 9.2106,
+      "AUD": 4.8302,
+      "NZD": 4.0261000000000005,
+      "SGD": 5.3185,
+      "CHF": 8.424900000000001,
+      "CAD": 4.8757
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-24",
+    "rates": {
+      "USD": 6.7841,
+      "EUR": 7.8863,
+      "JPY": 0.042541,
+      "HKD": 0.86542,
+      "GBP": 9.214400000000001,
+      "AUD": 4.8395,
+      "NZD": 4.032,
+      "SGD": 5.3196,
+      "CHF": 8.4337,
+      "CAD": 4.8919
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-21",
+    "rates": {
+      "USD": 6.7817,
+      "EUR": 7.890599999999999,
+      "JPY": 0.042516,
+      "HKD": 0.86466,
+      "GBP": 9.2101,
+      "AUD": 4.8058,
+      "NZD": 4.018,
+      "SGD": 5.3115,
+      "CHF": 8.447899999999999,
+      "CAD": 4.8966
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-20",
+    "rates": {
+      "USD": 6.7808,
+      "EUR": 7.8815,
+      "JPY": 0.042636,
+      "HKD": 0.86476,
+      "GBP": 9.1793,
+      "AUD": 4.8041,
+      "NZD": 4.0016,
+      "SGD": 5.312799999999999,
+      "CHF": 8.4634,
+      "CAD": 4.8839999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-19",
+    "rates": {
+      "USD": 6.785399999999999,
+      "EUR": 7.8328,
+      "JPY": 0.042445000000000004,
+      "HKD": 0.8650199999999999,
+      "GBP": 9.1586,
+      "AUD": 4.7915,
+      "NZD": 3.9731,
+      "SGD": 5.2935,
+      "CHF": 8.333400000000001,
+      "CAD": 4.8658
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-18",
+    "rates": {
+      "USD": 6.7905,
+      "EUR": 7.8378,
+      "JPY": 0.042482,
+      "HKD": 0.86559,
+      "GBP": 9.1685,
+      "AUD": 4.8091,
+      "NZD": 3.9942,
+      "SGD": 5.2982000000000005,
+      "CHF": 8.3502,
+      "CAD": 4.8766
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-17",
+    "rates": {
+      "USD": 6.7873,
+      "EUR": 7.8288,
+      "JPY": 0.042487000000000004,
+      "HKD": 0.86496,
+      "GBP": 9.1604,
+      "AUD": 4.7929,
+      "NZD": 3.9865,
+      "SGD": 5.2899,
+      "CHF": 8.325,
+      "CAD": 4.8729000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-14",
+    "rates": {
+      "USD": 6.7878,
+      "EUR": 7.801699999999999,
+      "JPY": 0.042454,
+      "HKD": 0.865,
+      "GBP": 9.1262,
+      "AUD": 4.777,
+      "NZD": 3.9587,
+      "SGD": 5.285,
+      "CHF": 8.313600000000001,
+      "CAD": 4.853899999999999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-13",
+    "rates": {
+      "USD": 6.7888,
+      "EUR": 7.8014,
+      "JPY": 0.042508,
+      "HKD": 0.8651800000000001,
+      "GBP": 9.1355,
+      "AUD": 4.7797,
+      "NZD": 3.9652,
+      "SGD": 5.288200000000001,
+      "CHF": 8.3259,
+      "CAD": 4.8526
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-12",
+    "rates": {
+      "USD": 6.788200000000001,
+      "EUR": 7.809500000000001,
+      "JPY": 0.042548,
+      "HKD": 0.86515,
+      "GBP": 9.1407,
+      "AUD": 4.7793,
+      "NZD": 3.9767,
+      "SGD": 5.2884,
+      "CHF": 8.3461,
+      "CAD": 4.8574
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-11",
+    "rates": {
+      "USD": 6.79,
+      "EUR": 7.8153,
+      "JPY": 0.042567,
+      "HKD": 0.8654999999999999,
+      "GBP": 9.1456,
+      "AUD": 4.7764,
+      "NZD": 3.9827999999999997,
+      "SGD": 5.2876,
+      "CHF": 8.361699999999999,
+      "CAD": 4.855
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-10",
+    "rates": {
+      "USD": 6.7884,
+      "EUR": 7.8171,
+      "JPY": 0.042866999999999995,
+      "HKD": 0.86536,
+      "GBP": 9.1234,
+      "AUD": 4.7757,
+      "NZD": 3.9792,
+      "SGD": 5.2921000000000005,
+      "CHF": 8.3699,
+      "CAD": 4.8453
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-07",
+    "rates": {
+      "USD": 6.7904,
+      "EUR": 7.806699999999999,
+      "JPY": 0.042790999999999996,
+      "HKD": 0.8656,
+      "GBP": 9.1163,
+      "AUD": 4.7635000000000005,
+      "NZD": 3.9749,
+      "SGD": 5.2784,
+      "CHF": 8.343,
+      "CAD": 4.8332
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-06",
+    "rates": {
+      "USD": 6.7895,
+      "EUR": 7.8197,
+      "JPY": 0.042956,
+      "HKD": 0.8655700000000001,
+      "GBP": 9.112400000000001,
+      "AUD": 4.7739,
+      "NZD": 3.9800999999999997,
+      "SGD": 5.2835,
+      "CHF": 8.3904,
+      "CAD": 4.8276
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-05",
+    "rates": {
+      "USD": 6.7889,
+      "EUR": 7.8059,
+      "JPY": 0.0429,
+      "HKD": 0.86562,
+      "GBP": 9.1043,
+      "AUD": 4.7694,
+      "NZD": 3.9758999999999998,
+      "SGD": 5.2814,
+      "CHF": 8.366900000000001,
+      "CAD": 4.8095
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-04",
+    "rates": {
+      "USD": 6.7917,
+      "EUR": 7.7986,
+      "JPY": 0.043015,
+      "HKD": 0.86603,
+      "GBP": 9.100299999999999,
+      "AUD": 4.7419,
+      "NZD": 3.9761,
+      "SGD": 5.2824,
+      "CHF": 8.3677,
+      "CAD": 4.8224
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-08-03",
+    "rates": {
+      "USD": 6.7898000000000005,
+      "EUR": 7.806799999999999,
+      "JPY": 0.042898,
+      "HKD": 0.86587,
+      "GBP": 9.1227,
+      "AUD": 4.7608,
+      "NZD": 3.9866,
+      "SGD": 5.279400000000001,
+      "CHF": 8.381499999999999,
+      "CAD": 4.8222000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-31",
+    "rates": {
+      "USD": 6.7894000000000005,
+      "EUR": 7.7886,
+      "JPY": 0.042203,
+      "HKD": 0.86559,
+      "GBP": 9.0982,
+      "AUD": 4.7441,
+      "NZD": 3.9652999999999996,
+      "SGD": 5.2752,
+      "CHF": 8.3887,
+      "CAD": 4.8206
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-30",
+    "rates": {
+      "USD": 6.789199999999999,
+      "EUR": 7.7613,
+      "JPY": 0.041437,
+      "HKD": 0.8657299999999999,
+      "GBP": 9.045499999999999,
+      "AUD": 4.7084,
+      "NZD": 3.9235,
+      "SGD": 5.2536000000000005,
+      "CHF": 8.3175,
+      "CAD": 4.819599999999999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-29",
+    "rates": {
+      "USD": 6.7899,
+      "EUR": 7.7175,
+      "JPY": 0.041393000000000006,
+      "HKD": 0.8658899999999999,
+      "GBP": 9.0052,
+      "AUD": 4.7269,
+      "NZD": 3.9182,
+      "SGD": 5.244400000000001,
+      "CHF": 8.2729,
+      "CAD": 4.8034
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-28",
+    "rates": {
+      "USD": 6.7928,
+      "EUR": 7.711900000000001,
+      "JPY": 0.041427,
+      "HKD": 0.86627,
+      "GBP": 9.0141,
+      "AUD": 4.738,
+      "NZD": 3.9139999999999997,
+      "SGD": 5.2514,
+      "CHF": 8.2825,
+      "CAD": 4.8012
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-27",
+    "rates": {
+      "USD": 6.7911,
+      "EUR": 7.726699999999999,
+      "JPY": 0.041441,
+      "HKD": 0.86601,
+      "GBP": 9.0494,
+      "AUD": 4.74,
+      "NZD": 3.9288,
+      "SGD": 5.257000000000001,
+      "CHF": 8.3056,
+      "CAD": 4.8113
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-24",
+    "rates": {
+      "USD": 6.7939,
+      "EUR": 7.7237,
+      "JPY": 0.041447000000000005,
+      "HKD": 0.86637,
+      "GBP": 9.037799999999999,
+      "AUD": 4.7304,
+      "NZD": 3.92,
+      "SGD": 5.2501,
+      "CHF": 8.3125,
+      "CAD": 4.8187999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-23",
+    "rates": {
+      "USD": 6.7905999999999995,
+      "EUR": 7.7395000000000005,
+      "JPY": 0.041589,
+      "HKD": 0.86616,
+      "GBP": 9.0701,
+      "AUD": 4.7401,
+      "NZD": 3.9418,
+      "SGD": 5.2528999999999995,
+      "CHF": 8.3302,
+      "CAD": 4.8136
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-22",
+    "rates": {
+      "USD": 6.7933,
+      "EUR": 7.734500000000001,
+      "JPY": 0.041592000000000004,
+      "HKD": 0.8663599999999999,
+      "GBP": 9.0744,
+      "AUD": 4.7476,
+      "NZD": 3.9509,
+      "SGD": 5.2501,
+      "CHF": 8.3466,
+      "CAD": 4.8066
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-21",
+    "rates": {
+      "USD": 6.7917,
+      "EUR": 7.7418,
+      "JPY": 0.041763,
+      "HKD": 0.86628,
+      "GBP": 9.1083,
+      "AUD": 4.7468,
+      "NZD": 3.9677999999999995,
+      "SGD": 5.254099999999999,
+      "CHF": 8.3734,
+      "CAD": 4.8176
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-20",
+    "rates": {
+      "USD": 6.7948,
+      "EUR": 7.757000000000001,
+      "JPY": 0.04178200000000001,
+      "HKD": 0.86669,
+      "GBP": 9.1262,
+      "AUD": 4.7364999999999995,
+      "NZD": 3.9637000000000002,
+      "SGD": 5.2531,
+      "CHF": 8.3956,
+      "CAD": 4.8415
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-17",
+    "rates": {
+      "USD": 6.7934,
+      "EUR": 7.7631,
+      "JPY": 0.041811,
+      "HKD": 0.8664799999999999,
+      "GBP": 9.141399999999999,
+      "AUD": 4.7463,
+      "NZD": 3.9623000000000004,
+      "SGD": 5.256799999999999,
+      "CHF": 8.3928,
+      "CAD": 4.831
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-16",
+    "rates": {
+      "USD": 6.790900000000001,
+      "EUR": 7.769,
+      "JPY": 0.041815,
+      "HKD": 0.8663,
+      "GBP": 9.1703,
+      "AUD": 4.7446,
+      "NZD": 3.9587,
+      "SGD": 5.2588,
+      "CHF": 8.417200000000001,
+      "CAD": 4.8236
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-15",
+    "rates": {
+      "USD": 6.791,
+      "EUR": 7.749099999999999,
+      "JPY": 0.041847,
+      "HKD": 0.8664700000000001,
+      "GBP": 9.0839,
+      "AUD": 4.7306,
+      "NZD": 3.9404000000000003,
+      "SGD": 5.2544,
+      "CHF": 8.382100000000001,
+      "CAD": 4.8233999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-14",
+    "rates": {
+      "USD": 6.7989999999999995,
+      "EUR": 7.7367,
+      "JPY": 0.04185,
+      "HKD": 0.8674599999999999,
+      "GBP": 9.0721,
+      "AUD": 4.701499999999999,
+      "NZD": 3.9148,
+      "SGD": 5.25,
+      "CHF": 8.3423,
+      "CAD": 4.8016000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-13",
+    "rates": {
+      "USD": 6.7972,
+      "EUR": 7.74,
+      "JPY": 0.041921999999999994,
+      "HKD": 0.86693,
+      "GBP": 9.085,
+      "AUD": 4.7128,
+      "NZD": 3.9057,
+      "SGD": 5.2496,
+      "CHF": 8.389199999999999,
+      "CAD": 4.7934
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-10",
+    "rates": {
+      "USD": 6.7989,
+      "EUR": 7.7712,
+      "JPY": 0.041876,
+      "HKD": 0.8675400000000001,
+      "GBP": 9.1157,
+      "AUD": 4.7173,
+      "NZD": 3.915,
+      "SGD": 5.260599999999999,
+      "CHF": 8.4278,
+      "CAD": 4.797
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-09",
+    "rates": {
+      "USD": 6.8036,
+      "EUR": 7.7696000000000005,
+      "JPY": 0.041863000000000004,
+      "HKD": 0.86791,
+      "GBP": 9.1098,
+      "AUD": 4.715,
+      "NZD": 3.8854,
+      "SGD": 5.258500000000001,
+      "CHF": 8.4171,
+      "CAD": 4.7999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-08",
+    "rates": {
+      "USD": 6.8077,
+      "EUR": 7.7614,
+      "JPY": 0.041936999999999995,
+      "HKD": 0.8680599999999999,
+      "GBP": 9.0859,
+      "AUD": 4.7142,
+      "NZD": 3.8657,
+      "SGD": 5.2611,
+      "CHF": 8.416,
+      "CAD": 4.7916
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-07",
+    "rates": {
+      "USD": 6.8054,
+      "EUR": 7.7756,
+      "JPY": 0.041961000000000005,
+      "HKD": 0.86776,
+      "GBP": 9.1037,
+      "AUD": 4.7265,
+      "NZD": 3.8742,
+      "SGD": 5.260700000000001,
+      "CHF": 8.443,
+      "CAD": 4.7814
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-06",
+    "rates": {
+      "USD": 6.8065999999999995,
+      "EUR": 7.7708,
+      "JPY": 0.042084,
+      "HKD": 0.8678100000000001,
+      "GBP": 9.0705,
+      "AUD": 4.712,
+      "NZD": 3.8727,
+      "SGD": 5.2592,
+      "CHF": 8.455,
+      "CAD": 4.7825
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-03",
+    "rates": {
+      "USD": 6.8047,
+      "EUR": 7.7609,
+      "JPY": 0.04209399999999999,
+      "HKD": 0.8675400000000001,
+      "GBP": 9.06,
+      "AUD": 4.6964,
+      "NZD": 3.8651,
+      "SGD": 5.2562,
+      "CHF": 8.4458,
+      "CAD": 4.7857
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-02",
+    "rates": {
+      "USD": 6.8088,
+      "EUR": 7.7362,
+      "JPY": 0.04184,
+      "HKD": 0.86804,
+      "GBP": 9.0287,
+      "AUD": 4.685,
+      "NZD": 3.8575,
+      "SGD": 5.2478,
+      "CHF": 8.4037,
+      "CAD": 4.7811
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-07-01",
+    "rates": {
+      "USD": 6.806699999999999,
+      "EUR": 7.7574000000000005,
+      "JPY": 0.041835000000000004,
+      "HKD": 0.8678400000000001,
+      "GBP": 9.0076,
+      "AUD": 4.6987,
+      "NZD": 3.8566000000000003,
+      "SGD": 5.2528,
+      "CHF": 8.4088,
+      "CAD": 4.7842
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-30",
+    "rates": {
+      "USD": 6.8109,
+      "EUR": 7.7671,
+      "JPY": 0.042045000000000006,
+      "HKD": 0.86855,
+      "GBP": 9.0145,
+      "AUD": 4.680400000000001,
+      "NZD": 3.8413999999999997,
+      "SGD": 5.2604999999999995,
+      "CHF": 8.4228,
+      "CAD": 4.7847
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-29",
+    "rates": {
+      "USD": 6.8175,
+      "EUR": 7.7564,
+      "JPY": 0.04211,
+      "HKD": 0.86919,
+      "GBP": 8.9902,
+      "AUD": 4.6955,
+      "NZD": 3.8404000000000003,
+      "SGD": 5.2623,
+      "CHF": 8.4108,
+      "CAD": 4.8004
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-26",
+    "rates": {
+      "USD": 6.816599999999999,
+      "EUR": 7.7405,
+      "JPY": 0.042107,
+      "HKD": 0.86942,
+      "GBP": 8.9832,
+      "AUD": 4.7021,
+      "NZD": 3.8435,
+      "SGD": 5.2526,
+      "CHF": 8.4046,
+      "CAD": 4.7954
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-25",
+    "rates": {
+      "USD": 6.8209,
+      "EUR": 7.7349,
+      "JPY": 0.042123999999999995,
+      "HKD": 0.87012,
+      "GBP": 8.968200000000001,
+      "AUD": 4.6992,
+      "NZD": 3.845,
+      "SGD": 5.2507,
+      "CHF": 8.3874,
+      "CAD": 4.785299999999999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-24",
+    "rates": {
+      "USD": 6.819500000000001,
+      "EUR": 7.7434,
+      "JPY": 0.042144,
+      "HKD": 0.8697499999999999,
+      "GBP": 8.9818,
+      "AUD": 4.7046,
+      "NZD": 3.8542,
+      "SGD": 5.2477,
+      "CHF": 8.4083,
+      "CAD": 4.787
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-23",
+    "rates": {
+      "USD": 6.8171,
+      "EUR": 7.7654,
+      "JPY": 0.042121000000000006,
+      "HKD": 0.86953,
+      "GBP": 9.004299999999999,
+      "AUD": 4.7541,
+      "NZD": 3.8806,
+      "SGD": 5.2553,
+      "CHF": 8.4077,
+      "CAD": 4.7989999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-22",
+    "rates": {
+      "USD": 6.815,
+      "EUR": 7.7886,
+      "JPY": 0.042158,
+      "HKD": 0.8695499999999999,
+      "GBP": 8.9774,
+      "AUD": 4.7589999999999995,
+      "NZD": 3.8958,
+      "SGD": 5.2586,
+      "CHF": 8.4161,
+      "CAD": 4.7915
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-18",
+    "rates": {
+      "USD": 6.813,
+      "EUR": 7.8174,
+      "JPY": 0.042336,
+      "HKD": 0.8694799999999999,
+      "GBP": 9.0392,
+      "AUD": 4.7702,
+      "NZD": 3.9259,
+      "SGD": 5.2764,
+      "CHF": 8.5038,
+      "CAD": 4.8168
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-17",
+    "rates": {
+      "USD": 6.8096000000000005,
+      "EUR": 7.8776,
+      "JPY": 0.042346,
+      "HKD": 0.86945,
+      "GBP": 9.1099,
+      "AUD": 4.7943999999999996,
+      "NZD": 3.9556999999999998,
+      "SGD": 5.2925,
+      "CHF": 8.5616,
+      "CAD": 4.845
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-16",
+    "rates": {
+      "USD": 6.8108,
+      "EUR": 7.8636,
+      "JPY": 0.042394999999999995,
+      "HKD": 0.86932,
+      "GBP": 9.1015,
+      "AUD": 4.7961,
+      "NZD": 3.9522000000000004,
+      "SGD": 5.2901,
+      "CHF": 8.5453,
+      "CAD": 4.8465
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-15",
+    "rates": {
+      "USD": 6.8088,
+      "EUR": 7.8686,
+      "JPY": 0.042423999999999996,
+      "HKD": 0.86897,
+      "GBP": 9.1191,
+      "AUD": 4.7949,
+      "NZD": 3.9662,
+      "SGD": 5.2944,
+      "CHF": 8.5442,
+      "CAD": 4.8525
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-12",
+    "rates": {
+      "USD": 6.8109,
+      "EUR": 7.8576,
+      "JPY": 0.042419000000000005,
+      "HKD": 0.86926,
+      "GBP": 9.1053,
+      "AUD": 4.7806999999999995,
+      "NZD": 3.9545999999999997,
+      "SGD": 5.2890999999999995,
+      "CHF": 8.5399,
+      "CAD": 4.8559
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-11",
+    "rates": {
+      "USD": 6.815,
+      "EUR": 7.8425,
+      "JPY": 0.042385,
+      "HKD": 0.8697499999999999,
+      "GBP": 9.083400000000001,
+      "AUD": 4.7556,
+      "NZD": 3.9391000000000003,
+      "SGD": 5.2798,
+      "CHF": 8.501,
+      "CAD": 4.8726
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-10",
+    "rates": {
+      "USD": 6.813,
+      "EUR": 7.8392,
+      "JPY": 0.042416,
+      "HKD": 0.8693500000000001,
+      "GBP": 9.0847,
+      "AUD": 4.7685,
+      "NZD": 3.9455,
+      "SGD": 5.2796,
+      "CHF": 8.5059,
+      "CAD": 4.8669
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-09",
+    "rates": {
+      "USD": 6.8147,
+      "EUR": 7.84,
+      "JPY": 0.042475,
+      "HKD": 0.86957,
+      "GBP": 9.067,
+      "AUD": 4.7863,
+      "NZD": 3.9452999999999996,
+      "SGD": 5.2785,
+      "CHF": 8.5223,
+      "CAD": 4.8701
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-08",
+    "rates": {
+      "USD": 6.8198,
+      "EUR": 7.8476,
+      "JPY": 0.042495000000000005,
+      "HKD": 0.87048,
+      "GBP": 9.0812,
+      "AUD": 4.7970999999999995,
+      "NZD": 3.9486000000000003,
+      "SGD": 5.275399999999999,
+      "CHF": 8.5508,
+      "CAD": 4.880199999999999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-05",
+    "rates": {
+      "USD": 6.8157000000000005,
+      "EUR": 7.891900000000001,
+      "JPY": 0.042510000000000006,
+      "HKD": 0.87005,
+      "GBP": 9.123099999999999,
+      "AUD": 4.8457,
+      "NZD": 3.9885,
+      "SGD": 5.2916,
+      "CHF": 8.6152,
+      "CAD": 4.8843
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-04",
+    "rates": {
+      "USD": 6.8203,
+      "EUR": 7.892,
+      "JPY": 0.042539999999999994,
+      "HKD": 0.87033,
+      "GBP": 9.1298,
+      "AUD": 4.847300000000001,
+      "NZD": 3.9892000000000003,
+      "SGD": 5.2994,
+      "CHF": 8.598700000000001,
+      "CAD": 4.8918
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-03",
+    "rates": {
+      "USD": 6.8184000000000005,
+      "EUR": 7.899,
+      "JPY": 0.042552000000000006,
+      "HKD": 0.8700100000000001,
+      "GBP": 9.1449,
+      "AUD": 4.875,
+      "NZD": 4.025,
+      "SGD": 5.3064,
+      "CHF": 8.6301,
+      "CAD": 4.906499999999999
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-02",
+    "rates": {
+      "USD": 6.8187,
+      "EUR": 7.9068,
+      "JPY": 0.042621,
+      "HKD": 0.8699800000000001,
+      "GBP": 9.1472,
+      "AUD": 4.8681,
+      "NZD": 4.0327,
+      "SGD": 5.3167,
+      "CHF": 8.6485,
+      "CAD": 4.9081
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-06-01",
+    "rates": {
+      "USD": 6.8167,
+      "EUR": 7.9122,
+      "JPY": 0.042656,
+      "HKD": 0.8698600000000001,
+      "GBP": 9.1339,
+      "AUD": 4.8759,
+      "NZD": 4.0588999999999995,
+      "SGD": 5.3197,
+      "CHF": 8.6922,
+      "CAD": 4.9188
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-29",
+    "rates": {
+      "USD": 6.8176,
+      "EUR": 7.916,
+      "JPY": 0.042718,
+      "HKD": 0.87029,
+      "GBP": 9.1335,
+      "AUD": 4.8641000000000005,
+      "NZD": 4.0354,
+      "SGD": 5.327100000000001,
+      "CHF": 8.6715,
+      "CAD": 4.9257
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-28",
+    "rates": {
+      "USD": 6.824,
+      "EUR": 7.912100000000001,
+      "JPY": 0.042732,
+      "HKD": 0.87115,
+      "GBP": 9.1377,
+      "AUD": 4.8584,
+      "NZD": 4.0139,
+      "SGD": 5.3290999999999995,
+      "CHF": 8.6489,
+      "CAD": 4.916
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-27",
+    "rates": {
+      "USD": 6.8290999999999995,
+      "EUR": 7.9234,
+      "JPY": 0.042804,
+      "HKD": 0.87151,
+      "GBP": 9.1614,
+      "AUD": 4.8825,
+      "NZD": 3.9768,
+      "SGD": 5.3315,
+      "CHF": 8.6768,
+      "CAD": 4.9293000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-26",
+    "rates": {
+      "USD": 6.8288,
+      "EUR": 7.9233,
+      "JPY": 0.042878999999999994,
+      "HKD": 0.87155,
+      "GBP": 9.1891,
+      "AUD": 4.8811,
+      "NZD": 3.9911000000000003,
+      "SGD": 5.3317,
+      "CHF": 8.6984,
+      "CAD": 4.9288
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-25",
+    "rates": {
+      "USD": 6.831799999999999,
+      "EUR": 7.9297,
+      "JPY": 0.042905,
+      "HKD": 0.87208,
+      "GBP": 9.1828,
+      "AUD": 4.875,
+      "NZD": 4.0006,
+      "SGD": 5.3348,
+      "CHF": 8.7125,
+      "CAD": 4.9322
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-22",
+    "rates": {
+      "USD": 6.8373,
+      "EUR": 7.9193,
+      "JPY": 0.042933000000000006,
+      "HKD": 0.87261,
+      "GBP": 9.1571,
+      "AUD": 4.8735,
+      "NZD": 4.0057,
+      "SGD": 5.3355,
+      "CHF": 8.6709,
+      "CAD": 4.9468
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-21",
+    "rates": {
+      "USD": 6.8349,
+      "EUR": 7.9236,
+      "JPY": 0.042957,
+      "HKD": 0.87267,
+      "GBP": 9.1554,
+      "AUD": 4.8712,
+      "NZD": 3.9962999999999997,
+      "SGD": 5.3361,
+      "CHF": 8.6608,
+      "CAD": 4.9544999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-20",
+    "rates": {
+      "USD": 6.839700000000001,
+      "EUR": 7.9207,
+      "JPY": 0.042961,
+      "HKD": 0.87306,
+      "GBP": 9.1442,
+      "AUD": 4.8498,
+      "NZD": 3.9812,
+      "SGD": 5.3263,
+      "CHF": 8.656,
+      "CAD": 4.9629
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-19",
+    "rates": {
+      "USD": 6.8375,
+      "EUR": 7.9437,
+      "JPY": 0.042979,
+      "HKD": 0.87318,
+      "GBP": 9.1562,
+      "AUD": 4.8864,
+      "NZD": 4.0020999999999995,
+      "SGD": 5.333200000000001,
+      "CHF": 8.693999999999999,
+      "CAD": 4.959
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-18",
+    "rates": {
+      "USD": 6.843500000000001,
+      "EUR": 7.929500000000001,
+      "JPY": 0.04303,
+      "HKD": 0.87408,
+      "GBP": 9.0891,
+      "AUD": 4.8721,
+      "NZD": 3.9825,
+      "SGD": 5.329199999999999,
+      "CHF": 8.677200000000001,
+      "CAD": 4.9608
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-15",
+    "rates": {
+      "USD": 6.8415,
+      "EUR": 7.9534,
+      "JPY": 0.043126,
+      "HKD": 0.87343,
+      "GBP": 9.1349,
+      "AUD": 4.9244,
+      "NZD": 4.0275,
+      "SGD": 5.344600000000001,
+      "CHF": 8.7042,
+      "CAD": 4.9687
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-14",
+    "rates": {
+      "USD": 6.8401,
+      "EUR": 7.986000000000001,
+      "JPY": 0.04325999999999999,
+      "HKD": 0.87363,
+      "GBP": 9.222100000000001,
+      "AUD": 4.9458,
+      "NZD": 4.0442,
+      "SGD": 5.3585,
+      "CHF": 8.7265,
+      "CAD": 4.971
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-13",
+    "rates": {
+      "USD": 6.8431,
+      "EUR": 8.0039,
+      "JPY": 0.043327,
+      "HKD": 0.87408,
+      "GBP": 9.2335,
+      "AUD": 4.9366,
+      "NZD": 4.0594,
+      "SGD": 5.3635,
+      "CHF": 8.743500000000001,
+      "CAD": 4.9773000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-12",
+    "rates": {
+      "USD": 6.8426,
+      "EUR": 8.0329,
+      "JPY": 0.043434999999999994,
+      "HKD": 0.87393,
+      "GBP": 9.2806,
+      "AUD": 4.9413,
+      "NZD": 4.0674,
+      "SGD": 5.3761,
+      "CHF": 8.7705,
+      "CAD": 4.9838
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-11",
+    "rates": {
+      "USD": 6.846699999999999,
+      "EUR": 8.025599999999999,
+      "JPY": 0.043533,
+      "HKD": 0.87468,
+      "GBP": 9.277000000000001,
+      "AUD": 4.937,
+      "NZD": 4.0593,
+      "SGD": 5.3815,
+      "CHF": 8.777899999999999,
+      "CAD": 4.9843
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-08",
+    "rates": {
+      "USD": 6.8502,
+      "EUR": 8.0139,
+      "JPY": 0.043559,
+      "HKD": 0.8746299999999999,
+      "GBP": 9.2599,
+      "AUD": 4.9232,
+      "NZD": 4.0561,
+      "SGD": 5.3839,
+      "CHF": 8.7569,
+      "CAD": 4.9985
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-07",
+    "rates": {
+      "USD": 6.8487,
+      "EUR": 8.0251,
+      "JPY": 0.043661000000000005,
+      "HKD": 0.8741500000000001,
+      "GBP": 9.2826,
+      "AUD": 4.9401,
+      "NZD": 4.063,
+      "SGD": 5.388400000000001,
+      "CHF": 8.7721,
+      "CAD": 5.007
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-05-06",
+    "rates": {
+      "USD": 6.8562,
+      "EUR": 8.009400000000001,
+      "JPY": 0.043338,
+      "HKD": 0.87504,
+      "GBP": 9.2712,
+      "AUD": 4.9245,
+      "NZD": 4.0362,
+      "SGD": 5.3677,
+      "CHF": 8.747300000000001,
+      "CAD": 5.0224
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-30",
+    "rates": {
+      "USD": 6.8628,
+      "EUR": 8.005700000000001,
+      "JPY": 0.042812,
+      "HKD": 0.87581,
+      "GBP": 9.2416,
+      "AUD": 4.8824000000000005,
+      "NZD": 4.0,
+      "SGD": 5.3518,
+      "CHF": 8.6659,
+      "CAD": 5.008500000000001
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-29",
+    "rates": {
+      "USD": 6.8608,
+      "EUR": 8.0226,
+      "JPY": 0.042944,
+      "HKD": 0.87563,
+      "GBP": 9.260299999999999,
+      "AUD": 4.9191,
+      "NZD": 4.0312,
+      "SGD": 5.3660000000000005,
+      "CHF": 8.6806,
+      "CAD": 5.0038
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-28",
+    "rates": {
+      "USD": 6.8589,
+      "EUR": 8.0207,
+      "JPY": 0.042954,
+      "HKD": 0.8751399999999999,
+      "GBP": 9.2611,
+      "AUD": 4.9177,
+      "NZD": 4.0438,
+      "SGD": 5.372000000000001,
+      "CHF": 8.7147,
+      "CAD": 5.0215
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-27",
+    "rates": {
+      "USD": 6.8579,
+      "EUR": 8.0173,
+      "JPY": 0.042952000000000004,
+      "HKD": 0.87536,
+      "GBP": 9.2526,
+      "AUD": 4.890899999999999,
+      "NZD": 4.0192000000000005,
+      "SGD": 5.3639,
+      "CHF": 8.7096,
+      "CAD": 5.0036000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-24",
+    "rates": {
+      "USD": 6.8674,
+      "EUR": 8.0079,
+      "JPY": 0.042944,
+      "HKD": 0.87666,
+      "GBP": 9.2304,
+      "AUD": 4.8884,
+      "NZD": 4.0126,
+      "SGD": 5.3637,
+      "CHF": 8.7201,
+      "CAD": 5.0028
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-23",
+    "rates": {
+      "USD": 6.865,
+      "EUR": 8.0178,
+      "JPY": 0.042988,
+      "HKD": 0.8764799999999999,
+      "GBP": 9.246699999999999,
+      "AUD": 4.9032,
+      "NZD": 4.0441,
+      "SGD": 5.367999999999999,
+      "CHF": 8.7308,
+      "CAD": 5.0079
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-22",
+    "rates": {
+      "USD": 6.8635,
+      "EUR": 8.036200000000001,
+      "JPY": 0.042976,
+      "HKD": 0.8764,
+      "GBP": 9.2446,
+      "AUD": 4.8966,
+      "NZD": 4.0360000000000005,
+      "SGD": 5.3738,
+      "CHF": 8.7689,
+      "CAD": 5.0081999999999995
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-21",
+    "rates": {
+      "USD": 6.859400000000001,
+      "EUR": 8.0565,
+      "JPY": 0.043065,
+      "HKD": 0.87588,
+      "GBP": 9.248899999999999,
+      "AUD": 4.9038,
+      "NZD": 4.0367,
+      "SGD": 5.3844,
+      "CHF": 8.7847,
+      "CAD": 5.0084
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-20",
+    "rates": {
+      "USD": 6.8648,
+      "EUR": 8.0402,
+      "JPY": 0.043049,
+      "HKD": 0.87663,
+      "GBP": 9.2332,
+      "AUD": 4.8891,
+      "NZD": 4.0172,
+      "SGD": 5.3767,
+      "CHF": 8.744,
+      "CAD": 4.9931
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-17",
+    "rates": {
+      "USD": 6.8622000000000005,
+      "EUR": 8.0618,
+      "JPY": 0.043011999999999995,
+      "HKD": 0.87697,
+      "GBP": 9.2573,
+      "AUD": 4.9005,
+      "NZD": 4.03,
+      "SGD": 5.3751,
+      "CHF": 8.7415,
+      "CAD": 4.9923
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-16",
+    "rates": {
+      "USD": 6.861599999999999,
+      "EUR": 8.0724,
+      "JPY": 0.043047,
+      "HKD": 0.87629,
+      "GBP": 9.2799,
+      "AUD": 4.904100000000001,
+      "NZD": 4.0431,
+      "SGD": 5.380800000000001,
+      "CHF": 8.7553,
+      "CAD": 4.9773000000000005
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-15",
+    "rates": {
+      "USD": 6.8582,
+      "EUR": 8.059800000000001,
+      "JPY": 0.043031,
+      "HKD": 0.8754000000000001,
+      "GBP": 9.2729,
+      "AUD": 4.8693,
+      "NZD": 4.0309,
+      "SGD": 5.3763,
+      "CHF": 8.752,
+      "CAD": 4.9603
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-14",
+    "rates": {
+      "USD": 6.859299999999999,
+      "EUR": 8.0456,
+      "JPY": 0.042969999999999994,
+      "HKD": 0.87579,
+      "GBP": 9.238,
+      "AUD": 4.8501,
+      "NZD": 4.0095,
+      "SGD": 5.375,
+      "CHF": 8.7284,
+      "CAD": 4.9572
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-13",
+    "rates": {
+      "USD": 6.8657,
+      "EUR": 8.0014,
+      "JPY": 0.042939,
+      "HKD": 0.87646,
+      "GBP": 9.1764,
+      "AUD": 4.8105,
+      "NZD": 3.9774000000000003,
+      "SGD": 5.3609,
+      "CHF": 8.6464,
+      "CAD": 4.9384
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-10",
+    "rates": {
+      "USD": 6.865399999999999,
+      "EUR": 8.003,
+      "JPY": 0.043056000000000004,
+      "HKD": 0.87641,
+      "GBP": 9.1912,
+      "AUD": 4.841600000000001,
+      "NZD": 4.0039,
+      "SGD": 5.3773,
+      "CHF": 8.656799999999999,
+      "CAD": 4.9507
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-09",
+    "rates": {
+      "USD": 6.8649000000000004,
+      "EUR": 7.9754,
+      "JPY": 0.043158,
+      "HKD": 0.87651,
+      "GBP": 9.1633,
+      "AUD": 4.8178,
+      "NZD": 3.9842,
+      "SGD": 5.3689,
+      "CHF": 8.6467,
+      "CAD": 4.9402
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-08",
+    "rates": {
+      "USD": 6.867999999999999,
+      "EUR": 7.999,
+      "JPY": 0.043169000000000006,
+      "HKD": 0.87652,
+      "GBP": 9.170399999999999,
+      "AUD": 4.8349,
+      "NZD": 3.9681,
+      "SGD": 5.367100000000001,
+      "CHF": 8.6551,
+      "CAD": 4.9456
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-07",
+    "rates": {
+      "USD": 6.8854,
+      "EUR": 7.9398,
+      "JPY": 0.043119,
+      "HKD": 0.87858,
+      "GBP": 9.1034,
+      "AUD": 4.7584,
+      "NZD": 3.9287,
+      "SGD": 5.355499999999999,
+      "CHF": 8.6204,
+      "CAD": 4.9454
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-03",
+    "rates": {
+      "USD": 6.8929,
+      "EUR": 7.9517999999999995,
+      "JPY": 0.043186999999999996,
+      "HKD": 0.87945,
+      "GBP": 9.1153,
+      "AUD": 4.7619,
+      "NZD": 3.9397,
+      "SGD": 5.3603,
+      "CHF": 8.6276,
+      "CAD": 4.9497
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-02",
+    "rates": {
+      "USD": 6.888,
+      "EUR": 7.98,
+      "JPY": 0.04338,
+      "HKD": 0.8787600000000001,
+      "GBP": 9.1584,
+      "AUD": 4.7653,
+      "NZD": 3.9563,
+      "SGD": 5.367000000000001,
+      "CHF": 8.6724,
+      "CAD": 4.9592
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-04-01",
+    "rates": {
+      "USD": 6.9025,
+      "EUR": 7.980599999999999,
+      "JPY": 0.04346,
+      "HKD": 0.8806499999999999,
+      "GBP": 9.133,
+      "AUD": 4.7649,
+      "NZD": 3.9624,
+      "SGD": 5.3726,
+      "CHF": 8.639,
+      "CAD": 4.9582
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-31",
+    "rates": {
+      "USD": 6.9194,
+      "EUR": 7.9302,
+      "JPY": 0.043296,
+      "HKD": 0.88295,
+      "GBP": 9.116900000000001,
+      "AUD": 4.7382,
+      "NZD": 3.9558,
+      "SGD": 5.3575,
+      "CHF": 8.6524,
+      "CAD": 4.9684
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-30",
+    "rates": {
+      "USD": 6.9223,
+      "EUR": 7.9551,
+      "JPY": 0.043171,
+      "HKD": 0.88384,
+      "GBP": 9.166599999999999,
+      "AUD": 4.7419,
+      "NZD": 3.9672,
+      "SGD": 5.3655,
+      "CHF": 8.6526,
+      "CAD": 4.9795
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-27",
+    "rates": {
+      "USD": 6.9140999999999995,
+      "EUR": 7.968500000000001,
+      "JPY": 0.043271,
+      "HKD": 0.88361,
+      "GBP": 9.213,
+      "AUD": 4.7607,
+      "NZD": 3.9810000000000003,
+      "SGD": 5.374199999999999,
+      "CHF": 8.6953,
+      "CAD": 4.9877
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-26",
+    "rates": {
+      "USD": 6.9056,
+      "EUR": 7.9798,
+      "JPY": 0.043337,
+      "HKD": 0.88357,
+      "GBP": 9.2285,
+      "AUD": 4.7958,
+      "NZD": 4.010400000000001,
+      "SGD": 5.3876,
+      "CHF": 8.7262,
+      "CAD": 5.0009
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-25",
+    "rates": {
+      "USD": 6.8911,
+      "EUR": 8.0008,
+      "JPY": 0.043394,
+      "HKD": 0.88092,
+      "GBP": 9.2426,
+      "AUD": 4.8187,
+      "NZD": 4.0192000000000005,
+      "SGD": 5.3908000000000005,
+      "CHF": 8.7418,
+      "CAD": 5.0045
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-24",
+    "rates": {
+      "USD": 6.894299999999999,
+      "EUR": 7.9940999999999995,
+      "JPY": 0.043476,
+      "HKD": 0.88015,
+      "GBP": 9.2471,
+      "AUD": 4.8255,
+      "NZD": 4.0301,
+      "SGD": 5.4036,
+      "CHF": 8.7578,
+      "CAD": 5.0183
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-23",
+    "rates": {
+      "USD": 6.9041,
+      "EUR": 7.9676,
+      "JPY": 0.04332,
+      "HKD": 0.88114,
+      "GBP": 9.190900000000001,
+      "AUD": 4.8326,
+      "NZD": 4.0207999999999995,
+      "SGD": 5.3776,
+      "CHF": 8.753400000000001,
+      "CAD": 5.0275
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-20",
+    "rates": {
+      "USD": 6.8898,
+      "EUR": 7.9675,
+      "JPY": 0.043570000000000005,
+      "HKD": 0.8791500000000001,
+      "GBP": 9.2395,
+      "AUD": 4.8729000000000005,
+      "NZD": 4.0382,
+      "SGD": 5.386900000000001,
+      "CHF": 8.7243,
+      "CAD": 5.0105
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-19",
+    "rates": {
+      "USD": 6.8975,
+      "EUR": 7.9083000000000006,
+      "JPY": 0.043169000000000006,
+      "HKD": 0.88006,
+      "GBP": 9.1504,
+      "AUD": 4.8485000000000005,
+      "NZD": 4.0004,
+      "SGD": 5.3734,
+      "CHF": 8.7027,
+      "CAD": 5.022
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-18",
+    "rates": {
+      "USD": 6.8909,
+      "EUR": 7.9425,
+      "JPY": 0.043316,
+      "HKD": 0.8791800000000001,
+      "GBP": 9.1943,
+      "AUD": 4.8918,
+      "NZD": 4.0313,
+      "SGD": 5.394299999999999,
+      "CHF": 8.7707,
+      "CAD": 5.0266
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-17",
+    "rates": {
+      "USD": 6.896100000000001,
+      "EUR": 7.9238,
+      "JPY": 0.043293,
+      "HKD": 0.8807299999999999,
+      "GBP": 9.1725,
+      "AUD": 4.8668000000000005,
+      "NZD": 4.0299000000000005,
+      "SGD": 5.3922,
+      "CHF": 8.7431,
+      "CAD": 5.0339
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-16",
+    "rates": {
+      "USD": 6.9057,
+      "EUR": 7.896,
+      "JPY": 0.043276,
+      "HKD": 0.88217,
+      "GBP": 9.1449,
+      "AUD": 4.8337,
+      "NZD": 4.0001999999999995,
+      "SGD": 5.3826,
+      "CHF": 8.737400000000001,
+      "CAD": 5.0356
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-13",
+    "rates": {
+      "USD": 6.9007000000000005,
+      "EUR": 7.9402,
+      "JPY": 0.043284,
+      "HKD": 0.8816299999999999,
+      "GBP": 9.2022,
+      "AUD": 4.8788,
+      "NZD": 4.0327,
+      "SGD": 5.3901,
+      "CHF": 8.7736,
+      "CAD": 5.0544
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-12",
+    "rates": {
+      "USD": 6.8959,
+      "EUR": 7.956799999999999,
+      "JPY": 0.043338999999999996,
+      "HKD": 0.88128,
+      "GBP": 9.2225,
+      "AUD": 4.9158,
+      "NZD": 4.0663,
+      "SGD": 5.402100000000001,
+      "CHF": 8.8163,
+      "CAD": 5.0655
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-11",
+    "rates": {
+      "USD": 6.891699999999999,
+      "EUR": 7.9986,
+      "JPY": 0.043575,
+      "HKD": 0.88075,
+      "GBP": 9.2432,
+      "AUD": 4.9036,
+      "NZD": 4.0789,
+      "SGD": 5.4091,
+      "CHF": 8.8476,
+      "CAD": 5.0684
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-10",
+    "rates": {
+      "USD": 6.8982,
+      "EUR": 8.0198,
+      "JPY": 0.043717,
+      "HKD": 0.88196,
+      "GBP": 9.2658,
+      "AUD": 4.8765,
+      "NZD": 4.0869,
+      "SGD": 5.4137,
+      "CHF": 8.8726,
+      "CAD": 5.0785
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-09",
+    "rates": {
+      "USD": 6.915800000000001,
+      "EUR": 7.967899999999999,
+      "JPY": 0.043653000000000004,
+      "HKD": 0.88505,
+      "GBP": 9.203,
+      "AUD": 4.8208,
+      "NZD": 4.0499,
+      "SGD": 5.3849,
+      "CHF": 8.8527,
+      "CAD": 5.0827
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-06",
+    "rates": {
+      "USD": 6.9025,
+      "EUR": 8.013200000000001,
+      "JPY": 0.043814,
+      "HKD": 0.88253,
+      "GBP": 9.2198,
+      "AUD": 4.8415,
+      "NZD": 4.0721,
+      "SGD": 5.390700000000001,
+      "CHF": 8.8414,
+      "CAD": 5.0494
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-05",
+    "rates": {
+      "USD": 6.9007000000000005,
+      "EUR": 8.036200000000001,
+      "JPY": 0.043985,
+      "HKD": 0.88259,
+      "GBP": 9.2309,
+      "AUD": 4.8855,
+      "NZD": 4.1001,
+      "SGD": 5.415900000000001,
+      "CHF": 8.861799999999999,
+      "CAD": 5.0605
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-04",
+    "rates": {
+      "USD": 6.9124,
+      "EUR": 8.0214,
+      "JPY": 0.043830999999999995,
+      "HKD": 0.88574,
+      "GBP": 9.229199999999999,
+      "AUD": 4.8638,
+      "NZD": 4.069599999999999,
+      "SGD": 5.4111,
+      "CHF": 8.837200000000001,
+      "CAD": 5.0529
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-03",
+    "rates": {
+      "USD": 6.9088,
+      "EUR": 8.0732,
+      "JPY": 0.043968999999999994,
+      "HKD": 0.88327,
+      "GBP": 9.2584,
+      "AUD": 4.9025,
+      "NZD": 4.1034,
+      "SGD": 5.4251,
+      "CHF": 8.8691,
+      "CAD": 5.0472
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-03-02",
+    "rates": {
+      "USD": 6.9236,
+      "EUR": 8.1135,
+      "JPY": 0.044123,
+      "HKD": 0.88518,
+      "GBP": 9.2493,
+      "AUD": 4.8724,
+      "NZD": 4.1114,
+      "SGD": 5.437799999999999,
+      "CHF": 8.97,
+      "CAD": 5.0439
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-02-27",
+    "rates": {
+      "USD": 6.9228,
+      "EUR": 8.120800000000001,
+      "JPY": 0.044216,
+      "HKD": 0.88484,
+      "GBP": 9.270900000000001,
+      "AUD": 4.8776,
+      "NZD": 4.1018,
+      "SGD": 5.4488,
+      "CHF": 8.8912,
+      "CAD": 5.0266
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-02-26",
+    "rates": {
+      "USD": 6.9228,
+      "EUR": 8.1462,
+      "JPY": 0.044208,
+      "HKD": 0.88557,
+      "GBP": 9.3391,
+      "AUD": 4.9024,
+      "NZD": 4.1268,
+      "SGD": 5.461799999999999,
+      "CHF": 8.921100000000001,
+      "CAD": 5.0382
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-02-25",
+    "rates": {
+      "USD": 6.9321,
+      "EUR": 8.1352,
+      "JPY": 0.044388,
+      "HKD": 0.8861100000000001,
+      "GBP": 9.3175,
+      "AUD": 4.8732999999999995,
+      "NZD": 4.113,
+      "SGD": 5.455,
+      "CHF": 8.9237,
+      "CAD": 5.0387
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-02-24",
+    "rates": {
+      "USD": 6.9414,
+      "EUR": 8.173,
+      "JPY": 0.044846000000000004,
+      "HKD": 0.8877299999999999,
+      "GBP": 9.3519,
+      "AUD": 4.8902,
+      "NZD": 4.1270999999999995,
+      "SGD": 5.4715,
+      "CHF": 8.9502,
+      "CAD": 5.0601
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-02-13",
+    "rates": {
+      "USD": 6.9398,
+      "EUR": 8.2195,
+      "JPY": 0.045304000000000004,
+      "HKD": 0.88787,
+      "GBP": 9.4245,
+      "AUD": 4.9048,
+      "NZD": 4.1709,
+      "SGD": 5.4851,
+      "CHF": 8.9993,
+      "CAD": 5.0865
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-02-12",
+    "rates": {
+      "USD": 6.9457,
+      "EUR": 8.225299999999999,
+      "JPY": 0.045240999999999996,
+      "HKD": 0.88881,
+      "GBP": 9.4368,
+      "AUD": 4.9364,
+      "NZD": 4.188,
+      "SGD": 5.4905,
+      "CHF": 8.9846,
+      "CAD": 5.1029
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-02-11",
+    "rates": {
+      "USD": 6.9437999999999995,
+      "EUR": 8.2392,
+      "JPY": 0.044836,
+      "HKD": 0.88825,
+      "GBP": 9.441799999999999,
+      "AUD": 4.8976999999999995,
+      "NZD": 4.1813,
+      "SGD": 5.4777,
+      "CHF": 9.0138,
+      "CAD": 5.1105
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-02-10",
+    "rates": {
+      "USD": 6.9458,
+      "EUR": 8.2513,
+      "JPY": 0.044389000000000005,
+      "HKD": 0.88882,
+      "GBP": 9.4795,
+      "AUD": 4.9055,
+      "NZD": 4.1876999999999995,
+      "SGD": 5.4762,
+      "CHF": 9.0316,
+      "CAD": 5.1071
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-02-09",
+    "rates": {
+      "USD": 6.9523,
+      "EUR": 8.204600000000001,
+      "JPY": 0.044125,
+      "HKD": 0.88969,
+      "GBP": 9.4343,
+      "AUD": 4.8748000000000005,
+      "NZD": 4.1756,
+      "SGD": 5.4615,
+      "CHF": 8.9361,
+      "CAD": 5.077
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-02-06",
+    "rates": {
+      "USD": 6.959,
+      "EUR": 8.1923,
+      "JPY": 0.044367000000000004,
+      "HKD": 0.8908,
+      "GBP": 9.4053,
+      "AUD": 4.8103,
+      "NZD": 4.131600000000001,
+      "SGD": 5.453099999999999,
+      "CHF": 8.9412,
+      "CAD": 5.0725
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-02-05",
+    "rates": {
+      "USD": 6.957000000000001,
+      "EUR": 8.2036,
+      "JPY": 0.044328000000000006,
+      "HKD": 0.89062,
+      "GBP": 9.4843,
+      "AUD": 4.8637,
+      "NZD": 4.1714,
+      "SGD": 5.4621,
+      "CHF": 8.9439,
+      "CAD": 5.0851
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-02-04",
+    "rates": {
+      "USD": 6.9533000000000005,
+      "EUR": 8.2111,
+      "JPY": 0.044615,
+      "HKD": 0.8897799999999999,
+      "GBP": 9.5144,
+      "AUD": 4.8751999999999995,
+      "NZD": 4.1951,
+      "SGD": 5.472899999999999,
+      "CHF": 8.9558,
+      "CAD": 5.0933
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-02-03",
+    "rates": {
+      "USD": 6.960800000000001,
+      "EUR": 8.2174,
+      "JPY": 0.044797000000000003,
+      "HKD": 0.89117,
+      "GBP": 9.5192,
+      "AUD": 4.8441,
+      "NZD": 4.1856,
+      "SGD": 5.4765,
+      "CHF": 8.938099999999999,
+      "CAD": 5.092
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-02-02",
+    "rates": {
+      "USD": 6.9695,
+      "EUR": 8.2651,
+      "JPY": 0.044926,
+      "HKD": 0.89249,
+      "GBP": 9.5385,
+      "AUD": 4.843,
+      "NZD": 4.1916,
+      "SGD": 5.4759,
+      "CHF": 9.0099,
+      "CAD": 5.1098
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-30",
+    "rates": {
+      "USD": 6.9677999999999995,
+      "EUR": 8.3244,
+      "JPY": 0.045464000000000004,
+      "HKD": 0.89262,
+      "GBP": 9.607999999999999,
+      "AUD": 4.9019,
+      "NZD": 4.2233,
+      "SGD": 5.5061,
+      "CHF": 9.104700000000001,
+      "CAD": 5.1577
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-29",
+    "rates": {
+      "USD": 6.9771,
+      "EUR": 8.3349,
+      "JPY": 0.045437000000000005,
+      "HKD": 0.89435,
+      "GBP": 9.6175,
+      "AUD": 4.9,
+      "NZD": 4.2173,
+      "SGD": 5.5181,
+      "CHF": 9.0779,
+      "CAD": 5.1372
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-28",
+    "rates": {
+      "USD": 6.975499999999999,
+      "EUR": 8.3436,
+      "JPY": 0.04543,
+      "HKD": 0.8942700000000001,
+      "GBP": 9.590499999999999,
+      "AUD": 4.845400000000001,
+      "NZD": 4.1723,
+      "SGD": 5.5083,
+      "CHF": 9.0893,
+      "CAD": 5.1016
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-27",
+    "rates": {
+      "USD": 6.9858,
+      "EUR": 8.2755,
+      "JPY": 0.045176,
+      "HKD": 0.8959199999999999,
+      "GBP": 9.5261,
+      "AUD": 4.8135,
+      "NZD": 4.1544,
+      "SGD": 5.4847,
+      "CHF": 8.9646,
+      "CAD": 5.0782
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-26",
+    "rates": {
+      "USD": 6.984299999999999,
+      "EUR": 8.249,
+      "JPY": 0.044826,
+      "HKD": 0.89594,
+      "GBP": 9.4983,
+      "AUD": 4.8006,
+      "NZD": 4.133500000000001,
+      "SGD": 5.478400000000001,
+      "CHF": 8.94,
+      "CAD": 5.0738
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-23",
+    "rates": {
+      "USD": 6.9929,
+      "EUR": 8.19,
+      "JPY": 0.04401,
+      "HKD": 0.89676,
+      "GBP": 9.3981,
+      "AUD": 4.7529,
+      "NZD": 4.1078,
+      "SGD": 5.4419,
+      "CHF": 8.8266,
+      "CAD": 5.047
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-22",
+    "rates": {
+      "USD": 7.001900000000001,
+      "EUR": 8.1537,
+      "JPY": 0.044112,
+      "HKD": 0.8981999999999999,
+      "GBP": 9.3657,
+      "AUD": 4.7138,
+      "NZD": 4.0709,
+      "SGD": 5.4322,
+      "CHF": 8.7678,
+      "CAD": 5.0408
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-21",
+    "rates": {
+      "USD": 7.0014,
+      "EUR": 8.1745,
+      "JPY": 0.044095,
+      "HKD": 0.89779,
+      "GBP": 9.3662,
+      "AUD": 4.6898,
+      "NZD": 4.0555,
+      "SGD": 5.4286,
+      "CHF": 8.8238,
+      "CAD": 5.0365
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-20",
+    "rates": {
+      "USD": 7.0005999999999995,
+      "EUR": 8.1186,
+      "JPY": 0.044086999999999994,
+      "HKD": 0.89775,
+      "GBP": 9.3527,
+      "AUD": 4.6739999999999995,
+      "NZD": 4.031499999999999,
+      "SGD": 5.427899999999999,
+      "CHF": 8.738,
+      "CAD": 5.0219
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-19",
+    "rates": {
+      "USD": 7.0051,
+      "EUR": 8.1097,
+      "JPY": 0.044280999999999994,
+      "HKD": 0.8982800000000001,
+      "GBP": 9.3445,
+      "AUD": 4.6637,
+      "NZD": 4.0139,
+      "SGD": 5.4244,
+      "CHF": 8.7401,
+      "CAD": 5.018
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-16",
+    "rates": {
+      "USD": 7.0078,
+      "EUR": 8.1067,
+      "JPY": 0.044041,
+      "HKD": 0.89877,
+      "GBP": 9.340399999999999,
+      "AUD": 4.6745,
+      "NZD": 4.0042,
+      "SGD": 5.4238,
+      "CHF": 8.690800000000001,
+      "CAD": 5.0245
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-15",
+    "rates": {
+      "USD": 7.0064,
+      "EUR": 8.1312,
+      "JPY": 0.044086,
+      "HKD": 0.8987999999999999,
+      "GBP": 9.3786,
+      "AUD": 4.6593,
+      "NZD": 4.0009,
+      "SGD": 5.4231,
+      "CHF": 8.729800000000001,
+      "CAD": 5.0254
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-14",
+    "rates": {
+      "USD": 7.0120000000000005,
+      "EUR": 8.1423,
+      "JPY": 0.043958000000000004,
+      "HKD": 0.89884,
+      "GBP": 9.385,
+      "AUD": 4.6712,
+      "NZD": 4.0086,
+      "SGD": 5.4261,
+      "CHF": 8.7281,
+      "CAD": 5.0328
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-13",
+    "rates": {
+      "USD": 7.0103,
+      "EUR": 8.1463,
+      "JPY": 0.044222000000000004,
+      "HKD": 0.89914,
+      "GBP": 9.4038,
+      "AUD": 4.6827,
+      "NZD": 4.026,
+      "SGD": 5.4368,
+      "CHF": 8.7582,
+      "CAD": 5.0308
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-12",
+    "rates": {
+      "USD": 7.010800000000001,
+      "EUR": 8.14,
+      "JPY": 0.044267,
+      "HKD": 0.89959,
+      "GBP": 9.3699,
+      "AUD": 4.6758999999999995,
+      "NZD": 4.0056,
+      "SGD": 5.434500000000001,
+      "CHF": 8.726,
+      "CAD": 5.024100000000001
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-09",
+    "rates": {
+      "USD": 7.0127999999999995,
+      "EUR": 8.1556,
+      "JPY": 0.044592,
+      "HKD": 0.89973,
+      "GBP": 9.3961,
+      "AUD": 4.6825,
+      "NZD": 4.0163,
+      "SGD": 5.4456,
+      "CHF": 8.7537,
+      "CAD": 5.0426
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-08",
+    "rates": {
+      "USD": 7.0197,
+      "EUR": 8.1769,
+      "JPY": 0.044674,
+      "HKD": 0.90146,
+      "GBP": 9.4207,
+      "AUD": 4.7027,
+      "NZD": 4.0371,
+      "SGD": 5.4595,
+      "CHF": 8.7774,
+      "CAD": 5.0502
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-07",
+    "rates": {
+      "USD": 7.0187,
+      "EUR": 8.1822,
+      "JPY": 0.044662,
+      "HKD": 0.9013100000000001,
+      "GBP": 9.447000000000001,
+      "AUD": 4.711,
+      "NZD": 4.0423,
+      "SGD": 5.465199999999999,
+      "CHF": 8.7953,
+      "CAD": 5.0637
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-06",
+    "rates": {
+      "USD": 7.0173000000000005,
+      "EUR": 8.1919,
+      "JPY": 0.044664,
+      "HKD": 0.90161,
+      "GBP": 9.4562,
+      "AUD": 4.6862,
+      "NZD": 4.0347,
+      "SGD": 5.4517999999999995,
+      "CHF": 8.8224,
+      "CAD": 5.0742
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  },
+  {
+    "date": "2026-01-05",
+    "rates": {
+      "USD": 7.023,
+      "EUR": 8.2027,
+      "JPY": 0.044660000000000005,
+      "HKD": 0.90141,
+      "GBP": 9.4168,
+      "AUD": 4.6817,
+      "NZD": 4.0306999999999995,
+      "SGD": 5.4428,
+      "CHF": 8.8342,
+      "CAD": 5.0945
+    },
+    "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "source": "国家外汇管理局人民币汇率中间价，外币100单位折人民币元"
+  }
+]

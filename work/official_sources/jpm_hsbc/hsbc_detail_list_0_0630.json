@@ -1,0 +1,30 @@
+{
+  "title": "Investment objective",
+  "shortTitle": "Investment objective",
+  "items": [
+    {
+      "title": "Investment objective",
+      "value": "The Fund seeks a reasonably high income whilst maintaining a prudent policy of capital conservation, through investing in fixed interest securities primarily within the Asian region.",
+      "link": null,
+      "refreshFrequency": null,
+      "componentId": null
+    },
+    {
+      "title": "Investment policy",
+      "value": "It will normally invest in a broad spread of quoted bonds. It may also invest in government bonds, other unquoted fixed-interest securities, monetary instruments and may hold cash on deposit pending reinvestment, if the Manager considers this course of action appropriate to the goal of maximising capital growth. The Fund may also invest in financial derivative instruments and contingent convertible securities.",
+      "link": null,
+      "refreshFrequency": null,
+      "componentId": null
+    },
+    {
+      "title": "Change log",
+      "value": "Fund changes that may have material impact on performance: 1 Mar 2007 – management fee reduced. 1 Jan 2011 – investment objective. 1 Jul 2017 - trustee fee reduced. 16 Nov 2018 - Change in the manner of charging preliminary charge / switching fee.",
+      "link": null,
+      "refreshFrequency": null,
+      "componentId": null
+    }
+  ],
+  "display": true,
+  "disclaimer": null,
+  "messages": []
+}

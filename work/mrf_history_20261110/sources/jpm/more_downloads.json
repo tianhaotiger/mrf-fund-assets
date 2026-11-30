@@ -1,0 +1,41 @@
+[
+  {
+    "name": "jpm_ut_2023_sunlife",
+    "url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/E_WJFMU_ANNUAL_REPORT.pdf",
+    "status": 200,
+    "bytes": 6596105,
+    "pages": 864,
+    "head": "Audited Annual Report – 30 September 202 \nJPMorgan Funds\nUnit Trust Range\n",
+    "source_pdf": "work/mrf_history_20261110/sources/jpm/jpm_ut_2023_sunlife.pdf"
+  },
+  {
+    "name": "hsbc_ift_bond2023",
+    "url": "https://pdf.dfcfw.com/pdf/H2_AN202311301613036267_1.pdf",
+    "status": 200,
+    "bytes": 2550541,
+    "pages": 138,
+    "head": "年度报告\n",
+    "source_pdf": "work/mrf_history_20261110/sources/jpm/hsbc_ift_bond2023.pdf"
+  },
+  {
+    "name": "pictet_2021_cn",
+    "url": "https://cdn-thweb.tianhongjijin.com.cn/fundnotice/瑞士百达策略收益基金年度报告（截至2021年9月30日止）.pdf",
+    "status": 404,
+    "bytes": 453
+  },
+  {
+    "name": "pictet_2021_cn2",
+    "url": "https://cdn-thweb.tianhongjijin.com.cn/fundnotice/瑞士百达策略收益基金年度报告(截至2021年9月30日止).pdf",
+    "status": 404,
+    "bytes": 449
+  },
+  {
+    "name": "pictet_2022_cn",
+    "url": "https://cdn-thweb.tianhongjijin.com.cn/fundnotice/瑞士百达策略收益基金年度报告（截至2022年9月30日止）.pdf",
+    "status": 200,
+    "bytes": 2316917,
+    "pages": 142,
+    "head": " \n \n \n \nwww.assetmanagement.pictet \n \n \n \n百达香港 \n \n \n年度报告 \n \n瑞士百达策略收益 \n截至2022 年9 月30 日止年度 \n \n \n瑞士百达亚洲债券收益 \n截至2022 年9 月30 日止年度 \n \n百达香港之子基金 \n \n \n",
+    "source_pdf": "work/mrf_history_20261110/sources/jpm/pictet_2022_cn.pdf"
+  }
+]

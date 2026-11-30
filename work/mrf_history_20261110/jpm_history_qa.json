@@ -1,0 +1,173 @@
+{
+  "fund_count": 15,
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "report_rows": 75,
+  "mrf_class_observations": 460,
+  "mrf_status_counts": {
+    "not_issued_at_report_date": 120,
+    "available": 320,
+    "not_separately_listed": 20
+  },
+  "missing_total_NAV": [
+    {
+      "fund_id": "FS0000E82B",
+      "name": "汇丰亚洲多元资产高入息基金",
+      "year": 2021,
+      "reason": "2021-09-30母基金最新财报总NAV尚未取得，保留缺失。当前6个MRF类别在2025首次实际发行，2021聚合贡献可按0。"
+    },
+    {
+      "fund_id": "FSHKG0897G",
+      "name": "摩根宜安香港基金",
+      "year": 2021,
+      "reason": "2021-12-31母基金总NAV原报告未取得，保留缺失。当前3个MRF份额2024/2025才实际发行，2021聚合贡献可按0。"
+    }
+  ],
+  "lower_verification_grade": [
+    {
+      "fund_id": "FSUSA0BGJK",
+      "name": "施罗德亚洲高息股债基金",
+      "year": 2024,
+      "report_status": "available",
+      "reason": "2024中报全文镜像印刷6页提供2024-12-31各类NAV。2024单位数以2025中报PDF35–36比较列核对。产品总NAV15,030,473,423 HKD同时见原2024财务状况表及投资组合末行。2024报告PDF本次未取得，保留全文镜像及后年PDF对照。"
+    },
+    {
+      "fund_id": "FSHKG0897G",
+      "name": "摩根宜安香港基金",
+      "year": 2022,
+      "report_status": "available_indexed_report_only",
+      "reason": "官方2023-12-31中报搜索索引全文片段印刷3页的2022比较列期末NAV=5,991,400,164 HKD。本次原URL下载返回404，金额仅达到官方原报告搜索索引核验等级，未冒称本地PDF原件核验。"
+    }
+  ],
+  "all_class_reconciliation_exceptions": [
+    {
+      "fund_id": "FS0000DDWQ",
+      "name": "汇丰亚洲债券基金",
+      "year": 2022,
+      "status": "outside_rounding_bound",
+      "sum_native": 1464144730.03,
+      "total_native": 1463756232,
+      "difference_native": 388498.0299999714,
+      "absolute_rounding_bound_native": 190762.58325,
+      "currency": "USD",
+      "note": "单位数按整数、NAV按0.001披露。误差上限含两者四舍五入影响；若类已零份额则不纳入。"
+    },
+    {
+      "fund_id": "FS0000D067",
+      "name": "汇丰亚洲高入息债券基金",
+      "year": 2025,
+      "status": "outside_rounding_bound",
+      "sum_native": 783906654.378,
+      "total_native": 784849957,
+      "difference_native": -943302.621999979,
+      "absolute_rounding_bound_native": 276102.95499999996,
+      "currency": "USD",
+      "note": "单位数按整数、NAV按0.001披露。误差上限含两者四舍五入影响；若类已零份额则不纳入。"
+    },
+    {
+      "fund_id": "FS0000E82B",
+      "name": "汇丰亚洲多元资产高入息基金",
+      "year": 2025,
+      "status": "outside_rounding_bound",
+      "sum_native": 120000470.409,
+      "total_native": 110783149,
+      "difference_native": 9217321.408999994,
+      "absolute_rounding_bound_native": 36121.6865,
+      "currency": "USD",
+      "note": "单位数按整数、NAV按0.001披露。误差上限含两者四舍五入影响；若类已零份额则不纳入。"
+    }
+  ],
+  "schema_checks": {
+    "unique_fund_year_keys": true,
+    "period_end_year_matches_target": true,
+    "all_unissued_individual_amounts_null": true,
+    "all_missing_individual_amounts_null": true
+  },
+  "special_recheck": [
+    {
+      "fund_id": "FS0000DDWS",
+      "year": 2022,
+      "resolution": "resolved_source_internal_unit_swap",
+      "mrf_values_changed": false,
+      "note": "已纠正原报两项非互认份额单位数对调，9个可得互认份额金额逐项复核通过。另2个加元/欧元互认类仍未单列。",
+      "reconciliation": {
+        "status": "within_disclosure_rounding_bound",
+        "sum_native": 1706189697.416,
+        "total_native": 1706435867,
+        "difference_native": -246169.58400011063,
+        "absolute_rounding_bound_native": 368938.82275,
+        "currency": "USD",
+        "note": "单位数按整数、NAV按0.001披露。误差上限含两者四舍五入影响；若类已零份额则不纳入。"
+      }
+    },
+    {
+      "fund_id": "FS0000DDWQ",
+      "year": 2024,
+      "resolution": "resolved_non_mrf_currency_spelling_omission",
+      "mrf_values_changed": false,
+      "note": "已补齐非互认AM3H加拿大元类，修复全类勾稽；9个可得互认份额值复核通过。另2个加元/欧元互认类仍未单列。",
+      "reconciliation": {
+        "status": "within_disclosure_rounding_bound",
+        "sum_native": 1188384900.305,
+        "total_native": 1188530195,
+        "difference_native": -145294.69499993324,
+        "absolute_rounding_bound_native": 248580.51225,
+        "currency": "USD",
+        "note": "单位数按整数、NAV按0.001披露。误差上限含两者四舍五入影响；若类已零份额则不纳入。"
+      }
+    },
+    {
+      "fund_id": "FS0000DDWQ",
+      "year": 2022,
+      "resolution": "unresolved_source_reconciliation",
+      "mrf_values_changed": false,
+      "note": "母总、2022年度列、9个互认类别单位数及USD每份NAV已视觉逐项核对，单位数与单位变动表一致。全类差异+388,498.030 USD超过190,762.583 USD舍入界，来源未解释，互认金额仅按原报乘积近似列示并保留待核标志。",
+      "reconciliation": {
+        "status": "outside_rounding_bound",
+        "sum_native": 1464144730.03,
+        "total_native": 1463756232,
+        "difference_native": 388498.0299999714,
+        "absolute_rounding_bound_native": 190762.58325,
+        "currency": "USD",
+        "note": "单位数按整数、NAV按0.001披露。误差上限含两者四舍五入影响；若类已零份额则不纳入。"
+      }
+    },
+    {
+      "fund_id": "FS0000D067",
+      "year": 2025,
+      "resolution": "unresolved_source_reconciliation",
+      "mrf_values_changed": false,
+      "note": "母总及2025-09-30当前列已视觉确认，9个互认类别单位数与PDF11–12变动表逐项一致，USD每份NAV与PDF6原表逐项一致。全类差异-943,302.622 USD超过276,102.955 USD舍入界，互认金额保留为原报近似值并标记原报待核。PDF5/6大标题2024为原文旧标题，列头、页眉及变动表均为2025。",
+      "reconciliation": {
+        "status": "outside_rounding_bound",
+        "sum_native": 783906654.378,
+        "total_native": 784849957,
+        "difference_native": -943302.621999979,
+        "absolute_rounding_bound_native": 276102.95499999996,
+        "currency": "USD",
+        "note": "单位数按整数、NAV按0.001披露。误差上限含两者四舍五入影响；若类已零份额则不纳入。"
+      }
+    },
+    {
+      "fund_id": "FS0000E82B",
+      "year": 2025,
+      "resolution": "unresolved_source_reconciliation",
+      "mrf_values_changed": false,
+      "note": "采用官方2025中报更正稿。母总和2025-09-30当前列视觉确认，6个互认类别单位数与PDF10–11变动表一致，USD每份NAV与PDF5一致，并与PDF40按类计价货币NAV对照。全类差异+9,217,321.409 USD超过36,121.687 USD舍入界，互认金额保留原报近似值并显式标记原报勾稽异常。",
+      "reconciliation": {
+        "status": "outside_rounding_bound",
+        "sum_native": 120000470.409,
+        "total_native": 110783149,
+        "difference_native": 9217321.408999994,
+        "absolute_rounding_bound_native": 36121.6865,
+        "currency": "USD",
+        "note": "单位数按整数、NAV按0.001披露。误差上限含两者四舍五入影响；若类已零份额则不纳入。"
+      }
+    }
+  ]
+}

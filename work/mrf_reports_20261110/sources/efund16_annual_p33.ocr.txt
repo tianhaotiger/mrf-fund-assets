@@ -1,0 +1,46 @@
+0.0823	0.1006	E FUND (HK) SELECT BOND FUND
+0.0964	0.0985	(A sub-fund of E Fund Selection Investment Series)
+0.1231	0.1006	NOTES TO THE FINANCIAL STATEMENTS
+0.1506	0.1006	31 December 2025
+0.1914	0.0985	10.
+0.1917	0.1613	NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (continued)
+0.2196	0.1614	Capital management (continued)
+0.3150	0.1613	HKD Class A (accumulation) units
+0.3301	0.1782	Net assets attributable to unitholders per unit
+0.3580	0.1612	HKD Class A (distribution) units
+0.3708	0.1802	Net assets attributable to unitholders per unit
+0.3999	0.1635	USD Class A (accumulation) units
+0.4125	0.1803	Net assets attributable to unitholders per unit
+0.4421	0.1614	USD Class A (distribution) units
+0.4569	0.1802	Net assets attributable to unitholders per unit
+0.4855	0.1613	RMB Class A (accumulation) units
+0.4985	0.1782	Net assets attributable to unitholders per unit
+0.5274	0.1614	RMB Class A (distribution) units
+0.5415	0.1782	Net assets attributable to unitholders per unit
+0.5697	0.1593	USD Class I (accumulation) units
+0.5831	0.1761	Net assets attributable to unitholders per unit
+0.6128	0.1593	USD Class I2 (distribution) units
+0.6275	0.1760	Net assets attributable to unitholders per unit
+0.6550	0.1593	USD Class MRF M units
+0.6706	0.1740	Net assets attributable to unitholders per unit
+0.6981	0.1593	RMB Class MRF M units
+0.7136	0.1739	Net assets attributable to unitholders per unit
+0.7418	0.1572	RMB Class MRF M - Hedged units
+0.7552	0.1719	Net assets attributable to unitholders per unit
+0.9384	0.4654	- 31 -
+0.2322	0.6960	31 December 2025
+0.2463	0.6769	Unit price
+0.2604	0.6498	(per financial
+0.2589	0.7924	Published unit
+0.2737	0.6602	statements)
+0.2745	0.8595	price
+0.3285	0.6599	HKD108.31
+0.3300	0.8109	HKD108.3Ł
+0.4993	0.6561	RMB117.29
+0.4570	0.6770	*60S0
+0.4135	0.6664	ELZOSA
+0.4993	0.8070	RMB117.29
+0.5846	0.6666	ZELOSA
+0.6706	0.6728	USD9.95
+0.7129	0.6519	RMB117.04
+0.6714	0.8239	USD9.95

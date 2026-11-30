@@ -1,0 +1,37 @@
+CHINAAMC SELECT RMB INVESTMENT GRADE INCOME FUND
+(a sub-fund of ChinaAMC Select Fund)
+
+STATEMENT OF FINANCIAL POSITION
+
+31 December 2025
+
+                                                                     2025            2024
+                                                         Notes        RMB         RMB
+
+ASSETS
+ Financial assets at fair value through profit or loss                   6, 7     1,346,605,000       525,832,807
+ Interest receivables                                                     14,558,878         6,058,062
+ Time deposit                                                            148,710            73,379
+Amounts due from brokers                                 9          8,794,430        39,162,156
+Cash and cash equivalents                                 8          4,293,264        25,593,263
+TOTAL ASSETS                                                      1,374,400,282       596,719,667
+
+ LIABILITIES
+ Financial liabilities at fair value through profit or loss                 6, 7        10,473,480        23,496,768
+Management fee payable                                          3(a)         1,484,152          709,611
+ Trustee fee payable                                               3(b)          123,910            49,091
+ Accrued expenses and other payables                             3(d)          197,743           194,776
+ Redemption payables                                                    888,956            96,246
+Amounts due to brokers                                    9                           -        14,273,980
+TOTAL LIABILITIES EXCLUDING NET ASSETS
+  ATTRIBUTABLE TO UNITHOLDERS                                   13,168,241        38,820,472
+
+NET ASSETS ATTRIBUTABLE TO UNITHOLDERS             10     1,361,232,041       557,899,195
+
+TOTAL LIABILITIES                                                  1,374,400,282       596,719,667
+
+
+
+
+
+                                                                      - 8 -

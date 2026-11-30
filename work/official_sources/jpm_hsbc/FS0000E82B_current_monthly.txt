@@ -1,0 +1,401 @@
+                                                                                           Fund center
+
+HSBC Collective Investment Trust
+HSBC Asia Multi-Asset High
+Income Fund
+Monthly report  30 September 2026 | Share class AM2-USD
+
+                                                              Share Class Details
+     Risk Disclosure                                                 Key metrics
+ • The Fund invests mainly in Asian equities, bonds and other related investments.             NAV per Share              USD 7.15
+ • The Fund's asset allocation strategy balancing income, long term expected returns and risk                                                                                        Sharpe ratio 3 years                   1.11
+  may not achieve the desired results under all circumstances and market conditions. The
+                                                                           Fund facts   investments of the Fund may be periodically rebalanced and therefore the Fund may incur
+   greater transaction costs.                                                           UCITS V compliant                 No
+ • The Fund may invest in financial derivative instruments for investment purpose which may         Dividend treatment               Distributing
+   lead to higher volatility to its net asset value.
+                                                                                                            Distribution Frequency            Monthly
+ • The Fund may pay dividends/payouts out of capital or gross of expenses. Dividend/payout is
+   not guaranteed and may result in capital erosion and reduction in net asset value.                 Dividend ex-date       30 September 2026
+ • The Fund’s investments may involve substantial credit, credit rating, currency, volatility,            Dividend annualised yield*           5.10%
+    liquidity, interest rate, valuation, geographic concentration, emerging markets, tax and                                                                                              Dividend Amount                0.029700
+    political risks and risks related to general equity market, general debt securities, sovereign
+                                                                                               Dealing frequency                      Daily   debt, small/mid-capitalisation companies, non-investment grade and unrated debt securities,
+   investment in other collective investment schemes. Investors may suffer substantial loss of         Share Class Base Currency          USD
+    their investments in the Fund.                                                                 Domicile               Hong Kong SAR
+ • Base Currency Hedged Share Classes and RMB denominated Class are subject to higher
+                                                                                                    Inception date           15 January 2021   currency and exchange rate risks.
+ • Investors should not invest solely based on factsheet and should read the offering              Fund Size           USD 320,604,809
+   documents for details.                                                              Managers                        Gloria Jing
+                                                                                               Matthew TSUI
+                                                                                   Fees and expenses
+    Investment objective                                         Minimum initial            USD 1,000                                                                                              investment (HK)¹
+The Fund aims to provide income through investment in a diversified portfolio of equities, fixed      Maximum initial                 3.000%
+income securities, money market and cash instruments and other instruments that are related to      charge (HK)
+the Asia Pacific region.
+                                                                              Management fee                1.250%
+                                                                           Codes
+    Investment strategy                                                       ISIN                  HK0000469194
+The Manager’s asset allocation strategy is to forecast long term expected returns and consider       Bloomberg ticker         HSMHIAU HK
+the income for the different asset classes, and use these to decide the fund’s asset allocation,          ¹Please note that initial minimum subscription
+                                                                         may vary across different distributorsfavouring assets with the best income and long term expected returns. The Manager assesses
+risk using long term volatilities and correlations between asset classes. Then it uses these to
+forecast what the portfolio volatility will be for any asset allocation, so that the allocation fits with
+the fund’s risk tolerance.
+
+
+
+
+
+ Past performance does not predict future returns. The figures are calculated in the share class base currency, NAV to NAV basis with
+ dividend reinvested, net of fees. If investment performance is not denominated in HKD or USD, HKD or USD based investors are
+exposed to exchange rate fluctuations. *The fund may pay dividends out of capital or gross of expenses.
+ For definition of terms, please refer to the Glossary QR code.
+ Source: HSBC Asset Management, data as at 30 September 2026
+HSBC Collective Investment Trust HSBC Asia Multi-Asset High Income Fund
+Monthly report 30 September 2026 | Share class AM2-USD
+
+Performance                            Fund
+
+ to
+  rebaseddate 10090
+          starting  index   80  on
+    100  70  Return
+      60
+                           01/21                                    03/22                                 04/23                                    06/24                                 07/25                                    09/26
+
+Performance (%)             YTD     1 month    3 months    6 months       1 year         3 years         5 years
+AM2-USD                     10.74          -0.83          2.71        10.79        13.87           51.24           10.66
+
+Calendar year performance (%)                      2021          2022          2023          2024          2025
+AM2-USD                                                                                --           -18.83             -0.54           10.24           17.34
+The calendar year return of the first year is calculated between share class inception date and calendar year end of first year if the share class has less
+than 5-year history.
+Results are cumulative
+
+Currency Allocation (%)                                         Asset allocation (%)                                 Fund
+                                                              Cash                                                          2.47
+       USUS DollarDollar                         42.7642.76                         Asia Investment Grade Bonds                                  14.37
+     JapaneseJapanese YenYen           13.1713.17                                      Asia Pacific High Dividend Equity                               48.97
+ HongHong KongKong DollarDollar          11.3511.35                                     Asian High Yield Bond                                        24.73
+NewNew TaiwanTaiwan DollarDollar        7.147.14                           GEM Local Currency Bond                                       9.47
+   AustralianAustralian DollarDollar       4.984.98                                      The stated cash position can include Money Market Funds/ instruments
+                                                             and collateralised cash used to underwrite derivatives positions. The cash
+   SingaporeSingapore dollardollar       4.384.38                                              position for investment purposes is lower and is managed in accordance
+                                                                       with our active investment views.
+      KoreanKorean WonWon      2.732.73
+
+     ChineseChinese YuanYuan      2.552.55
+
+       BrazilianBrazilian realreal     1.691.69
+
+         ThaiThai BahtBaht     1.531.53
+
+  OtherOther CurrenciesCurrencies        7.717.71
+
+                                 FundFund
+
+Top 10 Holdings                                 Weight (%)
+HSBC-GL EM M ESG LDT-ZQI USD                               9.44
+DBS Group Holdings Ltd                                        2.44
+China Construction Bank Corp                                   1.66
+Toyota Motor Corp                                              1.58
+PING AN                                                       1.44
+Oversea-Chinese Banking Corp L                                 1.43
+HKT Trust & HKT Ltd                                            1.41
+HKEX                                                          1.40
+ICBC                                                          1.34
+Tokio Marine Holdings Inc                                       1.28
+
+
+
+
+
+Past performance does not predict future returns. The figures are calculated in the share class base currency, NAV to NAV basis with
+dividend reinvested, net of fees. If investment performance is not denominated in HKD or USD, HKD or USD based investors are
+exposed to exchange rate fluctuations. *The fund may pay dividends out of capital or gross of expenses.
+For definition of terms, please refer to the Glossary QR code.
+Source: HSBC Asset Management, data as at 30 September 2026
+HSBC Collective Investment Trust HSBC Asia Multi-Asset High Income Fund
+Monthly report 30 September 2026 | Share class AM2-USD
+
+
+Equity top 10 holdings                      Location                       Sector                                 Weight (%)
+DBS Group Holdings Ltd                   SINGAPORE                         Financials                                           2.45
+China Construction Bank Corp                  Mainland China                      Financials                                           1.67
+Toyota Motor Corp                           Japan                        Consumer Discretionary                              1.58
+PING AN                                    Mainland China                      Financials                                           1.44
+Oversea-Chinese Banking Corp L             SINGAPORE                         Financials                                           1.43
+HKT Trust & HKT Ltd                      Hong Kong (SAR)                Communication Services                              1.42
+HKEX                                 Hong Kong (SAR)                    Financials                                           1.41
+ICBC                                       Mainland China                      Financials                                           1.34
+Tokio Marine Holdings Inc                    Japan                                Financials                                           1.28
+Spark New Zealand Ltd                NEW ZEALAND                 Communication Services                              1.22
+
+                                                  Reference   Market cap allocation (USD Mil %)
+Equity characteristics                 Fund      benchmark
+Average Market Cap (USD Mil)            140,207                          --
+                                                                          0-10,0000-10,000            6.326.32
+Price/earning ratio                          13.06                          --
+Portfolio yield                          3.67%                          --       10,000-50,00010,000-50,000                                               15.3515.35
+
+
+                                                                   50,000-100,00050,000-100,000                                         13.9613.96
+
+
+                                                                 100,000-250,000100,000-250,000                  7.717.71
+
+
+                                                                    250,000+250,000+         5.635.63
+
+                                                                                    FundFund
+
+Equity sector allocation (%)
+
+
+                FinancialsFinancials                                                                                                               20.4120.41
+
+  InformationInformation TechnologyTechnology                                          6.636.63
+
+ CommunicationCommunication ServicesServices                                  5.065.06
+
+                 IndustrialsIndustrials                             4.144.14
+
+  ConsumerConsumer DiscretionaryDiscretionary                         3.453.45
+
+                       UtilitiesUtilities                     2.722.72
+
+                 MaterialsMaterials                 1.951.95
+
+             HealthHealth CareCare                 1.901.90
+
+                 EnergyEnergy              1.281.28
+
+      ConsumerConsumer StaplesStaples            0.900.90
+
+              RealReal EstateEstate          0.530.53
+
+                                                             FundFund
+
+
+
+
+
+For definition of terms, please refer to the Glossary QR code.
+Source: HSBC Asset Management, data as at 30 September 2026
+HSBC Collective Investment Trust HSBC Asia Multi-Asset High Income Fund
+Monthly report 30 September 2026 | Share class AM2-USD
+
+
+Equity geographical allocation (%)
+
+
+           JapanJapan                                                                                                                     12.8612.86
+
+   MainlandMainland ChinaChina                                                                                                               12.1712.17
+
+          TaiwanTaiwan                                                          5.725.72
+
+ HongHong KongKong (SAR)(SAR)                                                    5.075.07
+
+        SingaporeSingapore                                                4.574.57
+
+           AustraliaAustralia                                          4.004.00
+
+           KoreaKorea                           2.212.21
+
+    NewNew ZealandZealand                  1.221.22
+
+          ThailandThailand             0.690.69
+
+               IndiaIndia           0.430.43
+
+   OtherOther LocationsLocations        0.020.02
+
+                                                          FundFund
+
+
+
+
+
+For definition of terms, please refer to the Glossary QR code.
+Source: HSBC Asset Management, data as at 30 September 2026
+HSBC Collective Investment Trust HSBC Asia Multi-Asset High Income Fund
+Monthly report 30 September 2026 | Share class AM2-USD
+
+
+Fixed Income                           Reference                                                    Reference
+Characteristics                Fund  benchmark     Relative   Credit rating (%)             Fund   benchmark       Relative
+Portfolio yield                   7.38%                  --                  --  AAA                             1.17                    --                    --
+Yield to maturity                 7.53%                  --                  --  AA                              0.94                    --                    --
+Modified duration                    3.70                  --                  --  A                                6.43                    --                    --
+Average Credit Quality         BBB-/BB+                  --                  --  BBB                           12.94                    --                    --
+                                                     BB                            16.85                    --                    --
+                                                     B                                4.56                    --                    --
+                                                    CCC                             0.82                    --                    --
+                                                    C                                0.12                    --                    --
+                                                 NR                              3.79                    --                    --
+                                                             Cash                             0.94                    --                    --
+
+Fixed income top 10 holdings               Location                       Instrument type                         Weight (%)
+AXIS BANK GANDHINAGAR CCB 6.875           India                                Convertible bond                                     0.73
+30/12/2174 PERP GMTN
+CS TREASURY MGMT SERVICE 9.000 PERP     Hong Kong (SAR)                   Perpetual Bonds                                     0.68
+USD
+VEDANTA RESOURCES 7.750 13/07/2037 USD    India                              Corporate Bond                                      0.68
+MEDCO CYPRESS TREE PTE 8.625 19/05/2030   INDONESIA                       Corporate Bond                                      0.68
+USD
+JAPFA PTE LTD 7.950 12/05/2031 USD        SINGAPORE                       Corporate Bond                                      0.52
+TSETSENS MINING & ENERGY 11.375        MONGOLIA                       Corporate Bond                                      0.50
+05/02/2031 USD
+MONGOLIAN MINING CORP 8.440 03/04/2030  MONGOLIA                       Corporate Bond                                      0.49
+USD
+BANK MANDIRI PT CCB 7.350 10/03/2175 PERP  INDONESIA                         Convertible bond                                     0.49
+MUANGTHAI CAPITAL PCL 7.550 21/07/2030     Thailand                          Corporate Bond                                      0.46
+USD
+GARUDA INDONESIA TBK PT 6.500 28/12/2031  INDONESIA                       Corporate Bond                                      0.44
+USD
+
+Fixed income geographical allocation (%)
+
+
+              IndiaIndia                                                                            7.857.85
+
+  MainlandMainland ChinaChina                                                      5.515.51
+
+ HongHong KongKong SARSAR                                                 4.944.94
+
+        IndonesiaIndonesia                                       3.853.85
+
+  UnitedUnited KingdomKingdom                             2.692.69
+
+     SouthSouth KoreaKorea                         2.312.31
+
+         ThailandThailand                       2.062.06
+
+     MacauMacau SARSAR                      1.911.91
+
+       SingaporeSingapore                     1.861.86
+
+       MongoliaMongolia                  1.461.46
+
+  OtherOther LocationsLocations                                                                                                                         13.1913.19
+
+          CashCash             0.940.94
+
+                                                          FundFund
+
+
+
+
+
+For definition of terms, please refer to the Glossary QR code.
+Source: HSBC Asset Management, data as at 30 September 2026
+HSBC Collective Investment Trust HSBC Asia Multi-Asset High Income Fund
+Monthly report 30 September 2026 | Share class AM2-USD
+
+
+Geographical
+Allocation (Effective                   Reference
+duration)                  Fund   benchmark       Relative
+India                             0.56                    --                    --
+Mainland China                   0.39                    --                    --
+Hong Kong SAR                  0.33                    --                    --
+Indonesia                        0.31                    --                    --
+United Kingdom                  0.22                    --                    --
+Thailand                         0.20                    --                    --
+South Korea                      0.18                    --                    --
+Malaysia                         0.17                    --                    --
+S.Africa                          0.12                    --                    --
+Japan                            0.12                    --                    --
+Other Locations                  1.01                    --                    --
+Cash                             0.00                    --                    --
+
+Fixed income sector allocation (%)
+
+
+   TreasuriesTreasuries (Non-US)(Non-US)                                                                                                                        8.088.08
+
+              BanksBanks                                                                                                                7.607.60
+
+    ConsumerConsumer CyclicalCyclical                                                                                5.415.41
+
+  DiversifiedDiversified FinanFinan ServServ                                                                   4.574.57
+
+        BasicBasic MaterialsMaterials                                                  3.393.39
+
+              EnergyEnergy                                                3.253.25
+
+            RealReal EstateEstate                                            3.023.02
+
+                   UtilitiesUtilities                                   2.422.42
+
+             InsuranceInsurance                        1.691.69
+
+     CommunicationsCommunications                         1.681.68
+
+         OtherOther SectorsSectors                                                                                                 6.526.52
+
+               CashCash             0.940.94
+
+                                                            FundFund
+
+
+
+
+
+For definition of terms, please refer to the Glossary QR code.
+Source: HSBC Asset Management, data as at 30 September 2026
+HSBC Collective Investment Trust HSBC Asia Multi-Asset High Income Fund
+Monthly report 30 September 2026 | Share class AM2-USD
+
+                                                                                                     Follow us on:
+
+                                                                        HSBC Asset Management
+
+
+                                                                                                    Website:
+                                                                                          www.assetmanagement.hsbc.com/hk
+
+
+                                                                                                         Glossary
+
+
+
+
+
+                                                                                           www.assetmanagement.hsbc.com.hk/
+                                                                                                  api/v1/download/document/
+                                                                                                     lu0164865239/hk/en/glossary
+
+
+
+
+
+Important Information
+
+The material contained herein is for marketing purposes and is for your information only. This
+document is not contractually binding nor are we required to provide this to you by any
+legislative provision. It does not constitute legal, tax or investment advice or a recommendation
+to any reader of this material to buy or sell investments. You must not, therefore, rely on the
+content of this document when making any investment decisions.
+Investors should not invest in the Fund solely based on the information provided in this
+document and should read the offering document of the Fund for details.
+This document is prepared for general information purposes only and does not have any regard
+to the specific investment objectives, financial situation and the particular needs of any specific
+person who may receive it. Any views and opinions expressed are subject to change without
+notice. This document does not constitute an offering document and should not be construed
+as a recommendation, an offer to sell or the solicitation of an offer to purchase or subscribe to
+any investment. Any forecast, projection or target where provided is indicative only and is not
+guaranteed in any way. HSBC Asset Management accepts no liability for any failure to meet
+such forecast, projection or target. HSBC Asset Management has based this document on
+information obtained from sources it reasonably believes to be reliable. However, HSBC Asset
+Management does not warrant, guarantee or represent, expressly or by implication, the
+accuracy, validity or completeness of such information. Investment involves risk. Past
+performance is not indicative of future performance. Please refer to the offering document for
+further details including the risk factors. This document has not been reviewed by the
+Securities and Futures Commission. Copyright © HSBC Global Asset Management (Hong
+Kong) Limited 2026. All rights reserved. This document is issued by HSBC Global Asset
+Management (Hong Kong) Limited.
+For definition of terms, please refer to the Glossary QR code.
+Source: HSBC Asset Management, data as at 30 September 2026

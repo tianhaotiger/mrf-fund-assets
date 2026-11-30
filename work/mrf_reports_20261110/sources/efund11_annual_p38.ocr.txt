@@ -1,0 +1,68 @@
+0.0786	0.0881	E FUND (HK) CHINA EQUITY DIVIDEND FUND
+0.0927	0.0881	(A Sub-Fund of E Fund Selection Investment Series)
+0.1209	0.0860	NOTES TO THE FINANCIAL STATEMENTS
+0.1484	0.0860	31 December 2025
+0.2174	0.0860	10.
+0.2166	0.1447	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES (continued)
+0.2441	0.1447	Liquidity risk (continued)
+0.2715	0.1551	As at 31 December 2024
+0.2723	0.7149	Others
+0.3138	0.1551	Financial Assets
+0.3272	0.1551	Financial assets at fair
+0.3412	0.1656	value through profit or
+0.3546	0.1656	loss
+0.3692	0.1549	Dividend and interest
+0.3820	0.1677	receivable
+0.3954	0.1572	Amounts due from brokers
+0.4095	0.1572	Subscription receivables
+0.4228	0.1530	Cash at bank
+0.4369	0.1530	Total financial assets
+0.4674	0.1551	Financial Liabilities
+0.4800	0.1572	Amounts due to brokers
+0.4941	0.1572	Management fees payable
+0.5073	0.1569	Trustee fees payable
+0.5208	0.1572	Redemption payable
+0.5349	0.1551	Other payables
+0.5475	0.1551	Net assets attributable to
+0.5608	0.1656	unitholders*
+0.5749	0.1572	Total financial liabilities
+0.2715	0.3877	On demand
+0.2990	0.4403	HKD
+0.4228	0.4004	8,826,082
+0.4369	0.4004	8,826,082
+0.2723	0.5241	Less than 3
+0.2871	0.5555	months
+0.2997	0.5744	HKD
+0.3546	0.5135	280,933,828
+0.3828	0.5471	312,645
+0.3969	0.5324	9,551,199
+0.4362	0.5136	290,840,709
+0.4807	0.5241	13,012,191
+0.5200	0.5468	ZUL'GLE
+0.2990	0.7296	HKD
+0.5757	0.5219	14,014,558
+0.5601	0.6667	285,652,233
+0.5749	0.6665	285,652,233
+0.6028	0.1425	*Subject to redemption terms detailed in the explanatory memorandum of the Sub-Fund.
+0.2723	0.8805	Total
+0.2990	0.8826	HKD
+0.3553	0.8218	280,933,828
+0.3961	0.8427	66996
+0.4369	0.8239	299,666,791
+0.4807	0.8322	13,012,191
+0.4937	0.8548	394,589
+0.5326	0.8553	233,876
+0.5749	0.8218	299,666,791ł
+0.6454	0.1426	Credit and counterparty risk
+0.6721	0.1446	Credit risk
+0.6866	0.1425	The Sub-Fund is exposed to credit risk, which is the risk that one party to a financial instrument will
+0.7003	0.1426	cause a financial loss for the other party by failing to discharge an obligation. The Sub-Fund
+0.7136	0.1426	considered the credit risk as minimal as the Sub-Fund invests primarily in listed equities on stock
+0.7277	0.1446	exchanges which no credit risk was exposed.
+0.7545	0.1426	All transactions in securities are settled/paid for upon delivery using approved brokers. The risk of
+0.7685	0.1405	default is considered minimal, as delivery of securities is only made once the broker has received
+0.7812	0.1426	payment. Payment is made on a purchase once the securities have been received by the broker. The
+0.7945	0.1426	trade will fail if either party fails to meet its obligation.
+0.8220	0.1426	Credit risk disclosures are segmented into two sections based on whether the underlying financial
+0.8338	0.1426	investment is subject to HKFRS 9's impairment disclosure or not.
+0.9547	0.4612	- 36 -

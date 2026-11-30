@@ -1,0 +1,602 @@
+{
+  "vpaf": [
+    [
+      "Share Classes",
+      "Currency",
+      "Latest NAV",
+      "Valuation date",
+      "Morningstar Rating",
+      "ISIN codes",
+      "Bloomberg tickers"
+    ],
+    [
+      "Class A USD",
+      "USD",
+      "507.33",
+      "06-11-2026",
+      "",
+      "HK0000264868",
+      "VLPARAI HK 2026-11-09 14:03:31"
+    ],
+    [
+      "Class B USD",
+      "USD",
+      "218.01",
+      "06-11-2026",
+      "",
+      "HK0000264876",
+      "VLPARBI HK 2026-11-09 14:03:33"
+    ],
+    [
+      "Class C USD",
+      "USD",
+      "27.31",
+      "06-11-2026",
+      "",
+      "HK0000264884",
+      "VLPARCI HK 2026-11-09 14:03:35"
+    ],
+    [
+      "Class C HKD*",
+      "HKD",
+      "214.1268",
+      "06-11-2026",
+      "-",
+      "HK0000264884",
+      "VLPARCI HK 2026-11-09 14:03:36"
+    ],
+    [
+      "Class C RMB",
+      "CNH",
+      "18.85",
+      "06-11-2026",
+      "",
+      "HK0000264926",
+      "VLCHCRM HK 2026-11-09 14:03:37"
+    ],
+    [
+      "Class C AUD Hedged",
+      "AUD",
+      "18.70",
+      "06-11-2026",
+      "-",
+      "HK0000264892",
+      "VLCHAUD HK 2026-11-09 14:03:38"
+    ],
+    [
+      "Class C CAD Hedged",
+      "CAD",
+      "19.36",
+      "06-11-2026",
+      "-",
+      "HK0000264900",
+      "VLCHCAD HK 2026-11-09 14:03:39"
+    ],
+    [
+      "Class C RMB Hedged",
+      "CNH",
+      "16.98",
+      "06-11-2026",
+      "-",
+      "HK0000264942",
+      "VLCHCRH HK 2026-11-09 14:03:41"
+    ],
+    [
+      "Class C HKD Hedged",
+      "HKD",
+      "16.90",
+      "06-11-2026",
+      "-",
+      "HK0000264934",
+      "VLCHCHH HK 2026-11-09 14:03:42"
+    ],
+    [
+      "Class C NZD Hedged",
+      "NZD",
+      "19.80",
+      "06-11-2026",
+      "-",
+      "HK0000264918",
+      "VLCHNZD HK 2026-11-09 14:03:43"
+    ],
+    [
+      "Class C USD MDis",
+      "USD",
+      "10.24",
+      "06-11-2026",
+      "",
+      "HK0000360880",
+      "VLCCMDU HK 2026-11-09 14:03:46"
+    ],
+    [
+      "Class C HKD MDis",
+      "HKD",
+      "10.26",
+      "06-11-2026",
+      "",
+      "HK0000360898",
+      "VLCCMDH HK 2026-11-09 14:03:44"
+    ],
+    [
+      "Class C RMB MDis",
+      "CNH",
+      "10.24",
+      "06-11-2026",
+      "",
+      "HK0000362241",
+      "VLCCMDR HK 2026-11-09 14:03:45"
+    ],
+    [
+      "Class C RMB Hedged MDis",
+      "CNH",
+      "9.31",
+      "06-11-2026",
+      "-",
+      "HK0000362258",
+      "VLCCMRH HK 2026-11-09 14:03:44"
+    ],
+    [
+      "Class D HKD",
+      "HKD",
+      "12.06",
+      "06-11-2026",
+      "-",
+      "HK0001047072",
+      "VLPACDH HK 2026-11-09 14:03:47"
+    ],
+    [
+      "Class D MDis HKD",
+      "HKD",
+      "11.61",
+      "06-11-2026",
+      "-",
+      "HK0001047080",
+      "VLPACDM HK 2026-11-09 14:03:47"
+    ],
+    [
+      "Class D USD",
+      "USD",
+      "11.96",
+      "06-11-2026",
+      "-",
+      "HK0001047114",
+      "VLPACDU HK 2026-11-09 14:03:48"
+    ],
+    [
+      "Class D USD MDis",
+      "USD",
+      "11.50",
+      "06-11-2026",
+      "-",
+      "HK0001047122",
+      "VLPADMU HK 2026-11-09 14:03:48"
+    ],
+    [
+      "Class D AUD Hedged",
+      "AUD",
+      "11.72",
+      "06-11-2026",
+      "-",
+      "HK0001047130",
+      "VLPADAH HK 2026-11-09 14:03:46"
+    ],
+    [
+      "Class D CAD Hedged",
+      "CAD",
+      "11.59",
+      "06-11-2026",
+      "-",
+      "HK0001047148",
+      "VLPADCH HK 2026-11-09 14:03:47"
+    ],
+    [
+      "Class D NZD Hedged",
+      "NZD",
+      "11.56",
+      "06-11-2026",
+      "-",
+      "HK0001047155",
+      "VLPADNH HK 2026-11-09 14:03:47"
+    ],
+    [
+      "Class D RMB Hedged",
+      "CNH",
+      "11.35",
+      "06-11-2026",
+      "-",
+      "HK0001047163",
+      "VLPADRH HK 2026-11-09 14:03:47"
+    ],
+    [
+      "Class D RMB Hedged MDis",
+      "CNH",
+      "11.20",
+      "06-11-2026",
+      "-",
+      "HK0001047171",
+      "VLPADMR HK 2026-11-09 14:03:48"
+    ]
+  ],
+  "vphy": [
+    [
+      "Share Classes",
+      "Currency",
+      "Latest NAV",
+      "Valuation date",
+      "Morningstar Rating",
+      "ISIN codes",
+      "Bloomberg tickers"
+    ],
+    [
+      "Class A1 USD",
+      "USD",
+      "137.42",
+      "06-11-2026",
+      "",
+      "HK0000288735",
+      "VALASHY HK 2026-11-09 14:04:26"
+    ],
+    [
+      "Class A1 HKD^",
+      "HKD",
+      "1077.4553",
+      "06-11-2026",
+      "-",
+      "HK0000288735",
+      "VALASHY KY 2026-11-09 14:04:28"
+    ],
+    [
+      "Class A RMB Hedged Acc",
+      "CNH",
+      "18.03",
+      "06-11-2026",
+      "-",
+      "HK0000288719",
+      "VALHAHR HK 2026-11-09 14:04:41"
+    ],
+    [
+      "Class A RMB Unhedged Acc",
+      "CNH",
+      "22.32",
+      "06-11-2026",
+      "-",
+      "HK0000288727",
+      "VALHAUR HK 2026-11-09 14:04:40"
+    ],
+    [
+      "Class A2 USD MDis",
+      "USD",
+      "11.40",
+      "06-11-2026",
+      "-",
+      "HK0000288743",
+      "VALHYA2 HK 2026-11-09 14:04:29"
+    ],
+    [
+      "Class A2 HKD MDis",
+      "HKD",
+      "10.51",
+      "06-11-2026",
+      "-",
+      "HK0000288784",
+      "VALHA2H KY 2026-11-09 14:04:36"
+    ],
+    [
+      "Class A2 AUD Hedged MDis",
+      "AUD",
+      "8.91",
+      "06-11-2026",
+      "-",
+      "HK0000288750",
+      "VALHA2A HK 2026-11-09 14:04:31"
+    ],
+    [
+      "Class A2 CAD Hedged MDis",
+      "CAD",
+      "9.37",
+      "06-11-2026",
+      "-",
+      "HK0000288768",
+      "VALHA2C HK 2026-11-09 14:04:33"
+    ],
+    [
+      "Class A2 GBP Hedged MDis",
+      "GBP",
+      "8.90",
+      "06-11-2026",
+      "-",
+      "HK0000288776",
+      "VALHDSF HK 2026-11-09 14:04:35"
+    ],
+    [
+      "Class A2 NZD Hedged MDis",
+      "NZD",
+      "8.98",
+      "06-11-2026",
+      "-",
+      "HK0000288792",
+      "VALHA2N HK 2026-11-09 14:04:38"
+    ],
+    [
+      "Class A2 RMB Hedged MDis",
+      "CNH",
+      "9.51",
+      "06-11-2026",
+      "-",
+      "HK0000288800",
+      "VALHRMB HK 2026-11-09 14:04:34"
+    ],
+    [
+      "Class A2 RMB Unhedged MDis",
+      "CNH",
+      "10.50",
+      "06-11-2026",
+      "-",
+      "HK0000288818",
+      "VAHYRMB HK 2026-11-09 14:04:30"
+    ],
+    [
+      "Class A2 SGD Hedged MDis",
+      "SGD",
+      "10.32",
+      "06-11-2026",
+      "-",
+      "HK0000288867",
+      "VALHA2S HK 2026-11-09 14:04:39"
+    ],
+    [
+      "Class A HKD Hedged Acc",
+      "HKD",
+      "11.49",
+      "06-11-2026",
+      "-",
+      "HK0000288834",
+      "VALHAAH HK 2026-11-09 14:04:41"
+    ],
+    [
+      "Class B USD MDis",
+      "USD",
+      "12.03",
+      "06-11-2026",
+      "-",
+      "HK0001047247",
+      "VLPABMU HK 2026-11-09 14:04:42"
+    ],
+    [
+      "Class B HKD MDis",
+      "HKD",
+      "12.12",
+      "06-11-2026",
+      "-",
+      "HK0001047254",
+      "VLPHDBM HK 2026-11-09 14:04:42"
+    ],
+    [
+      "Class B AUD Hedged Mdis",
+      "AUD",
+      "11.83",
+      "06-11-2026",
+      "-",
+      "HK0001047262",
+      "VLPABMA HK 2026-11-09 14:04:41"
+    ],
+    [
+      "Class B CAD Hedged Mdis",
+      "CAD",
+      "11.75",
+      "06-11-2026",
+      "-",
+      "HK0001047270",
+      "VLPABMC HK 2026-11-09 14:04:42"
+    ],
+    [
+      "Class B GBP Hedged Mdis",
+      "GBP",
+      "11.80",
+      "06-11-2026",
+      "-",
+      "HK0001047288",
+      "VLPABMG HK 2026-11-09 14:04:42"
+    ],
+    [
+      "Class B NZD Hedged Mdis",
+      "NZD",
+      "11.50",
+      "06-11-2026",
+      "-",
+      "HK0001047296",
+      "VLPABMH HK 2026-11-09 14:04:42"
+    ],
+    [
+      "Class B RMB Hedged Mdis",
+      "CNH",
+      "11.79",
+      "06-11-2026",
+      "-",
+      "HK0001047338",
+      "VLPABMR HK 2026-11-09 14:04:42"
+    ]
+  ],
+  "vaif": [
+    [
+      "Share Classes",
+      "Currency",
+      "Latest NAV",
+      "Valuation date",
+      "Morningstar Rating",
+      "ISIN codes",
+      "Bloomberg tickers"
+    ],
+    [
+      "Class A USD Unhedged Acc",
+      "USD",
+      "17.61",
+      "06-11-2026",
+      "",
+      "HK0000352374",
+      "VPUSUAU HK 2026-11-09 14:02:40"
+    ],
+    [
+      "Class A HKD Unhedged Acc",
+      "HKD",
+      "17.72",
+      "06-11-2026",
+      "-",
+      "HK0000352283",
+      "VPAHUAU HK 2026-11-09 14:02:39"
+    ],
+    [
+      "Class A SGD Hedged Acc",
+      "SGD",
+      "10.69",
+      "06-11-2026",
+      "-",
+      "HK0000352333",
+      "VPASHAU HK 2026-11-09 14:02:39"
+    ],
+    [
+      "Class A SGD Unhedged MDis",
+      "SGD",
+      "9.35",
+      "06-11-2026",
+      "-",
+      "HK0000352366",
+      "VPASUMU HK 2026-11-09 14:02:46"
+    ],
+    [
+      "Class A USD Unhedged MDis",
+      "USD",
+      "11.12",
+      "06-11-2026",
+      "-",
+      "HK0000352382",
+      "VPAUHMU HK 2026-11-09 14:02:47"
+    ],
+    [
+      "Class A HKD Unhedged MDis",
+      "HKD",
+      "11.18",
+      "06-11-2026",
+      "-",
+      "HK0000352291",
+      "VPAHUMU HK 2026-11-09 14:02:43"
+    ],
+    [
+      "Class A AUD Hedged MDis",
+      "AUD",
+      "10.09",
+      "06-11-2026",
+      "-",
+      "HK0000352259",
+      "VPAAHMU HK 2026-11-09 14:02:41"
+    ],
+    [
+      "Class A CAD Hedged MDis",
+      "CAD",
+      "10.30",
+      "06-11-2026",
+      "-",
+      "HK0000352267",
+      "VPACHMU HK 2026-11-09 14:02:42"
+    ],
+    [
+      "Class A NZD Hedged MDis",
+      "NZD",
+      "10.14",
+      "06-11-2026",
+      "-",
+      "HK0000352309",
+      "VPANHMU HK 2026-11-09 14:02:44"
+    ],
+    [
+      "Class A RMB Unhedged MDis",
+      "CNH",
+      "11.47",
+      "06-11-2026",
+      "-",
+      "HK0000352325",
+      "VPARUMU HK 2026-11-09 14:02:46"
+    ],
+    [
+      "Class A RMB Hedged MDis",
+      "CNH",
+      "10.71",
+      "06-11-2026",
+      "-",
+      "HK0000352317",
+      "VPARHMU HK 2026-11-09 14:02:45"
+    ],
+    [
+      "Class UA HKD Unhedged Acc",
+      "HKD",
+      "9.57",
+      "06-11-2026",
+      "-",
+      "HK0001283875",
+      "VPVPCUA HK 2026-11-09 14:02:47"
+    ],
+    [
+      "Class UA HKD Unhedged MDis",
+      "HKD",
+      "9.25",
+      "06-11-2026",
+      "-",
+      "HK0001283883",
+      "VPVPCUH HK 2026-11-09 14:02:47"
+    ],
+    [
+      "Class UA USD Unhedged Acc",
+      "USD",
+      "9.56",
+      "06-11-2026",
+      "-",
+      "HK0001283917",
+      "VPVPUUA HK 2026-11-09 14:02:47"
+    ],
+    [
+      "Class UA USD Unhedged MDis",
+      "USD",
+      "9.24",
+      "06-11-2026",
+      "-",
+      "HK0001283925",
+      "VPVPCUU HK 2026-11-09 14:02:47"
+    ],
+    [
+      "Class UA2 HKD Unhedged Acc",
+      "HKD",
+      "8.42",
+      "06-11-2026",
+      "-",
+      "HK0001320560",
+      "VAPAIUA HK 2026-11-09 14:02:47"
+    ],
+    [
+      "Class UA2 HKD Unhedged MDis",
+      "HKD",
+      "8.28",
+      "06-11-2026",
+      "-",
+      "HK0001320578",
+      "VAPAIUM HK 2026-11-09 14:02:47"
+    ],
+    [
+      "Class UA2 USD Unhedged Acc",
+      "USD",
+      "8.43",
+      "06-11-2026",
+      "-",
+      "HK0001320586",
+      "VAPASUA HK 2026-11-09 14:02:47"
+    ],
+    [
+      "Class UA2 USD Unhedged MDis",
+      "USD",
+      "8.29",
+      "06-11-2026",
+      "-",
+      "HK0001320594",
+      "VAPAIUU HK 2026-11-09 14:02:47"
+    ]
+  ]
+}

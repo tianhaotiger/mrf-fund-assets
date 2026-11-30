@@ -1,0 +1,81 @@
+0.0846	0.0985	E FUND (HK) SELECT BOND FUND
+0.0979	0.0985	(A sub-fund of E Fund Selection Investment Series)
+0.1250	0.0963	NOTES TO THE FINANCIAL STATEMENTS
+0.1521	0.0985	31 December 2025
+0.1944	0.0985	11.
+0.1936	0.1551	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES (continued)
+0.2218	0.1572	Liquidity risk (continued)
+0.2475	0.1593	The price at which the fixed income securities are traded may be higher or lower than the initial
+0.2611	0.1572	subscription price due to many factors including the prevailing interest rates. Further, the bid and offer
+0.2745	0.1572	spreads of the price of fixed income securities in which the Sub-Fund invests may be large, and hence,
+0.2888	0.1572	the Sub-Fund may incur significant trading and realisation costs and losses may be suffered. Also, if
+0.3023	0.1572	sizable redemption requests are received, the Manager may need to liquidate the investment at a
+0.3160	0.1572	substantial discount and the Sub-Fund may suffer losses as a result.
+0.3434	0.1572	The following table summarises the maturity profile of the Sub-Fund's financial liabilities. The table
+0.3573	0.1551	also analyses the maturity profile of the Sub-Fund's financial assets (undiscounted where appropriate)
+0.3709	0.1551	in order to provide a complete view of the Sub-Fund's contractual commitments and liquidity.
+0.4117	0.3857	On demand
+0.4251	0.4403	USD
+0.3986	0.5385	Less than 3
+0.4117	0.5681	months
+0.4266	0.5933	USD
+0.4117	0.7317	Others
+0.4258	0.7526	USD
+0.4117	0.8994	Total
+0.4258	0.9057	USD
+0.4563	0.5219	4,146,672,482
+0.4837	0.5471	52,197,458
+0.4970	0.5555	1,265,362
+0.5113	0.5862	6,197
+0.5252	0.5451	49,625,132
+0.5393	0.3815	120,040,69šęš
+0.5542	0.3814	120,040,69š
+0.5542	0.5220	4,249,766,631
+0.4555	0.8344	4,146,672,48îź
+0.4822	0.8574	52,197,458
+0.4970	0.8679	1,265,362
+0.5104	0.8973	6,197
+0.5245	0.8574	49,625,132
+0.5371	0.8491	120,040,698
+0.5534	0.8343	4,369,807,329
+0.4119	0.1570	As at 31 December 2025
+0.4414	0.1572	Financial Assets
+0.4562	0.1551	Financial assets at FVPL
+0.4702	0.1550	Interest receivable on
+0.4822	0.1698	financial assets at FVPL
+0.4970	0.1572	Subscription receivables
+0.5111	0.1572	Other receivables
+0.5245	0.1551	Amounts due from brokers
+0.5393	0.1572	Cash at bank
+0.5542	0.1551	Total financial assets
+0.5838	0.1551	Financial Liabilities
+0.5979	0.1530	Financial liabilities at FVPL
+0.6128	0.1551	Management fees payable
+0.6268	0.1569	Trustee fees payable
+0.6409	0.1572	Redemption payabie
+0.6550	0.1551	Accounts payable under
+0.6699	0.1677	repurchase agreement
+0.6832	0.1551	Other payables
+0.6966	0.1530	Net assets attributable to
+0.7092	0.1676	unitholders*
+0.7240	0.1447	Total financial liabilities
+0.6691	0.3816	356,976,542
+0.5972	0.5555	2,054,350
+0.6120	0.5555	1,823,176
+0.6254	0.5681	398,451
+0.6409	0.5366	102,110,693
+0.6684	0.5534	6,679,207
+0.6818	0.5681	199,557
+0.7240	0.3795	356,976,542
+0.7233	0.5346	113,265,43ąźł
+0.7085	0.6792	3,899,591,660
+0.7233	0.6792	3,899,591,660
+0.5976	0.8656	2,054,350
+0.6113	0.8657	1,823,176
+0.6254	0.8805	398,451
+0.6404	0.8489	102,110,693
+0.6669	0.8470	363,655,749
+0.6813	0.8802	199,557
+0.7085	0.8323	3,899,591,660
+0.7233	0.8323	4,369,833,636
+0.9399	0.4654	- 40 -

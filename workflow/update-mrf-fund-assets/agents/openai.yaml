@@ -1,0 +1,6 @@
+interface:
+  display_name: "北上互认基金规模更新"
+  short_description: "刷新晨星MRF全量份额，核对内地首售，提取定报净资产并回填人民币亿元历史表"
+  default_prompt: "使用 $update-mrf-fund-assets 更新互认基金规模，保留来源、实际财报日期与历史归零依据。"
+policy:
+  allow_implicit_invocation: true

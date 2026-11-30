@@ -1,0 +1,4000 @@
+
+
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+
+	<meta property="og:url"           content='https://buim.com/' />
+	<meta property="og:type"          content="website" />
+	<meta property="og:title"         content='Literature Download - BEA Union Investment' />
+	<meta property="og:description"   content='Download our fund literature including factsheets, dividend notice, monthly magazine, and offering documents here. 
+' />
+	<meta property="og:image"         content='https://buim.com/assets/images/BU-Logo_EN_facebook.png?v=100' />
+
+
+	<!-- base href="https://buim.com/"  -->
+		<title>Literature Download - BEA Union Investment</title>
+	<META NAME="Keywords" CONTENT='BEA Union Investment, factsheets, dividend notice, monthly magazine, annual report, fund leaflet, product key facts'>
+	<META NAME="Description" CONTENT='Download our fund literature including factsheets, dividend notice, monthly magazine, and offering documents here. 
+'>
+			<link rel="stylesheet" href="bower_components/font-awesome/css/font-awesome.min.css?v=1477324374">
+		<link rel="stylesheet" href="assets/css/style.css?v=0eca1df1933fcb979befe2fbc3fbc92f">		<!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.min.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+  <![endif]-->
+
+
+
+<style>
+
+	.modal_href {
+		cursor: hand;
+		cursor: pointer;
+	}
+
+	.igears-cms-visible-only {
+		display: none;
+	}
+
+	.context-link {
+		cursor: context-menu !important;
+	}
+
+	.font-size-et {
+		/* font-size: 18px !important; */
+	}
+
+	.hot-topics__topic div.mrf__inner-heading{
+		padding-top: 0px !important;
+	}
+
+	.hot-topics__topic div.mrf__inner-heading{
+		padding-bottom: 0px !important;
+	}
+
+	.fund-price-xs:nth-of-type(even) .fund-price-xs__body {
+		background-color: #dbe4eb;
+	}
+
+	.dist_logo {
+		padding: 0;
+	}
+
+	.dist_logo li {
+		padding: 15px 20px 5px 0px;
+		list-style: none;
+		float: left;
+		min-height: 75px;
+	}
+
+	.dist_logo img {
+		max-height: 40px;
+	}
+
+	@media (max-width: 845px) {
+		.dist_logo li.square_dist_logo {
+			padding-left: 0px !Important;
+		}
+	}
+
+	.no-scroll{
+		overflow: hidden;
+		position: fixed;
+		width: 100%;
+    }
+
+	.drawer-menu {
+		overflow-y: scroll;
+		-webkit-overflow-scrolling: touch;
+		height:100%; /*A value other than height:auto needs to be set*/
+	}
+
+	.drawer--fade .drawer-nav {
+		padding: 0 !important;
+	}
+
+	.drawer-menu-item__languages .menu-lang {
+		font-size: 1.4em;
+	}
+
+	.notice-box.open .container {
+		width: 100%;
+		max-width: 1440px !important;
+		padding: 0 40px;
+	}
+
+	@media (max-width: 991px) {
+		/*
+	.notice-box.open .container {
+			z-index: 999;
+			width: 100% !important;
+			padding: 0 19px;
+		}
+*/
+	}
+
+</style>
+	
+	<link rel="stylesheet" href="css/extra.css?v=1655281013" media="all">
+	<link rel="shortcut icon" type="image/x-icon" href="favicon3.ico">
+	<script>
+		var WEBSITEDOMAIN = 'https://buim.com/';
+	</script>
+	<SCRIPT LANGUAGE="JavaScript">
+
+		function change_lang(lang){
+//alert(lang);
+//alert('https://buim.com/');
+		
+		var web_url = 'https://buim.com/';
+
+		var cht_url = 'https://buim.com/cht/';
+		var eng_url = 'https://buim.com/eng/';
+		var chs_url = 'https://buim.com/chs/';
+
+		var repeat_cht_url = 'https://buim.com/cht/cht/';
+		var repeat_eng_url = 'https://buim.com/eng/eng/';
+		var repeat_chs_url = 'https://buim.com/chs/chs/';
+
+						var web_url = 'https://www.buim.com/';
+
+				var cht_url = 'https://www.buim.com/cht/';
+				var eng_url = 'https://www.buim.com/eng/';
+				var chs_url = 'https://www.buim.com/chs/';
+
+				var repeat_cht_url = 'https://www.buim.com/cht/cht/';
+				var repeat_eng_url = 'https://www.buim.com/eng/eng/';
+				var repeat_chs_url = 'https://www.buim.com/chs/chs/';
+		
+
+		if(lang=='eng'){
+			var current_url = (window.location)+'';
+			current_url = current_url.replace(cht_url,eng_url);
+			current_url = current_url.replace(chs_url,eng_url);
+			current_url = current_url.replace(repeat_eng_url,eng_url);
+			if(current_url.indexOf(eng_url)==-1) current_url = eng_url;
+			window.location = current_url;
+		}
+
+		if(lang=='cht'){
+			//alert(cht_url);
+			var current_url = (window.location)+'';
+			if(current_url.indexOf(eng_url) != -1) current_url = current_url.replace(eng_url,cht_url);
+			else if(current_url.indexOf(chs_url) != -1) current_url = current_url.replace(chs_url,cht_url);
+			else current_url = current_url.replace(web_url,cht_url);
+			current_url = current_url.replace(repeat_cht_url,cht_url);
+			if(current_url.indexOf(cht_url)==-1) current_url = cht_url;
+
+			//alert(chs_url);
+
+			window.location = current_url;
+		}
+
+		if(lang=='chs'){
+			//alert(eng_url);
+			//alert(eng_url);
+			var current_url = (window.location)+'';
+			if(current_url.indexOf(eng_url) != -1) current_url = current_url.replace(eng_url,chs_url);
+			else if(current_url.indexOf(cht_url) != -1) current_url = current_url.replace(cht_url,chs_url);
+			else current_url = current_url.replace(web_url,chs_url);
+			current_url = current_url.replace(repeat_chs_url,chs_url);
+			if(current_url.indexOf(chs_url)==-1) current_url = chs_url;
+			window.location = current_url;
+		}
+
+		
+	}
+
+</SCRIPT>
+	
+	<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-W2R3QLQ');</script>
+<!-- End Google Tag Manager -->
+
+</head>
+<body class="drawer drawer--fade">
+	<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W2R3QLQ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->	<div class="outer">
+<nav class="navbar navbar-default insight-sharing insight-sharing--navbar" role="navigation" data-spy="affix" data-offset-top="100">
+	<!-- Brand and toggle get grouped for better mobile display -->
+	<div class="navbar-header">
+		
+		<a class="navbar-brand" href="/"><img src="assets/images/logo_eng.svg?v=1.0" alt="BEA Union Investment logo"></a>
+	</div>
+
+	<!-- Collect the nav links, forms, and other content for toggling -->
+	<div class="collapse navbar-collapse navbar__collapse">
+		<ul class="nav navbar-nav">
+									<li class="dropdown">
+				<a href="aboutus" class="dropdown-toggle disabled"
+					data-toggle="dropdown"
+					role="button"
+					aria-haspopup="true"
+					aria-expanded="false"
+										data-hover="dropdown"
+										data-delay="300"
+					data-close-others="false">
+					About Us				</a>
+						<div class="dropdown-menu">
+				<div class="row">
+					<div class="col-md-3 col-xs-12 col-p-3 navbar__dropdown-menu--left">
+						<div class="dropdown-menu__heading">
+							<a href="aboutus" target="_self">About Us</a>
+						</div>
+					</div>
+					<div class="col-md-6 col-xs-12 col-p-6">
+						<ul class="dropdown-menu__items">
+													<li><a href="about-bea-union-investment" target="_self">About BEA Union Investment</a></li>
+													<li><a href="awards" target="_self">Awards</a></li>
+												</ul>
+					</div>
+				</div>
+			</div>
+						</li>
+						<li class="dropdown">
+				<a href="retail-investors" class="dropdown-toggle disabled"
+					data-toggle="dropdown"
+					role="button"
+					aria-haspopup="true"
+					aria-expanded="false"
+										data-hover="dropdown"
+										data-delay="300"
+					data-close-others="false">
+					Clients				</a>
+						<div class="dropdown-menu">
+				<div class="row">
+					<div class="col-md-3 col-xs-12 col-p-3 navbar__dropdown-menu--left">
+						<div class="dropdown-menu__heading">
+							<a href="retail-investors" target="_self">Clients</a>
+						</div>
+					</div>
+					<div class="col-md-6 col-xs-12 col-p-6">
+						<ul class="dropdown-menu__items">
+													<li><a href="featured-funds" target="_self">Featured Funds</a></li>
+													<li><a href="fund-price" target="_self">Fund Price</a></li>
+													<li><a href="private-fund-price" target="_self">Fund Price - Private Fund</a></li>
+													<li><a href="historical-fund-price-dividend" target="_self">Historical Fund Price and Dividend</a></li>
+													<li><a href="fund-performance" target="_self">Fund Performance</a></li>
+													<li><a href="literature-download" target="_self">Literature Download</a></li>
+													<li><a href="private-literature-download" target="_self">Literature Download - Private Fund</a></li>
+													<li><a href="morningstar-rating" target="_self">Morningstar Rating</a></li>
+													<li><a href="BU-MRF" target="_self">Mutual Recognition of Funds - Northbound</a></li>
+													<li><a href="announcements" target="_self">Announcements and Notices</a></li>
+												</ul>
+					</div>
+				</div>
+			</div>
+						</li>
+						<li class="dropdown">
+				<a href="investment-capabilities" class="dropdown-toggle disabled"
+					data-toggle="dropdown"
+					role="button"
+					aria-haspopup="true"
+					aria-expanded="false"
+										data-delay="300"
+					data-close-others="false">
+					Investment <br>Capabilities				</a>
+						</li>
+						<li class="dropdown">
+				<a href="responsible-investments" class="dropdown-toggle disabled"
+					data-toggle="dropdown"
+					role="button"
+					aria-haspopup="true"
+					aria-expanded="false"
+										data-delay="300"
+					data-close-others="false">
+					Responsible<br>Investments				</a>
+						</li>
+						<li class="dropdown">
+				<a href="investment-insights" class="dropdown-toggle disabled"
+					data-toggle="dropdown"
+					role="button"
+					aria-haspopup="true"
+					aria-expanded="false"
+										data-hover="dropdown"
+										data-delay="300"
+					data-close-others="false">
+					Investment <br>Insights				</a>
+						<div class="dropdown-menu">
+				<div class="row">
+					<div class="col-md-3 col-xs-12 col-p-3 navbar__dropdown-menu--left">
+						<div class="dropdown-menu__heading">
+							<a href="investment-insights" target="_self">Investment <br>Insights</a>
+						</div>
+					</div>
+					<div class="col-md-6 col-xs-12 col-p-6">
+						<ul class="dropdown-menu__items">
+													<li><a href="market-insights" target="_self">Market Insights</a></li>
+													<li><a href="fund-updates" target="_self">Fund Updates</a></li>
+													<li><a href="webcast" target="_self">Webcasts</a></li>
+												</ul>
+					</div>
+				</div>
+			</div>
+						</li>
+					</ul>
+		<ul class="nav navbar-nav navbar-right">
+      <!-- <li class="navbar__share insight-sharing__action-btn"><a><i class="beaui beaui-share"></i></a></li> -->
+			<li class="navbar__search"><a><i class="beaui beaui-search"></i></a></li>
+						
+		<li class="navbar__language">
+		<ul class="drawer-menu-item__languages list-inline text-center" style='margin-left: auto;margin-right: auto'>
+			<li class="active"><a href="javascript:change_lang('eng')">EN</a></li>
+			<li><a href="javascript:change_lang('cht')">繁</a></li>
+			<li><a href="javascript:change_lang('chs')">简</a></li>
+		</ul>
+	</li>
+				
+			
+			
+		</ul>
+  </div><!-- /.navbar-collapse -->
+
+  <!-- <button type="button" class="navbar__share--xs visible-xs visible-sm hidden-print">
+    <span class="sr-only">toggle navigation</span>
+    <span class="beaui-share"></span>
+  </button> -->
+
+  <button type="button" class="drawer-toggle drawer-hamburger visible-xs visible-sm hidden-print">
+    <span class="sr-only">toggle navigation</span>
+    <span class="drawer-hamburger-icon"></span>
+  </button>
+
+  <button class="navbar__search--xs visible-xs visible-sm hidden-print">
+    <i class="beaui-search sections--color-gold"></i>
+  </button>
+
+	<form class="navbar__search-area" role="search" action="search">
+		<div class="form-group">
+			<input type="text" name="p" class="form-control" placeholder="Search">
+		</div>
+	</form>
+
+  <!-- insight-sharing share menu -->
+  <div class="insight-sharing__share-menu insight-sharing__share-menu--navbar insight-sharing__share-menu--close">
+    <span class="hidden-xs hidden-sm">Share</span>
+    <ul class="dropdown-menu__share list-inline pull-right"
+        data-sharing="http://www.buim.com/literature-download"
+        data-title="BEA Union Investment">
+
+      <li class="share__facebook"><a href="#"><i class="fa-fw beaui-facebook"></i></a></li>
+<li class="share__weixin"><a href="#"><i class="fa-fw beaui-weixin"></i></a></li>
+<li class="share__linkedin"><a href="#"><i class="fa-fw beaui-linkedin"></i></a></li>
+<li class="share__email"><a href="#"><i class="fa-fw beaui-email-s"></i></a></li>
+    </ul>
+  </div>
+  <!-- /.insight-sharing share menu -->
+
+</nav>
+
+
+
+<nav class="drawer-nav visible-xs visible-sm hidden-print" role="navigation">
+	<ul class="drawer-menu-fixed" style='padding:0'>
+		<li class="drawer-menu-item">
+			<ul class="drawer-menu-item__languages list-inline text-center" style='margin-left: auto;margin-right: auto'>
+				<li><a class="menu-lang" href="javascript:change_lang('eng')">EN</a></li>
+				<li><a class="menu-lang" href="javascript:change_lang('cht')">繁</a></li>
+									<li class="navbar_location" style="float:right">		
+	<div class="dropdown locat-dropdown">
+  <button id="locat_drop" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="btn btn-locat">
+    Location  </button>
+  <div class="dropdown-menu" aria-labelledby="locat_drop">
+    
+
+
+
+<div id="location_area_1" class="panel-collapse collapse in" role="tabpanel">
+		<ul class="list-group">
+			<li class="list-group-item"><a href="https://buim.com/chs/">China</a></li>
+			<li class="list-group-item active"><a href="#">Hong Kong, China</a></li>
+		</ul>
+</div>  </div>
+</div>	
+
+</li>
+							</ul>
+		</li>
+	</ul>
+  <ul class="drawer-menu" >
+	
+				<li class="drawer-dropdown">
+				<a class="drawer-menu-item" href="javascript:void(0)" data-toggle="dropdown" role="button" aria-expanded="false"
+		 style="display: flex;" >
+					About Us<span class="pull-right"><i class="beaui beaui-angle-right"></i></span>
+				</a>
+
+				<ul class="drawer-dropdown-menu">
+					<li><a href="#" class="drawer-dropdown-menu-item drawer-dropdown-menu-back"><i class="beaui-angle-left"></i></a></li>
+					<li class="drawer-dropdown-menu-title"><a href="aboutus" target="_self">About Us</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="about-bea-union-investment" target="_self">About BEA Union Investment</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="awards" target="_self">Awards</a></li>
+									</ul>
+			</li>
+				<li class="drawer-dropdown">
+				<a class="drawer-menu-item" href="javascript:void(0)" data-toggle="dropdown" role="button" aria-expanded="false"
+		>
+					Clients<span class="pull-right"><i class="beaui beaui-angle-right"></i></span>
+				</a>
+
+				<ul class="drawer-dropdown-menu">
+					<li><a href="#" class="drawer-dropdown-menu-item drawer-dropdown-menu-back"><i class="beaui-angle-left"></i></a></li>
+					<li class="drawer-dropdown-menu-title"><a href="retail-investors" target="_self">Clients</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="featured-funds" target="_self">Featured Funds</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="fund-price" target="_self">Fund Price</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="private-fund-price" target="_self">Fund Price - Private Fund</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="historical-fund-price-dividend" target="_self">Historical Fund Price and Dividend</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="fund-performance" target="_self">Fund Performance</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="literature-download" target="_self">Literature Download</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="private-literature-download" target="_self">Literature Download - Private Fund</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="morningstar-rating" target="_self">Morningstar Rating</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="BU-MRF" target="_self">Mutual Recognition of Funds - Northbound</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="announcements" target="_self">Announcements and Notices</a></li>
+									</ul>
+			</li>
+				<li class="drawer-dropdown">
+				<a class="drawer-menu-item" 			href="investment-capabilities" target="_self"		
+		>
+					Investment Capabilities</span>
+				</a>
+
+				<ul class="drawer-dropdown-menu">
+					<li><a href="#" class="drawer-dropdown-menu-item drawer-dropdown-menu-back"><i class="beaui-angle-left"></i></a></li>
+					<li class="drawer-dropdown-menu-title"><a href="investment-capabilities" target="_self">Investment Capabilities</a></li>
+									</ul>
+			</li>
+				<li class="drawer-dropdown">
+				<a class="drawer-menu-item" 			href="responsible-investments" target="_self"		
+		>
+					Responsible Investments</span>
+				</a>
+
+				<ul class="drawer-dropdown-menu">
+					<li><a href="#" class="drawer-dropdown-menu-item drawer-dropdown-menu-back"><i class="beaui-angle-left"></i></a></li>
+					<li class="drawer-dropdown-menu-title"><a href="responsible-investments" target="_self">Responsible Investments</a></li>
+									</ul>
+			</li>
+				<li class="drawer-dropdown">
+				<a class="drawer-menu-item" href="javascript:void(0)" data-toggle="dropdown" role="button" aria-expanded="false"
+		>
+					Investment Insights<span class="pull-right"><i class="beaui beaui-angle-right"></i></span>
+				</a>
+
+				<ul class="drawer-dropdown-menu">
+					<li><a href="#" class="drawer-dropdown-menu-item drawer-dropdown-menu-back"><i class="beaui-angle-left"></i></a></li>
+					<li class="drawer-dropdown-menu-title"><a href="investment-insights" target="_self">Investment Insights</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="market-insights" target="_self">Market Insights</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="fund-updates" target="_self">Fund Updates</a></li>
+											<li><a class="drawer-dropdown-menu-item" href="webcast" target="_self">Webcasts</a></li>
+									</ul>
+			</li>
+				<li class="drawer-dropdown">
+				<a class="drawer-menu-item" 			href="announcements" target="_self"		
+		>
+					Announcements and Notices</span>
+				</a>
+
+				<ul class="drawer-dropdown-menu">
+					<li><a href="#" class="drawer-dropdown-menu-item drawer-dropdown-menu-back"><i class="beaui-angle-left"></i></a></li>
+					<li class="drawer-dropdown-menu-title"><a href="announcements" target="_self">Announcements and Notices</a></li>
+									</ul>
+			</li>
+				<li class="drawer-dropdown">
+				<a class="drawer-menu-item" 			href="investor-education" target="_self"		
+		>
+					Investor Education</span>
+				</a>
+
+				<ul class="drawer-dropdown-menu">
+					<li><a href="#" class="drawer-dropdown-menu-item drawer-dropdown-menu-back"><i class="beaui-angle-left"></i></a></li>
+					<li class="drawer-dropdown-menu-title"><a href="investor-education" target="_self">Investor Education</a></li>
+									</ul>
+			</li>
+				<li class="drawer-dropdown">
+				<a class="drawer-menu-item" 			href="member-registration" target="_self"		
+		>
+					Member Registration</span>
+				</a>
+
+				<ul class="drawer-dropdown-menu">
+					<li><a href="#" class="drawer-dropdown-menu-item drawer-dropdown-menu-back"><i class="beaui-angle-left"></i></a></li>
+					<li class="drawer-dropdown-menu-title"><a href="member-registration" target="_self">Member Registration</a></li>
+									</ul>
+			</li>
+				<li class="drawer-dropdown">
+				<a class="drawer-menu-item" 			href="contact-us" target="_self"		
+		>
+					Contact Us</span>
+				</a>
+
+				<ul class="drawer-dropdown-menu">
+					<li><a href="#" class="drawer-dropdown-menu-item drawer-dropdown-menu-back"><i class="beaui-angle-left"></i></a></li>
+					<li class="drawer-dropdown-menu-title"><a href="contact-us" target="_self">Contact Us</a></li>
+									</ul>
+			</li>
+	  </ul>
+</nav>
+
+<div class="modal fade location-modal" tabindex="-1" role="dialog">
+  <div class="modal-dialog modal-sm">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        <h4 class="modal-title">Location Selector</h4>
+      </div>
+      <div class="modal-body">
+												</div>
+    </div>
+  </div>
+</div>
+
+<!-- breadcrumb -->
+		<div class='container'>
+			<div class='row'>
+				<div class='col-xs-12'>
+					<ol class='breadcrumb'><li><a href='/'>Home</a></li><li><a href='retail-investors'>Clients</a></li><li class='active'><a href='literature-download'>Literature Download</a></li>
+					</ol>
+				</div>
+			</div>
+		</div>
+		<!-- /.breadcrumb --><!-- sections -->
+<section class="sections">
+	<div class="container">
+		<div class="row">
+			<div class="col-xs-12">
+				<div class="sections__inner-heading sections--border-bottom-grey">
+					<h1>Literature Download</h1>
+									</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- /.sections -->
+
+
+<!-- literature_download section -->
+<br>
+<section class="" id='literature_download'>
+	<div class="container">
+
+		<div class="row">
+			<div class="col-xs-12">
+												<div class="hidden-sm hidden-xs visible-print">
+					<div class="legend-group">
+						<div class="legend btn-outline btn-outline--light-grey">FS</div>
+						<div class="legend btn-outline btn-outline--light-grey">Factsheet</div>
+					</div>
+
+					<div class="legend-group">
+						<div class="legend btn-outline btn-outline--light-grey">L</div>
+						<div class="legend btn-outline btn-outline--light-grey">Leaflet</div>
+					</div>
+
+					<div class="legend-group">
+						<div class="legend btn-outline btn-outline--light-grey">FU</div>
+						<div class="legend btn-outline btn-outline--light-grey">Fund Updates</div>
+					</div>
+
+					<div class="legend-group">
+						<div class="legend btn-outline btn-outline--light-grey">MM</div>
+						<div class="legend btn-outline btn-outline--light-grey">Monthly Magazine</div>
+					</div>
+
+					<div class="legend-group">
+						<div class="legend btn-outline btn-outline--light-grey">DN</div>
+						<div class="legend btn-outline btn-outline--light-grey">Dividend Record and Schedule</div>
+					</div>
+
+					<div class="legend-group">
+						<div class="legend btn-outline btn-outline--light-grey">KFS</div>
+						<div class="legend btn-outline btn-outline--light-grey">Product Key Facts</div>
+					</div>
+										<div class="legend-group">
+						<div class="legend btn-outline btn-outline--light-grey">EM</div>
+						<div class="legend btn-outline btn-outline--light-grey">Explanatory Memorandum</div>
+					</div>
+
+					<div class="legend-group">
+						<div class="legend btn-outline btn-outline--light-grey">AR</div>
+						<div class="legend btn-outline btn-outline--light-grey">Annual Report</div>
+					</div>
+
+					<div class="legend-group">
+						<div class="legend btn-outline btn-outline--light-grey">IR</div>
+						<div class="legend btn-outline btn-outline--light-grey">Interim Report</div>
+					</div>
+
+										<div class="legend-group">
+						<div class="legend btn-outline btn-outline--light-grey">P</div>
+						<div class="legend btn-outline btn-outline--light-grey">Prospectus</div>
+					</div>
+					
+					<br><br><br>
+				</div>
+				
+				<div class="table-responsive__top-scrollbar-xs hidden-xs hidden-sm">
+					<div class="table-responsive__top-scrollbar-xs-fix"></div>
+				</div>
+				<div class="table-responsive hidden-xs hidden-sm visible-print">
+					<table class="table table--center table--first-child-nowrap table-condensed table__fixed-header">
+						<thead>
+							<tr class="table--bg-light-blue">
+								<th width="35%">Fund Name</th>
+								<th>FS</th>
+								<th>L</th>
+								<th>FU</th>
+								<th>MM</th>
+								<th>DN</th>
+								<th>KFS</th>
+																<th>P</th>
+								<th>AR</th>
+								<th>IR</th>
+							</tr>
+						</thead>
+
+						<tbody>
+															<tr class="table--bg-dark-grey">
+										<td colspan="11" class="table_sub_head">BU Investment Series OFC</td>
+									</tr>
+													<tr id="fund47" class="table--bg-light-blue">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GFA_EN.pdf?m=1792743513" target="_blank" class=" " title="">BU Global Flexi Allocation Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GFA_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/DN/BU_GFA_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/KFS/OFC/20260430_GFA_KFS_EN_DL.pdf?m=1777516352" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/P/20250430_BUISOFC_Prospectus_1st-3rd_Add_Eng.pdf?m=1746006453" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BUIS_OFC_2025AR.pdf?m=1777516528" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BU_Investment_Series_OFC.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund44" class="table--bg-light-grey">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_AFA_EN.pdf?m=1792743513" target="_blank" class=" " title="">BU Asia Pacific Flexi Allocation Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_AFA_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/DN/BU_AFA_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/KFS/OFC/20260430_AFA_KFS_EN_DL.pdf?m=1777516351" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/P/20250430_BUISOFC_Prospectus_1st-3rd_Add_Eng.pdf?m=1746006453" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BUIS_OFC_2025AR.pdf?m=1777516528" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BU_Investment_Series_OFC.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund45" class="table--bg-light-blue">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CGF_EN.pdf?m=1792743513" target="_blank" class=" " title="">BU China Gateway Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CGF_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/DN/BU_CGF_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/KFS/OFC/20260430_CGF_KFS_EN_DL.pdf?m=1777516351" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/P/20250430_BUISOFC_Prospectus_1st-3rd_Add_Eng.pdf?m=1746006453" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BUIS_OFC_2025AR.pdf?m=1777516528" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BU_Investment_Series_OFC.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund46" class="table--bg-light-grey">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CPF_EN.pdf?m=1792743513" target="_blank" class=" " title="">BU China Phoenix Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CPF_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/KFS/OFC/20260430_CPF_KFS_EN_DL.pdf?m=1777516352" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/P/20250430_BUISOFC_Prospectus_1st-3rd_Add_Eng.pdf?m=1746006453" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BUIS_OFC_2025AR.pdf?m=1777516528" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BU_Investment_Series_OFC.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund48" class="table--bg-light-blue">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_RCB_EN.pdf?m=1792743513" target="_blank" class=" " title="">BU RMB Core Bond Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_RCB_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/DN/BU_RCB_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/KFS/OFC/20260430_RCB_KFS_EN_DL.pdf?m=1777516352" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/P/20250430_BUISOFC_Prospectus_1st-3rd_Add_Eng.pdf?m=1746006453" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BUIS_OFC_2025AR.pdf?m=1777516528" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BU_Investment_Series_OFC.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+												</tbody>
+
+					</table>
+				</div>
+				<!-- /.table-responsive -->
+
+
+
+	<div class="dropdown__fund-select visible-xs visible-sm hidden-print" data-spy="affix" data-offset-top="340">
+		<label for="" class="historical__select">
+			<select name="" id="fundname_selector" class="form-control input-lg" onchange="location = this.value;">
+
+				<option selected="" disabled="">Fund Name</option>
+
+				<optgroup label="BU Investment Series OFC">
+		  		<option value="#mfund_47">
+		  			BU Global Flexi Allocation Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_44">
+		  			BU Asia Pacific Flexi Allocation Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_45">
+		  			BU China Gateway Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_46">
+		  			BU China Phoenix Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_48">
+		  			BU RMB Core Bond Fund		  		</option>
+
+		  	</optgroup><optgroup label="BEA Union Investment Series">
+		  		<option value="#mfund_55">
+		  			BEA Wise All Weather Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_53">
+		  			BEA Union Investment Global Quality Bond Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_2">
+		  			BEA Union Investment Asian Bond and Currency Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_17">
+		  			BEA Union Investment Asia Pacific Multi Income Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_26">
+		  			BEA Union Investment Asian Strategic Bond Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_27">
+		  			BEA Union Investment Asian Opportunities Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_4">
+		  			BEA Union Investment China A-Share Equity Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_25">
+		  			BEA Union Investment China Bond Selection Fund 		  		</option>
+
+		  	</optgroup><optgroup label="BEA Union Investment Capital Growth Fund">
+		  		<option value="#mfund_22">
+		  			BEA Union Investment Asia Pacific Investment Grade Bond Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_1">
+		  			BEA Union Investment Asia Strategic Growth Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_7">
+		  			BEA Union Investment Global Bond Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_9">
+		  			BEA Union Investment Greater China Growth Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_11">
+		  			BEA Union Investment Hong Kong Dollar (HK$) Bond Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_12">
+		  			BEA Union Investment Hong Kong Growth Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_19">
+		  			BEA Union Investment Global Equity Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_56">
+		  			BEA Union Investment Europe Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_57">
+		  			BEA Union Investment Japan Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_58">
+		  			BEA Union Investment US Fund		  		</option>
+
+		  	
+		  		<option value="#mfund_59">
+		  			BEA Union Investment Asia Fund		  		</option>
+
+		  	</optgroup>			</select>
+		</label>
+	</div>
+
+	
+				<div class="fund-price-xs visible-xs visible-sm hidden-print">
+				<div class="fund-price-xs__embedder table--bg-dark-grey">
+					BU Investment Series OFC				</div>
+				
+				<div class="fund-price-xs__body table--bg-light-grey" id="mfund_47">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GFA_EN.pdf?m=1792743513" target="_blank" class="">
+							BU Global Flexi Allocation Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GFA_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<a href="images/data/Fundinfo/DN/BU_GFA_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/OFC/20260430_GFA_KFS_EN_DL.pdf?m=1777516352" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Prospectus</div>
+							<a href="images/data/Fundinfo/P/20250430_BUISOFC_Prospectus_1st-3rd_Add_Eng.pdf?m=1746006453" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BUIS_OFC_2025AR.pdf?m=1777516528" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BU_Investment_Series_OFC.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-blue" id="mfund_44">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_AFA_EN.pdf?m=1792743513" target="_blank" class="">
+							BU Asia Pacific Flexi Allocation Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_AFA_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<a href="images/data/Fundinfo/DN/BU_AFA_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/OFC/20260430_AFA_KFS_EN_DL.pdf?m=1777516351" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Prospectus</div>
+							<a href="images/data/Fundinfo/P/20250430_BUISOFC_Prospectus_1st-3rd_Add_Eng.pdf?m=1746006453" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BUIS_OFC_2025AR.pdf?m=1777516528" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BU_Investment_Series_OFC.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-grey" id="mfund_45">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CGF_EN.pdf?m=1792743513" target="_blank" class="">
+							BU China Gateway Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CGF_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<a href="images/data/Fundinfo/DN/BU_CGF_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/OFC/20260430_CGF_KFS_EN_DL.pdf?m=1777516351" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Prospectus</div>
+							<a href="images/data/Fundinfo/P/20250430_BUISOFC_Prospectus_1st-3rd_Add_Eng.pdf?m=1746006453" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BUIS_OFC_2025AR.pdf?m=1777516528" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BU_Investment_Series_OFC.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-blue" id="mfund_46">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CPF_EN.pdf?m=1792743513" target="_blank" class="">
+							BU China Phoenix Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CPF_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/OFC/20260430_CPF_KFS_EN_DL.pdf?m=1777516352" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Prospectus</div>
+							<a href="images/data/Fundinfo/P/20250430_BUISOFC_Prospectus_1st-3rd_Add_Eng.pdf?m=1746006453" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BUIS_OFC_2025AR.pdf?m=1777516528" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BU_Investment_Series_OFC.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-grey" id="mfund_48">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_RCB_EN.pdf?m=1792743513" target="_blank" class="">
+							BU RMB Core Bond Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_RCB_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<a href="images/data/Fundinfo/DN/BU_RCB_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/OFC/20260430_RCB_KFS_EN_DL.pdf?m=1777516352" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Prospectus</div>
+							<a href="images/data/Fundinfo/P/20250430_BUISOFC_Prospectus_1st-3rd_Add_Eng.pdf?m=1746006453" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BUIS_OFC_2025AR.pdf?m=1777516528" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BU_Investment_Series_OFC.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+									</div>
+					
+			</div>
+		</div>
+	</div>
+</section>
+<!-- /.tabs -->
+
+
+
+
+<!-- literature_download section -->
+<br>
+<section class="sections__margin-bottom" id='literature_download'>
+	<div class="container">
+
+		<div class="row">
+			<div class="col-xs-12">
+				<br><hr>				
+				<div class="table-responsive__top-scrollbar-xs hidden-xs hidden-sm">
+					<div class="table-responsive__top-scrollbar-xs-fix"></div>
+				</div>
+				<div class="table-responsive hidden-xs hidden-sm visible-print">
+					<table class="table table--center table--first-child-nowrap table-condensed table__fixed-header">
+						<thead>
+							<tr class="table--bg-light-blue">
+								<th width="35%">Fund Name</th>
+								<th>FS</th>
+								<th>L</th>
+								<th>FU</th>
+								<th>MM</th>
+								<th>DN</th>
+								<th>KFS</th>
+																<th>EM</th>
+								<th>AR</th>
+								<th>IR</th>
+							</tr>
+						</thead>
+
+						<tbody>
+															<tr class="table--bg-dark-grey">
+										<td colspan="11" class="table_sub_head">BEA Union Investment Series</td>
+									</tr>
+													<tr id="fund55" class="table--bg-light-blue">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_AWF_EN.pdf?m=1792743513" target="_blank" class=" " title="">BEA Wise All Weather Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_AWF_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><a href="images/data/Fundinfo/LEAFLET/BU_AWF_EN_Onepager_HK.pdf?m=1793090605" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fund_Commentary/AWF/AWF_commentary_TC_Final.pdf?m=1792487662" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/DN/BU_AWF_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/KFS/IS/20260430_AWF_KFS_EN.pdf?m=1777515600" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund53" class="table--bg-light-grey">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_QB_EN.pdf?m=1792743513" target="_blank" class=" " title="">BEA Union Investment<br>Global Quality Bond Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_QB_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/DN/BU_QB_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/KFS/IS/20260430_QB_KFS_EN.pdf?m=1777515600" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund2" class="table--bg-light-blue">
+								<td>
+								<a href="#" data-toggle="modal" data-target=".modal__download__FS__2" class=" " title="">BEA Union Investment<br>Asian Bond and Currency Fund</a>
+		</td>
+								<td>
+								<a href="#" data-toggle="modal" data-target=".modal__download__FS__2" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><a href="images/data/Fundinfo/LEAFLET/BU_ABC_TC_Onepager_HK.pdf?m=1793086967" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fund_Commentary/2026/ABC_commentary_202610_EN_Final.pdf?m=1793087355" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><div>--</div></td>
+								<td><a href="#" data-toggle="modal" data-target=".modal__download__DN__2" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/KFS/IS/20260430_ABC_KFS_EN.pdf?m=1777515599" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund17" class="table--bg-light-grey">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_APM_EN.pdf?m=1792743514" target="_blank" class=" " title="">BEA Union Investment<br>Asia Pacific Multi Income Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_APM_EN.pdf?m=1792743514" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><a href="images/data/Fundinfo/LEAFLET/BU_APM_EN_Onepager_HK.pdf?m=1793087137" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fund_Commentary/2026/APM_commentary_202609_EN_Final.pdf?m=1790755905" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/DN/BU_APM_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/KFS/IS/20260918_APM_KFS_EN.pdf?m=1789698533" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund26" class="table--bg-light-blue">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_ASB_EN.pdf?m=1792743513" target="_blank" class=" " title="">BEA Union Investment<br>Asian Strategic Bond Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_ASB_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fund_Commentary/2026/ASB_commentary_202608_EN.pdf?m=1787630354" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/DN/BU_ASB_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/KFS/IS/20260430_ASB_KFS_EN.pdf?m=1777515600" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund27" class="table--bg-light-grey">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_APED_EN.pdf?m=1792743513" target="_blank" class=" " title="">BEA Union Investment<br>Asian Opportunities Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_APED_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/KFS/IS/20260430_APED_KFS_EN.pdf?m=1777515599" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund4" class="table--bg-light-blue">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CHA_EN.pdf?m=1792743513" target="_blank" class=" " title="">BEA Union Investment<br>China A-Share Equity Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CHA_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/KFS/IS/20260430_CHA_KFS_EN.pdf?m=1777515600" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund25" class="table--bg-light-grey">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CHY_EN.pdf?m=1792743513" target="_blank" class=" " title="">BEA Union Investment<br>China Bond Selection Fund </a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CHY_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/DN/BU_CHY_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/KFS/IS/20260430_CHY_KFS_EN.pdf?m=1777515600" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+															<tr class="table--bg-dark-grey">
+										<td colspan="11" class="table_sub_head">BEA Union Investment Capital Growth Fund</td>
+									</tr>
+													<tr id="fund22" class="table--bg-light-blue">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_APIG_EN.pdf?m=1792743514" target="_blank" class=" " title="">BEA Union Investment<br>Asia Pacific Investment Grade Bond Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_APIG_EN.pdf?m=1792743514" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/KFS/CGF/20260430_APIG_KFS_EN.pdf?m=1777514932" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund1" class="table--bg-light-grey">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_ASG_EN.pdf?m=1792743513" target="_blank" class=" " title="">BEA Union Investment<br>Asia Strategic Growth Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_ASG_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/KFS/CGF/20260430_ASG_KFS_EN.pdf?m=1777514932" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund7" class="table--bg-light-blue">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GLB_EN.pdf?m=1792743513" target="_blank" class=" " title="">BEA Union Investment<br>Global Bond Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GLB_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/KFS/CGF/20260430_GLB_KFS_EN.pdf?m=1777514933" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund9" class="table--bg-light-grey">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GCG_EN.pdf?m=1792743513" target="_blank" class=" " title="">BEA Union Investment<br>Greater China Growth Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GCG_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/KFS/CGF/20260430_GCG_KFS_EN.pdf?m=1777514933" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund11" class="table--bg-light-blue">
+								<td>
+								<a href="#" data-toggle="modal" data-target=".modal__download__FS__11" class=" " title="">BEA Union Investment<br>Hong Kong Dollar (HK$) Bond Fund</a>
+		</td>
+								<td>
+								<a href="#" data-toggle="modal" data-target=".modal__download__FS__11" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/KFS/CGF/20260430_HKB_KFS_EN.pdf?m=1777514933" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund12" class="table--bg-light-grey">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_HKG_EN.pdf?m=1792743513" target="_blank" class=" " title="">BEA Union Investment<br>Hong Kong Growth Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_HKG_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/KFS/CGF/20260430_HKG_KFS_EN.pdf?m=1777514933" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund19" class="table--bg-light-blue">
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GLE_EN.pdf?m=1792743513" target="_blank" class=" " title="">BEA Union Investment<br>Global Equity Fund</a>
+		</td>
+								<td>
+								<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GLE_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x" title=""></a>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/KFS/CGF/20260430_GLE_KFS_EN.pdf?m=1777514933" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund56" class="table--bg-light-grey">
+								<td>
+								<a target="_blank" href="javascript:void(0);" class="context-link " title="">BEA Union Investment<br>Europe Fund</a>
+		</td>
+								<td>
+								<div>--</div>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/KFS/CGF/20260430_EUF_KFS_EN.pdf?m=1777514932" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund57" class="table--bg-light-blue">
+								<td>
+								<a target="_blank" href="javascript:void(0);" class="context-link " title="">BEA Union Investment<br>Japan Fund</a>
+		</td>
+								<td>
+								<div>--</div>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/KFS/CGF/20260430_JNF_KFS_EN.pdf?m=1777514933" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund58" class="table--bg-light-grey">
+								<td>
+								<a target="_blank" href="javascript:void(0);" class="context-link " title="">BEA Union Investment<br>US Fund</a>
+		</td>
+								<td>
+								<div>--</div>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/KFS/CGF/20260430_USF_KFS_EN.pdf?m=1777514933" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+													<tr id="fund59" class="table--bg-light-blue">
+								<td>
+								<a target="_blank" href="javascript:void(0);" class="context-link " title="">BEA Union Investment<br>Asia Fund</a>
+		</td>
+								<td>
+								<div>--</div>								</td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><div>--</div></td>
+								<td><a href="images/data/Fundinfo/KFS/CGF/20260430_ASF_KFS_EN.pdf?m=1777514932" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+								<td><a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x" title=""></a></td>
+							</tr>
+												</tbody>
+
+					</table>
+				</div>
+				<!-- /.table-responsive -->
+
+
+<!-- Modal -->
+<div class="modal modal__download__FS__2 fade" tabindex="-1" role="dialog">
+	<div class="modal-dialog modal-lg" role="document">
+		<div class="modal-content">
+			<div class="modal-body">
+				<h1 class="modal-title sections--color-blue">
+      				Factsheet					<span class="pull-right">
+						<a href="#" class="beaui-close" type="button" data-dismiss="modal"></a>
+					</span>
+				</h1>
+				<br>
+				<h4 class="sections--color-blue">BEA Union Investment Asian Bond and Currency Fund</h4>
+				<br>
+											<div class="row download">
+												<div class="col-md-4 col-xs-12 col-p-4">
+									<div class="download__card" style="min-height:370px">
+										<div class="download__top sections--color-blue">
+											Class A and Class H										</div>
+										<div class="download__body text-center" style="min-height:180px">
+											<i class="beaui-pdf fa-5x sections--color-blue"></i>
+											<!-- span class="sections--color-blue"><doc_name></span>
+											<br -->
+											315.7KB										</div>
+										<div class="row">
+											<div class="col-xs-10 col-xs-offset-1">
+												<a target='_blank' href="images/data/Fundinfo/FS/EN/BEAUI_FS_ABC_EN.pdf?m=1792743513" class="btn btn-block btn-blue btn-lg">Download</a>
+											</div>
+										</div>
+
+									</div>
+								</div>
+												<div class="col-md-4 col-xs-12 col-p-4">
+									<div class="download__card" style="min-height:370px">
+										<div class="download__top sections--color-blue">
+											Class I										</div>
+										<div class="download__body text-center" style="min-height:180px">
+											<i class="beaui-pdf fa-5x sections--color-blue"></i>
+											<!-- span class="sections--color-blue"><doc_name></span>
+											<br -->
+											315KB										</div>
+										<div class="row">
+											<div class="col-xs-10 col-xs-offset-1">
+												<a target='_blank' href="images/data/Fundinfo/FS/EN/BEAUI_FS_ABC_EN_PI.pdf?m=1792743513" class="btn btn-block btn-blue btn-lg">Download</a>
+											</div>
+										</div>
+
+									</div>
+								</div>
+										</div>
+							</div>
+		</div><!-- /.modal-content -->
+	</div><!-- /.modal-dialog -->
+</div><!-- /.modal -->
+<!-- Modal -->
+<div class="modal modal__download__DN__2 fade" tabindex="-1" role="dialog">
+	<div class="modal-dialog modal-lg" role="document">
+		<div class="modal-content">
+			<div class="modal-body">
+				<h1 class="modal-title sections--color-blue">
+      				Dividend Record and Schedule					<span class="pull-right">
+						<a href="#" class="beaui-close" type="button" data-dismiss="modal"></a>
+					</span>
+				</h1>
+				<br>
+				<h4 class="sections--color-blue">BEA Union Investment Asian Bond and Currency Fund</h4>
+				<br>
+											<div class="row download">
+												<div class="col-md-4 col-xs-12 col-p-4">
+									<div class="download__card" style="min-height:370px">
+										<div class="download__top sections--color-blue">
+											Class A and H Distributing										</div>
+										<div class="download__body text-center" style="min-height:180px">
+											<i class="beaui-pdf fa-5x sections--color-blue"></i>
+											<!-- span class="sections--color-blue"><doc_name></span>
+											<br -->
+											300.9KB										</div>
+										<div class="row">
+											<div class="col-xs-10 col-xs-offset-1">
+												<a target='_blank' href="images/data/Fundinfo/DN/BU_ABC_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" class="btn btn-block btn-blue btn-lg">Download</a>
+											</div>
+										</div>
+
+									</div>
+								</div>
+												<div class="col-md-4 col-xs-12 col-p-4">
+									<div class="download__card" style="min-height:370px">
+										<div class="download__top sections--color-blue">
+											Class I Distributing - HKD										</div>
+										<div class="download__body text-center" style="min-height:180px">
+											<i class="beaui-pdf fa-5x sections--color-blue"></i>
+											<!-- span class="sections--color-blue"><doc_name></span>
+											<br -->
+											149.8KB										</div>
+										<div class="row">
+											<div class="col-xs-10 col-xs-offset-1">
+												<a target='_blank' href="images/data/Fundinfo/DN/BU_ABC_Class_I_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" class="btn btn-block btn-blue btn-lg">Download</a>
+											</div>
+										</div>
+
+									</div>
+								</div>
+										</div>
+							</div>
+		</div><!-- /.modal-content -->
+	</div><!-- /.modal-dialog -->
+</div><!-- /.modal -->
+<!-- Modal -->
+<div class="modal modal__download__FS__11 fade" tabindex="-1" role="dialog">
+	<div class="modal-dialog modal-lg" role="document">
+		<div class="modal-content">
+			<div class="modal-body">
+				<h1 class="modal-title sections--color-blue">
+      				Factsheet					<span class="pull-right">
+						<a href="#" class="beaui-close" type="button" data-dismiss="modal"></a>
+					</span>
+				</h1>
+				<br>
+				<h4 class="sections--color-blue">BEA Union Investment Hong Kong Dollar (HK$) Bond Fund</h4>
+				<br>
+											<div class="row download">
+												<div class="col-md-4 col-xs-12 col-p-4">
+									<div class="download__card" style="min-height:370px">
+										<div class="download__top sections--color-blue">
+											R - HKD										</div>
+										<div class="download__body text-center" style="min-height:180px">
+											<i class="beaui-pdf fa-5x sections--color-blue"></i>
+											<!-- span class="sections--color-blue"><doc_name></span>
+											<br -->
+											277.2KB										</div>
+										<div class="row">
+											<div class="col-xs-10 col-xs-offset-1">
+												<a target='_blank' href="images/data/Fundinfo/FS/EN/BEAUI_FS_HKB_EN.pdf?m=1792743513" class="btn btn-block btn-blue btn-lg">Download</a>
+											</div>
+										</div>
+
+									</div>
+								</div>
+												<div class="col-md-4 col-xs-12 col-p-4">
+									<div class="download__card" style="min-height:370px">
+										<div class="download__top sections--color-blue">
+											D - HKD										</div>
+										<div class="download__body text-center" style="min-height:180px">
+											<i class="beaui-pdf fa-5x sections--color-blue"></i>
+											<!-- span class="sections--color-blue"><doc_name></span>
+											<br -->
+											239KB										</div>
+										<div class="row">
+											<div class="col-xs-10 col-xs-offset-1">
+												<a target='_blank' href="images/data/Fundinfo/FS/EN/BEAUI_FS_HKB_D_EN.pdf?m=1792743513" class="btn btn-block btn-blue btn-lg">Download</a>
+											</div>
+										</div>
+
+									</div>
+								</div>
+										</div>
+							</div>
+		</div><!-- /.modal-content -->
+	</div><!-- /.modal-dialog -->
+</div><!-- /.modal -->
+
+				<div class="fund-price-xs visible-xs visible-sm hidden-print">
+				<div class="fund-price-xs__embedder table--bg-dark-grey">
+					BEA Union Investment Series				</div>
+				
+				<div class="fund-price-xs__body table--bg-light-grey" id="mfund_55">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_AWF_EN.pdf?m=1792743513" target="_blank" class="">
+							BEA Wise All Weather Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_AWF_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<a href="images/data/Fundinfo/LEAFLET/BU_AWF_EN_Onepager_HK.pdf?m=1793090605" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<a href="images/data/Fund_Commentary/AWF/AWF_commentary_TC_Final.pdf?m=1792487662" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<a href="images/data/Fundinfo/DN/BU_AWF_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/IS/20260430_AWF_KFS_EN.pdf?m=1777515600" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-blue" id="mfund_53">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_QB_EN.pdf?m=1792743513" target="_blank" class="">
+							BEA Union Investment Global Quality Bond Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_QB_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<a href="images/data/Fundinfo/DN/BU_QB_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/IS/20260430_QB_KFS_EN.pdf?m=1777515600" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-grey" id="mfund_2">
+					<div class="fund-price-xs__fund-name">
+												<a href="#" data-toggle="modal" data-target=".modal__download__FS__2" class="">
+							BEA Union Investment Asian Bond and Currency Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="#" data-toggle="modal" data-target=".modal__download__FS__2" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<a href="images/data/Fundinfo/LEAFLET/BU_ABC_TC_Onepager_HK.pdf?m=1793086967" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<a href="images/data/Fund_Commentary/2026/ABC_commentary_202610_EN_Final.pdf?m=1793087355" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<a href="#" data-toggle="modal" data-target=".modal__download__DN__2" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/IS/20260430_ABC_KFS_EN.pdf?m=1777515599" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-blue" id="mfund_17">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_APM_EN.pdf?m=1792743514" target="_blank" class="">
+							BEA Union Investment Asia Pacific Multi Income Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_APM_EN.pdf?m=1792743514" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<a href="images/data/Fundinfo/LEAFLET/BU_APM_EN_Onepager_HK.pdf?m=1793087137" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<a href="images/data/Fund_Commentary/2026/APM_commentary_202609_EN_Final.pdf?m=1790755905" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<a href="images/data/Fundinfo/DN/BU_APM_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/IS/20260918_APM_KFS_EN.pdf?m=1789698533" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-grey" id="mfund_26">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_ASB_EN.pdf?m=1792743513" target="_blank" class="">
+							BEA Union Investment Asian Strategic Bond Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_ASB_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<a href="images/data/Fund_Commentary/2026/ASB_commentary_202608_EN.pdf?m=1787630354" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<a href="images/data/Fundinfo/DN/BU_ASB_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/IS/20260430_ASB_KFS_EN.pdf?m=1777515600" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-blue" id="mfund_27">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_APED_EN.pdf?m=1792743513" target="_blank" class="">
+							BEA Union Investment Asian Opportunities Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_APED_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/IS/20260430_APED_KFS_EN.pdf?m=1777515599" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-grey" id="mfund_4">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CHA_EN.pdf?m=1792743513" target="_blank" class="">
+							BEA Union Investment China A-Share Equity Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CHA_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/IS/20260430_CHA_KFS_EN.pdf?m=1777515600" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-blue" id="mfund_25">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CHY_EN.pdf?m=1792743513" target="_blank" class="">
+							BEA Union Investment China Bond Selection Fund 						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_CHY_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<a href="images/data/Fundinfo/DN/BU_CHY_Dividend_Record_and_Schedule_EN.pdf?m=1792461435" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/IS/20260430_CHY_KFS_EN.pdf?m=1777515600" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/IS/fundinfo/20260918_BUIS_EM_EN.pdf?m=1789698458" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Series_2025AR.pdf?m=1777516091" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Series.pdf?m=1788141061" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+									</div>
+					
+				<div class="fund-price-xs visible-xs visible-sm hidden-print">
+				<div class="fund-price-xs__embedder table--bg-dark-grey">
+					BEA Union Investment Capital Growth Fund				</div>
+				
+				<div class="fund-price-xs__body table--bg-light-grey" id="mfund_22">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_APIG_EN.pdf?m=1792743514" target="_blank" class="">
+							BEA Union Investment Asia Pacific Investment Grade Bond Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_APIG_EN.pdf?m=1792743514" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/CGF/20260430_APIG_KFS_EN.pdf?m=1777514932" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-blue" id="mfund_1">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_ASG_EN.pdf?m=1792743513" target="_blank" class="">
+							BEA Union Investment Asia Strategic Growth Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_ASG_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/CGF/20260430_ASG_KFS_EN.pdf?m=1777514932" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-grey" id="mfund_7">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GLB_EN.pdf?m=1792743513" target="_blank" class="">
+							BEA Union Investment Global Bond Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GLB_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/CGF/20260430_GLB_KFS_EN.pdf?m=1777514933" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-blue" id="mfund_9">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GCG_EN.pdf?m=1792743513" target="_blank" class="">
+							BEA Union Investment Greater China Growth Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GCG_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/CGF/20260430_GCG_KFS_EN.pdf?m=1777514933" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-grey" id="mfund_11">
+					<div class="fund-price-xs__fund-name">
+												<a href="#" data-toggle="modal" data-target=".modal__download__FS__11" class="">
+							BEA Union Investment Hong Kong Dollar (HK$) Bond Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="#" data-toggle="modal" data-target=".modal__download__FS__11" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/CGF/20260430_HKB_KFS_EN.pdf?m=1777514933" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-blue" id="mfund_12">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_HKG_EN.pdf?m=1792743513" target="_blank" class="">
+							BEA Union Investment Hong Kong Growth Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_HKG_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/CGF/20260430_HKG_KFS_EN.pdf?m=1777514933" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-grey" id="mfund_19">
+					<div class="fund-price-xs__fund-name">
+												<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GLE_EN.pdf?m=1792743513" target="_blank" class="">
+							BEA Union Investment Global Equity Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<a href="images/data/Fundinfo/FS/EN/BEAUI_FS_GLE_EN.pdf?m=1792743513" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/CGF/20260430_GLE_KFS_EN.pdf?m=1777514933" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-blue" id="mfund_56">
+					<div class="fund-price-xs__fund-name">
+												<a target="_blank" href="javascript:void(0);" class="">
+							BEA Union Investment Europe Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/CGF/20260430_EUF_KFS_EN.pdf?m=1777514932" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-grey" id="mfund_57">
+					<div class="fund-price-xs__fund-name">
+												<a target="_blank" href="javascript:void(0);" class="">
+							BEA Union Investment Japan Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/CGF/20260430_JNF_KFS_EN.pdf?m=1777514933" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-blue" id="mfund_58">
+					<div class="fund-price-xs__fund-name">
+												<a target="_blank" href="javascript:void(0);" class="">
+							BEA Union Investment US Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/CGF/20260430_USF_KFS_EN.pdf?m=1777514933" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+				
+				<div class="fund-price-xs__body table--bg-light-grey" id="mfund_59">
+					<div class="fund-price-xs__fund-name">
+												<a target="_blank" href="javascript:void(0);" class="">
+							BEA Union Investment Asia Fund						</a>
+					</div>
+					<hr>
+					<div class="fund-price-xs__datas fund-price-xs__datas--wpd">
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Factsheet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Leaflet</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Fund Updates</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Monthly Magazine</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Dividend Record and Schedule</div>
+							<div>--</div>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Product Key Facts</div>
+							<a href="images/data/Fundinfo/KFS/CGF/20260430_ASF_KFS_EN.pdf?m=1777514932" target="_blank" class="beaui-download fa-2x"></a>						</div>
+												<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Explanatory Memorandum</div>
+							<a href="images/data/Fundinfo/EM/20260225_BEA_Union_Inv_Capital_Growth_Fund_EM_EN.pdf?m=1771939540" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Annual Report</div>
+							<a href="images/data/Fundinfo/AR/20260430_BEA_Union_Investment_Capital_Growth_Fund_2025AR.pdf?m=1777515488" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					
+						<div class="fund-price-xs__data" style="font-size:18px">
+							<div class="sections--color-blue">Interim Report</div>
+							<a href="images/data/Fundinfo/IR/IR2026_BEA_Union_Investment_Capital_Growth_Fund.pdf?m=1788141062" target="_blank" class="beaui-download fa-2x"></a>						</div>
+					</div>
+
+
+
+				</div>
+
+
+									</div>
+					
+			</div>
+		</div>
+	</div>
+</section>
+<!-- /.tabs -->
+
+
+
+
+
+<!-- Keywords section -->
+<section class="keywords keywords--blue">
+	<div class="row">
+		<div class="col-md-3 col-xs-12 col-p-3">
+			<div class="card__heading">
+				Hot Keywords			</div>
+			<br>
+		</div>
+		<div class="col-md-9 col-xs-12 col-p-9">
+
+					<a href="fund-price" class="btn btn-outline btn-lg">
+				Fund price			</a>
+						<a href="announcements" class="btn btn-outline btn-lg">
+				Announcements and Notices			</a>
+						<a href="responsible-investments" class="btn btn-outline btn-lg">
+				Responsible Investments			</a>
+						<a href="fund-performance" class="btn btn-outline btn-lg">
+				Fund performance			</a>
+						<a href="literature-download" class="btn btn-outline btn-lg">
+				Factsheet			</a>
+						<a href="fund-updates" class="btn btn-outline btn-lg">
+				Fund updates			</a>
+						<a href="market-insights" class="btn btn-outline btn-lg">
+				Market insights			</a>
+						<a href="literature-download" class="btn btn-outline btn-lg">
+				Dividend			</a>
+			
+		</div>
+	</div>
+</section>
+<!-- /.Keywords section -->
+
+
+	<footer class="footer">
+		<div class="row">
+			<div class="col-md-3 col-xs-12 col-p-3 footer__left">
+				<a href="home">
+					<img src="assets/images/logo_eng_grey.svg" alt="BEA Union Investment Logo" class="footer__logo">
+				</a>
+			</div>
+
+			<div class="col-md-9 col-xs-12 col-p-9 footer__right">
+
+				<div class="row">
+					<div class="col-md-4 col-xs-12 col-p-4">
+						<div class="row">
+	<div class="col-xs-12 col-p-12">
+		<div class="footer__title">
+			Contact us
+		</div>
+	</div>
+</div>
+<div class="row">
+	<div class="col-md-6 col-xs-12 col-p-6 sections--nowrap">
+		General Hotline
+	</div>
+	<div class="col-md-6 col-xs-12 col-p-6 sections--nowrap">
+		852 3608 0306
+	</div>
+</div>
+<div class="row">
+	<div class="col-md-6 col-xs-12 col-p-6 sections--nowrap">
+		Retail Hotline
+	</div>
+	<div class="col-md-6 col-xs-12 col-p-6 sections--nowrap">
+		852 3608 0321
+	</div>
+</div>
+<div class="row">
+	<div class="col-xs-12 col-p-12 sections--nowrap">
+		General Enquiry
+	</div>
+	<div class="col-xs-12 col-p-12 sections--nowrap">
+		<a href="mailto:info@bea-union-investment.com">info@buim.com</a> 
+	</div>
+</div>
+						<br>
+					</div>
+
+					<div class="col-md-4 col-xs-12 col-p-4">
+						<ul class="list-unstyled">
+														<li><a href="announcements" target="_self">Announcements and Notices</a></li>
+														<li><a href="investor-education" target="_self">Investor Education</a></li>
+														<li><a href="contact-us" target="_self">Contact Us</a></li>
+														<li><a href="images/data/PICS/Privacy_Policy_Statement_2025_EN.pdf" target="_blank">Privacy</a></li>
+														<li><a href="images/data/PICS/PICS_Eng_For_Customers_2025.pdf" target="_blank">Personal Information Collection</a></li>
+														<li><a href="sitemap" target="_self">Sitemap</a></li>
+													</ul>
+					</div>
+
+					<div class="col-md-4 col-xs-12 col-p-4">
+						<ul class="list-unstyled">
+														<li><a href="member-registration" target="_self">Member Registration</a></li>
+																				</ul>
+
+						
+												<div class="footer__title sections--nowrap">
+							Language						</div>
+						<ul class="list-inline footer__language">
+							<li><a class='active' href="javascript:change_lang('eng')">EN</a></li>
+							<li><a class='' href="javascript:change_lang('cht')">繁</a></li>
+						</ul>
+						
+
+											</div>
+
+
+				</div>
+				<!-- /.row -->
+
+				<div class="row">
+					<div class="col-xs-12">
+						<div class="footer__copyright">
+	<hr />
+	Investment involves risks, in particular, risks associated with investment in emerging and less developed markets. Past performance is not indicative of future performance. For fund details including risk factors, please refer to the explanatory memorandum. This website has not been reviewed by the Securities and Futures Commission in Hong Kong. <br />
+Issuer: BEA Union Investment Management Limited. <br />
+<br />
+&copy; BEA Union Investment Management Limited. All rights reserved.
+</div>					</div>
+				</div>
+			</div>
+
+		</div>
+	</footer>
+
+		<div class="pos-upper floating-right-bottom">
+		
+			</div>
+	
+	<a href="#" class="back-to-top hidden-print"></a>
+	</div>
+<!-- /.outer --><div class="modal modal__disclaimer" tabindex="-1" role="dialog" data-keyboard="false" data-backdrop="static">
+  <div class="modal-dialog modal-lg" role="document">
+	<div class="modal-content">
+
+
+	<div class="modal-header">
+		<h1 class="modal-title sections--color-blue">
+			Important Information for Clients		</h1>
+	  </div>
+	  <div class="modal-body">
+
+	Please scroll down to read through the Important Information for Investors. Please click the "ACCEPT" button below to acknowledge that you have read and understood the information and agree to abide by its contents, otherwise click "EXIT" to leave the website. <br />
+<br />
+<h4>
+	Umbrella Funds managed by BEA Union Investment Management Limited
+</h4>
+<ol>
+	<li>
+		“BEA Union Investment Series” is an umbrella unit trust established under the laws of Hong Kong.
+	</li>
+	<li>
+		“BEA Union Investment Capital Growth Fund” is an umbrella unit trust (also an approved pooled investment fund) established under the laws of Hong Kong.
+	</li>
+	<li>
+		“BU Fund Series OFC” is a public open-ended fund company regulated under the laws of Hong Kong (business registration number 71817286) with variable capital and limited liability and segregated liability between sub-funds.<sup>*</sup> 
+	</li>
+	<li>
+		“BU Investment Series OFC” is a public open-ended fund company regulated under the laws of Hong Kong (business registration number 72687438) with variable capital and limited liability and segregated liability between sub-funds.<sup>*</sup> 
+	</li>
+<br />
+	<p>
+		*Registered with the Securities & Futures Commission under the Securities & Futures Ordinance of Hong Kong with registered office at 5/F, The Bank of East Asia Building, 10 Des Voeux Road Central, Hong Kong
+	</p>
+</ol>
+<br />
+<h4>
+	Information Applicable to the Umbrella Funds Managed by BEA Union Investment Management Limited
+</h4>
+<ul>
+	<li>
+		Each umbrella fund has within it different sub-funds investing in equities and/or bonds, each with a different risk profile.
+	</li>
+	<li>
+		A sub-fund’s investment portfolio may fall in value, and therefore investor’s investment in the sub-fund may suffer losses. There is no guarantee of the repayment of principal.
+	</li>
+	<li>
+		A sub-fund may be subject to general investment and market risks, custody risks, settlement risks, equity investment risks, regulatory risk of equity markets, volatility risk, risk associated with small-capitalisation/mid-capitalisation companies; and risk of investing in IPO.
+	</li>
+	<li>
+		A sub-fund that invests in debt securities is subject to interest rate, credit/ counterparty, downgrading, below investment grade & non-rated securities risk, volatility and liquidity, sovereign debt, valuation and credit rating risks.
+	</li>
+	<li>
+		A sub-fund may be subject to risks associated with debt instruments with loss-absorption features, dim-sum bond market risks, risks associated with China Interbank Bond Market and Bond Connect, risks of investing in urban investment bonds.
+	</li>
+	<li>
+		A sub-fund that invests in China A Shares (via Qualified Investors “QI”, Stock Connects or other permissible schemes available from time to time) may be subject to QI risk, risks associated with Stock Connects, and risks associated with the ChiNext Market and Science and Technology Innovation Board.
+	</li>
+	<li>
+		Sub-fund that invests in certain Mainland China securities may be subject to withholding and other taxes imposed in Mainland China, and thus expose to Mainland China tax risk.
+	</li>
+	<li>
+		A sub-fund may be subject to concentration risk /China and Asia market risk, emerging markets risk, asset allocation risk, risks of investing in other funds, currency risk, currency hedging risk, RMB currency and conversion risks.
+	</li>
+	<li>
+		A sub-fund may use derivatives instruments for hedging and/or investment purposes.  The leverage element of a derivative instrument or the ineffectiveness in achieving hedging can result in a significant loss.
+	</li>
+	<li>
+		The Manager or Directors (as the case maybe) may at its discretion make distribution from income and/or capital in respect of the distributing classes of a sub-fund. Distributions paid out of the capital amount to a return or withdrawal of part of the investors’ original investment or from any capital gains attributable to that original investment. Any such distributions may result in an immediate reduction of the net asset value per unit (or share).  “Net distributable income” means the net investment income (i.e. dividend income and interest income net of fees and expenses) attributable to the relevant distributing class and may also include net realised gains (if any) based on unaudited management accounts.  However, “net distributable income” does not include net unrealised gains.   Distribution is not guaranteed. Past distribution record is not an indicative of future distribution. A positive distribution yield does not imply a positive return.
+	</li>
+</ul>
+<br />
+Investors should not make an investment decision based solely on this website.<br />
+<br />
+Investors should read the relevant Hong Kong offering documents carefully before making any investment decisions. If you are in any doubt about the contents of any <span style="white-space:normal;">Hong Kong offering documents</span> or this website, you should seek independent professional advice.<br />
+<br />
+<h4>
+	Terms of Use
+</h4>
+You must carefully read the following terms of use (“Terms of Use”) of this website and any pages thereof (“this website”) before proceeding. By accessing this website, you acknowledge that you have read the Terms of Use and you have accepted and agreed to be bound by the Terms of Use. If you do not agree to the Terms of Use, do not access this website.<br />
+<br />
+BEA Union Investment Management Limited (“BEA Union Investment”) reserves the right to amend the Terms of Use at any time without notice. If you use this website after the amended Terms of Use has been published, you will be deemed to have agreed to the Terms of Use, as amended.<br />
+<br />
+This website is not directed to any person in any jurisdiction where (by reason of that person’s nationality, residence or otherwise) the publication or availability of this website is prohibited or is in contravention with the applicable laws, regulations or rules. You should proceed into this site only if you have satisfied yourself that the country in which you are based imposes no prohibitions or restrictions on the distribution of the collective investment schemes (“funds”) on this website. This website is not intended for persons who are residents in any country/place where the funds are not registered or approved for marketing and for sale, or in which the dissemination of fund information is not permitted. It is your responsibility to be aware of and to observe all applicable laws and regulations of any relevant jurisdiction.<br />
+<br />
+Unauthorised use of this website, including without limitation unauthorised entry into BEA Union Investment’s systems, misuse of other information is strictly prohibited. You may not use this website in any manner that could damage, disable or impair this website or interfere with any other party’s use of this website. You may not attempt to gain unauthorised access to any BEA Union Investment’s website or service, computer systems or networks through hacking, or any other means. You agree that you will not engage in any activities related to this website that are contrary to applicable laws or regulations.<br />
+<br />
+<h4>
+	Additional Terms
+</h4>
+Certain sections or pages on this website may contain separate terms and conditions, which are in addition to these Terms of Use. In the event of a conflict, the additional terms and conditions will govern for those sections or pages. <br />
+<br />
+<h4>
+	Issuer of Website
+</h4>
+The information contained herein is issued by BEA Union Investment. This website has not been reviewed by the Securities and Futures Commission ("SFC") in Hong Kong. <br />
+<br />
+<h4>
+	General
+</h4>
+This website has been prepared by BEA Union Investment for information purposes only. Information contained in this website is current as at the date of issue. BEA Union Investment has the right to delete or modify information on this website without prior notice. There is no guarantee that the information on this website has not been altered as a result of technical malfunctions (disconnection, interference by third parties, computer viruses, etc.).<br />
+<br />
+BEA Union Investment reserves the right to grant or revoke the authority to use this website at its absolute discretion. Whilst BEA Union Investment makes every effort to ensure that the information on this website is accurate and complete at the time of its inclusion, it gives no warranty as to the accuracy or completeness of such information. BEA Union Investment, its affiliates, directors, officers or employees accept no liability for any errors or omissions relating to information available through this website. BEA Union Investment shall not be responsible for any consequence of any action carried out by any user of this website, whether authorised or otherwise. Furthermore, BEA Union Investment shall not be responsible for any errors or omissions relating to specific information provided by any third party. <br />
+<br />
+<h4>
+	Investment Product Information
+</h4>
+This website may contain information relating to investment products and services. Some of these investment products may be collective investment schemes ("funds") authorised by the SFC. SFC authorisation is not a recommendation or endorsement of a scheme nor does it guarantee the commercial merits of a scheme or its performance. It does not mean the scheme is suitable for all investors nor is it an endorsement of its suitability for any particular investor or class of investors. Investment products which have not been authorised by the SFC are not available to the retail public in Hong Kong.  Certain funds are registered as restricted schemes in Singapore and are made available to the eligible accredited investors only and are not for sale to general public in Singapore. <br />
+<br />
+This website is intended for Hong Kong residents only. Non-Hong Kong residents are responsible for observing all applicable laws and regulations of their relevant jurisdictions before accessing the information contained herein. It is your responsibility to be aware of and to observe all applicable laws and regulations of any relevant jurisdiction. The investment products and services mentioned in this website are not intended for individuals in the European Union. <br />
+<br />
+The information contained in this website does not constitute a distribution, an offer to buy or sell or the solicitation of any offer to buy or sell any securities in any jurisdiction in which the distribution or offer is not authorised, including without limitation to, the United States of America (“U.S.”)  or for the benefit of U.S. persons (being U.S. residents or partnerships or corporations organised under the U.S. laws). Potential investors are responsible for informing themselves as to the legal and any other applicable requirements or restrictions under the laws of their own jurisdictions. <br />
+<br />
+Information contained in this website does not constitute investment advice or recommendations. An investment in funds mentioned in this website may not be suitable for all investors and if you have any doubt about any of the information on this website, you should seek independent professional financial advice.<br />
+<br />
+The commentaries and/or views expressed herein are the views of the writer at the time of issue and may change over time. Analysis contained herein is based on numerous assumptions which may cease to be valid over time.  No person should rely on the content and/or act on the basis of any matter contained on this website without obtaining specific professional advice.<br />
+<br />
+Potential investors are responsible for determining whether any investment, security or strategy, or any other product or service is appropriate or suitable for them based on their investment objectives and personal and financial situation. No assurance can be given that the investment objective of any investment products will be achieved. No representation or promise as to the performance of any investment products or the return on an investment is made.<br />
+<br />
+Investment involves risks. Units or shares in funds mentioned on this website may only be bought and sold on the terms set out in the relevant Hong Kong offering documents, as applicable. Investments in emerging markets and smaller companies may involve a higher degree of risk and are usually more sensitive to price movements. Past performance, projection, or forecast included in this website is not a guide to future returns and investors should be aware that the value of units or shares and the income from them may fall as well as rise and they may not get back the full amount invested. Exchange rates may also cause the value of the underlying overseas investments to go up or down. Potential investors should read the terms and conditions contained in the relevant offering documents and in particular the investment policies and the risk factors before any investment decision is made. Investors should ensure they fully understand the risks associated with the relevant fund and should also consider their own investment objective and risk tolerance level. <br />
+<br />
+<br />
+<h4>
+	Content Update and Downloading Disclaimers
+</h4>
+BEA Union Investment does not undertake any obligation to update this website or any website content. BEA Union Investment shall not be liable to any user or any third party for any damages arising from any actions or investment decisions taken based on the accuracy (or otherwise) of the data presented through this website. <br />
+<br />
+BEA Union Investment does not warrant that any downloads from this website will meet user needs or expectations, or be uninterrupted, secure or error free or that any files available for downloading through this website are free of computer viruses or other harmful components. Users themselves are responsible for ensuring adequate protection and backup of data, software, computer and other equipment is made and appropriate safeguard is in place to detect, prevent and eliminate computer viruses and other harmful effects. BEA Union Investment or its affiliates will not be responsible for any costs or expenses which may be incurred if the use of this website or the delivery of information or downloads results in any servicing or replacement of property, material, equipment or data. <br />
+<br />
+<h4>
+	Links to Other Websites
+</h4>
+This website may provide links to other websites. These links are provided only for information purpose. BEA Union Investment does not verify or endorse the accuracy of the information provided by or mentioned in such websites. Such websites may contain products and services that are not authorised in Hong Kong and not available to Hong Kong residents. You use such links entirely at your own risk. BEA Union Investment therefore accepts no liability for their content or for the products, services or other offers available through them. <br />
+<br />
+<h4>
+	Limitation of Liability
+</h4>
+BEA Union Investment or its affiliates, or any of their respective directors, officers, employees or agents shall not be liable for any event of force majeure, any virus or other harmful component affecting this website or any server that operates it, any interception of data or communications in connection with the public nature of the internet, any problems or technical malfunction of any telephone network or lines, computer online systems, servers or providers, computer equipment, software failure of any email or entry to be received on account of technical problems or traffic congestion on the Internet, telephone lines or at any website, or any combination thereof, including any loss of opportunities or profit arising from any time delay, system disruption or interruption, transmission blackout, delayed transmission or any incorrect data transmission, or any injury or damage to the computer or other electronic devices or property of any person accessing their website or any other person related to or resulting from accessing this website or downloading any materials from this website of BEA Union Investment or any third party. <br />
+<br />
+BEA Union Investment or its affiliates, or any of their respective directors, officers, employees or agents shall not be liable for any and all losses, injury (including special, indirect and consequential losses), damages, rights, claims and actions of any kind resulting from accessing or downloading any materials from this website BEA Union Investment or any third party, including without limitation, personal injuries, death and property damage. <br />
+<br />
+<h4>
+	Intellectual and Other Property Rights
+</h4>
+All copyright, trademark, logo, patent, intellectual and other property rights in the information contained herein are the exclusive property of BEA Union Investment or its affiliates, except as otherwise stated. No rights of any kind are licensed or assigned or shall otherwise pass to persons accessing such information. Under no circumstances should information contained herein or any part of it be copied, reproduced or redistributed without BEA Union Investment's express written consent. <br />
+<br />
+<h4>
+	Indemnification
+</h4>
+As a condition of your use of this website, you agree to make BEA Union Investment and its third party providers whole for any and all claims, losses, liabilities and expenses (including but not limited to attorney's fees) arising from any use of this website or your violation of these Terms of Use. <br />
+<br />
+<h4>
+	Data Privacy
+</h4>
+Please read our Privacy Policy Statement and Personal Information Collection (Customers) Statement before providing BEA Union Investment with any personal information on this website. By providing any personal information on this website, you will be deemed to have read and accepted our Privacy Policy Statement and Personal Information Collection (Customers) Statement.<br />
+<br />
+<h4>
+	Cookies
+</h4>
+BEA Union Investment may use cookies to track your visits to the website. The information collected is for us to understand more about our users including user demographics, interests and usage patterns, and to improve the effectiveness of our online marketing.  Please refer to our Privacy Policy Statement for more information about the use of cookies. If you do not wish to have cookies stored on your computer, you can disable them by changing the settings on the web browsers but certain features on BEA Union Investment’s website will not work properly.. <br />
+<br />
+<h4>
+	Governing Law
+</h4>
+These Terms of Use shall be governed in all respects by the laws of Hong Kong.<br />
+<br />
+You shall comply with all laws, rules and regulations by any governmental authority or agency which govern or apply to the operation and use of this website. These Terms of Use inures to the benefit of BEA Union Investment, its successors and assigns. You may not assign these Terms of Use. No waiver to these Terms of Use shall be effective unless agreed in writing by BEA Union Investment. All rights not expressly granted herein are reserved by BEA Union Investment. <br />
+<br />
+Please click the "ACCEPT" button below to acknowledge that you have read and understood the information and agree to abide by its contents, otherwise click "EXIT" to leave the website.
+
+	  </div>
+	  <div class="modal-footer text-center">
+				<div class="row ack-disclaimer">
+			<div class="form-group form-group--fund-updates">
+			<input type="checkbox" id="ack_disclaimer" value="YES" class="member-reg__checkbox member-reg--fund-updates " >
+			<label class="member-reg__checkbox-label  ack_disclaimer_label" for="ack_disclaimer">
+				I acknowledge that I have read, and do hereby accept the above terms.				<br>
+			</label>
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-md-offset-3 col-md-3 col-xs-12 col-p-3">
+				<button type="button" class="btn btn-blue btn-block btn-lg modal__disclaimer-btn--accept" data-dismiss="modal" disabled>Accept</button>
+
+				<br class="visible-xs visible-sm">
+			</div>
+			<div class="col-md-3 col-xs-12 col-p-3">
+				<button type="button" class="btn btn-blue btn-block btn-lg modal__disclaimer-btn--exit">Exit</button>
+			</div>
+		</div>
+	  </div>
+
+
+	</div><!-- /.modal-content -->
+  </div><!-- /.modal-dialog -->
+</div><!-- /.modal --><div class="modal modal__member-reg fade" tabindex="-1" role="dialog">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title sections--color-blue">
+            Member Registration
+            <span class="pull-right">
+              <a href="#" class="beaui-close" type="button" data-dismiss="modal"></a>
+            </span>
+          </h1>
+      </div>
+
+      <div class="modal-body">
+        <p class="sections--color-grey">
+          <div class="sections--color-red">* Mandatory</div>
+          Sign up to stay informed of the market development and our latest investment strategy:
+        </p>
+
+        <form action="index.php" class="form-horizontal" data-parsley-validate="" data-parsley-trigger="keyup">
+
+          <div class="form-group">
+            <div class="col-xs-12 member-reg__required">
+              <label for="" class="historical__select" id="member-reg__required--title">
+                <select name="" id="" class="form-control input-lg" required=""
+                        data-parsley-class-handler="#member-reg__required--title"
+                        data-parsley-errors-container="#member-reg__errors-container--title">
+
+                  <option disabled="" selected="">Title</option>
+                  <option value="Miss">Miss</option>
+                  <option value="Mr">Mr</option>
+                  <option value="Mrs">Mrs</option>
+                </select>
+              </label>
+            </div>
+            <div class="col-xs-12">
+              <div id="member-reg__errors-container--title"></div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12 member-reg__required">
+              <input type="text" class="form-control input-lg" placeholder="First name" required="">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12 member-reg__required">
+              <input type="text" class="form-control input-lg" placeholder="Last name" required="">
+            </div>
+            <!-- <div class="col-md-3 col-xs-12 col-p-3 member-reg__column">
+              <label for="" class="historical__select">
+                <select name="" id="" class="form-control input-lg">
+                  <option disabled="" selected="">Title</option>
+                  <option value="">Miss</option>
+                  <option value="">Mr</option>
+                  <option value="">Mrs</option>
+                </select>
+              </label>
+            </div> -->
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <label for="" class="historical__select">
+                <select name="" id="" class="form-control input-lg">
+                  <option disabled="" selected="">Occupation</option>
+                  <option value="Fund Manager">Fund Manager</option>
+                  <option value="Broker/Analyst">Broker/Analyst</option>
+                  <option value="Shareholder">Shareholder</option>
+                  <option value="Potential Investor">Potential Investor</option>
+                  <option value="Customer">Customer</option>
+                  <option value="Employee">Employee</option>
+                  <option value="Journalist">Journalist</option>
+                  <option value="Other">Other</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group member-reg">
+            <div class="col-md-3 col-xs-12 col-p-3 member-reg__column">
+              <input type="text" class="form-control input-lg" placeholder="+852">
+            </div>
+            <div class="col-md-9 col-xs-12 col-p-9 member-reg__column">
+              <input type="tel" class="form-control input-lg" placeholder="Phone number">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12 member-reg__required">
+              <input type="email" class="form-control input-lg" placeholder="Email address" required="">
+            </div>
+          </div>
+
+          <!-- <div class="form-group">
+            <div class="col-xs-12 member-reg__required">
+              <input type="text" class="form-control input-lg" placeholder="Country/Place of residence" required="">
+            </div>
+          </div> -->
+
+          <div class="form-group">
+            <div class="col-xs-12 member-reg__required">
+              <label for="" class="historical__select" id="member-reg__required--country">
+                <select name="" id="" class="form-control input-lg" required=""
+                        data-parsley-class-handler="#member-reg__required--country"
+                        data-parsley-errors-container="#member-reg__errors-container--country">
+
+                  <option disabled="" selected="">Country/Place of residence</option>
+                  <option value="Hong Kong">Hong Kong</option>
+                  <option value="Overseas">Overseas</option>
+                </select>
+              </label>
+            </div>
+            <div class="col-xs-12">
+              <div id="member-reg__errors-container--country"></div>
+            </div>
+          </div>
+
+          <!-- <div class="form-group member-reg">
+              <div class="col-md-8 col-xs-12 col-p-8 member-reg__column">
+                <input type="text" class="form-control input-lg" placeholder="Company name">
+              </div>
+              <div class="col-md-4 col-xs-12 col-p-4 member-reg__column">
+                <input type="text" class="form-control input-lg" placeholder="Department">
+              </div>
+            </div> -->
+          <br>
+          <hr>
+          <br>
+          <p class="sections--color-grey">
+            Please read our Privacy Policy Statement and Personal Information Collection (Customer) Statement on our website before submitting your personal data.
+            <br><br>
+            <!-- Interested in -->
+            Please select in the following materials you are interested in and you will be notified by an email when an update of your selected material is available:
+          </p>
+          <br>
+          <h4 class="sections--color-grey">
+            A) <span class="member-reg__align-right">Market Insights – cover major market development and the impact on our investment view</span>
+          </h4>
+          <br>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-0" value="option1" class="member-reg__checkbox">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-0">
+                Investment Focus
+              </label>
+            </div>
+          </div>
+          <br>
+          <hr>
+          <br>
+          <h4 class="sections--color-grey">
+            B) <span class="member-reg__align-right">Fund Updates – contain portfolio review and latest investment strategy</span>
+          </h4>
+          <br>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-all" value="option1" class="member-reg__checkbox member-reg--fund-updates">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-all">
+                All
+                <br>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-2" value="option2" class="member-reg__checkbox member-reg--fund-updates">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-2">
+                BEA Union Investment Asian Bond and Currency Fund
+                <br>(with dividend paying class)
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-3" value="option3" class="member-reg__checkbox member-reg--fund-updates">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-3">
+                BEA Union Investment Asian Strategic Bond Fund
+                <br>(with dividend paying class)
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-4" value="option1" class="member-reg__checkbox member-reg--fund-updates">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-4">
+                BEA Union Investment China High Yield Income Fund
+                <br>(with dividend paying class)
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-5" value="option2" class="member-reg__checkbox member-reg--fund-updates">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-5">
+                BEA Union Investment Asia Pacific Multi Income Fund
+                <br>(with dividend paying class)
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-6" value="option3" class="member-reg__checkbox member-reg--fund-updates">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-6">
+                BEA Union Investment Global Flexi Allocation Fund
+                <br>(with dividend paying class)
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-7" value="option3" class="member-reg__checkbox member-reg--fund-updates">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-7">
+                BEA Union Investment Asia Pacific Flexi Allocation Fund
+                <br>(with dividend paying class)
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-8" value="option3" class="member-reg__checkbox member-reg--fund-updates">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-8">
+                BEA Union Investment China Phoenix Fund
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-9" value="option3" class="member-reg__checkbox member-reg--fund-updates">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-9">
+                BEA Union Investment Hong Kong Growth Fund
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-10" value="option3" class="member-reg__checkbox member-reg--fund-updates">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-10">
+                Outlook and Strategy – Income Fund Series
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-11" value="option3" class="member-reg__checkbox member-reg--fund-updates">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-11">
+                Outlook and Strategy – Asia / Global Fund Series
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-12" value="option3" class="member-reg__checkbox member-reg--fund-updates">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-12">
+                Outlook and Strategy – Hong Kong / China Fund Series
+              </label>
+            </div>
+          </div>
+
+          <!-- <div class="form-group member-reg">
+            <div class="col-xs-12 member-reg__column">
+              <ul class="list-inline">
+                <li>
+                  <input type="checkbox" id="member-reg__interest-others" value="option1" class="member-reg__checkbox">
+                  <label class="member-reg__checkbox-label" for="member-reg__interest-others">
+                    Others:
+                  </label>
+                </li>
+                <li>
+                  <input type="text" class="form-control input--underline">
+                </li>
+              </ul>
+            </div>
+          </div> -->
+          <br>
+          <hr>
+          <br>
+
+          <h4 class="sections--color-grey">
+            C) <span class="member-reg__align-right">New Product – contains fund features, investment process and investment strategy</span>
+          </h4>
+          <br>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-13" value="option3" class="member-reg__checkbox">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-13">
+                Fund leaflet
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <input type="checkbox" id="member-reg__interest-14" value="option3" class="member-reg__checkbox">
+              <label class="member-reg__checkbox-label" for="member-reg__interest-14">
+                Webcast
+              </label>
+            </div>
+          </div>
+
+          <br>
+          <hr>
+          <br>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <h5 class="sections--color-grey">Message:</h5>
+            </div>
+            <div class="col-xs-12">
+              <textarea name="" id="" rows="7" class="form-control"></textarea>
+            </div>
+          </div>
+
+
+
+          <br>
+          <hr>
+          <br>
+
+          <p class="sections--color-grey">
+            This form is intended for Hong Kong residents only. Non-Hong Kong residents are responsible for observing all applicable laws and regulations of their relevant jurisdictions when obtaining the information contained in your requested marketing materials. Neither the marketing materials nor any of their contents should be construed as an offer, invitation, advertisement, inducement and it is your responsibility to be aware of and to observe all applicable laws and regulations of any relevant jurisdictions.
+          </p>
+          <br>
+          <h4 class="sections--color-grey">
+            <span class="sections--color-red">*</span>Consent for direct marketing activities from BEA Union Investment Management Limited
+          </h4>
+          <br>
+
+          <div class="row">
+            <div class="col-xs-12">
+              <div id="member-reg__consent-area">
+                <div class="form-group">
+                  <div class="col-xs-12">
+                    <input type="radio" id="member-reg__argee" name="member-reg__consent" value="option3" class="member-reg__checkbox" required=""
+                           data-parsley-class-handler="#member-reg__consent-area"
+                           data-parsley-errors-container=".member-reg__errors-container--consent">
+
+                    <label class="member-reg__checkbox-label" for="member-reg__argee">
+                      <small>
+                        I hereby give my consent to BEA Union Investment Management Limited to use the data collected here for direct marketing activities.
+                      </small>
+                    </label>
+                  </div>
+
+                </div>
+
+                <div class="form-group">
+                  <div class="col-xs-12">
+                    <input type="radio" id="member-reg__disargee" name="member-reg__consent" value="option3" class="member-reg__checkbox">
+                    <label class="member-reg__checkbox-label" for="member-reg__disargee">
+                      <small>I do NOT agree to give my consent to BEA Union Investment Management Limited to use the data collected here for direct marketing activities. Please note, if this box is checked, BEA Union Investment Management Limited will be unable to send you the requested updates of marketing materials.</small>
+                    </label>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <div class="col-xs-12">
+                    <div class="member-reg__errors-container--consent"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="sections--color-grey">
+            You can unsubscribe this service any time by sending an email to <a href="mailto:xxx@bea-union-investment.com">xxx@bea-union-investment.com</a>
+          </p>
+
+          <br>
+          <hr>
+          <br>
+
+          <h4 class="sections--color-grey">
+            <span class="sections--color-red">*</span>Declaration
+          </h4>
+          <br>
+
+          <div class="form-group">
+            <div class="col-xs-12">
+              <div id="member-reg__confirm-label">
+                <input type="checkbox" id="member-reg__confirm" value="option3" class="member-reg__checkbox" required=""
+                       data-parsley-class-handler="#member-reg__confirm-label"
+                       data-parsley-errors-container=".member-reg__errors-container--confirm">
+
+                <label class="member-reg__checkbox-label" for="member-reg__confirm">
+                  <small>
+                     I confirm that I have read and agreed to be bound by the Personal Information Collection (Customer) Statement.
+                  </small>
+                </label>
+                <div class="member-reg__errors-container--confirm"></div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <br>
+          <br>
+          <div class="text-center">
+            <button class="btn btn-blue btn-lg btn-block" type="submit">Sign up</button>
+          </div>
+        </form>
+
+      </div>
+
+    </div>
+    <!-- /.modal-content -->
+  </div>
+  <!-- /.modal-dialog -->
+</div>
+<!-- /.modal -->
+	<input type='hidden' id='disclaimer_id' name='disclaimer_id' value='all_pages_except_home_eng' />
+	<input type='hidden' id='disclaimer_page_id' name='disclaimer_page_id' value='' />
+
+<script src="bower_components/jquery/dist/jquery.min.js?v=12"></script>
+<script src="bower_components/bootstrap/dist/js/bootstrap.min.js?v=12"></script>
+<script src="bower_components/jquery_lazyload/jquery.lazyload.js?v=12"></script>
+<script src="bower_components/bootstrap-hover-dropdown/bootstrap-hover-dropdown.min.js?v=12"></script>
+<script src="bower_components/flexslider/jquery.flexslider-min.js?v=12"></script>
+<script src="bower_components/iscroll/build/iscroll.js?v=12"></script>
+<script src="bower_components/drawer/dist/js/drawer.min.js?v=12"></script>
+<script src="bower_components/owl.carousel/dist/owl.carousel.min.js?v=12"></script>
+<script src="bower_components/parsleyjs/dist/parsley.min.js?v=12"></script>
+<script src="bower_components/StickyTableHeaders/js/jquery.stickytableheaders.min.js?v=12"></script>
+<link rel="stylesheet" href="assets/css/box-icon.css">
+<script src="assets/js/cookieNoticeBox.js?v=102"></script>
+<script src="assets/js/main.js?v=12"></script>
+	
+
+
+	<script src="js/general.js?v=12"></script>
+	
+	<script>
+
+		
+		function disclaimerPopUp(disclaimer_id) {
+			
+			$('.modal__disclaimer').modal('show');
+			activeDisclaimerAccept();
+
+			$('.modal__disclaimer-btn--accept').on('click', function() {
+				jsonDisclaimerAccept();
+
+			});
+
+			$('.modal__disclaimer-btn--exit').on('click', function() {
+				location.href = 'index.php';
+			});
+		}
+
+		function activeDisclaimerAccept() {
+			$('.modal__disclaimer .modal-body').on('scroll', function() {
+				if($(this).scrollTop() + $(this).innerHeight() + 500 >= $(this)[0].scrollHeight) {
+					//$('.modal__disclaimer-btn--accept').removeAttr('disabled');
+					//$('#ack_disclaimer').removeAttr("disabled");
+					//$('.ack_disclaimer_label').removeClass("member-reg__checkbox__disabled");
+				}
+			});
+		}
+
+		function jsonDisclaimerAccept(){
+			$.ajaxSetup ({ 
+				cache: false,
+				async: false
+			}); 
+			
+			$.post('json_disclaimer.php', {
+				disclaimer_id: $('#disclaimer_id').val(),
+				disclaimer_page_id: $('#disclaimer_page_id').val(),
+				lang:'eng'
+				}, function(data) {
+				var json = $.parseJSON(data);
+			});
+		}
+
+		$(function(){
+								disclaimerPopUp("all_pages_except_home_eng");
+								
+						
+			$('.extra_modal').on('hidden.bs.modal', function(){
+				$('.modal-backdrop').remove();
+				// do something…
+			});
+			$('#ack_disclaimer').change(function(){
+				if($('#ack_disclaimer').prop("checked")){
+					$('.modal__disclaimer-btn--accept').removeAttr('disabled');
+				} else {
+					$('.modal__disclaimer-btn--accept').attr('disabled','disabled');
+				}
+			});
+
+		});
+
+$(function(){
+  var hash = window.location.hash;
+  hash && $('ul.nav a[href="' + hash + '"]').tab('show');
+
+  $('.nav-tabs a').click(function (e) {
+    $(this).tab('show');
+    var scrollmem = $('body').scrollTop();
+    window.location.hash = this.hash;
+    $('html,body').scrollTop(scrollmem);
+  });
+});
+	</script>
+
+	
+<script src="assets/js/amcharts.js"></script>
+<script src="assets/js/serial.js"></script>
+<script src="assets/js/lang/zh.js"></script>
+<script src="assets/js/pie.js"></script>
+<script src="assets/js/responsive.min.js"></script>
+<script>
+
+	//var chart_color_ar = ["#0a3c65", "#E1E8EF", "#97B1C7", "#678EAD", "#C2D2DE", "#2A618C", "#A4BBCE", "#49779D", "#E1E8EF", "#0E4C7D", "#556677", "#115588", "#BBCCDD", "#0f5893", "#004466", "#79BBF2", "#ADC5D8", "#CCE8FF", "#AACCDD"];
+	var chart_color_ar = ["#0a3c65", "#97B1C7", "#E1E8EF", "#678EAD", "#C2D2DE", "#2A618C", "#A4BBCE", "#49779D", "#E1E8EF", "#0E4C7D", "#556677", "#115588", "#BBCCDD", "#0f5893", "#004466", "#79BBF2", "#ADC5D8", "#CCE8FF", "#AACCDD"];
+	
+	$(function(){
+
+		var legendData;
+        AmCharts.addInitHandler(function(chart) {
+			
+			//console.log(chart.custom_type);
+			// BAR LEGEND
+			if(typeof(chart.custom_type) != "undefined" && chart.custom_type == "bar_chart"){
+
+				var categoryField = chart.categoryField;
+				var colorField = chart.graphs[0].lineColorField || chart.graphs[0].fillColorsField;
+				var legendData = chart.dataProvider.map(function(data) {
+					var markerData = {
+						"title": data.category + ": " + data.value_label,
+						"color": data.color
+					};
+					if (!markerData.color) {
+						markerData.color = chart.graphs[0].lineColor;
+					}
+					return markerData;
+				});
+				chart.legend.data = legendData;
+
+			}
+			// BAR LEGEND
+
+		}, ["serial"]);
+
+		// Bar chart type 1
+		var bar_chart_id = 1;
+		$('.bar-chart-data-table').each(function(){
+			
+			var chart_data_ar = [];
+			var chart_color_index = 0;
+			$(this).find("table").find("tbody").find("tr").each(function(){
+				
+				var display_label = $(this).find("td:nth-child(1)").html();
+				var value_label = $(this).find("td:nth-child(2)").html();
+				var value = $(this).find("td:nth-child(3)").html();
+				var color_index = parseInt(chart_color_index)%chart_color_ar.length;
+				var color = chart_color_ar[color_index];
+
+				//console.log("color_index: " + color_index + " >>> " + color);
+
+				if(typeof(display_label) != "undefined"){
+					
+					display_label = display_label.replace(/<br>/g, "");
+					display_label = display_label.replace(/<br \/>/g, "");
+					display_label = display_label.replace(/<\/br>/g, "");
+					display_label = $.trim( display_label );
+
+					value_label = value_label.replace(/<br>/g, "");
+					value_label = value_label.replace(/<br \/>/g, "");
+					value_label = value_label.replace(/<\/br>/g, "");
+					value_label = $.trim( value_label );
+
+					value = $.trim( value );
+					
+					var chart_data_item = {
+						category: display_label,
+						value_label: value_label,
+						value: value,
+						color: color
+					}
+
+					chart_data_ar.push(chart_data_item);
+					chart_color_index++;
+					//console.log(chart_data_item);
+				}
+			});
+
+			var container = $(this).parent().find(".bar-chart-data-table-chart");
+			container.attr("id","bar-chart-data-table-chart-"+bar_chart_id);
+			container.addClass("graph__charts--line-chart");
+			
+			var chart = AmCharts.makeChart("bar-chart-data-table-chart-" + bar_chart_id, {
+				"custom_type": "bar_chart",
+				"type": "serial",
+				"theme": "light",
+				"fontSize": 12,
+				"legend": {
+					"enabled": false,
+					"data": []
+				},
+				"responsive": {
+					"enabled": true,
+					"rules": [{
+						"maxWidth": 820,
+						"overrides":{
+							"categoryAxis": {
+								"autoWrap": true,
+								"minHorizontalGap": 25,
+								"labelRotation": 90,
+								"categoryFunction": function(category, dataItem, categoryAxis){
+									return "";
+								}
+							},
+								"graphs": {
+								"labelText": ""
+							},
+							"legend": {
+								"enabled": true
+							}
+						}
+					}]
+				},
+				"dataProvider": chart_data_ar,
+				"graphs": [{
+					"balloonText": "",
+					"balloonColor": "#0c4a7c",
+					"fillAlphas": 1,
+					"lineAlpha": 0.2,
+					"type": "column",
+					"valueField": "value",
+					"labelText": "[[value_label]]",
+					"lineThickness": 0,
+					"colorField": "color"
+				}],
+				"chartCursor": {
+					"categoryBalloonEnabled": false,
+					"cursorAlpha": 0,
+					"zoomable": false
+				},
+				"categoryField": "category",
+				"categoryAxis": {
+					"gridPosition": "start",
+					"gridAlpha": 0,
+					"tickPosition": "start",
+					"tickLength": 20
+				},
+				"export": {
+					"enabled": true
+				}
+			});
+			bar_chart_id++;
+
+		});
+
+		// Bar chart type 2
+		var bar_chart_id = 1;
+		$('.bar-chart-data-table-2').each(function(){
+
+			var chart_data_ar = [];
+			var chart_color_index = 0;
+			$(this).find("table").find("tbody").find("tr").each(function(){
+				
+				var display_label = $(this).find("td:nth-child(1)").html();
+				var value_label = $(this).find("td:nth-child(2)").html();
+				var value = $(this).find("td:nth-child(3)").html();
+				var color_index = parseInt(chart_color_index)%chart_color_ar.length;
+				var color = chart_color_ar[color_index];
+				//console.log("color_index: " + color_index + " >>> " + color);
+
+				if(typeof(display_label) != "undefined"){
+					
+					display_label = display_label.replace(/<br>/g, "");
+					display_label = display_label.replace(/<br \/>/g, "");
+					display_label = display_label.replace(/<\/br>/g, "");
+					display_label = $.trim( display_label );
+
+					value_label = value_label.replace(/<br>/g, "");
+					value_label = value_label.replace(/<br \/>/g, "");
+					value_label = value_label.replace(/<\/br>/g, "");
+					value_label = $.trim( value_label );
+
+					value = $.trim( value );
+					
+					var chart_data_item = {
+						category: display_label,
+						value_label: value_label,
+						value: value,
+						color: color
+					}
+
+					chart_data_ar.push(chart_data_item);
+					chart_color_index++;
+					//console.log(chart_data_item);
+				}
+			});
+
+			//console.log(chart_data_ar);
+
+			var container = $(this).parent().find(".bar-chart-data-table-chart-2");
+			container.attr("id","bar-chart-data-table-chart-2-"+bar_chart_id);
+			container.addClass("graph__charts--line-chart");
+
+			var chart = AmCharts.makeChart("bar-chart-data-table-chart-2-" + bar_chart_id, {
+				"custom_type": "bar_chart",
+				"type": "serial",
+				"theme": "default",
+				"columnSpacing": 3, 
+				//"maxSelectedSeries": 5, 
+				"rotate": true, 
+				"handDrawScatter": 1, 
+				"theme": "default", 
+				"touchClickDuration": -3, 
+				"categoryField": "category",
+				"categoryAxis": {
+					"gridPosition": "start"
+				},
+				"graphs": [{
+					"balloonText": "", 
+					"clustered": false, 
+					"columnWidth": 0.64, 
+					"fillAlphas": 1, 
+					"fontSize": 0, 
+					"gapPeriod": 4, 
+					"id": "AmGraph-1", 
+					"lineAlpha": 0, 
+					"lineThickness": 0, 
+					"newStack": true, 
+					"showBalloon": false, 
+					"type": "column", 
+					"fillColorsField": "color", 
+					"valueField": "value",
+					"colorField": "color"
+				}],
+				"trendLines": [],
+				"legend": {
+					"enabled": true,
+					"data": []
+				},
+				"titles": [],
+				"responsive": {
+					"enabled": true,
+					"rules": [{
+						"maxWidth": 820,
+						"overrides":{
+							"categoryAxis": {
+								"autoWrap": true,
+								"minHorizontalGap": 25,
+								"labelRotation": 90,
+								"categoryFunction": function(category, dataItem, categoryAxis){
+									return "";
+								}
+							},
+								"graphs": {
+								"labelText": ""
+							},
+							"legend": {
+								"enabled": true
+							}
+						}
+					}]
+				},
+				"dataProvider": chart_data_ar
+			});
+			bar_chart_id++;
+			
+
+		});
+
+
+
+		// pie chart type 1
+		var pie_chart_id = 1;
+		$('.pie-chart-data-table-1').each(function(){
+
+			var chart_data_ar = [];
+			var chart_color_index = 0;
+			$(this).find("table").find("tbody").find("tr").each(function(){
+				
+				var display_label = $(this).find("td:nth-child(1)").html();
+				var value_label = $(this).find("td:nth-child(2)").html();
+				var value = $(this).find("td:nth-child(3)").html();
+				var color_index = parseInt(chart_color_index)%chart_color_ar.length;
+				var color = chart_color_ar[color_index];
+
+				//console.log("color_index: " + color_index + " >>> " + color);
+
+				if(typeof(display_label) != "undefined"){
+					
+					display_label = display_label.replace(/<br>/g, "");
+					display_label = display_label.replace(/<br \/>/g, "");
+					display_label = display_label.replace(/<\/br>/g, "");
+					display_label = $.trim( display_label );
+
+					value_label = value_label.replace(/<br>/g, "");
+					value_label = value_label.replace(/<br \/>/g, "");
+					value_label = value_label.replace(/<\/br>/g, "");
+					value_label = $.trim( value_label );
+
+					value = $.trim( value );
+					
+					var chart_data_item = {
+						category: display_label,
+						value_label: value_label,
+						value: value,
+						color: color
+					}
+
+					chart_data_ar.push(chart_data_item);
+					chart_color_index++;
+					//console.log(chart_data_item);
+				}
+			});
+
+			var container = $(this).parent().find(".pie-chart-data-table-container").find(".pie-chart-data-table-chart");
+			container.attr("id","pie-chart-data-table-chart-1-"+pie_chart_id);
+			$(this).parent().find(".pie-chart-data-table-container").show();
+
+			var chart = AmCharts.makeChart("pie-chart-data-table-chart-1-"+pie_chart_id, {
+				"type": "pie",
+				"innerRadius": "60%",
+				"baseColor": "#0c4a7c",
+				"titleField": "category",
+				"valueField": "value",
+				"allLabels": [],
+				"startDuration": false,
+				"balloon": {
+					"borderThickness": 0
+				},
+				"balloonText": "",
+				"hideLabelsPercent": true,
+				"labelText": "[[value_label]]",
+				"fontSize": 12,
+				"maxLabelWidth": 90,
+				// "labelsEnabled": false,
+				"autoMargins": false,
+				"marginTop": 50,
+				"marginBottom": 50,
+				"marginLeft": 0,
+				"marginRight": 0,
+				"pullOutRadius": 0,
+				"labelRadius": 35,
+				"titles": [],
+				"colorField": "color",
+				"responsive": {
+				  "enabled": true,
+				  "addDefaultRules": false,
+				  "rules": [
+					{
+					  "maxWidth": 400,
+					  "overrides": {
+						"legend": {
+						  "enabled": true,
+							"valueText": "[[value]]%"
+						},
+						"labelsEnabled": false
+					  }
+					}
+				  ]
+				},
+				"dataProvider": chart_data_ar
+			})
+
+			pie_chart_id++;
+
+		});
+
+	});
+</script><!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-128567610-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-128567610-1');
+</script>
+
+
+<script>
+$(function(){
+	$('.drawer-hamburger').click(function(e){
+		if(typeof($(".drawer--fade.drawer-open .drawer-nav").css("opacity")) != "undefined"){
+			$("body").addClass("no-scroll");
+		} else {
+			$("body").removeClass("no-scroll");
+			$("body").css("max-height","unset");
+		}
+	});
+
+	$('.modal_href').click(function(e){
+		//alert(0);
+		e.preventDefault();
+		//var modal_id = $(this).attr("data-modal");
+		//$("."+modal_id).modal({backdrop: 'static', keyboard: false});
+		//$("."+modal_id).modal('show');
+	});
+
+	$('.modal_href_arrow').click(function(e){
+		//alert(0);
+		e.preventDefault();
+	});
+
+	//$(document).on('show.bs.modal', '.modal', function () { console.log("open"); $(document.body).addClass('modal-open') });
+    //$(document).on('hidden.bs.modal', '.modal', function () { console.log("close"); $(document.body).removeClass('modal-open') });
+});
+</script>
+
+
+<script>
+	$(function(){
+		
+						var notification_0_ar = {
+					'cookieName' : 'webAlert_n_0',
+					'icon' : '<span class="icon-warning-red"></span>',
+					'desc' : '<span style="font-size:16px;">Attention: Statement on fraud associated with the company and fund information of "BEA Union Investment". </span><a href="/images/data/Notices/Statement_on_Fraud_Alert_Website/Statement_on_Fraudulent_2024.04_EN.pdf" target="_blank"><span style="font-size:16px;">Click Here</span></a>',
+					'disableDesc' :	'',
+					'button': '<span class="icon-cross"></span>',
+					'buttonClass':'',
+					'cssCustom': false
+				};
+				createNoticeBox(notification_0_ar);
+				//createNoticeBox(new_notice_setting);
+		
+						setTimeout(function(){
+					_cal_affix_header();
+				}, 500);
+				_cal_affix_header();
+
+				$(window).scroll(function(){
+					_cal_affix_header();
+				});
+
+				$(window).resize(function(){
+					_cal_affix_header();
+				});
+		
+	});
+
+	// Get agreement results
+	function noticeBoxClicked(cookieNameame) {
+		"use strict";
+			//document.getElementById("cookiesWarning").innerHTML = "";
+		var dom = document.getElementById(cookieNameame+'_box');
+		dom.classList.remove('open');
+		
+		dom.addEventListener("transitionend", function(){
+			dom.remove();
+			noticeBoxPosition('notice-box');
+		});
+
+		setCookie(cookieNameame, "Clicked", "", "");
+		$('#style_cookie').remove();
+
+						_cal_affix_header();
+				
+	}
+
+	function _cal_affix_header(){
+
+		var _affix_top = $('.affix-top');
+		var _is_mobile = false;
+		var _height = 0;
+		var _height2 = 0;
+
+		if($(window).width() <= 991){
+			_is_mobile = true;
+		}
+
+		$(".notice-box.open").each(function(){
+			_height = _height + $(this).height();
+		});
+		
+		//console.log(_height);
+
+		if($(window).width() <= 991){
+			_is_mobile = true;
+		}
+		
+		if(_is_mobile){
+			//console.log("scroll mobile");
+			//_affix_top.css("top", _height + "px");
+			//$(".drawer-nav.visible-xs").css("top",_height + "px");
+			//_height2 = _height + _affix_top.height();
+			//$(".dropdown__fund-select.affix").css("top", _height2 + "px");
+			var ele = document.getElementsByTagName('body')[0],
+						sty = window.getComputedStyle(ele),
+						mTop = sty.getPropertyValue('margin-top');
+		
+		var _partA, _partB, _partC;
+		_partA = parseInt(mTop,10);
+		_partB = document.getElementsByClassName('insight-sharing')[0].offsetHeight;
+		_partC = _partA + _partB;
+		
+		$('.insight-sharing').css({'top': _partA });
+		$('.drawer-nav').css({'top': _partC });
+		$('.drawer-overlay').css({'top': _partC });
+		$('.outer').css({'padding-top' : _partB });
+		} else {
+			//console.log("scroll desk");
+			//_affix_top.css("top", "auto");
+			//_height2 = _affix_top.height();
+			//$(".dropdown__fund-select.affix").css("top", _height2 + "");
+
+		}
+		
+		
+
+		
+	}
+</script>
+
+<script>
+
+	$(window).scroll(function() {
+		
+		if(typeof($('.dynamic-header-0')) != "undefined"){
+			var _current = $('.dynamic-header-0').attr("data-attr");
+			var _setto = $('.dynamic-header-0').attr("data-setto");
+			var _switch = ""; //$('.dynamic-header-0').attr("data-attr");
+			
+			var _current2 = "";
+			var _setto2 = "";
+			var _switch2 = "";
+
+			if(typeof($('.dynamic-header-0').attr("data2-attr")) != "undefined"){
+				_current2 = $('.dynamic-header-0').attr("data2-attr");
+				_setto2 = $('.dynamic-header-0').attr("data2-setto");
+				_switch2 = ""; //$('.dynamic-header-0').attr("data-attr");
+			}
+
+			$('.dynamic-header').each(function(i,item){
+				//console.log(item);
+				
+				if($(item).position().top>0){
+					if($(window).scrollTop()>$(item).position().top){
+						//console.log($(item).position().top + " : " + $(item).attr("data-attr"));
+						//console.log("Switch: " + $(item).attr("data-attr"));
+						_switch = $(item).attr("data-attr");
+						if(typeof($(item).attr("data2-attr")) != "undefined"){
+							_switch2 = $(item).attr("data2-attr");
+						}
+					}
+				}
+			});
+			
+			if(_switch != "" && _switch != _setto){
+				//console.log("Switch: " + _switch);
+				$('.dynamic-header-0').attr("data-setto",_switch);
+				$('.dynamic-header-0').find(".unit-label").html(_switch);
+			}
+
+			if(_switch2 != "" && _switch2 != _setto2){
+				//console.log("Switch: " + _switch);
+				$('.dynamic-header-0').attr("data2-setto",_switch2);
+				$('.dynamic-header-0').find(".nav-label").html(_switch2);
+			}
+
+
+			/*
+			console.log("ps: " + $(window).scrollTop());
+
+			if($(window).scrollTop() > $('.dynamic-header')
+			*/
+		}
+	});
+
+
+	$(window).resize(function(){
+		__d_accept();
+	});
+
+	function __d_accept(){
+		if(typeof($('.modal__disclaimer') != "undefined")){
+			if($('.modal__disclaimer').find('.modal-body').scrollTop() + $('.modal__disclaimer').find('.modal-body').innerHeight() >= $('.modal__disclaimer').find('.modal-body').get(0).scrollHeight){
+				//this.get(0).scrollHeight > this.height();
+				//$('.modal__disclaimer-btn--accept').removeAttr("disabled");
+				//$('#ack_disclaimer').removeAttr("disabled");
+				//$('.ack_disclaimer_label').removeClass("member-reg__checkbox__disabled");
+			}
+		}
+	}
+
+
+	$(function(){
+		$('.fund-login-form').submit(function(e){
+			e.preventDefault();
+			//console.log("Pass");
+			jsonFundLogin();
+
+		});
+
+		__d_accept();
+	});
+
+
+	function jsonFundLogin(){
+		$.ajaxSetup ({ 
+			cache: false,
+			async: false
+		}); 
+		
+		$.post('ajax.php', {
+			action: "fund-login",
+			fund_pwd: $('#fund_pwd').val(),
+			lang:'eng'
+			}, function(data) {
+				var json = $.parseJSON(data);
+
+				if(json.msg != ""){
+					alert(json.msg);
+				}
+
+				if(json.redirect != ""){
+					window.location.href = json.redirect;
+				}
+				//console.log(json);
+		});
+	}
+</script>
+
+<!-- Start of HubSpot Embed Code -->
+
+  <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/5680986.js"></script>
+
+<!-- End of HubSpot Embed Code --></body>
+</html>

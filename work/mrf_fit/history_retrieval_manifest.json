@@ -1,0 +1,1115 @@
+{
+  "fetched_at_utc": "2026-11-09T08:33:40.958972+00:00",
+  "records": [
+    {
+      "sec_id": "F00001R5VL",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001R5VL/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001MIEZ",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001MIEZ/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WSE",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WSE/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000015ISE",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000015ISE/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001R5VK",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001R5VK/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001TIKK",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001TIKK/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001TIKR",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001TIKR/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001TIKP",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001TIKP/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001TIKO",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001TIKO/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001TIKM",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001TIKM/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001TIKQ",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001TIKQ/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000125UB",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000125UB/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00002JJE0",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00002JJE0/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000125UA",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000125UA/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000125U9",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000125U9/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000125UE",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000125UE/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000125UD",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000125UD/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000026E19",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000026E19/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000125UC",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000125UC/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001NPED",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001NPED/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001NPEC",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001NPEC/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001NPEE",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001NPEE/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000ZCSJ",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000ZCSJ/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000WR74",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000WR74/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000WR72",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000WR72/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000WR73",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000WR73/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000WR75",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000WR75/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001NPF1",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001NPF1/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000186X9",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000186X9/sizes",
+      "retrieval_mode": "same_day_prior_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001NPF0",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001NPF0/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000026E1A",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000026E1A/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000186XB",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000186XB/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000013F3B",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000013F3B/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000013F3A",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000013F3A/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000013F39",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000013F39/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000186XA",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000186XA/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000013F3D",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000013F3D/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000013F3E",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000013F3E/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000013F3C",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000013F3C/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000026E1B",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000026E1B/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001MFTR",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001MFTR/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001MFTQ",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001MFTQ/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014JRY",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014JRY/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014JRX",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014JRX/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014JRZ",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014JRZ/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000288VG",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000288VG/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000288VA",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000288VA/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000288VH",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000288VH/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000288VF",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000288VF/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000156J2",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000156J2/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000156J0",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000156J0/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000015CDG",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000015CDG/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WN7",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WN7/sizes",
+      "retrieval_mode": "same_day_prior_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WMX",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WMX/sizes",
+      "retrieval_mode": "same_day_prior_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000156J3",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000156J3/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000156J1",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000156J1/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WN3",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WN3/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WN2",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WN2/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WN1",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WN1/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WN0",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WN0/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WN5",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WN5/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WN4",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WN4/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WN6",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WN6/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WMY",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WMY/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WMZ",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WMZ/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CRM6",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CRM6/sizes",
+      "retrieval_mode": "same_day_prior_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CRM9",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CRM9/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CRM7",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CRM7/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000013MSK",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000013MSK/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001MFTU",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001MFTU/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000WC1S",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000WC1S/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00002KFL5",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00002KFL5/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000015CDH",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000015CDH/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00002KFL6",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00002KFL6/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00002KFL4",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00002KFL4/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00002KFL3",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00002KFL3/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014XB8",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014XB8/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014XB9",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014XB9/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CNML",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CNML/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014XB7",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014XB7/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CNMO",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CNMO/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CNMK",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CNMK/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CNMJ",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CNMJ/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CNMM",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CNMM/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CNMN",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CNMN/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001NPF2",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001NPF2/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000WYPG",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000WYPG/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000XG23",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000XG23/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001N8YS",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001N8YS/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000WYPF",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000WYPF/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WNH",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WNH/sizes",
+      "retrieval_mode": "same_day_prior_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WNI",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WNI/sizes",
+      "retrieval_mode": "same_day_prior_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001N8YT",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001N8YT/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WND",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WND/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WNB",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WNB/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WNC",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WNC/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WNF",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WNF/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WNA",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WNA/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WNE",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WNE/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WNG",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WNG/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WN9",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WN9/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014WN8",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014WN8/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CKG1",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CKG1/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001LWDH",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001LWDH/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001T8JH",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001T8JH/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CQ0Z",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CQ0Z/sizes",
+      "retrieval_mode": "same_day_prior_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CQ0V",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CQ0V/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CQ10",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CQ10/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000WS9W",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000WS9W/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001MFGI",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001MFGI/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CWQS",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CWQS/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014VM0",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014VM0/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000144BM",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000144BM/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000144BJ",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000144BJ/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000144BO",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000144BO/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000144BL",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000144BL/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000144BI",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000144BI/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000014VM1",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000014VM1/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000144BN",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000144BN/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000144BK",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000144BK/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001QTC7",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001QTC7/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001QTC5",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001QTC5/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001QTC6",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001QTC6/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001QTCA",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001QTCA/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001QTC8",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001QTC8/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CKG2",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CKG2/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001QTC9",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001QTC9/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001RFX1",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001RFX1/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001O6LS",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001O6LS/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001SKRI",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001SKRI/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001SKRH",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001SKRH/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001SKRJ",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001SKRJ/sizes",
+      "retrieval_mode": "same_day_prior_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001O6LT",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001O6LT/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001SZG7",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001SZG7/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001SKRK",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001SKRK/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001SZG8",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001SZG8/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001PCBG",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001PCBG/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001PCBF",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001PCBF/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000002BUB",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000002BUB/sizes",
+      "retrieval_mode": "same_day_prior_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000TJIW",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000TJIW/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000ML4I",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000ML4I/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000ZZPK",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000ZZPK/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000011G0E",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000011G0E/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001Q87X",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001Q87X/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000015COV",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000015COV/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000015COU",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000015COU/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001AD2C",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001AD2C/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001Q87Y",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001Q87Y/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001AD2D",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001AD2D/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001AD2E",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001AD2E/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001A1ZY",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001A1ZY/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001A1ZZ",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001A1ZZ/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001A1ZW",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001A1ZW/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001AD2B",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001AD2B/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001SKRF",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001SKRF/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001SKRD",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001SKRD/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001SKRG",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001SKRG/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001SKRE",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001SKRE/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00002KKYJ",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00002KKYJ/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001QBVM",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001QBVM/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001QBVL",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001QBVL/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000011SIZ",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000011SIZ/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000011SIY",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000011SIY/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00002K40W",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00002K40W/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CIBO",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CIBO/sizes",
+      "retrieval_mode": "same_day_prior_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0HKG05BXX",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0HKG05BXX/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000WRNB",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000WRNB/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000Z60Q",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000Z60Q/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000QDL7",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000QDL7/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001D4FK",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001D4FK/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000010ZVT",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000010ZVT/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000Z60O",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000Z60O/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000Z60P",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000Z60P/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000010ZVS",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000010ZVS/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F000010ZVR",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F000010ZVR/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000UEIM",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000UEIM/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000ZWDB",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000ZWDB/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000ZWDC",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000ZWDC/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000152XW",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000152XW/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000152XU",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000152XU/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000152XX",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000152XX/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F0000152XV",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F0000152XV/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001CWQT",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001CWQT/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00001ML2J",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00001ML2J/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    },
+    {
+      "sec_id": "F00000WOUA",
+      "source_url": "https://www.morningstar.cn/cn-api/v2/funds/F00000WOUA/sizes",
+      "retrieval_mode": "fresh_query",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+===PAGE 34===
+ VALUE PARTNERS FUND SERIES
+  (A Hong Kong umbrella unit trust)
+
+ STATEMENT OF FINANCIAL POSITION
+ ASAT31DECEMBER2025
+
+                                                Value Partners China            Value Partners
+                                                 A-Share Select Fund           Asian Income Fund
+                                                   2025          2024          2025          2024
+                              Note       CNH      CNH       USD       USD
+
+  Assets
+  Current assets
+  Financial assets at fair value through
+      profit or loss                      4(d)     255,743,498     216,270,379     467,310,283     228,742,391
+  Amounts receivable on sales of
+     investments                                             –               –        805,235               –
+  Amounts receivable on issue of units                         –           101       6,954,809        467,094
+  Dividends, interest and other
+     receivables                           7(f)              3             3        230,488         63,266
+  Margin deposits                         7(f)                –               –               –       2,819,955
+  Cash and cash equivalents               7(f)        5,716,921       1,048,522      28,296,028       1,317,869
+
+  Total assets                                    261,460,422     217,319,005     503,596,843     233,410,575
+
+   Liabilities
+  Current liabilities
+  Financial liabilities at fair value
+     through profit or loss               4(d)        1,011,459         18,463         38,687        225,142
+  Amounts payable on purchase of
+     investments                                             –               –       3,427,800               –
+  Amounts payable on redemption of
+     units                                           935,074               –       6,060,808       2,102,714
+  Management fees payable             7(a)         342,984        286,103        655,518        307,999
+  Distribution payable             10                –               –       1,688,852        985,200
+  Accruals and other payables             7(c),7(f)       609,024        636,860        193,324         68,134
+
+   Liabilities (excluding net assets
+     attributable to unitholders)                     2,898,541        941,426      12,064,989       3,689,189
+
+  Net assets attributable to
+     unitholders             6       258,561,881     216,377,579     491,531,854     229,721,386
+
+
+
+
+
+    ANNUAL REPORT 2025
+         For the year ended 31 December 202532

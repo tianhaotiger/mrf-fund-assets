@@ -1,0 +1,79 @@
+[
+  {
+    "name": "jpm_ut_2023",
+    "url": "https://www.twfhclife.com.tw/wp-content/uploads/摩根東協基金-財務報告書.pdf",
+    "http_status": 200
+  },
+  {
+    "name": "jpm_ut_2022",
+    "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/emea/lu/en/regulatory/annual-report/jpmf-unit-trust-range-annual-report-ce-en.pdf",
+    "http_status": 200,
+    "pages": 913,
+    "bytes": 8364216,
+    "source_pdf": "work/mrf_history_20261110/sources/jpm/jpm_ut_2022.pdf",
+    "head": "\nThese reports do not constitute an offer of units in any funds forming the subject matter of this document. \nSubscriptions are only valid if made on the basis of the current explanatory memoranda (or equivalent), \nsupplemented by the most recent financial reports, if available. \nNotice to U.K. residents: This document is only directed to persons believed by JPMorgan Asset \nManagement (U.K.) Limited to be investment professionals as defined in Article 19 of the Financial Services \nand Markets Act 2000 (Financial Promotion) Order 2005, high net worth companies, unincorporated \nassociations and other persons as defined in Article 49 of that Order and to others to whom it can lawfully be \ndistributed or given, inside the United Kingdom, without approval by an authorised person. Persons who do \nnot have professional experience in matters relating to investments should not rely on it and any other person \nshould not act on such information. \nThis document is issued in the U.K. by JPMorgan Asset Management (U.K.) Limited and has been approved \nsolely for the purposes of section 21(2)(b) of the Financial Services and Markets Act 2000 by JPMorgan \nAsset Management (U.K.) Limited which is a"
+  },
+  {
+    "name": "jpm_sar_2024",
+    "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/zh/regulatory/semi-annual-report/sfin_jfsarhkf.pdf",
+    "http_status": 200,
+    "pages": 17,
+    "bytes": 1068972,
+    "source_pdf": "work/mrf_history_20261110/sources/jpm/jpm_sar_2024.pdf",
+    "head": "Unaudited Semi-Annual Report – 31 December 2025\nJPMorgan \nSAR Hong Kong Fund\n\nJPMorgan SAR Hong Kong Fund \nSemi-annual report for the \n period ended 31 December 2025 \n \nContents \nPage \n \n \nStatement of Financial Position \n1 \n \n \nStatement of Comprehensive Income \n2 \n \n \nStatement of Changes in Net Assets Attributable to Holders of Redeemable Units \n3 \n \n \nStatement of Cash Flows \n4 \n \n \nNotes to the Financial Statements \n5 - 9 \n \n \nInvestment Portfolio \n10 -11 \n \n \nStatement of Movements in Portfolio Holdings \n12 \n \n \nDetails of Financial Derivative Instruments \n13 - 14 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nThis report does not constitute an offer of any units in the fund forming the subject matter of this \ndocument (the “Fund”). Subscriptions are only valid if made on the basis of the current explanatory \nmemorandum (or equivalent), supplemented by the most recent financial report. \n"
+  },
+  {
+    "name": "pictet_2023",
+    "url": "https://pdf.dfcfw.com/pdf/H2_AN202401311619774875_1.pdf",
+    "http_status": 200,
+    "pages": 139,
+    "bytes": 2414144,
+    "source_pdf": "work/mrf_history_20261110/sources/jpm/pictet_2023.pdf",
+    "head": " \n \n \n \nwww.assetmanagement.pictet \n \n \n \n \n百达香港 \n \n \n年度报告  \n \n瑞士百达策略收益 \n截至2023 年9 月30 日止年度 \n \n \n瑞士百达亚洲债券收益 \n截至2023 年9 月30 日止年度 \n \n百达香港之子基金 \n \n \n\n瑞士百达策略收益 \n瑞士百达亚洲债券收益 \n(百达香港之子基金) \n \n \n \n年度报告 \n截至2023 年9 月30 日止年度 \n \n \n目录 \n \n页码 \n管理及行政 \n1 \n管理人报告 \n2 \n受托人对份额持有人的报告 \n7 \n管理人及受托人的责任声明 \n8 \n独立核数师报告 \n9 \n财务状况表 \n13 \n综合收益表 \n15 \n归属于份额持有人的净资产变动表 \n17 \n现金流量表 \n22 \n财务报表附注 \n25 \n投资组合(未经审计) \n109 \n投资组合持有变动表(未经审计) \n125 \n衍生金融工具详情(未经审计)  \n129 \n衍生金融工具风险承担详情(未经审计) \n130 \n业绩记录(未经审计) \n132 \n \n \n"
+  },
+  {
+    "name": "hsbc_ift_high2023",
+    "url": "https://pdf.dfcfw.com/pdf/H2_AN202311301613036268_1.pdf",
+    "http_status": 200,
+    "pages": 145,
+    "bytes": 2891986,
+    "source_pdf": "work/mrf_history_20261110/sources/jpm/hsbc_ift_high2023.pdf",
+    "head": "年度报告\n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n汇丰亚洲高收益债券基金 \n \n \n \n2023 年7 月31 日 \n"
+  },
+  {
+    "name": "hsbc_cit_high2023",
+    "url": "https://pdf.dfcfw.com/pdf/H2_AN202311301613036153_1.pdf",
+    "http_status": 200,
+    "pages": 53,
+    "bytes": 1385893,
+    "source_pdf": "work/mrf_history_20261110/sources/jpm/hsbc_cit_high2023.pdf",
+    "head": " \n \n \n 2023\n年中期报告 \n汇丰集合投资信托－ \n汇丰亚洲高入息债券基金 \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n中期报告 \n截至2023 年9 月30 日止期间 \n汇丰集合投资信托－ \n汇丰亚洲高入息债券基金 \n"
+  },
+  {
+    "name": "hsbc_cit_2023_cninfo",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-11-30/1218487650.PDF",
+    "http_status": 200,
+    "pages": 53,
+    "bytes": 1385893,
+    "source_pdf": "work/mrf_history_20261110/sources/jpm/hsbc_cit_2023_cninfo.pdf",
+    "head": " \n \n \n 2023\n年中期报告 \n汇丰集合投资信托－ \n汇丰亚洲高入息债券基金 \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n中期报告 \n截至2023 年9 月30 日止期间 \n汇丰集合投资信托－ \n汇丰亚洲高入息债券基金 \n"
+  },
+  {
+    "name": "hsbc_cit_2024_a",
+    "url": "https://dataclouds.cninfo.com.cn/sjother2/fund/2025/20250923/b8942fa08eb44dfd909ff2a0aba065c6.pdf",
+    "http_status": 200,
+    "pages": 41,
+    "bytes": 1227953,
+    "source_pdf": "work/mrf_history_20261110/sources/jpm/hsbc_cit_2024_a.pdf",
+    "head": " \n \n \n \n年中期报告 \n汇丰集合投资信托－ \n汇丰亚洲多元资产高入息基金 \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n中期报告 \n截至2024 年9 月30 日止期间 \n汇丰亚洲多元资产高入息基金 \n"
+  },
+  {
+    "name": "hsbc_cit_2024_b",
+    "url": "https://dataclouds.cninfo.com.cn/sjother2/fund/2025/20250923/91e04b7d596045aeba51ea0acbe72706.pdf",
+    "http_status": 200,
+    "pages": 41,
+    "bytes": 1227953,
+    "source_pdf": "work/mrf_history_20261110/sources/jpm/hsbc_cit_2024_b.pdf",
+    "head": " \n \n \n \n年中期报告 \n汇丰集合投资信托－ \n汇丰亚洲多元资产高入息基金 \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n中期报告 \n截至2024 年9 月30 日止期间 \n汇丰亚洲多元资产高入息基金 \n"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "key": "chinaamc_page",
+  "url": "https://www.chinaamc.com.hk/",
+  "final_url": "https://www.chinaamc.com.hk/",
+  "status": 200,
+  "links": [],
+  "scripts": [
+    "https://www.chinaamc.com.hk/js/chunk-vendors.caff84af.js",
+    "https://www.chinaamc.com.hk/js/app.ba7a4fbb.js"
+  ]
+}

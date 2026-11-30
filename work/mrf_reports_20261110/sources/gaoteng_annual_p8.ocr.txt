@@ -1,0 +1,80 @@
+0.0816	0.0985	GAOTENG ASIAN INCOME FUND
+0.0972	0.0985	(A sub-fund of GaoTeng WeFund)
+0.1365	0.0985	STATEMENT OF PROFIT OR LOSS AND OTHER COMPREHENSIVE INCOME
+0.1647	0.0964	Year ended 31 December 2025
+0.2077	0.5199	Notes
+0.2641	0.0964	Interest income from debt securities
+0.2782	0.0985	Bank interest income
+0.2934	0.0984	Net foreign currency (losses)/gains
+0.3064	0.0985	Net gains on financial assets at fair value through
+0.3205	0.1090	profit or loss
+0.3341	0.0983	Other income
+0.3472	0.0964	Total income
+0.3746	0.0985	EXPENSES
+0.3895	0.0964	Management fee
+0.4028	0.0963	Trustee fee
+0.4169	0.0964	Transaction handling fees
+0.4295	0.0964	Custodian fee
+0.4441	0.0941	Administration fee
+0.4570	0.0943	Auditor's remuneration
+0.4718	0.0943	Legal and professional fees
+0.4852	0.0962	Transaction costs
+0.4989	0.0960	Other expenses
+0.5119	0.0964	Expenses reimbursement
+0.5270	0.0942	Total expenses
+0.5541	0.0941	Operating profit
+0.5801	0.0943	FINANCE COSTS
+0.5950	0.0943	Distributions to unitholders
+0.6224	0.0943	Profit before tax
+0.6513	0.0943	Withholding tax
+0.6780	0.0922	Increase in net assets attributable to unitholders for
+0.6921	0.1069	the year
+0.3123	0.5367	6
+0.4006	0.5346	4
+0.4436	0.5346	4
+0.2077	0.6918	2025
+0.2211	0.6939	USD
+0.2634	0.6478	29,113,428
+0.2760	0.6792	24,450
+0.2917	0.6620	(973,475łął
+0.3116	0.6498	26,511,349
+0.3338	0.6688	691,586
+0.3476	0.6477	55,367,338
+0.3887	0.6477	(4,876,536)
+0.4013	0.6624	(527,853)
+0.4162	0.6624	(SEELEL)
+0.4295	0.6625	(110,547)
+0.4436	0.6646	(180,488)
+0.4570	0.6706	(29,250)
+0.4703	0.6708	(11,902łą
+0.4852	0.6791	(3,716)
+0.4978	0.6709	(47,482)
+0.5104	0.7086	71
+0.5256	0.6455	(5,979,148)
+0.5527	0.6434	49,388,190
+0.5942	0.6603	(912,147)
+0.6484	0.5346	5
+0.6921	0.6414	48,476,043
+0.9258	0.0881	The accompanying notes are an integral part of these financial statements.
+0.9402	0.4716	-6 -
+0.2077	0.8573	2024
+0.2218	0.8616	USD
+0.2641	0.8195	2,644,04ęšę
+0.2767	0.8532	3,607
+0.2915	0.8449	56,893
+0.3123	0.8428	707,621
+0.3331	0.8490	26,759
+0.3479	0.8194	3,438,928
+0.3895	0.8280	(346,823)
+0.4028	0.8363	(40,365)
+0.4169	0.8279	(115,950)
+0.4303	0.8362	(10,132)
+0.4436	0.8364	(79,846)
+0.4577	0.8365	(27,300)
+0.4711	0.8449	(7,899)
+0.4852	0.8593	(158)
+0.5119	0.8426	CEGOL
+0.5260	0.8260	(220'299)
+0.5534	0.8174	2,771,851
+0.6217	0.8155	OOZ'8EZ'Z
+0.6921	0.8154	2,238,200

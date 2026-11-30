@@ -1,0 +1,18 @@
+{
+  "code": "0",
+  "msg": "ok",
+  "resultData": {
+    "msg": "success",
+    "code": "10000",
+    "fileList": [
+      {
+        "annexUrl": "https://alioss-001325-zgzn.oss-cn-shenzhen.aliyuncs.com/ampc/2026-08-31/N20180000063011/20260831151817121_6463.pdf",
+        "code": "4b64edaa-cedb-e02d-a305-aa8c086677aa",
+        "annexName": "南方东英精选美元债券基金 - 2026年半年度报告（截至2026年6月30日）.pdf",
+        "id": 145814,
+        "fileType": "AT0001"
+      }
+    ],
+    "errorMsg": ""
+  }
+}

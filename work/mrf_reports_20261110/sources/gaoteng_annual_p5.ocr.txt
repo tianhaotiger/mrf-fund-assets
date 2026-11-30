@@ -1,0 +1,42 @@
+0.0743	0.1122	EY**
+0.0653	0.2893	Ernst & Young
+0.0757	0.2872	27/F, One Taikoo Place
+0.0868	0.2872	979 King's Road
+0.0972	0.2893	Quarry Bay, Hong Kong
+0.0660	0.6017	Tel T18: +852 2846 9888
+0.0764	0.5975	Fax 11: +852 2868 4432
+0.0898	0.5996	ey.com
+0.1484	0.0985	Independent auditor's report
+0.1627	0.0984	To the unitholders of GaoTeng Asian Income Fund
+0.1782	0.0942	(A sub-fund of GaoTeng WeFund, an open-ended unit trust established as an umbrella fund under the laws of
+0.1907	0.1170	Hong Kong)
+0.2309	0.0963	Report on the audit of the financial statements
+0.2736	0.0943	We have audited the financial statements of GaoTeng Asian Income Fund (a sub-fund of GaoTeng WeFund
+0.2879	0.0942	(the "Trust") and referred to as the "Sub-Fund") set out on pages 6 to 51, which comprise the statement of
+0.3017	0.0921	financial position as at 31 December 2025, and the statement of profit or loss and other comprehensive income,
+0.3146	0.0921	the statement of changes in net assets attributable to unitholders and the statement of cash flows for the year
+0.3300	0.0921	then ended, and notes to the financial statements, including a summary of material accounting policy
+0.3694	0.0921	In our opinion, the financial statements give a true and fair view of the financial position of the Sub-Fund as at
+0.3829	0.0942	31 December 2025, and of its financial performance and cash flows for the year then ended in accordance
+0.3967	0.0922	with HKFRS Accounting Standards as issued by the Hong Kong Institute of Certified Public Accountants
+0.4088	0.0901	("HKICPAI).
+0.4355	0.0922	Basis for opinion
+0.4517	0.0922	We conducted our audit in accordance with Hong Kong Standards on Auditing ('HKSAs") issued by the
+0.4646	0.0921	HKICPA. Our responsibilities under those standards are further described in the Auditor's responsibilities for
+0.4787	0.0922	the audit of the financial statements section of our report. We are independent of the Sub-Fund in accordance
+0.4910	0.0901	with the HKICPA's Code of Ethics for Professional Accountants (the "Code"), and we have fulfilled our other
+0.5052	0.0901	ethical responsibilities in accordance with the Code. We believe that the audit evidence we have obtained is
+0.5184	0.0901	sufficient and appropriate to provide a basis for our opinion.
+0.5450	0.0921	Other information included in the Annual Report
+0.5605	0.0900	The Manager of the Sub-Fund is responsible for the other information, except the Trustee's Report, which the
+0.5727	0.0900	Trustee is responsible to issue. The other information comprises the information included in the Annual Report,
+0.5867	0.0901	other than the financial statements and our auditor's report thereon.
+0.6142	0.0900	Our opinion on the financial statements does not cover the other information and we do not express any form
+0.6266	0.0879	of assurance conclusion thereon.
+0.6556	0.0880	In connection with our audit of the financial statements, our responsibility is to read the other information and
+0.6699	0.0860	in doing so, consider whether the other information is materially inconsistent with the financial statements or
+0.6846	0.0858	our knowledge obtained in the audit or otherwise appears to be materially misstated. If, based on the work we
+0.6971	0.0879	have performed, we conclude that there is a material misstatement of this other information, we are required
+0.7107	0.0860	to report that tact. We have nothing to report in this regard.
+0.9392	0.4675	- 3 -
+0.9745	0.0984	A member firm of Ernst & Young Global Limited

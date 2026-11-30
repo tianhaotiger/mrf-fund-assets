@@ -1,0 +1,18 @@
+{
+  "metric_name": "香港基金内地发行销售累计净汇出金额",
+  "direction": "北上互认基金。内地投资者资金从内地汇至香港为汇出，从香港汇回内地为汇入。",
+  "identity": "累计净汇出金额 = 累计汇出金额 - 累计汇入金额。使用原表公布净额，不以另行计算覆盖0.01万元舍入差异。",
+  "raw_unit": "万元人民币",
+  "output_unit": "人民币亿元",
+  "conversion": "原表万元人民币 / 10000",
+  "not_asset_valuation": "该表为跨境资金收付累计净额。基金净资产同时受投资损益、汇率、分红及跨境收付时点等影响，因此拟合时只能作为用户指定的规模代理目标，不能据此确认内地持有净资产或真实份额归属。",
+  "capital_and_income": "操作指引第十一条明确通过募集专户汇出或汇入申购及赎回资金。公开统计表未单列本金、收益或分红，不能进一步断言其仅为本金，亦不能量化收益影响。附2列明募集专户可从基金香港相关账户收款或向该账户划款，并含利息、税费等账户范围。",
+  "source_page": "https://www.safe.gov.cn/safe/2018/0424/8884.html",
+  "source_pdf": "https://www.safe.gov.cn/safe/file/file/20261106/b3074d026ed04701975a5cc7a8562d33.pdf",
+  "page_publication_date": "2026-10-30",
+  "observed_date": "2026-11-09",
+  "guideline_page": "https://www.safe.gov.cn/safe/2015/1109/21969.html",
+  "guideline_document": "https://www.safe.gov.cn/safe/file/file/20170726/ad03063cf4fe4b55bff3817e8d28d9aa.doc",
+  "statistical_system": "https://www.stats.gov.cn/fw/bmdcxmsp/bmzd/202404/t20240423_1948663.html",
+  "policy_2025": "https://www.safe.gov.cn/safe/2025/0110/25637.html"
+}

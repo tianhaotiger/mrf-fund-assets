@@ -1,0 +1,3020 @@
+===PDF PAGE 1===
+E FUND (HK) SELECT BOND FUND
+(A sub-fund of E Fund Selection Investment Series, an open-ended unit
+  trust established as an umbrella fund under the laws of Hong Kong)
+
+SEMI-ANNUAL REPORT (UNAUDITED)
+For the six months ended 30 June 2020
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+===PDF PAGE 2===
+                                                                 Semi-Annual Report (Unaudited)
+
+                                                            For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+CONTENTS
+
+                                                                                  Pages
+
+
+
+ADMINISTRATION AND MANAGEMENT                                                     1
+
+
+
+REPORT OF THE MANAGER TO THE UNITHOLDERS                                          2 – 3
+
+
+
+STATEMENT OF FINANCIAL POSITION (UNAUDITED)                                       4
+
+
+
+STATEMENT OF PROFIT AND LOSS AND OTHER COMPREHENSIVE                              5
+INCOME (UNAUDITED)
+
+
+STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO                                6
+UNITHOLDERS (UNAUDITED)
+
+
+STATEMENT OF CASH FLOWS (UNAUDITED)                                               7
+
+
+
+NOTES TO THE FINANCIAL REPORTS (UNAUDITED)                                        8-9
+
+
+
+INVESTMENT PORTFOLIO (UNAUDITED)                                                  10-26
+
+
+
+HOLDING OF COLLATERAL (UNAUDITED)                                                 27-28
+
+
+
+STATEMENT OF MOVEMENTS IN PORTFOLIO HOLDINGS (UNAUDITED)                          29-44
+
+
+
+
+
+
+
+
+
+
+
+
+===PDF PAGE 3===
+                                                                               Semi-Annual Report (Unaudited)
+
+                                                                        For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+
+ADMINISTRATION AND MANAGEMENT
+
+MANAGER AND RQFII HOLDER                                   TRUSTEE
+E Fund Management (Hong Kong) Co., Limited                 ICBC (Asia) Trustee Company Limited
+Suites 3501-02, 35/F                                       33/F, ICBC Tower
+Two International Finance Centre                           3 Garden Road
+8 Finance Street                                           Central, Hong Kong
+Central, Hong Kong
+
+DIRECTORS OF THE MANAGER                                   CUSTODIAN
+LIU Xiaoyan                                                Industrial and Commercial Bank of China
+MA Jun                                                                      (Asia) Limited
+HUANG Gaohui                                               33/F, ICBC Tower
+CHEN Rong                                                  3 Garden Road
+CHEN Liyuan                                                Central, Hong Kong
+
+RQFII CUSTODIAN                                            REGISTRAR AND TRANSFER AGENT
+China Construction Bank Corporation                        ICBC (Asia) Trustee Company Limited
+No. 25, Financial Street                                   33/F, ICBC Tower
+Xicheng District                                           3 Garden Road
+Beijing, China                                             Central, Hong Kong
+
+SOLICITORS TO THE MANAGER                                  AUDITORS
+Deacons                                                    Ernst & Young
+5/F, Alexandra House                                       22/F, CITIC Tower
+18 Chater Road                                             1 Tim Mei Avenue
+Central, Hong Kong                                         Central, Hong Kong
+
+
+
+
+
+
+                                                    - 1 -
+
+===PDF PAGE 4===
+                                                                                      Semi-Annual Report (Unaudited)
+
+                                                                               For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+REPORT OF THE MANAGER TO THE UNITHOLDERS
+
+Introduction
+
+E Fund (HK) Select Bond Fund (the “Sub-Fund”) is a Sub-Fund of E Fund Selection Investment Series.
+The inception day of the Sub-Fund was on 16 December 2016. The manager of E Fund (HK) Select
+Bond Fund is E Fund Management (Hong Kong) Co., Limited and the                     trustee is ICBC (Asia) Trustee
+Company Limited.
+
+Fund Performance
+
+Through global investment in portfolios composed of investment-grade debt securities denominated in
+Renminbi (CNH), US Dollar, Euro or HK Dollar, the Sub-Fund aims at generating stable income in
+addition to capital appreciation for the Sub-Fund, thus achieving long-term capital growth. As at 30 June
+2020, the Net Asset Value per unit of the E Fund (HK) Select Bond Fund for RMB Class I- Hedged
+(Distribution)  was  RMB121.86,  USD  Class  I  (Accumulation)  was  USD11.65  and  USD  Class  A
+(Accumulation) was USD11.16. The total size of the Sub-Fund was USD514 million.
+
+As of 30 June 2020, a summary of the performance of the Sub-Fund is given below.
+Cumulative Performance*
+                                 Since         YTD           1 Month          3 Months       6 Months        1 Year
+                                 launch
+RMB Class I - Hedged             21.86%        2.80%         1.26%            6.71%          2.80%           5.98%
+(Distribution)
+USD Class I                      16.50%        3.01%         1.75%            7.18%          3.01%           6.59%
+(Accumulation)
+USD Class A                      11.60%        2.86%         1.73%            7.00%          2.86%           6.08%
+(Accumulation)
+
+
+Source: Bloomberg
+
+* NAV-to-NAV return, total return with dividend (if any) reinvested
+Note:
+Past performance information is not indicative of future performance. Investors may not get back the full
+amount invested.
+The computation basis of the performance is based on the calendar year/period end, NAV-To-NAV, with
+dividend reinvested.
+These figures show by how much the Sub-Fund /Class A and Class I increased or decreased in value
+during the calendar year/period being shown.
+
+                                                         - 2 -
+
+===PDF PAGE 5===
+                                                                                       Semi-Annual Report (Unaudited)
+
+                                                                                For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+Fund Performance (continued)
+
+Performance  data  has  been  calculated  in  RMB/USD,  including  ongoing  charges  and  excluding
+subscription fee and redemption fee you might have to pay.
+Where no past performance is shown there was insufficient data available in that year/period to provide
+performance.
+Share class launch date: RMB Class I           - Hedged (Dis): 2016, USD Class I (Acc): 2016, USD Class A
+(acc): 2018
+
+This report is exempted from pre-vetting and authorisation by the Securities and Futures Commission of
+Hong Kong (“SFC”) and has not been reviewed by the SFC. SFC authorisation is not a recommendation
+or  endorsement  of  a  scheme  nor  does  it  guarantee  the  commercial  merits  of  a  scheme  or  its
+performance.
+
+As of 30 June 2020, the top 5 holdings of the Sub-Fund are as below.
+
+The top 5 Bond holdings are as below.
+
+Top 5 Holdings (% of Total NAV)
+
+Coastal Emerald Ltd V4.3% PERP                                                               1.85%
+
+Chinalco Capital Holdings Ltd V4.1% PERP                                                     1.72%
+
+Zhuzhou City Construction Development Group Co Ltd 5.7% 24052022                             1.51%
+HUARONG FINANCE 2017 COMPANY LIMITED 4.5% 29122049                                           1.48%
+
+FRANSHION BRILLIANT LTD 4.00% 03012023                                                       1.45%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                          - 3 -
+
+===PDF PAGE 6===
+                                                                                  Semi-Annual Report (Unaudited)
+
+                                                                           For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT OF FINANCIAL POSITION (UNAUDITED)
+30 June 2020
+                                                                               (Unaudited)              (Audited)
+                                                                                   30 June         31 December
+                                                                                       2020                  2019
+                                                                                       USD                   USD
+Assets
+Financial assets at fair value through profit or loss                         993,655,561           682,840,252
+Amounts due from brokers                                                         4,442,000             1,252,000
+Interest receivable on financial assets at fair value through                    7,955,470             6,600,927
+  profit or loss
+Margin deposits                                                                  9,093,458             4,815,173
+Cash at bank                                                                    22,910,287           14,413,657
+
+Total assets                                                                1,038,056,776           709,922,009
+
+
+Liabilities
+
+Financial liabilities at fair value through profit or loss                    139,000,000            13,000,000
+Management fees payable                                                            355,640               288,994
+Trustee fees payable                                                               168,327               137,715
+Redemption payable                                                                       105           3,857,276
+Accounts payable under repurchase agreement                                    77,953,367            32,380,968
+Amounts due to brokers                                                             340,000                        -
+Other payables                                                                   3,349,876                 50,117
+
+Total liabilities                                                             221,167,315            49,715,070
+
+Net assets attributable to unitholders                                        816,889,461           660,206,939
+
+Number of units in issue
+- RMB Class I - Hedged (distribution)                                       11,542,589.17         10,950,344,62
+- USD Class I (accumulation)                                                53,026,649.33         41,874,914.95
+- USD Class A (accumulation)                                                       7,317.35            13,910.19
+
+NET ASSET VALUE PER UNIT
+- RMB Class I - Hedged (distribution)                                          RMB121.86             RMB118.58
+- USD Class I (accumulation)                                                     USD11.65              USD11.31
+- USD Class A (accumulation)                                                     USD11.16              USD10.84
+
+
+
+
+
+
+
+
+
+
+                                                      - 4 -
+
+===PDF PAGE 7===
+                                                                                  Semi-Annual Report (Unaudited)
+
+                                                                           For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT  OF  PROFIT  OR  LOSS  AND  OTHER  COMPREHENSIVE  INCOME
+(UNAUDITED)
+
+For the period ended 30 June 2020
+                                                                                30 June                30 June
+                                                                                  2020                   2019
+                                                                                    USD                   USD
+
+INCOME
+Interest  income  on    financial  assets  at  fair  value                 18,430,641             10,949,604
+  through profit or loss
+Interest income on bank deposits                                                53,656                 79,507
+Net gains on financial assets at fair value through profit                 11,161,138             18,105,973
+  or loss
+Foreign exchange differences                                               (1,052,277)                (67,263)
+Other income                                                                      1,535                  3,745
+                                                                           28,594,693             29,071,566
+EXPENSES
+Management fees                                                            (1,832,260)            (1,055,383)
+Trustee and custodian fees                                                    (468,527)              (266,653)
+Interest expenses                                                          (3,708,938)            (1,998,652)
+Administration fees                                                              (5,803)                (3,388)
+Auditor’s remuneration                                                         (16,623)               (14,058)
+Brokerage fees and other transaction costs                                     (84,105)               (42,791)
+Professional fees                                                                (3,600)                (3,600)
+Other expenses                                                                 (29,262)               (15,996)
+                                                                           (6,149,118)            (3,400,521)
+
+INCREASE  IN  NET  ASSETS  ATTRIBUTABLE  TO
+  UNITHOLDERS                                                              22,445,575             25,671,045
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                       - 5 -
+
+===PDF PAGE 8===
+                                                                                                      Semi-Annual Report (Unaudited)
+
+                                                                                             For the six months ended 30 June 2020
+
+
+ E FUND (HK) SELECT BOND FUND
+ (A Sub-Fund of E Fund Selection Investment Series)
+ STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS
+ (UNAUDITED)
+ For the period ended 30 June 2020
+
+                                                   RMB Class I –
+                                                            Hedge              USD Class I             USD Class A
+                                                     (distribution)         (accumulation)           (accumulation)                      Total
+                                                              USD                       USD                       USD                    USD
+At 1 January 2020                                    186,426,082               473,629,941                    150,916           660,206,939
+Subscription of units                                  10,001,957              184,300,000                   105,483            194,407,440
+Redemption of units                                                -           (60,000,000)                 (170,493)           (60,170,493)
+                                                     196,428,039               597,929,941                     85,906           794,443,886
+Increase in net assets attributable
+   to unitholders during the year                       2,589,534                19,860,242                    (4,201)           22,445,575
+
+At 30 June 2020                                      199,017,573               617,790,183                     81,705           816,889,461
+
+
+
+At 1 January 2020                                  10,950,343.62             41,874,914.92                 13,910.19
+Subscription of units                                  592,245.55            16,430,733.80                   9,745.26
+Redemption of units                                                -         (5,278,999.39)               (16,338.10)
+At 30 June 2020
+                                                   11,542,589.17             53,026,649.33                   7,317.35
+
+                                                   RMB Class I –
+                                                            Hedge               USD Class I             USD Class A
+                                                     (distribution)          (accumulation)           (accumulation)                     Total
+                                                               USD                       USD                      USD                    USD
+At 1 January 2019                                     169,065,968                97,787,138                     25,603          266,878,709
+Subscription of units                                               -           226,160,000                      3,904          226,163,904
+Redemption of units                                                 -            (5,000,000)                    (5,039)          (5,000,039)
+                                                      169,065,968               318,947,138                     24,468          488,037,574
+Increase in net assets attributable
+   to unitholders during the year                       9,854,952                15,814,598                      1,496           25,671,045
+
+At 30 June 2019                                      178,920,920               334,761,736                      25,964          513,708,619
+
+
+
+At 1 January 2019                                  10,693,046.32               9,528,169.22                   2,587.50
+Subscription of units                                               -        21,556,560.36                      371.30
+Redemption of units                                                 -          (483,091.78)                   (491.03)
+At 30 June 2019
+                                                   10,693,046.32             30,601,637.80                    2,467.77
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                     - 6 -
+
+===PDF PAGE 9===
+                                                                                           Semi-Annual Report (Unaudited)
+
+                                                                                    For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT OF CASH FLOWS (UNAUDITED)
+For the period ended 30 June 2020
+
+                                                                                                30 June                   30 June
+                                                                                                    2020                      2019
+                                                                                                    USD                       USD
+
+CASH FLOWS FROM OPERATING ACTIVITIES                                                        22,445,575                25,671,046
+Profit before tax
+Adjustments for:
+Interest income                                                                            (18,484,297)              (11,029,113)
+Interest expense                                                                              3,708,938                 1,998,652
+Working capital adjustments:
+Increase in financial assets at fair value through profit or loss                        (310,815,309)             (315,462,183)
+
+Increase in amounts due from         brokers                                                (3,190,000)               (5,484,523)
+Increase in margin deposits                                                                 (4,278,285)               (3,157,348)
+Other receivables                                                                          (12,327,760)                            -
+Increase in management fees payable                                                               66,646                    89,738
+Increase in trustee fees payable                                                                  30,612                    44,763
+Increase in    financial liabilities at fair value through profit or
+  loss                                                                                     183,900,159                83,191,831
+Decrease in formation costs payable                                                                      -                (29,029)
+Increase in amounts due to brokers                                                              340,000                 2,015,167
+Increase in other payables                                                                    3,299,759                     (9,848)
+                                                                                                                   (222,160,847)
+Cash flows generated from/(used in) operations                                           (135,303,962)
+
+Interest paid                                                                               (3,708,938)               (1,998,652)
+Interest received                                                                            17,129,754                 7,829,381
+
+                                                                                                                   (216,330,118)
+Net cash flows used in operating activities                                              (121,883,146)
+
+CASH FLOWS FROM FINANCING ACTIVITIES
+Proceeds from issuance of units                                                            194,407,440               226,163,904
+Payments from redemption of units                                                          (64,027,664)               (5,005,039)
+Net cash flows used in financing activities                                                130,379,776               221,158,865
+
+NET   INCREASE/(DECREASE)   IN   CASH   AND   CASH
+  EQUIVALENTS                                                                                 8,496,630                 4,828,747
+Cash and cash equivalents at beginning of the year                                           14,413,657                 6,413,546
+
+CASH AND CASH EQUIVALENTS AT YEAR END                                                       22,910,287                11,242,293
+
+
+ANALYSIS    OF    BALANCE    OF    CASH    AND    CASH
+  EQUIVALENTS
+
+Cash at banks                                                                               22,910,287                11,242,293
+
+
+
+
+
+
+                                                             - 7 -
+
+===PDF PAGE 10===
+                                                                                                 Semi-Annual Report (Unaudited)
+
+                                                                                         For the six months ended 30 June 2020
+
+
+       E FUND (HK) SELECT BOND FUND
+       (A Sub-Fund of E Fund Selection Investment Series)
+
+NOTES TO THE FINANCIAL REPORTS (UNAUDITED)
+1.     Summary of significant accounting policies
+
+
+       The principal accounting policies applied in the preparation of these financial statements are set out
+       below. These policies have been consistently applied to the period presented, unless otherwise stated.
+
+       (a)    Basis of preparation
+
+       These unaudited condensed interim financial statements for the six months                    ended 30 June 2020 have
+       been prepared in accordance with Hong Kong Accounting Standard 34, “Interim financial reporting”. The
+       unaudited condensed interim financial statements should be read in conjunction with the annual financial
+       statements for the year ended 31 December 2019, which have been prepared in accordance with Hong
+       Kong Financial Reporting Standards (“HKFRS”).
+
+       New and amended standards and interpretations issued but not yet effective
+
+       There are no new standards and amendments to existing standards that are issued, but not yet effective
+       that would be expected to have a significant impact on the Sub-Fund’s financial statements.
+
+
+
+2.     Net asset value per unit
+
+       A reconciliation of the net assets attributable to unitholders as reported in the statement of financial
+       position to the net assets attributable to unitholders determined for the purposes of processing unit
+       subscriptions and redemptions is provided below:
+
+
+                                                                                                 30 June         31 December
+                                                                                                     2020                   2019
+                                                                                                      USD                    USD
+
+       Published net assets attributable to unitholders               (calculated in
+         accordance with Sub-Fund’s Trust Deed)                                            816,885,766            660,202,018
+       Adjustment for establishment costs                                                            3,695                 4,921
+       Net asset attributable to unitholders (calculated in accordance
+         with financial statements)                                                        816,889,461            660,206,939
+
+       Note:
+       (a)The explanatory memorandum provides for the amortisation of preliminary expense over the first 5
+       years of operation of the Sub       -Fund, instead of those amounts being expensed as incurred during the
+       current period, as required under HKFRSs. The published n              et asset value per unit issued is calculated in
+       accordance with the explanatory memorandum of the Sub                  -Fund while the net asset value per unit as
+       reported  in  the  statement  of  financial  position  included  audit  adjustment  for  recognition  of  all
+       establishment costs incurred in profit or loss for the period ended 30 June 2020.
+
+                                                                   - 8 -
+
+===PDF PAGE 11===
+                                                                                           Semi-Annual Report (Unaudited)
+
+                                                                                    For the six months ended 30 June 2020
+
+
+      E FUND (HK) SELECT BOND FUND
+      (A Sub-Fund of E Fund Selection Investment Series)
+
+NOTES TO THE FINANCIAL REPORTS (UNAUDITED)
+
+2.    Net asset value per unit (Continued)
+
+                                                                                                           30 June 2020
+                                                                                  Unit price                    Published
+                                                                             (per financial                      unit price
+                                                                               statements)
+
+      RMB Class I – Hedged (distribution) units
+      Net assets attributable to unitholders per unit                          RMB121.86                      RMB121.86
+
+      USD Class I (accumulation) units
+      Net assets attributable to unitholders per unit                            USD11.65                       USD11.65
+
+      USD Class A (accumulation) units
+      Net assets attributable to unitholders per unit                            USD11.16                       USD11.16
+
+
+                                                                                                     31 December 2019
+                                                                                  Unit price                    Published
+                                                                             (per financial                      unit price
+                                                                               statements)
+
+      RMB Class I – Hedged (distribution) units
+      Net assets attributable to unitholders per unit                          RMB118.58                      RMB118.54
+
+      USD Class I (accumulation) units
+      Net assets attributable to unitholders per unit                            USD11.31                       USD11.31
+
+      USD Class A (accumulation) units
+      Net assets attributable to unitholders per unit                            USD10.84                       USD10.85
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                               - 9 -
+
+===PDF PAGE 12===
+                                                                                                Semi-Annual Report (Unaudited)
+
+                                                                                        For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED)
+30 June 2020
+
+                                                                                                         Accrued            % of Net
+                                                              Holdings/             Fair value            Interest         Assets on
+ Debt Securities                                        Nominal value                    USD                 USD          Fair Value
+ Andorra
+ Gohl Capital Ltd 4.25% 24012027                             4,780,000             4,825,123               88,596              0.59%
+
+ Australia
+ Australia & New Zealand Banking Group                       4,000,000             4,089,880               52,117              0.50%
+   Ltd V2.95% 22072030 REGS
+ Commonwealth Bank of Australia 3.61%                        5,000,000             5,336,900               54,651              0.65%
+   12092034 REGS
+ MQGAU 3.624 06/03/30 REGS                                   4,000,000             4,212,120               11,275              0.52%
+ National   Australia   Bank   Ltd   V3.933%                 5,000,000             5,443,950               81,391              0.67%
+   02082034 REGS
+ QBE   Insurance   Group   Ltd   V5.875%                     4,000,000             4,146,760               31,986              0.51%
+   PERP REGS
+ Westpac      Banking      Corp      V4.11%                  5,000,000             5,505,700               89,621              0.67%
+   24072034
+
+ British Virgin Islands
+ AVIC  INTL  FINANCE  INVEST  4.375%                         3,000,000             3,055,260               13,854              0.37%
+   23052021
+ BLUESTAR  FINANCE  HOLDINGS  LTD                            4,000,000             4,140,640               37,500              0.51%
+   6.25% 0711PERP
+ Beijing          Environment          Sanitation            1,400,000             1,418,508               15,046              0.17%
+   Engineering  Group  BVI  Co         Ltd  5.3%
+   18102021 USD
+ CCCI Treasure Ltd V3.425% PERP                              3,600,000             3,579,696               44,525              0.44%
+ CCCI Treasure Ltd V3.65% PERP                               2,170,000             2,159,085               28,602              0.26%
+ CHINA         HUADIAN         OVERSEAS                      4,630,000             4,773,576               16,462              0.58%
+   DEVELOPMENT  MANAGEMENT  CO
+   LTD V4% PERP
+ CNOOC    Finance    2011    Ltd    5.75%                    4,000,000             5,629,320               99,028              0.69%
+   26012041 REGS
+ Central  Plaza  Development  Ltd  3.85%                     4,500,000             4,465,485               80,369              0.55%
+   14072025 EMTN
+ China  Huadian      Overseas  Development                   4,000,000             4,053,800                3,000              0.50%
+   2018 Ltd V3.375 PERP
+ Chinalco   Capital   Holdings   Ltd   V4.1%                13,970,000            14,056,474              175,013              1.72%
+   PERP
+ Coastal Emerald Ltd V4.3% PERP                             15,000,000            15,120,000              268,750              1.85%
+ Franshion Brilliant Ltd 4.25% 23072029                        500,000                504,250               9,326              0.06%
+ Haitong  International  Finance  2015  Ltd                  1,500,000             1,502,595               26,600              0.18%
+   4.2% 29072020
+ Hengjian   International   Investment   Ltd                 2,000,000             2,000,280                   833             0.24%
+   1.875% 23062025
+ Bright   Galaxy  International  Ltd  3.375%                   700,000                700,154               3,806              0.09%
+   03112021
+ Chang   Development   International   Ltd                   3,000,000             2,994,150               35,425              0.37%
+   3.9% 12092022
+
+
+
+                                                                - 10 -
+
+===PDF PAGE 13===
+                                                                                             Semi-Annual Report (Unaudited)
+
+                                                                                     For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+30 June 2020
+
+                                                                                                     Accrued            % of Net
+                                                           Holdings/            Fair value            Interest         Assets on
+ Debt Securities (Continued)                          Nominal value                   USD                USD          Fair Value
+ British Virgin Islands (Continued)
+ Leader   Goal   International   Ltd   4.25%                 608,000              614,767              11,628              0.08%
+   PERP
+ Minmetals  Bounteous  Finance  BVI  Ltd                   3,200,000            3,211,808              35,400              0.39%
+   V3.375% PERP
+ SINO     OCEAN     LAND     IV     FLOAT                  1,000,000              992,370               5,270              0.12%
+   31/07/2021
+ SINO-OCEAN LAND TREASURE IV LTD                           3,520,000            3,612,717              31,313              0.44%
+   5.25% 30/04/2022
+ SPIC 2018 USD SENIOR PERPETUAL                            2,555,000            2,668,161              16,466              0.33%
+   BOND CO LTD 5.8% PERP
+ Sino-Ocean Land Treasure IV Ltd 4.75%                     8,970,000            8,968,116             172,797              1.10%
+   05082029
+ Sunny Express Enterprises Corp V3.35%                     3,000,000            3,007,290              18,983              0.37%
+   PERP
+ TOWNGAS FINANCE LTD 4.75% PERP                            4,000,000            4,139,920              73,361              0.51%
+ Wharf  REIC     Finance  BVI  Ltd  2.375%                 1,000,000            1,014,530               3,563              0.12%
+   07052025 EMTN
+ Yongda Investment Ltd 2.25% 16062025                      5,560,000            5,589,690               5,213              0.68%
+ ZGC International Investment Ltd 2.875%                   4,000,000            4,008,640              47,278              0.49%
+   03022023
+ Chang   Development   International         Ltd           4,500,000            4,545,405              37,763              0.56%
+   5.7% 08112021
+ Chouzhou  International  Investment  Ltd                  8,500,000            8,208,620             125,611              1.00%
+   4% 18022025
+ Chouzhou  International  Investment  Ltd                    520,000              526,120               2,015              0.06%
+   4.5% 30052022
+ HAITIAN    BVI    INT    INVST    3.875%                  2,500,000            2,505,525               5,113              0.31%
+   12122020
+ RAIL   TRANSIT   INTL   INVST   2.875%                    6,000,000            5,990,700              23,000              0.73%
+   13052021
+ Shuifa International Holdings BVI Co Ltd                  8,500,000            8,494,390             101,906              1.04%
+   4.15% 17092022
+ Sichuan     Communications     Overseas                   1,000,000            1,026,520               5,278              0.13%
+   Development Co Ltd 4.75% 21112021
+ XI HAI AN 2019 Ltd 3.9% 18/11/2022                        4,850,000            4,869,934              22,593              0.60%
+ Xihui Haiwai I Investment Holdings Co Ltd                 3,040,000            3,094,446              28,120              0.38%
+   4.5% 17042022
+ Yunnan   Energy   Investment   Overseas                   4,000,000            4,086,120              22,222              0.50%
+   Finance Co Ltd 6.25% 29112021
+ ZHHFGR 5.4 09/07/21                                       2,750,000            2,805,083              47,025              0.34%
+
+
+ Columbia
+ Colombia Government International Bond                    4,000,000             4,031,320             12,375              0.49%
+   4.125% 15052051
+
+
+
+
+                                                             - 11 -
+
+===PDF PAGE 14===
+                                                                                               Semi-Annual Report (Unaudited)
+
+                                                                                       For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+30 June 2020
+
+                                                                                                        Accrued            % of Net
+                                                             Holdings/            Fair value            Interest         Assets on
+ Debt Securities (Continued)                           Nominal value                    USD                 USD          Fair Value
+ Cayman
+ COGO 4.875 06/01/21                                        2,000,000             2,043,380                8,125             0.25%
+ China  Mengniu  Dairy  Co         Ltd  1.875%              1,000,000               996,140                  729             0.12%
+   17062025
+ China Resources Land Ltd V3.75% PERP                       2,000,000             2,028,820                4,583             0.25%
+   EMTN
+ China     State     Construction     Finance               4,170,000             4,341,971              19,460              0.53%
+   Cayman I Ltd 6% PERP
+ China     State     Construction       Finance             7,230,000             7,257,546              22,493              0.89%
+   Cayman III Ltd V4% PERP
+ Country Garden Holdings Co Ltd 5.125%                      1,530,000             1,542,424              36,375              0.19%
+   14012027
+ Country Garden Holdings Co Ltd 5.625%                      1,530,000             1,576,237              39,923              0.19%
+   14012030
+ Hongkong Land Finance Cayman Islands                       2,000,000             2,080,360                5,431             0.25%
+   Co Ltd/The 2.875% 27052030 EMTN
+ SHIMAO   PROPERTY   HLDGS   4.75%                          1,000,000             1,021,310              23,486              0.13%
+   03072022
+ SHIMAO  PROPERTY  HOLDINGS  LTD                            2,000,000             2,116,520              44,236              0.26%
+   6.125% 21/02/2024
+ Sands China Ltd 3.8% 08012026 REGS                         4,490,000             4,612,263              12,797              0.56%
+ Sun Hung Kai Properties Capital Market                     1,750,000             1,780,170                6,417             0.22%
+   Ltd 2.75% 13052030 EMTN
+ Weibo Corp 3.375% 20300708                                 3,340,000             3,317,856                     -            0.41%
+ SCIG    International Financial Ltd 4.625%                 1,000,000             1,017,670              12,205              0.12%
+   26092021
+
+ Chile
+ Corp Nacional del Cobre de Chile 3.75%                     4,600,000             5,021,590              26,354              0.61%
+   15012031 REGS
+ Empresa  de  Transporte  de  Pasajeros                     4,000,000             4,599,240              28,200              0.56%
+   Metro SA 4.7% 07052050 REGS
+
+ England
+ Barclays PLC 4.375% 11092024                                 950,000             1,015,227              12,700              0.12%
+ BP Capital Markets PLC V4.375% PERP                        2,320,000             2,359,881                2,538             0.29%
+ BP Capital Markets PLC V4.875% PERP                        2,320,000             2,399,530                2,828             0.29%
+ HSBC Holdings PLC V2.848% 04062031                         8,000,000             8,179,440              17,088              1.00%
+ Lloyds   Banking   Group   PLC   4.582%                    2,000,000             2,221,600                5,346             0.27%
+   10122025
+ Phoenix  Group  Holdings  PLC  5.375%                      3,246,000             3,436,053              84,813              0.42%
+   06072027 EMTN
+ Phoenix  Group  Holdings  PLC  V4.75%                      3,120,000             3,146,395              11,115              0.39%
+   04092031 0000
+
+
+
+                                                               - 12 -
+
+===PDF PAGE 15===
+                                                                                                Semi-Annual Report (Unaudited)
+
+                                                                                        For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+30 June 2020
+
+                                                                                                         Accrued            % of Net
+                                                             Holdings/             Fair value             Interest        Assets on
+ Debt Securities (Continued)                            Nominal value                    USD                 USD          Fair Value
+ England(Continued)
+ Prudential PLC 3.125% 14042030                              4,000,000             4,328,600               26,736              0.53%
+ Prudential PLC 6.5% 20102048 EMTN                           3,000,000             3,451,740               38,458              0.42%
+ Royal   Bank   of   Scotland   Group   PLC                  2,000,000             2,067,860               12,513              0.25%
+   3.754% 01112029
+ Standard    Chartered    PLC    V3.516%                     4,000,000             4,088,840               89,463              0.50%
+   12022030 EMTN
+
+ France
+ BNP   Paribas   SA   V2.219%   09062026                     2,000,000             2,047,140                2,712              0.25%
+   REGS
+ BPCE SA 5.7% 22102023 REGS                                  2,000,000             2,232,940               21,850              0.27%
+ Credit  Agricole  SA  4.375%  17032025                      2,000,000             2,218,600               25,278              0.27%
+   REGS
+ Societe   Generale   SA   5%   17012024                     4,000,000             4,323,120               91,111              0.53%
+   REGS
+
+ Hong Kong
+ Bank    of    East    Asia    Ltd/The    V4%                2,850,000             2,917,688               10,133              0.36%
+   29052030 EMTN
+ China   CITIC   Bank   International   Ltd                  8,000,000             8,430,640             126,417               1.03%
+   V4.625% 28/02/2029 EMTN
+ Dah  Sing  Bank  Ltd  V5%  15/01/2029                       4,000,000             4,196,080               92,222              0.51%
+   EMTN
+ GET  International  Investment        Holdings              2,000,000             2,017,660               33,958              0.25%
+   Ltd 3.75% 18072022
+ GLP    China    Holdings    Ltd    4.974%                   7,000,000             7,199,640             120,896               0.88%
+   26/02/2024 EMTN
+ HBIS Group Hong Kong Co Ltd 3.75%                           9,000,000             9,022,770               12,188              1.10%
+   18122022 JAN
+ MCC   Holding       Hong   Kong   Corp   Ltd                6,000,000             5,977,680               59,042              0.73%
+   V3.25% PERP
+ Nanyang  Commercial  Bank  Ltd  V3.8%                       7,080,000             7,107,116               30,641              0.87%
+   20112029
+ WING LUNG BANK LTD 3.75% 221127                             8,000,000             8,110,480               32,500              0.99%
+ Anhui Transportation Holding        Group HK                5,000,000             5,095,850               73,125              0.62%
+   Ltd 4.875% 13092021
+ Hongkong International Qingdao Co Ltd                       1,000,000               996,340                5,417              0.12%
+   3.9% 11112022
+ Jiangxi   Provincial   Water   Conservancy                  4,360,000             4,364,011               10,706              0.53%
+   Investment   Group   China   Ltd   3.4%
+   05122022
+ SINO TRENDY INVST 3.875% 25012021                           1,500,000             1,504,230               25,188              0.18%
+ Shangrao         Investment         Holdings                2,800,000             2,821,028               55,183              0.35%
+   International Co Ltd 4.3% 16012023
+
+
+                                                               - 13 -
+
+===PDF PAGE 16===
+                                                                                              Semi-Annual Report (Unaudited)
+
+                                                                                      For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+30 June 2020
+
+                                                                                                       Accrued            % of Net
+                                                            Holdings/             Fair value            Interest        Assets on
+ Debt Securities (Continued)                           Nominal value                   USD                 USD          Fair Value
+ India
+ Adani Ports & Special Economic Zone Ltd                    3,950,000             3,886,563              85,446             0.48%
+   4.375% 03072029 REGS
+ Bharat Petroleum Corp Ltd 4% 08052025                      1,000,000             1,025,440               5,889             0.13%
+   EMTN
+ Bharat   Petroleum   Corp   Ltd   4.625%                   2,000,000             2,069,040              16,958             0.25%
+   25102022
+ Export-Import   Bank   of   India   3.875%                 1,000,000             1,054,640              11,733             0.13%
+   12032024
+ INDIAN OIL CORP LTD 4.75% 16012024                         5,000,000             5,272,700            108,854              0.65%
+ Indian Railway Finance Corp Ltd 3.95%                      4,500,000             4,244,940              68,137             0.52%
+   13022050 REGS
+ NTPC Ltd 4.375% 26112024 EMTN                              2,000,000             2,135,540               8,507             0.26%
+ ONGC Videsh Ltd 4.625% 15072024                            2,000,000             2,131,360              42,653             0.26%
+ POWER  FINANCE  CORP  LTD  3.75%                           2,000,000             2,021,760               2,708             0.25%
+   18062024 EMTN
+ POWER   FINANCE   CORP   LTD   4.5%                        2,000,000             1,988,960               3,250             0.24%
+   18062029
+ REC Ltd 3.375% 25072024 GMTN                               2,500,000             2,482,550              36,563             0.30%
+ REC Ltd 4.75% 19052023 REGS                                2,000,000             2,063,540              11,083             0.25%
+ Reliance Industries Ltd 4.125% 28012025                    1,000,000             1,088,480              17,531             0.13%
+   REGS
+ State   Bank   of   India/London   4.875%                  3,000,000             3,245,700              30,063             0.40%
+   17042024 REGS
+
+
+ Indonesia
+ BANK   MANDIRI   PERSERO   TBK   PT                        2,000,000             2,049,600              16,667             0.25%
+   3.75% 11/04/2024
+ BANK   RAKYAT   INDONESIA   4.625%                           720,000               757,462              14,893             0.09%
+   20072023
+ Bank  Mandiri  Persero  Tbk  PT  4.75%                     2,000,000             2,123,600              12,667             0.26%
+   13052025 EMTN
+ Bank Rakyat Indonesia Persero Tbk PT                       2,362,000             2,435,269              24,102             0.30%
+   3.95% 28/03/2024
+ Hutama    Karya    Persero    PT    3.75%                  8,000,000             8,453,360              41,667             1.03%
+   11052030 REGS
+ Indonesia Asahan Aluminium Persero PT                      2,000,000             2,231,000              13,928             0.27%
+   5.45% 15052030 REGS
+ Indonesia Asahan Aluminium Persero PT                      2,000,000             2,246,360              14,822             0.27%
+   5.8% 15052050 REGS
+ Pertamina Persero PT 4.175% 21012050                       7,000,000             6,961,570            129,889              0.85%
+   REGS
+ Perusahaan      Listrik  Negara  PT  3.875%                6,000,000             6,316,800            105,917              0.77%
+   17072029 REGS
+ Perusahaan  Listrik  Negara  PT  4.375%                    4,302,000             4,425,037            123,384              0.54%
+   05022050 REGS
+
+
+
+                                                              - 14 -
+
+===PDF PAGE 17===
+                                                                                                       Semi-Annual Report (Unaudited)
+
+                                                                                              For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+30 June 2020
+
+                                                                                                                Accrued             % of Net
+                                                                  Holdings/              Fair value              Interest          Assets on
+ Debt Securities (Continued)                               Nominal value                       USD                  USD           Fair Value
+ Israel
+ State of Israel 3.8% 13052060                                   2,000,000               2,319,040                10,133               0.28%
+
+
+ Luxembourg
+ Swiss   Re   Finance   Luxembourg   SA                          8,800,000               8,912,288              308,550                1.09%
+    V4.25% PERP
+
+
+ Malaysia
+ Petronas  Capital  Ltd  4.55%  21042050                         1,000,000               1,273,160                 8,847               0.16%
+    REGS
+
+ Mauritius
+ UPL Corp Ltd 4.625% 20300616                                    2,500,000               2,475,800                 4,818               0.30%
+
+
+ Mexico
+ Banco Santander Mexico SA Institucion                           4,000,000               4,379,040                44,194               0.54%
+    de  Banca  Multiple  Grupo  Financiero
+    Santand 5.375% 17042025 REGS
+ Mexico  Government  International  Bond                         3,000,000               3,309,960                25,333               0.41%
+    4.75% 27042032
+ Mexico  Government          International  Bond                 3,000,000               3,237,090                26,667               0.40%
+    5% 27042051
+ Petroleos  Mexicanos  5.95%  28012031                           4,110,000               3,385,530              103,932                0.41%
+    REGS
+ Petroleos  Mexicanos  6.84%  23012030                           4,810,000               4,213,512              144,396                0.52%
+    REGS
+ Petroleos Mexicanos 6.95% 28012060                              4,000,000               3,076,520              118,150                0.38%
+
+
+ Netherland
+ AT SECURITIES BV 5.25% PERP                                     5,000,000               5,014,300              247,917                0.61%
+
+
+ People’s Republic of China
+ CHINA    MINMETALS    CORP    3.75%                                                                                                                  0.86%
+    13112022                                                     7,000,000              7,062,440                35,000
+ CNRC CAPITAL LTD 3.9% PERP                                                                                                                           0.74%
+                                                                 6,000,000              6,048,000                18,850
+ China  Construction  Bank  Corp  V2.45%                                                                                                                 0.49%
+    24062030                                                     4,000,000              3,991,680                  1,906
+ DIANJIAN HAIYU LTD 3.5% 14062022                                                                                                                        0.49%
+                                                                 4,000,000              4,015,080                  6,611
+ FRANSHION          BRILLIANT   LTD   4.00%                                                                                                      1.45%
+    03012023                                                   12,000,000              11,846,160               237,333
+ HUARONG  FINANCE  2017  COMPANY                                                                                                                 1.48%
+    LIMITED 4.5% 29122049                                      12,000,000              12,104,280               235,500
+ ORIEAS 4.25%21122022                                                                                                                                    0.62%
+                                                                 5,000,000              5,067,700                  5,903
+
+
+                                                                    - 15 -
+
+===PDF PAGE 18===
+                                                                                                   Semi-Annual Report (Unaudited)
+
+                                                                                           For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+30 June 2020
+
+                                                                                                            Accrued             % of Net
+                                                                Holdings/             Fair value             Interest          Assets on
+ Debt Securities (Continued)                             Nominal value                      USD                  USD          Fair Value
+ People’s Republic of China(Continued)
+ SHENZHEN      INTL      HLDG      3.95%                                                                                                           1.11%
+    29112049                                                   9,000,000              9,065,070               31,600
+ SHOUGANG   GROUP   CO   LTD   4%                                                                                                                  0.52%
+    23052024                                                   4,000,000              4,269,520               16,889
+ Sunshine Life Insurance Corp Ltd 4.5%                                                                                                             0.36%
+    20042026                                                   2,900,000              2,909,512               25,738
+ Taiyuan       Longcheng       Development                                                                                                            0.73%
+    Investment    Group    Co    Ltd    3.7%                   6,000,000              5,975,340                 3,083
+    20230626
+ Weichai    International Hong Kong Energy                                                                                                       1.10%
+    Group Co Ltd3.75% 14092022                                 9,000,000              8,959,860              100,313
+ Anhui Investment Group Holdings Co Ltd                        1,000,000              1,022,880                 9,885              0.13%
+    4.875% 18102021
+ CHONGQING NANAN CON DEV 3.625%                                6,500,000              6,505,395              106,031               0.80%
+    19072021
+ Chengdu    Communications   Investment                        3,850,000              3,902,052                 9,144              0.48%
+    Group Co Ltd 4.75% 20271213
+ Chengdu    Communications   Investment                        5,500,000              5,640,470                 8,613              0.69%
+    Group Co Ltd 5.125% 20122021
+ Chengdu  Xingcheng  Investment  Group                         3,000,000              2,983,020                 8,667              0.37%
+    Co Ltd 3.25% 29112021
+ City Development Co of Lan Zhou 4.15%                       10,000,000               9,993,000               53,028               1.22%
+    15112022
+ Gansu    Provincial    Highway    Aviation                    5,670,000              5,675,443              107,415               0.69%
+    Tourism     Investment   Group   Co   Ltd
+    3.875% 05072022
+ Gansu    Provincial    Highway    Aviation                    2,500,000              2,581,975               64,670               0.32%
+    Tourism Investment Group Co Ltd 6.25
+    02/08/2021
+ HONGKONG   INTL   QINGDAO   3.75%                             5,000,000              4,998,950               14,062               0.61%
+    04122020
+ HONGKONG   INTL   QINGDAO   4.25%                             2,000,000              1,986,240                 6,375              0.24%
+    04122022
+ Inner  Mongolia  High-Grade  High  Way                        2,800,000              2,797,956                 8,847              0.34%
+    Construction And Development Co Ltd
+    4.375% 04/12/2020
+ JIAXING INV AND DEV 4.40% 03012021                            1,200,000              1,207,572               26,107               0.15%
+ Jiangxi Railway Investment Group Corp                         5,890,000              6,041,314              103,157               0.74%
+    4.85% 21/02/2022
+ NANJING YANG ZI STATE-OW 3.625%                               3,333,000              3,356,031                 8,726              0.41%
+    05122022
+ Shaoxing  Shangyu        State-owned  Capital                 3,000,000              3,029,940                 9,405              0.37%
+    Investment  Operation  Co  Ltd  4.18%
+    04122022
+ Sichuan  Railway  Investment  Group  Co                       3,260,000              3,292,893                 1,376              0.40%
+    Ltd 3.8% 27062022
+ WUHAN ASSETS MANAGEMENT 3.80%                                 2,500,000              2,506,975                 3,431              0.31%
+    18122020
+ WUHAN   METRO   GROUP   CO   LTD                              7,050,000              7,257,763               30,448               0.89%
+    5.98% PERP
+
+
+                                                                 - 16 -
+
+===PDF PAGE 19===
+                                                                                                  Semi-Annual Report (Unaudited)
+
+                                                                                         For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+30 June 2020
+
+                                                                                                          Accrued             % of Net
+                                                              Holdings/              Fair value            Interest         Assets on
+ Debt Securities (Continued)                            Nominal value                     USD                 USD           Fair Value
+ People’s Republic of China (Continued)
+ Wuhan   Real   Estate   Development   &                      6,000,000             6,143,760              134,900               0.75%
+   Investment    Group    Co    Ltd    5.7%
+   09082021
+ XI'AN  MUNICIPAL  INFRASTRUCTURE                             5,350,000             5,405,640                 4,161              0.66%
+   CONSTRUCTION           INVESTMENT
+   GROUP   CORP          LTD   4%   24062022
+   EMTN
+ YANGZHOU     URBAN     CONSTRUCT                             2,500,000             2,513,175                 3,646              0.31%
+   4.375% 19122020
+ YUNNAN  ENERGY  INST  OVR  4.25%                             4,000,000             3,960,080                 8,500              0.48%
+   13122021
+ YUNNAN  ENERGY  INST  OVR  4.25%                             1,000,000                989,240                5,549              0.12%
+   14112022
+ Zhengzhou Metro Group Co Ltd 5.00%                           1,000,000             1,029,680                 1,528              0.13%
+   20122021
+ Zhengzhou  Real  Estate  Group  Co  Ltd                      3,900,000             3,912,714               35,089               0.48%
+   3.95% 09102022
+ Zhengzhou         Urban         Construction                 5,000,000             5,032,550               24,806               0.62%
+   Investment    Group         Co    Ltd    3.8%
+   14112022
+ Zhengzhou         Urban         Construction                 3,800,000             3,771,728               66,183               0.46%
+   Investment    Group    Co    Ltd    3.8%
+   16012025
+ Zhuzhou City Construction Development                      12,000,000             12,373,920               70,300               1.51%
+   Group Co Ltd 5.7% 24052022
+
+ Philippines
+ PLDT Inc 2.5% 23012031                                       1,000,000             1,015,840                   556              0.12%
+
+ Singapore
+ BOC   Aviation   Ltd   3.25%   29042025                                                                                                         0.63%
+   REGS                                                      5,000,000              5,122,550               27,986
+ LLPL Capital Pte Ltd 6.875% 04/02/2039                                                                                                          0.34%
+   REGS                                                      2,620,000              2,764,472               70,705
+
+
+ South Korea
+ Shinhan  Bank  Co  Ltd  4.5%  26032028                       2,000,000             2,242,780               23,750               0.27%
+   GMTN
+
+ Spain
+ Banco Santander SA 4.25% 11042027                            2,000,000             2,219,920               18,889               0.27%
+
+
+
+                                                                - 17 -
+
+===PDF PAGE 20===
+                                                                                               Semi-Annual Report (Unaudited)
+
+                                                                                       For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+30 June 2020
+
+                                                                                                       Accrued            % of Net
+                                                             Holdings/            Fair value            Interest         Assets on
+ Debt Securities (Continued)                           Nominal value                    USD                USD          Fair Value
+ Thailand
+ PTTEP Treasury Center Co Ltd 2.587%                        2,000,000             2,047,680               3,018              0.25%
+   10062027 REGS
+ Thaioil  Treasury  Center  Co  Ltd  3.75%                  1,000,000             1,004,730               1,354              0.12%
+   18062050 REGS
+
+
+ United States of America
+ BAT Capital Corp 4.7% 02042027                             2,000,000             2,301,200              23,239              0.28%
+ Boeing Co/The 5.15% 01052030                               2,000,000             2,244,620              16,308              0.27%
+ Boeing Co/The 5.705% 01052040                              3,000,000             3,433,380              27,099              0.42%
+ Delta Air Lines Inc 7% 01052025 REGS                       4,000,000             4,136,920              48,222              0.51%
+ GE Capital Funding LLC 4.05%                               3,000,000             3,159,480              14,513              0.39%
+   15052027 REGS
+ GE Capital Funding LLC 4.4% 15052030                       5,000,000             5,205,600              26,278              0.64%
+   REGS
+ JPMorgan Chase & Co V2.956%                                2,000,000             2,125,740               7,883              0.26%
+   13052031
+ Liberty Mutual Group Inc 3.95%                               500,000               530,150               2,963              0.06%
+   15052060 REGS
+ RESORTS WORLD LAS VEGAS LLC /                              3,800,000             3,737,148              36,615              0.46%
+   RWLV CAPITAL INC 4.625%
+   16/04/2029
+ Southwest Airlines Co 4.75% 04052023                       3,000,000             3,087,600              22,563              0.38%
+ Southwest Airlines Co 5.125 20270615                       2,000,000             2,096,240               6,549              0.26%
+ Southwest Airlines Co 5.25% 04052025                       3,000,000             3,178,620              24,938              0.39%
+ Volkswagen Group of America Finance                        3,000,000             3,326,610              15,000              0.41%
+   LLC 3.75% 13052030 REGS
+ Wells Fargo & Co V2.393% 02062028                        2,000,000             2,068,280                3,855             0.25%
+   MTN
+                                                                               726,941,654           7,610,345             88.99%
+
+
+ Unit Trusts & Funds
+ E Fund Unit Trust Fund - E Fund HK
+   Short-Duration Bond Fund                             8,008,514.77            80,509,599                                   9.86%
+ E Fund(HK) Yield Enhanced Bond Fund I                   430,408.564            48,666,296                                   5.96%
+                                                                               129,175,895                                 15.81%
+
+
+
+
+
+
+
+
+
+
+
+                                                              - 18 -
+
+===PDF PAGE 21===
+                                                                                             Semi-Annual Report (Unaudited)
+
+                                                                                     For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+30 June 2020
+
+                                                                                                                        % of Net
+                                                         Holdings/              Fair value                             Assets on
+                                                    Nominal value                     USD                             Fair Value
+ Futures
+ US 10Yr Note (CBT) Sep20                                     (900)              (226,277)                               (0.03%)
+ US 5YR NOTE (CBT) Sep20                                      (900)              (366,805)                               (0.04%)
+ US ULTRA BOND CBT Sep20                                      (100)              (704,875)                               (0.09%)
+ USD/CNH FUTURES 0321                                          (77)              (150,966)                               (0.02%)
+ USD/CNH FUTURES 1220                                         (280)               (70,134)                               (0.01%)
+ USD/CNH FUTURES 0920                                         (185)               128,973                                  0.02%
+
+                                                                              (1,390,084)                                (0.17%)
+
+ Forward
+ CNH.f                                             1,009,348,300             138,928,106                                 17.01%
+ USD.f                                              (139,000,000)           (139,000,000)                               (17.02%)
+
+                                                                                  (71,894)                               (0.01%)
+
+ Repurchase Agreement
+ REPO USD Act/360                                    (77,899,986)            (77,953,367)                                (9.54%)
+
+
+
+
+ Total Investments                                                            776,702,204                                  95.08%
+ (Cost: USD 7   55,593,384)
+ Other net assets                                                              40,187,257                                   4.92%
+ Total net assets as at 30 June
+   2020                                                                      816,889,461                                     100%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                             - 19 -
+
+===PDF PAGE 22===
+                                                                                        Semi-Annual Report (Unaudited)
+
+                                                                                 For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+
+30 June 2020
+DETAILS IN RESPECT OF FINANCIAL DERIVATIVE INSTRUMENTS
+
+Commodity future contracts
+
+The details of futures contracts held by the Fund as at 30 June 2020 are as follows:
+Description            Underlying        Contract            Notional      Position         Counterparty        Fair value
+                            assets            size      market value
+                                              USD               USD                                                  USD
+Financial
+  liabilities
+US 10Yr Note          10-Year US          100,000         90,000,000          (900)       GF FUTURES             (226,277)
+  (CBT)                  Treasury                                                        (HONG KONG)
+  Sep20                       Note                                                         CO.,LIMITED
+US 5YR                  5-Year US         100,000         90,000,000          (900)       GF FUTURES             (366,805)
+  NOTE                   Treasury                                                        (HONG KONG)
+  (CBT)                       Note                                                         CO.,LIMITED
+  Sep20
+US ULTRA                CME Ultra         100,000         10,000,000          (100)       GF FUTURES             (704,875)
+  BOND CBT             Long Term                                                         (HONG KONG)
+  Sep20                       U.S.                                                         CO.,LIMITED
+                         Treasury
+                             Bond
+USD/CNH                 USD/CNH           100,000          7,700,000           (77)       GF FUTURES             (150,966)
+  FUTURES                  Futures                                                       (HONG KONG)
+  0321               Listed on the                                                         CO.,LIMITED
+                       Hong Kong
+                           Futures
+                        Exchange
+USD/CNH                 USD/CNH           100,000         28,000,000          (280)       GF FUTURES              (70,134)
+  FUTURES                  Futures                                                       (HONG KONG)
+  1220               Listed on the                                                         CO.,LIMITED
+                        Singapore
+                        Exchange
+USD/CNH                 USD/CNH           100,000         18,500,000          (185)       GF FUTURES              128,973
+  FUTURES                  Futures                                                       (HONG KONG)
+  0920               Listed on the                                                         CO.,LIMITED
+                       Hong Kong
+                           Futures
+                        Exchange
+                                                                                                              (1,390,084)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                          - 20 -
+
+===PDF PAGE 23===
+                                                                                             Semi-Annual Report (Unaudited)
+
+                                                                                     For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+30 June 2020
+DETAILS IN RESPECT OF FINANCIAL DERIVATIVE INSTRUMENTS (CONTINUED)
+
+Currency forward contracts
+
+As at 30 June 2020, the Fund held the outstanding foreign exchange forward contracts as shown below:
+
+Contract to deliver            In exchange for        Settlement date                        Counterparty           Fair value
+
+USD                                        CNH                                                                            USD
+Financial assets:
+10,000,000                          71,853,000             03/21/2022        Australia and New Zealand              9,860,396
+                                                                                          Banking Group
+10,000,000                          72,705,000             03/23/2022        Australia and New Zealand              9,976,351
+                                                                                          Banking Group
+
+10,000,000                          72,955,000             03/25/2022        Australia and New Zealand             10,009,687
+                                                                                          Banking Group
+10,000,000                          72,390,000             03/28/2022        Australia and New Zealand              9,930,727
+                                                                                          Banking Group
+4,000,000                           28,661,600             04/27/2021        Australia and New Zealand              3,995,734
+                                                                                          Banking Group
+
+4,000,000                           28,679,200             04/27/2021        Australia and New Zealand              3,998,188
+                                                                                          Banking Group
+
+2,000,000                           14,449,200             04/27/2021        Australia and New Zealand              2,014,373
+                                                                                          Banking Group
+10,000,000                          73,042,000             05/18/2022        Australia and New Zealand              9,995,526
+                                                                                          Banking Group
+10,000,000                          73,222,000             05/20/2022        Australia and New Zealand             10,019,192
+                                                                                          Banking Group
+
+10,000,000                          72,180,000             05/21/2021        Australia and New Zealand             10,051,586
+                                                                                          Banking Group
+10,000,000                          73,157,000             05/23/2022        Australia and New Zealand             10,008,850
+                                                                                          Banking Group
+10,000,000                          73,448,000             06/06/2022        Australia and New Zealand             10,041,884
+                                                                                          Banking Group
+
+2,000,000                           14,081,000             03/12/2021                        BNP Paribas            1,967,240
+4,000,000                           28,579,200             03/12/2021                        BNP Paribas            3,992,766
+3,000,000                           21,463,200             03/12/2021                        BNP Paribas            2,998,598
+
+10,000,000                          72,857,000             05/13/2022                        BNP Paribas            9,972,615
+10,000,000                          71,931,900             05/17/2021                        BNP Paribas           10,018,875
+
+10,000,000                          73,694,000             06/06/2022                        BNP Paribas           10,075,518
+                                                                                                                 138,928,106
+
+
+                                                             - 21 -
+
+===PDF PAGE 24===
+                                                                                             Semi-Annual Report (Unaudited)
+
+                                                                                     For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+30 June 2020
+DETAILS IN RESPECT OF FINANCIAL DERIVATIVE INSTRUMENTS (CONTINUED)
+
+Currency forward contracts(Continued)
+
+As at 30 June 2020, the Fund held the outstanding foreign exchange forward contracts as shown below:
+
+Contract to deliver       In exchange for          Settlement date        Counterparty                               Fair value
+
+USD                       CNH                                                                                             USD
+Financial liabilities:
+10,000,000                71,853,000                       03/21/2022        Australia and New Zealand             10,000,000
+                                                                                          Banking Group
+10,000,000                72,705,000                       03/23/2022        Australia and New Zealand             10,000,000
+                                                                                          Banking Group
+
+10,000,000                72,955,000                       03/25/2022        Australia and New Zealand             10,000,000
+                                                                                          Banking Group
+10,000,000                72,390,000                       03/28/2022        Australia and New Zealand             10,000,000
+                                                                                          Banking Group
+4,000,000                 28,661,600                       04/27/2021        Australia and New Zealand              4,000,000
+                                                                                          Banking Group
+
+4,000,000                 28,679,200                       04/27/2021        Australia and New Zealand              4,000,000
+                                                                                          Banking Group
+
+2,000,000                 14,449,200                       04/27/2021        Australia and New Zealand              2,000,000
+                                                                                          Banking Group
+10,000,000                73,042,000                       05/18/2022        Australia and New Zealand             10,000,000
+                                                                                          Banking Group
+10,000,000                73,222,000                       05/20/2022        Australia and New Zealand             10,000,000
+                                                                                          Banking Group
+
+10,000,000                72,180,000                       05/21/2021        Australia and New Zealand             10,000,000
+                                                                                          Banking Group
+10,000,000                73,157,000                       05/23/2022        Australia and New Zealand             10,000,000
+                                                                                          Banking Group
+10,000,000                73,448,000                       06/06/2022        Australia and New Zealand             10,000,000
+                                                                                          Banking Group
+
+2,000,000                 14,081,000                       03/12/2021                        BNP Paribas            2,000,000
+4,000,000                 28,579,200                       03/12/2021                        BNP Paribas            4,000,000
+3,000,000                 21,463,200                       03/12/2021                        BNP Paribas            3,000,000
+
+10,000,000                72,857,000                       05/13/2022                        BNP Paribas           10,000,000
+10,000,000                71,931,900                       05/17/2021                        BNP Paribas           10,000,000
+
+10,000,000                73,694,000                       06/06/2022                        BNP Paribas           10,000,000
+                                                                                                                  139,000,000
+
+
+                                                             - 22 -
+
+===PDF PAGE 25===
+                                                                                                                             Semi-Annual Report (Unaudited)
+
+                                                                                                                  For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+30 June 2020
+DETAILS   IN   RESPECT                         OF   SECURITIES   FINANCING   TRANSACTIONS   AND   SECURITIES
+BORROWING TRANSACTIONS
+
+Breakdown of Repurchase Agreements
+
+
+                                                                                     Principal      Interest       Maturity Tenor           % of      Fair Value of securities
+Collateral                       Counterparty               Quantity                  Amount            Rate           Close Date           NAV             under repurchase
+                                                                                                                                                                    transaction
+
+                                                                                          USD
+AVIC INTL FINANCE
+INVEST 4.375%                    Societe Generale             3,000,000       (2,756,700.00)          0.67%            07/17/2020       (0.34%)                       3,055,260
+23052021
+BOC Aviation Ltd 3.25%           Australia and New
+29042025 REGS                    Zealand Banking              2,000,000       (1,872,776.53)          0.89%            07/24/2020       (0.23%)                       3,073,530
+                                 Group
+BOC Aviation Ltd 3.25%           Australia and New
+29042025 REGS                    Zealand Banking             3,000,000        (2,832,022.96)          0.69%           Open Tenor        (0.35%)                       3,073,530
+                                 Group
+Boeing Co/The 5.15%              Societe Generale                                                           0.70%     Open Tenor        (0.23%)                       2,244,620
+ 01052030                                                    2,000,000        (1,887,170.00)
+Boeing Co/The 5.705%             Societe Generale                                                           0.70%     Open Tenor        (0.36%)                       3,433,380
+01052040                                                     3,000,000        (2,901,135.00)
+Chengdu
+Communications                   BNP Paribas                                                                0.75%      07/06/2020       (0.63%)
+Investment Group Co                                          5,500,000        (5,157,330.07)                                                                          5,640,470
+Ltd 5.125% 20122021
+City Development Co of           Citi BankCitigroup
+Lan Zhou 4.15%                   Global Markets              4,000,000        (3,389,206.89)          0.85%            07/06/2020       (0.41%)                       3,997,200
+15112022                         Limited
+COGO 4.875 06/01/21              BNP Paribas                                                                0.75%      07/17/2020       (0.22%)                       2,043,380
+                                                             2,000,000        (1,835,425.50)
+Country Garden                   Australia and New
+Holdings Co Ltd 5.625%           Zealand Banking             1,530,000        (1,259,108.72)          0.89%            07/20/2020       (0.15%)                       1,576,237
+14012030                         Group
+Gansu Provincial
+Highway Aviation                 Australia and New
+Tourism Investment               Zealand Banking             5,670,000        (4,987,261.13)          1.06%           Open Tenor        (0.61%)                       5,675,443
+Group Co Ltd 3.875%              Group
+05072022
+Gansu Provincial
+Highway Aviation
+Tourism Investment               BNP Paribas                 2,500,000        (2,354,168.12)          0.75%            07/17/2020       (0.29%)                       2,581,975
+Group Co Ltd 6.25
+02/08/2021
+Haitong International            Australia and New
+Finance 2015 Ltd 4.2%            Zealand Banking             1,000,000          (895,314.93)          0.89%           Open Tenor        (0.11%)                       1,001,730
+29072020                         Group
+HONGKONG INTL
+QINGDAO 3.75%                    Societe Generale            5,000,000        (4,232,150.00)          0.75%            07/20/2020       (0.52%)                       4,998,950
+04122020
+INDIAN OIL CORP LTD              Australia and New
+4.75% 16012024                   Zealand Banking             5,000,000        (4,530,398.89)          1.06%            07/17/2020       (0.55%)                       5,272,700
+                                 Group
+Jiangxi Railway                  Citi BankCitigroup
+Investment Group Corp            Global Markets               5,000,000        (4,334,837.08)         0.85%            07/06/2020       (0.53%)                       5,128,450
+4.85% 21/02/2022                 Limited
+ORIEAS                           Citi BankCitigroup
+4.25%21122022                    Global Markets               2,000,000        (1,618,488.00)         0.85%            07/06/2020       (0.20%)                       2,027,080
+                                 Limited
+
+
+
+
+
+
+
+
+
+
+                                                                                  - 23 -
+
+===PDF PAGE 26===
+                                                                                                               Semi-Annual Report (Unaudited)
+
+                                                                                                     For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+30 June 2020
+DETAILS   IN   RESPECT   OF   SECURITIES   FINANCING   TRANSACTIONS   AND   SECURITIES
+BORROWING TRANSACTIONS (CONTINUED)
+
+Breakdown of Repurchase Agreements (Continued)
+
+
+                                                                           Principal     Interest     Maturity Tenor        % of     Fair Value of securities
+Collateral                   Counterparty            Quantity               Amount          Rate         Close Date         NAV            under repurchase
+                                                                                                                                                  agreement
+Pertamina Persero PT         Australia and New        5,000,000      (4,022,487.22)       0.89%          07/17/2020      (0.49%)
+4.175% 21012050              Zealand Banking                                                                                                       4,972,550
+REGS                         Group
+Perusahaan Listrik           Australia and New        6,000,000      (5,020,655.00)       0.89%          07/17/2020      (0.61%)
+Negara PT 3.875%             Zealand Banking                                                                                                       6,316,800
+17072029 REGS                Group
+Perusahaan Listrik           Australia and New        2,302,000      (1,877,808.54)       0.89%          07/17/2020      (0.23%)
+Negara PT 4.375%             Zealand Banking                                                                                                       2,367,837
+05022050 REGS                Group
+Prudential PLC 3.125%        Australia and New        2,000,000      (1,911,950.75)       0.89%          07/17/2020      (0.23%)
+14042030                     Zealand Banking                                                                                                       2,164,300
+                             Group
+RESORTS WORLD LAS                                     2,800,000      (2,073,496.76)       0.85%          07/06/2020      (0.25%)
+VEGAS LLC / RWLV             Citigroup Global                                                                                                      2,753,688
+CAPITAL INC 4.625%           Markets Limited
+16/04/2029
+SCIG International                                    1,000,000        (916,773.88)       0.75%         Open Tenor       (0.11%)
+Financial Ltd 4.625%         BNP Paribas                                                                                                           1,017,670
+26092021
+Shaoxing Shangyu             Australia and New        1,140,000      (1,036,751.47)       0.89%          07/17/2020      (0.13%)                   1,151,377
+State-owned Capital          Zealand Banking
+Investment Operation Co      Group
+Ltd 4.18% 04122022
+SHOUGANG GROUP               Australia and New        4,000,000      (3,737,909.51)       0.72%         Open Tenor       (0.46%)
+CO LTD 4% 23052024           Zealand Banking                                                                                                       4,269,520
+                             Group
+Shuifa International         Australia and New        3,000,000      (2,649,929.33)       0.72%         Open Tenor       (0.32%)
+Holdings BVI Co Ltd          Zealand Banking                                                                                                       2,998,020
+4.15% 17092022               Group
+XI'AN MUNICIPAL                                       5,350,000      (4,808,829.67)       0.72%         Open Tenor       (0.59%)                   5,405,640
+INFRASTRUCTURE               Australia and New
+CONSTRUCTION                 Zealand Banking
+INVESTMENT                   Group
+GROUP CORP LTD
+4% 24062022 EMTN
+YANGZHOU URBAN                                        2,500,000      (2,174,981.18)       0.75%         Open Tenor       (0.27%)                   2,513,175
+CONSTRUCT 4.375%             BNP Paribas
+19122020
+YUNNAN ENERGY                Citi BankCitigroup       1,000,000        (824,919.10)       0.85%          07/06/2020      (0.10%)
+INST OVR 4.25%               Global Markets                                                                                                          989,240
+14112022                     Limited
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                         - 24 -
+
+===PDF PAGE 27===
+                                                                                            Semi-Annual Report (Unaudited)
+
+                                                                                    For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+30 June 2020
+DETAILS   IN   RESPECT   OF   SECURITIES   FINANCING   TRANSACTIONS                                    AND   SECURITIES
+BORROWING TRANSACTIONS (CONTINUED)
+
+Global Data:                                                                                                          As at 30
+                                                                                                                    June 2020
+
+
+
+Amount of securities financing transactions and as a proportion of total net           Fair value of securiti         % of Net
+asset value                                                                             es under repurchas        Asset Value
+                                                                                              e transactions
+
+    -    Repurchase Agreement                                                                    90,719,242            11.11%
+
+
+
+Concentration Data:                                                                                                    As at 30
+                                                                                                                    June 2020
+
+
+                                                                                        Amount collateral re          % of Net
+                                                                                                       ceived     Asset Value
+
+
+Top ten largest collateral issuers:                                                                     USD
+
+Australia and New Zealand Banking Group                                                          41,476,017              5.08%
+
+BNP Paribas                                                                                      12,445,935              1.52%
+
+Citigroup Global Markets Limited                                                                 12,248,880              1.50%
+
+Societe Generale                                                                                 11,782,535              1.44%
+
+                                                                                                 77,953,367              9.54%
+
+
+
+                                                                                                Fair Value of         % of Net
+                                                                                                 repurchase       Asset Value
+                                                                                                transactions
+
+
+
+Top ten counterparties of Repurchase Transactions                                                       USD
+
+Australia and New Zealand Banking Group                                                          48,294,704              5.91%
+
+BNP Paribas                                                                                      13,796,670              1.69%
+
+Citigroup Global Markets Limited                                                                 14,895,658              1.82%
+
+Societe Generale                                                                                 13,732,210              1.68%
+
+                                                                                                 90,719,242            11.11%
+
+
+
+
+                                                            - 25 -
+
+===PDF PAGE 28===
+                                                                                           Semi-Annual Report (Unaudited)
+
+                                                                                   For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+INVESTMENT PORTFOLIO (UNAUDITED) (CONTINUED)
+30 June 2020
+DETAILS   IN   RESPECT   OF   SECURITIES   FINANCING   TRANSACTIONS   AND   SECURITIES
+BORROWING TRANSACTIONS (CONTINUED)
+
+Aggregate transaction data for each type of securities financing transactions                   and securities borrowing
+transactions:
+
+                                                                                                          As at 30 June 2020
+
+-Repurchase Agreement                                                       USD                                           USD
+
+Counterparties (Country)                                      Gross Amount of         Maturity      Settlement        Collateral
+                                                                    outstanding          tenor    and clearing      received
+                                                                    transactions                        means        by the sch
+                                                                                                                           eme
+
+Australia  and  New  Zealand  Banking  Group                       (41,476,017)               *     Bilateral          340,000
+(Australia)
+
+BNP Paribas  (France)                                              (12,445,935)               *     Bilateral                  -
+
+Citigroup Global Markets Limited (UK)                              (12,248,880)               *     Bilateral                  -
+
+Societe Generale (France)                                          (11,782,535)               *     Bilateral                  -
+
+                                                                   (77,953,367)                                        340,000
+
+
+*Please refer to the Breakdown of Repurchase Agreements
+
+Revenue, direct and indirect expenses relating to securities financing transactions
+
+Revenue retained by the scheme and the direct and indirect expenses incurred relating                       to each type of
+securities financing transactions (e.g. amounts borne by the scheme and paid to the management
+company, investment delegate, trustee/custodian or any of their connected person or other parties,) are
+shown below.
+
+
+                                                                                                             Period ended 30
+                                                                                                                   June 2020
+
+                                                                                                                          USD
+
+Repurchase Transactions
+
+Revenue earned by the Scheme                                                                                                  -
+
+Direct expenses paid                                                                                                3,708,938
+
+Indirect expenses paid                                                                                                   3,225
+
+
+
+
+                                                            - 26 -
+
+===PDF PAGE 29===
+                                                                                                Semi-Annual Report (Unaudited)
+
+                                                                                        For the six months ended 30 June 2020
+
+
+ E FUND (HK) SELECT BOND FUND
+ (A Sub-Fund of E Fund Selection Investment Series)
+ HOLDING OF COLLATERAL (UNAUDITED)
+
+                                                                                                                         % of NAV
+ Nature of      Fair  Value     Collateral Provider                  Credit           Rating                Maturity      Covered
+ Collateral     (USD)                                                Rating         Agencies                  Tenor              by
+                                                                                                                         Collateral
+                4,987,261       Australia and New Zealand             Aa3                               07/20/2020           0.69%
+                                Banking Group
+                4,530,399       Australia and New Zealand             Aa3                               07/20/2020           0.65%
+                                Banking Group
+                1,259,109       Australia and New Zealand             Aa3                               07/17/2020           0.19%
+                                Banking Group
+                1,036,751       Australia and New Zealand             Aa3                               07/17/2020           0.14%
+                                Banking Group
+                1,877,809       Australia and New Zealand             Aa3                               07/17/2020           0.29%
+                                Banking Group
+                5,020,655       Australia and New Zealand             Aa3                               07/17/2020           0.77%
+                                Banking Group
+                4,022,487       Australia and New Zealand             Aa3                               07/17/2020           0.61%
+                                Banking Group
+                1,872,777       Australia and New Zealand             Aa3                               07/17/2020           0.25%
+                                Banking Group
+                1,911,951       Australia and New Zealand             Aa3                               07/17/2020           0.26%
+                                Banking Group
+                895,315         Australia and New Zealand             Aa3                               07/17/2020           0.12%
+                                Banking Group
+                4,808,830       Australia and New Zealand             Aa3                              Open Tenor            0.66%
+                                Banking Group
+                3,737,910       Australia and New Zealand             Aa3                              Open Tenor            0.52%
+                                Banking Group                                            Moody's
+                2,649,929       Australia and New Zealand             Aa3               Investors      Open Tenor            0.37%
+ Cash                           Banking Group                                             Service
+                5,157,330       BNP Paribas                           Aa3                              Open Tenor            0.69%
+                2,354,168       BNP Paribas                           Aa3                              Open Tenor            0.32%
+                916,774         BNP Paribas                           Aa3                              Open Tenor            0.12%
+                1,835,426       BNP Paribas                           Aa3                              Open Tenor            0.25%
+                2,174,981       BNP Paribas                           Aa3                              Open Tenor            0.31%
+                4,334,837       Citigroup Global Markets               A1                               07/06/2020           0.63%
+                                Limited
+                824,919         Citigroup Global Markets               A1                               07/06/2020           0.12%
+                                Limited
+                1,618,488       Citigroup Global Markets               A1                               07/06/2020           0.25%
+                                Limited
+                2,073,497       Citigroup Global Markets               A1                               07/06/2020           0.34%
+                                Limited
+                3,389,207       Citigroup Global Markets               A1                               07/06/2020           0.49%
+                                Limited
+                2,901,135       Societe Generale                       A1                              Open Tenor            0.42%
+                4,232,150       Societe Generale                       A1                              Open Tenor            0.61%
+                1,887,170       Societe Generale                       A1                              Open Tenor            0.27%
+                2,756,700       Societe Generale                       A1                              Open Tenor            0.37%
+                2,832,023       Australia and New Zealand             Aa3                               07/24/2020           0.38%
+                                Banking Group
+Margin          340,000         Australia and New Zealand             Aa3                              Open Tenor            0.04%
+ Cash                           Banking Group
+
+
+
+
+
+
+                                                                - 27 -
+
+===PDF PAGE 30===
+                                                                                     Semi-Annual Report (Unaudited)
+
+                                                                              For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+HOLDING OF COLLATERAL (UNAUDITED) (CONTINUED)
+
+Cash collateral               Maximum amount                Cash collateral               Returns from
+received that is              specified in the offering     received that is              reinvestment of cash
+reinvested                    document                      reinvested as a               collateral
+                                                            proportion of the
+                                                            maximum amount
+                                                            specified in the offering
+                                                            document
+USD
+55,043,080.73                 N/A                           N/A                           3.25%-3.32%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                        - 28 -
+
+===PDF PAGE 31===
+                                                                                                 Semi-Annual Report (Unaudited)
+
+                                                                                         For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT OF MOVEMENT IN PORTFOLIO HOLDINGS (UNAUDITED)
+
+For the six months ended 30 June 2020
+                                                                        Movement in Holdings
+
+                                                       At 1 January                                                      At 30 June
+ Debt Securities                                                2020            Additions            Disposals                  2020
+ Abu Dhabi Government International Bond                             -          2,290,000           (2,290,000)                      -
+   2.5% 16042025 REGS
+ Abu Dhabi Government International Bond                             -          2,290,000           (2,290,000)                      -
+   3.125% 16042030 REGS
+ Abu Dhabi Government International Bond                             -          3,000,000           (3,000,000)                      -
+   3.875% 16042050 REGS
+ Adani   Electricity   Mumbai   Ltd   3.949%                         -            750,000             (750,000)                      -
+   12022030 REGS
+ Adani Ports & Special Economic Zone Ltd                  1,600,000             2,350,000                       -         3,950,000
+   4.375% 03072029 REGS
+ Agile Group Holdings Ltd 6.875% PERP                                -          1,000,000           (1,000,000)                      -
+ AIA Group Ltd 3.375% 07042030 REGS                                  -          3,000,000           (3,000,000)                      -
+ Anhui Investment Group Holdings Co Ltd                   5,112,000                        -        (4,112,000)           1,000,000
+   4.875% 18102021
+ Anhui  Transportation  Holding Group          HK         7,000,000                        -        (2,000,000)           5,000,000
+   Ltd 4.875% 13092021
+ AT SECURITIES BV 5.25% PERP                              5,000,000                        -                    -         5,000,000
+ Australia & New Zealand Banking Group                               -          8,410,000           (4,410,000)           4,000,000
+   Ltd V2.95% 22072030 REGS
+ AVIC  INTL     FINANCE  INVEST  4.375%                   6,000,000             4,000,000           (7,000,000)           3,000,000
+   23052021
+ Banco    Bradesco    SA/Cayman    Islands                           -          7,200,000           (7,200,000)                      -
+   2.85% 27012023 REGS
+ Banco    Bradesco    SA/Cayman    Islands                           -          5,400,000           (5,400,000)                      -
+   3.2% 27012025 REGS
+ Banco  Santander  Mexico  SA  Institucion                           -          4,670,000             (670,000)           4,000,000
+   de  Banca  Multiple  Grupo  Financiero
+   Santand 5.375% 17042025 REGS
+ Banco Santander SA 2.746% 28052025                                  -          1,200,000           (1,200,000)                      -
+ Banco Santander SA 4.25% 11042027                                   -          2,000,000                       -         2,000,000
+ BANK   MANDIRI   PERSERO   TBK   PT                      4,140,000             3,000,000           (5,140,000)           2,000,000
+   3.75% 11/04/2024
+ Bank  Mandiri  Persero  Tbk  PT  4.75%                              -          2,860,000             (860,000)           2,000,000
+   13052025 EMTN
+ BANK OF CHINA 5% 13112024                                8,000,000                        -        (8,000,000)                      -
+ Bank of East Asia Ltd/The V4% 29052030                              -          2,850,000                       -         2,850,000
+   EMTN
+ Bank of New York Mellon Corp/The 1.6%                               -          3,000,000           (3,000,000)                      -
+   24042025 MTN
+ BANK   RAKYAT   INDONESIA   4.625%                                  -            720,000                       -            720,000
+   20072023
+ Bank Rakyat Indonesia Persero Tbk PT                                -          2,362,000                       -         2,362,000
+   3.95% 28/03/2024
+ Barclays PLC 4.375% 11092024                                        -            950,000                       -            950,000
+ BAT Capital Corp 4.7% 02042027                                      -          2,000,000                       -         2,000,000
+
+
+
+
+                                                                - 29 -
+
+===PDF PAGE 32===
+                                                                                                  Semi-Annual Report (Unaudited)
+
+                                                                                          For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT    OF    MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+For the six months ended 30 June 2020
+                                                                          Movement in Holdings
+
+
+                                                     At   1   January                                               At    30    June
+ Debt Securities (Continued)                            2020              Additions            Disposals               2020
+ BAT Capital Corp 4.906% 02042030                     -                    2,000,000            (2,000,000)          -
+ Beijing          Environment          Sanitation     2,400,000            1,000,000            (2,000,000)          1,400,000
+   Engineering  Group  BVI  Co  Ltd  5.3%
+   18102021 USD
+ Bharat Petroleum Corp Ltd 4% 08052025                -                    1,000,000            -                    1,000,000
+   EMTN
+ Bharat    Petroleum    Corp    Ltd    4.375%         1,000,000            -                    (1,000,000)          -
+   24012022
+ Bharat    Petroleum    Corp    Ltd    4.625%         -                    2,000,000            -                    2,000,000
+   25102022
+ BlackRock Inc 1.9% 28012031                          -                    500,000              (500,000)            -
+ BLUESTAR  FINANCE  HOLDINGS  LTD                     3,000,000            2,000,000            (1,000,000)          4,000,000
+   6.25% 0711PERP
+ BMW  US  Capital  LLC  3.90%  09042025               -                    2,000,000            (2,000,000)          -
+   REGS
+ BNP   Paribas   SA   V2.219%   09062026              -                    2,000,000            -                    2,000,000
+   REGS
+ BOC Aviation Ltd 2.75% 02122023 GMTN                 -                    4,000,000            (4,000,000)          -
+ BOC Aviation Ltd 3.25% 29042025 REGS                 -                    5,000,000            -                    5,000,000
+ BOC AVIATION LTD FLOAT 21052025                      800,000              -                    (800,000)            -
+ Bocom Leasing Management Hong Kong                   1,800,000            -                    (1,800,000)          -
+   Co Ltd 4% 22012022
+ Bocom Leasing Management Hong Kong                   -                    4,760,000            (4,760,000)          -
+   Co Ltd F 03/02/23 EMTN
+ Bocom Leasing Management Hong Kong                   -                    10,260,000           (10,260,000)         -
+   Co Ltd F 03/02/25 EMTN
+ Bocom Leasing Management Hong Kong                   6,000,000            3,000,000            (9,000,000)          -
+   Co Ltd F 10122024 EMTN
+ Boeing Co/The 5.15% 01052030                         -                    5,000,000            (3,000,000)          2,000,000
+ Boeing Co/The 5.705% 01052040                        -                    3,000,000            -                    3,000,000
+ Boeing Co/The 5.805% 01052050                        -                    2,000,000            (2,000,000)          -
+ Boeing Co/The 5.93% 01052060                         -                    2,000,000            (2,000,000)          -
+ BP Capital Markets PLC V4.375% PERP                  -                    2,320,000            -                    2,320,000
+ BP Capital Markets PLC V4.875% PERP                  -                    2,320,000            -                    2,320,000
+ BPCE SA 5.7% 22102023 REGS                           -                    2,000,000            -                    2,000,000
+ Brazilian Government International  Bond             -                    300,000              (300,000)            -
+   2.875 20250606
+ Brazilian Government International  Bond             -                    960,000              (960,000)            -
+   3.875 20300612
+ Bright  Galaxy  International  Ltd  3.375%           1,000,000            700,000              (1,000,000)          700,000
+   03112021
+ CBB International Sukuk Programme Co                 -                    4,500,000            (4,500,000)          -
+   SPC 6.25% 14112024 REGS
+ CCCI Treasure Ltd V3.425% PERP                       -                    3,600,000            -                    3,600,000
+ CCCI Treasure Ltd V3.65% PERP                        -                    2,170,000            -                    2,170,000
+
+
+
+
+
+                                                                 - 30 -
+
+===PDF PAGE 33===
+                                                                                                 Semi-Annual Report (Unaudited)
+
+                                                                                         For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT    OF    MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+
+For the six months ended 30 June 2020
+
+                                                                              Movement in Holdings
+
+                                                       At 1 January                                                    At 30 June
+ Debt Securities (Continued)                                    2020            Additions            Disposals                2020
+ CCUDIH 3.625% 20012020                                 11,500,000                        -       (11,500,000)                     -
+ Central China Real Estate Ltd 6.875%                                -         4,810,000           (4,810,000)                     -
+   10022021
+ Central Plaza Development Ltd 3.85%                                 -         4,500,000                        -       4,500,000
+   14072025 EMTN
+ CENTRAL PLAZA DEVELOPMENT LTD                            4,000,000                       -        (4,000,000)                     -
+   3.875% 25/01/2020
+ CFLD Cayman Investment Ltd 6.9%                                     -         2,430,000           (2,430,000)                     -
+   13012023
+ CFLD Cayman Investment Ltd 8.05%                                    -         3,000,000           (3,000,000)                     -
+   13012025
+ CHALCO HK INVESTMENT 4.25% Prep                          5,200,000                       -        (5,200,000)                     -
+ Chalco Hong Kong Investment Co Ltd                       3,200,000                       -        (3,200,000)                     -
+   4.875% 07/09/2021
+ Champion Sincerity Holdings Ltd V8.125%                             -         1,000,000           (1,000,000)                     -
+   PERP
+ Chang Development International Ltd                                 -         3,000,000                        -       3,000,000
+   3.9% 12092022
+ Chang Development International Ltd                                 -         7,000,000           (2,500,000)          4,500,000
+   5.7% 08112021
+ Chengdu Communications Investment                                   -         3,850,000                        -       3,850,000
+   Group Co Ltd 4.75% 20271213
+ Chengdu Communications Investment                      14,600,000                        -        (9,100,000)          5,500,000
+   Group Co Ltd 5.125% 20122021
+ Chengdu Economic & Technological                                    -           200,000             (200,000)                     -
+   Development Zone State-Owned Assets
+   Investment 7.5% 12022022
+ Chengdu Xingcheng Investment Group Co                    5,000,000                       -        (2,000,000)          3,000,000
+   Ltd 3.25% 29112021
+ China Cinda 2020 I Management Ltd 2%                                -         6,000,000           (6,000,000)                     -
+   18032023 EMTN
+ China CITIC Bank International Ltd                     10,100,000             1,000,000           (3,100,000)          8,000,000
+   V4.625% 28/02/2029 EMTN
+ CHINA CONSTRUCTION BANK 3.875%                           7,000,000                       -        (7,000,000)                     -
+   13052025
+ China Construction Bank Corp V2.45%                                 -        11,050,000           (7,050,000)          4,000,000
+   24062030
+ China Construction Bank Corp V4.25%                      7,150,000                       -        (7,150,000)                     -
+   02/27/29
+ China Great Wall International Holdings IV               4,000,000                       -        (4,000,000)                     -
+   Ltd V3.95% PERP
+ China Hongqiao Group Ltd 7.125%                                     -         2,000,000           (2,000,000)                     -
+   22072022
+ China Huadian Overseas Development                                  -         4,000,000                        -       4,000,000
+   2018 Ltd V3.375 PERP
+ CHINA HUADIAN OVERSEAS                                   4,630,000                       -                     -       4,630,000
+   DEVELOPMENT MANAGEMENT CO
+   LTD V4% PERP
+
+
+
+
+                                                                - 31 -
+
+===PDF PAGE 34===
+                                                                                                  Semi-Annual Report (Unaudited)
+
+                                                                                          For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT    OF    MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+
+For the six months ended 30 June 2020
+
+                                                                               Movement in Holdings
+
+                                                       At 1 January                                                       At 30 June
+ Debt Securities (Continued)                                    2020             Additions            Disposals                  2020
+ China Mengniu Dairy Co Ltd 1.875%                                    -          2,320,000           (1,320,000)           1,000,000
+   17062025
+ China Merchants Securities Co Ltd                                    -          2,770,000           (2,770,000)                      -
+   2.625% 21012023
+ CHINA MINMETALS CORP 3.75%                              12,500,000                         -        (5,500,000)           7,000,000
+   13112022
+ China Resources Land Ltd V3.75% PERP                      3,750,000             2,000,000           (3,750,000)           2,000,000
+   EMTN
+ China SCE Group Holdings Ltd 7.375%                                  -          2,190,000           (2,190,000)                      -
+   09042024
+ China South City Holdings Ltd 10.875%                                -          2,140,000           (2,140,000)                      -
+   26062022
+ China South City Holdings Ltd 11.5%                                  -            620,000             (620,000)                      -
+   12022022
+ China State Construction Finance                          4,670,000             1,000,000           (1,500,000)           4,170,000
+   Cayman I Ltd 6% PERP
+ China State Construction Finance                          7,230,000                        -                    -         7,230,000
+   Cayman III Ltd V4% PERP
+ Chinalco Capital Holdings Ltd V4.1%                       7,780,000             6,190,000                       -        13,970,000
+   PERP
+ CHONGQING NANAN CON DEV 3.625%                            9,000,000                        -        (2,500,000)           6,500,000
+   19072021
+ Chouzhou International Investment Ltd                                -        10,570,000            (2,070,000)           8,500,000
+   4% 18022025
+ Chouzhou International Investment Ltd                     2,020,000                        -        (1,500,000)             520,000
+   4.5% 30052022
+ CHOUZHOU INTL INV LTD 4% 05122020                         4,500,000             2,000,000           (6,500,000)                      -
+ CICC HK FINANCE 2016 MTN FLOAT                            5,100,000                        -        (5,100,000)                      -
+   25042021
+ CIFI Holdings Group Co Ltd 7.625                                     -            200,000             (200,000)                      -
+   28/02/2023
+ CIFIHG 5.375% 28/08/2049                                             -            300,000             (300,000)                      -
+ CITIC Ltd 2.45% 25022025 EMTN                                        -          2,500,000           (2,500,000)                      -
+ CITIC Ltd 2.85% 25022030 EMTN                                        -          5,000,000           (5,000,000)                      -
+ Citigroup Inc V3.106 08042026                                        -          7,270,000           (7,270,000)                      -
+ City Development Co of Lan Zhou 4.15%                     7,140,000             4,300,000           (1,440,000)          10,000,000
+   15112022
+ CNOOC Finance 2011 Ltd 5.75%                                         -          4,000,000                       -         4,000,000
+   26012041 REGS
+ CNPC Global Capital Ltd 1.35%                                        -          2,740,000           (2,740,000)                      -
+   20250623
+ CNRC CAPITAL LTD 3.9% PERP                                5,000,000             2,000,000           (1,000,000)           6,000,000
+ Coastal Emerald Ltd V4.3% PERP                          10,000,000              7,980,000           (2,980,000)          15,000,000
+ COGO 4.875 06/01/21                                       3,000,000                        -        (1,000,000)           2,000,000
+ Colombia Government International Bond                               -          3,000,000           (3,000,000)                      -
+   3% 30012030
+ Colombia Government International Bond                               -            800,000             (800,000)                      -
+   3.125% 15042031
+ Colombia Government International Bond                               -          4,000,000                       -         4,000,000
+   4.125% 15052051
+
+
+                                                                 - 32 -
+
+===PDF PAGE 35===
+                                                                                                  Semi-Annual Report (Unaudited)
+
+                                                                                          For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+
+STATEMENT    OF    MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+
+For the six months ended 30 June 2020
+
+                                                                                Movement in Holdings
+
+                                                       At 1 January                                                      At 30 June
+ Debt Securities (Continued)                                     2020            Additions             Disposals                2020
+ Commonwealth Bank of Australia 3.61%                                 -          5,000,000                        -       5,000,000
+   12092034 REGS
+ Commonwealth Bank of Australia 3.743%                     5,000,000                        -        (5,000,000)                     -
+   12092039 REGS
+ Commonwealth Bank of Australia                                       -          2,000,000           (2,000,000)                     -
+   V3.375% 20102026
+ Corp Nacional del Cobre de Chile 3.75%                               -          4,600,000                        -       4,600,000
+   15012031 REGS
+ Country Garden Holdings Co Ltd 5.125%                                -          1,530,000                        -       1,530,000
+   14012027
+ Country Garden Holdings Co Ltd 5.4%                                  -          1,300,000           (1,300,000)                     -
+   27052025
+ Country Garden Holdings Co Ltd 5.625%                                -          1,530,000                        -       1,530,000
+   14012030
+ Country Garden Holdings Co Ltd 7.125%                     2,140,000                        -        (2,140,000)                     -
+   25042022
+ Credit Agricole SA 4.375% 17032025                                   -          2,000,000                        -       2,000,000
+   REGS
+ CSCEC Finance Cayman I Ltd 2.95%                                     -          4,700,000           (4,700,000)                     -
+   19112020
+ Dah Sing Bank Ltd V5% 15/01/2029                                     -          4,000,000                        -       4,000,000
+   EMTN
+ Delta Air Lines Inc 7% 01052025 REGS                                 -          4,000,000                        -       4,000,000
+ DIANJIAN HAIYU LTD 3.5% 14062022                          5,000,000                        -        (1,000,000)          4,000,000
+ DP World Crescent Ltd 4.848% 26092028                                -          2,000,000           (2,000,000)                     -
+   REGS
+ Egypt Government International Bond                                  -          1,940,000           (1,940,000)                     -
+   5.75% 29052024 REGS
+ Egypt Government International Bond                                  -          2,780,000           (2,780,000)                     -
+   7.625% 29052032
+ Egypt Government International Bond                                  -          1,600,000           (1,600,000)                     -
+   8.875% 29052050
+ Empresa de Transporte de Pasajeros                                   -            460,000             (460,000)                     -
+   Metro SA 3.65% 07052030 REGS
+ Empresa de Transporte de Pasajeros                                   -          4,000,000                        -       4,000,000
+   Metro SA 4.7% 07052050 REGS
+ Export-Import Bank of India 3.875%                        2,000,000             2,000,000           (3,000,000)          1,000,000
+   12032024
+ Fantasia Holdings Group Co Ltd 10.875%                               -            700,000             (700,000)                     -
+   09012023
+ Ford Motor Co  9% 22042025                                           -          2,000,000           (2,000,000)                     -
+ Ford Motor Co 8.5% 21042023                                          -          2,000,000           (2,000,000)                     -
+ Egypt Government International Bond                                  -          1,940,000           (1,940,000)                     -
+   5.75% 29052024 REGS
+
+
+
+
+
+                                                                 - 33 -
+
+===PDF PAGE 36===
+                                                                                                   Semi-Annual Report (Unaudited)
+
+                                                                                           For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT    OF    MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+
+For the six months ended 30 June 2020
+
+                                                                                  Movement in Holdings
+
+                                                            At 1 January                                                  At 30 June
+ Debt Securities (Continued)                                         2020          Additions            Disposals                2020
+ Franshion Brilliant Ltd 4% 21062024                           3,830,000                     -        (3,830,000)                      -
+ FRANSHION BRILLIANT LTD 4.00%                                11,500,000          2,000,000           (1,500,000)         12,000,000
+   03012023
+ Franshion Brilliant Ltd 4.25% 23072029                                   -         500,000                        -          500,000
+ Franshion Brilliant Ltd V4.875% PERP                                     -       1,200,000           (1,200,000)                      -
+ Franshion Brilliant Ltd V5.75% PERP                                      -         250,000             (250,000)                      -
+ Gansu Provincial Highway Aviation Tourism                     5,670,000                     -                     -       5,670,000
+   Investment Group Co Ltd 3.875%
+   05072022
+ Gansu Provincial Highway Aviation Tourism                     3,500,000                     -        (1,000,000)          2,500,000
+   Investment Group Co Ltd 6.25 02/08/2021
+ GE Capital Funding LLC 4.05% 15052027                                    -       3,000,000                        -       3,000,000
+   REGS
+ GE Capital Funding LLC 4.4% 15052030                                     -       5,000,000                        -       5,000,000
+   REGS
+ Gemdale Ever Prosperity Investment Ltd                                   -       1,100,000           (1,100,000)                      -
+   5.6% 14062022
+ Gemdale Ever Prosperity Investment Ltd 6%                                -       1,000,000           (1,000,000)                      -
+   06/09/2021
+ GET International Investment Holdings Ltd                     3,000,000                     -        (1,000,000)          2,000,000
+   3.75% 18072022
+ GLP China Holdings Ltd 4.974% 26/02/2024                      7,000,000                     -                     -       7,000,000
+   EMTN
+ Gohl Capital Ltd 4.25% 24012027                              10,000,000            780,000           (6,000,000)          4,780,000
+ Greenland Global Investment Ltd 6.25%                                    -       4,150,000           (4,150,000)                      -
+   16122022 EMTN
+ Greentown China Holdings Ltd 4.55%                                       -         500,000             (500,000)                      -
+   10112020
+ Guangzhou Metro Investment Finance BVI                        4,000,000                     -        (4,000,000)                      -
+   Ltd 4.3% 18122021 EMTN
+ HAITIAN BVI INT INVST 3.875% 12122020                         4,300,000          2,000,000           (3,800,000)          2,500,000
+ Haitong International Finance 2015 Ltd 4.2%                  11,450,000          3,000,000         (12,950,000)           1,500,000
+   29072020
+ Haitong International Securities Group Ltd                    4,000,000                     -        (4,000,000)                      -
+   3.375% 19072024
+ HBIS Group Hong Kong Co Ltd 3.75%                                        -      12,000,000           (3,000,000)          9,000,000
+   18122022 JAN
+ Health & Happiness H&H International                                     -         240,000             (240,000)                      -
+   Holdings Ltd 5.625% 24102024
+ Hengjian International Investment Ltd 1.875%                             -       4,650,000           (2,650,000)          2,000,000
+   23062025
+ Hengjian International Investment Ltd 2.75%                   5,000,000                     -        (5,000,000)                      -
+   11072020
+ Hewlett Packard Enterprise Co 4.45%                                      -       3,000,000           (3,000,000)                      -
+   02102023
+ HNAG FUNDING LTD 2.874% 04022020                              5,000,000                     -       ( 5,000,000)                     -
+ Hongkong International Qingdao Co Ltd 3.9%                               -       1,000,000                        -       1,000,000
+   11112022
+
+
+
+                                                                 - 34 -
+
+===PDF PAGE 37===
+                                                                                                 Semi-Annual Report (Unaudited)
+
+                                                                                         For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT    OF    MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+
+For the six months ended 30 June 2020
+
+                                                                              Movement in Holdings
+
+                                                       At 1 January                                                     At 30 June
+ Debt Securities (Continued)                                    2020            Additions            Disposals                 2020
+ HONGKONG INTL QINGDAO 3.75%                              6,500,000                       -        (1,500,000)            5,000,000
+   04122020
+ HONGKONG INTL QINGDAO 4.25%                              2,000,000                       -                     -         2,000,000
+   04122022
+ Hongkong Land Finance Cayman Islands                                -         4,000,000           (2,000,000)            2,000,000
+   Co Ltd/The 2.875% 27052030 EMTN
+ HSBC Holdings PLC 4.95% 31032030                                    -         5,000,000           (5,000,000)                      -
+ HSBC Holdings PLC V2.848% 04062031                                  -         8,000,000                        -         8,000,000
+ HUARONG FINANCE 2017 COMPANY                           11,000,000             3,000,000           (2,000,000)          12,000,000
+   LIMITED 4.5% 29122049
+ Huarong Finance 2019 Co Ltd 3.875%                       3,000,000                       -        (3,000,000)                      -
+   13/11/2029 EMTN
+ Huarong Finance 2019 Co Ltd 4.5%                         3,000,000                       -        (3,000,000)                      -
+   29052029 EMTN
+ Huarong Finance 2019 Co Ltd F                                       -         1,670,000           (1,670,000)                      -
+   24022023 EMTN
+ Huarong Finance 2019 Co Ltd F                                       -         2,330,000           (2,330,000)                      -
+   24022025 EMTN
+ Hutama Karya Persero PT 3.75%                                       -         8,000,000                        -         8,000,000
+   11052030 REGS
+ ICBCIL Finance Co Ltd F 20112024                       22,000,000                        -       (22,000,000)                      -
+ INDIAN OIL CORP LTD 4.75% 16012024                       3,000,000            2,000,000                        -         5,000,000
+ Indian Railway Finance Corp Ltd 3.95%                               -         4,500,000                        -         4,500,000
+   13022050 REGS
+ Indonesia Asahan Aluminium Persero PT                               -         1,200,000           (1,200,000)                      -
+   4.75% 15052025 REGS
+ Indonesia Asahan Aluminium Persero PT                               -         2,000,000                        -         2,000,000
+   5.45% 15052030 REGS
+ Indonesia Asahan Aluminium Persero PT                               -         2,000,000                        -         2,000,000
+   5.8% 15052050 REGS
+ Industrial & Commercial Bank of China                    5,000,000                       -        (5,000,000)                      -
+   Macau Ltd 2.875% 12092029
+ Inner Mongolia High-Grade High Way                                  -         6,200,000           (3,400,000)            2,800,000
+   Construction And Development Co Ltd
+   4.375% 04/12/2020
+ Israel Government International Bond                                -         2,000,000           (2,000,000)                      -
+   2.75% 03072030
+ Itau Unibanco Holding SA/Cayman Island                              -         3,180,000           (3,180,000)                      -
+   3.25% 24012025 REGS
+ Jiangxi Provincial Water Conservancy                     6,860,000                       -        (2,500,000)            4,360,000
+   Investment Group China Ltd 3.4%
+   05122022
+ Jiangxi Railway Investment Group Corp                    7,390,000                       -        (1,500,000)            5,890,000
+   4.85% 21/02/2022
+
+
+
+
+
+
+                                                                - 35 -
+
+===PDF PAGE 38===
+                                                                                                 Semi-Annual Report (Unaudited)
+
+                                                                                         For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT    OF    MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+
+For the six months ended 30 June 2020
+
+                                                                               Movement in Holdings
+
+                                                       At 1 January                                                     At 30 June
+ Debt Securities (Continued)                                    2020             Additions            Disposals                2020
+ JIAXING INV AND DEV 4.40% 03012021                       2,200,000                        -        (1,000,000)          1,200,000
+ JINSHINE INTERNATIONAL 6.75%                                        -            300,000             (300,000)                     -
+   27032021
+ JNXCCC 3.125% 11102021                                   1,000,000                        -        (1,000,000)                     -
+ Jollibee Worldwide Pte Ltd V3.9% PERP                               -          3,070,000           (3,070,000)                     -
+ JPMorgan Chase & Co V2.083%                                         -          2,000,000           (2,000,000)                     -
+   22042026
+ JPMorgan Chase & Co V2.522%                                         -          1,000,000           (1,000,000)                     -
+   22042031
+ JPMorgan Chase & Co V2.956%                                         -          4,000,000           (2,000,000)          2,000,000
+   13052031
+ Kookmin Bank 4.5% 01/02/2029 GMTN                        3,000,000                        -        (3,000,000)                     -
+ Leader Goal International Ltd 4.25%                                 -            608,000                       -          608,000
+   PERP
+ Liberty Mutual Group Inc 3.95% 15052060                             -            500,000                       -          500,000
+   REGS
+ Lloyds Banking Group PLC 4.582%                          4,000,000                        -        (2,000,000)          2,000,000
+   10122025
+ Lloyds Banking Group PLC V3.87%                                     -          5,330,000           (5,330,000)                     -
+   09072025
+ LLPL Capital Pte Ltd 6.875% 04/02/2039                     930,000             1,690,000                       -        2,620,000
+   REGS
+ Logan Property Holdings Co Ltd 5.75%                                -            300,000             (300,000)                     -
+   03012022
+ Logan Property Holdings Co Ltd 6.5%                                 -            510,000             (510,000)                     -
+   16072023
+ Longfor Group Holdings Ltd 3.375%                                   -          4,120,000           (4,120,000)                     -
+   13042027
+ MCC Holding Hong Kong Corp Ltd                                      -          6,000,000                       -        6,000,000
+   V3.25% PERP
+ MDGH - GMTN BV 2.5% 21052026                                        -          2,860,000           (2,860,000)                     -
+   GMTN
+ MDGH - GMTN BV 2.875% 21052030                                      -          3,500,000           (3,500,000)                     -
+   GMTN
+ MDGH - GMTN BV 3.95% 21052050                                       -          2,000,000           (2,000,000)                     -
+   GMTN
+ Medco Bell Pte Ltd 6.375% 30012027                                  -            850,000             (850,000)                     -
+   REGS
+ Mexico Government International Bond                                -          1,000,000           (1,000,000)                     -
+   3.25% 16042030
+ Mexico Government International Bond                                -          3,000,000           (3,000,000)                     -
+   3.9% 27042025
+
+
+
+
+
+
+                                                                - 36 -
+
+===PDF PAGE 39===
+                                                                                                  Semi-Annual Report (Unaudited)
+
+                                                                                          For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT    OF    MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+
+For the six months ended 30 June 2020
+
+                                                                               Movement in Holdings
+
+                                                       At 1 January                                                      At 30 June
+ Debt Securities (Continued)                                    2020             Additions             Disposals                2020
+ Mexico Government International Bond                                 -          3,000,000                       -        3,000,000
+   4.75% 27042032
+ Mexico Government International Bond                                 -          3,000,000                       -        3,000,000
+   5% 27042051
+ MGMCHI 5.25 06/18/25 REGS                                            -          1,340,000           (1,340,000)                     -
+ Minmetals Bounteous Finance BVI Ltd                                  -          7,200,000           (4,000,000)          3,200,000
+   V3.375% PERP
+ MQGAU 3.624 06/03/30 REGS                                            -          4,000,000                       -        4,000,000
+ NANJING YANG ZI STATE-OW 3.625%                           4,333,000                        -        (1,000,000)          3,333,000
+   05122022
+ Nanyang Commercial Bank Ltd V3.8%                         6,080,000             1,000,000                       -        7,080,000
+   20112029
+ National Australia Bank Ltd V3.933%                                  -          7,000,000           (2,000,000)          5,000,000
+   02082034 REGS
+ Nippon Life Insurance Co V3.4%                                       -          1,090,000           (1,090,000)                     -
+   23012050 REGS
+ Nomura Holdings Inc 2.648% 16012025                                  -          3,540,000           (3,540,000)                     -
+ Nomura Holdings Inc 3.103% 16012030                                  -          3,700,000           (3,700,000)                     -
+ NTPC Ltd 4.375% 26112024 EMTN                                        -          2,000,000                       -        2,000,000
+ Oman Government International Bond 6%                                -            500,000             (500,000)                     -
+   01082029 REGS
+ ONGC Videsh Ltd 4.625% 15072024                                      -          2,000,000                       -        2,000,000
+ ORIEAS 4.25%21122022                                      5,000,000                        -                    -        5,000,000
+ ORIEAS 4.375 12/21/27 EMTN                                5,000,000                        -        (5,000,000)                     -
+ Pertamina Persero PT 3.1% 25082030                                   -          1,430,000           (1,430,000)                     -
+   REGS
+ Pertamina Persero PT 3.65% 30072029                       5,000,000                        -        (5,000,000)                     -
+   REGS
+ Pertamina Persero PT 4.15% 25022060                                  -          3,430,000           (3,430,000)                     -
+   REGS
+ Pertamina Persero PT 4.175% 21012050                                 -          7,000,000                       -        7,000,000
+   REGS
+ Perusahaan Listrik Negara PT 3.875%                       6,000,000                        -                    -        6,000,000
+   17072029 REGS
+ Perusahaan Listrik Negara PT 4.375%                                  -          4,302,000                       -        4,302,000
+   05022050 REGS
+ Perusahaan Penerbit SBSN Indonesia III                               -          1,780,000           (1,780,000)                      -
+   2.3% 23062025 REGS
+ Perusahaan Penerbit SBSN Indonesia III                               -          2,140,000           (2,140,000)                      -
+   2.8% 23062030 REGS
+ Perusahaan Penerbit SBSN Indonesia III                               -          1,780,000           (1,780,000)                      -
+   3.8% 23062050 REGS
+ Peruvian Government International Bond                               -          1,000,000           (1,000,000)                      -
+   2.392% 23012026
+ Peruvian Government International Bond                               -          1,000,000           (1,000,000)                      -
+   2.783% 23012031
+ Petrobras Global Finance BV 5.093%                                   -          2,000,000           (2,000,000)                      -
+   15012030 REGS
+
+
+
+
+                                                                 - 37 -
+
+===PDF PAGE 40===
+                                                                                                  Semi-Annual Report (Unaudited)
+
+                                                                                          For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT    OF    MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+
+For the six months ended 30 June 2020
+
+                                                                               Movement in Holdings
+
+                                                       At 1 January                                                      At 30 June
+ Debt Securities (Continued)                                    2020             Additions             Disposals                2020
+ Petrobras Global Finance BV 5.6%                                     -          1,460,000           (1,460,000)                     -
+   03012031
+ Petrobras Global Finance BV 6.75%                                    -          1,500,000           (1,500,000)                     -
+   03062050
+ Petroleos Mexicanos 5.95% 28012031                                   -          4,110,000                       -        4,110,000
+   REGS
+ Petroleos Mexicanos 6.49% 23012027                        2,250,000                        -        (2,250,000)                     -
+   REGS
+ Petroleos Mexicanos 6.84% 23012030                        4,810,000                        -                    -        4,810,000
+   REGS
+ Petroleos Mexicanos 6.95% 28012060                                   -          4,000,000                       -        4,000,000
+   REGS
+ Petronas Capital Ltd 3.5% 21042030                                   -            200,000             (200,000)                     -
+   REGS
+ Petronas Capital Ltd 4.55% 21042050                                  -          4,000,000           (3,000,000)          1,000,000
+   REGS
+ Petronas Capital Ltd 4.8% 21042060                                   -            200,000             (200,000)                     -
+   REGS
+ Philippine Government International Bond                             -          3,490,000           (3,490,000)                     -
+   2.457% 05052030
+ Philippine National Bank 3.28% 27092024                   2,150,000                        -        (2,150,000)                     -
+ Phoenix Group Holdings PLC 5.375%                                    -          3,246,000                       -        3,246,000
+   06072027 EMTN
+ Phoenix Group Holdings PLC V4.75%                                    -          3,120,000                       -        3,120,000
+   04092031 0000
+ PLDT Inc 2.5% 23012031                                               -          1,000,000                       -        1,000,000
+ PLDT Inc 3.45% 23062050                                              -            640,000             (640,000)                     -
+ Poly Real Estate Finance Ltd 3.875%                       2,090,000                        -        (2,090,000)                     -
+   25032024
+ POSCO 2.375% 17012023 REGS                                           -          3,270,000           (3,270,000)                     -
+ POSCO 2.5% 17012025 REGS                                             -          3,270,000           (3,270,000)                     -
+ POWER FINANCE CORP LTD 3.75%                                         -          2,000,000                       -        2,000,000
+   18062024 EMTN
+ POWER FINANCE CORP LTD 4.5%                                          -          2,000,000                       -        2,000,000
+   18062029
+ Powerchina Real Estate Group Ltd 4.5%                     4,000,000                        -        (4,000,000)                     -
+   06122021
+ Prudential PLC 3.125% 14042030                                       -          4,000,000                       -        4,000,000
+ Prudential PLC 6.5% 20102048 EMTN                         1,000,000             2,000,000                       -         3,000,000
+ PSA Treasury Pte Ltd 2.25% 30042030                                  -          1,660,000           (1,660,000)                      -
+   GMTN
+ PTTEP Treasury Center Co Ltd 2.587%                                  -          2,000,000                       -         2,000,000
+   10062027 REGS
+ Qatar Government International Bond                                  -          2,500,000           (2,500,000)                      -
+   3.4% 16042025 REGS
+                                                                                                                                      -
+
+
+
+
+
+
+                                                                 - 38 -
+
+===PDF PAGE 41===
+                                                                                                 Semi-Annual Report (Unaudited)
+
+                                                                                         For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT    OF    MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+
+For the six months ended 30 June 2020
+
+                                                                               Movement in Holdings
+
+                                                       At 1 January                                                     At 30 June
+ Debt Securities (Continued)                                    2020             Additions            Disposals                2020
+ Qatar Government International Bond                                 -          6,000,000           (6,000,000)                     -
+   3.75% 16042030 REGS
+ QATAR REINSURANCE CO LTD 4.95%                                      -          4,955,000           (4,955,000)                     -
+   13092022
+ QBE Insurance Group Ltd V5.875% PERP                                -          4,000,000                        -       4,000,000
+   REGS
+ QNB Finance Ltd 2.75% 12022027 EMTN                                 -          5,000,000           (5,000,000)                     -
+ RAIL TRANSIT INTL INVST 2.875%                           1,000,000             8,200,000           (3,200,000)          6,000,000
+   13052021
+ REC Ltd 3.375% 25072024 GMTN                                        -          2,500,000                        -       2,500,000
+ REC Ltd 4.75% 19052023 REGS                                         -          2,000,000                        -       2,000,000
+ Redsun Properties Group Ltd 9.7%                                    -          1,930,000           (1,930,000)                     -
+   16042023
+ Reliance Industries Ltd 4.125% 28012025                             -          1,000,000                        -       1,000,000
+   REGS
+ REPO USD Act/360                                      (32,333,617)            32,333,617                        -                  -
+ Republic of South Africa Government                                 -            500,000             (500,000)                     -
+   International Bond 4.85% 30092029
+ RESORTS WORLD LAS VEGAS LLC /                            6,800,000             1,000,000           (4,000,000)          3,800,000
+   RWLV CAPITAL INC 4.625%
+   16/04/2029
+ Riyad Bank V3.174% 25022030                                         -          7,680,000           (7,680,000)                     -
+ RKI Overseas Finance 2017 A Ltd 7%                                  -          1,500,000           (1,500,000)                     -
+   PERP
+ RKP Overseas Finance 2016 A Ltd 7.95%                               -          2,000,000           (2,000,000)                     -
+   PERP .
+ Royal Bank of Scotland Group PLC                         7,120,000                        -        (5,120,000)          2,000,000
+   3.754% 01112029
+ Royal Bank of Scotland Group PLC                         2,000,000                        -        (2,000,000)                     -
+   4.269% 22032025
+ Royal Bank of Scotland Group PLC                                    -          1,560,000           (1,560,000)                     -
+   V2.359% 22052024
+ Royal Bank of Scotland Group PLC                                    -          1,620,000           (1,620,000)                     -
+   V3.073% 22052028
+ Sands China Ltd 3.8% 08012026 REGS                                  -          4,490,000                        -       4,490,000
+ Saudi Government International Bond                                 -         10,000,000         (10,000,000)                      -
+   2.9% 22102025 REGS
+ Saudi Government International Bond                                 -          7,500,000           (7,500,000)                     -
+   3.25% 22102030 REGS
+ Saudi Government International Bond                                 -          8,000,000           (8,000,000)                      -
+   4.5% 22042060 REGS
+ SCIG International Financial Ltd 4.625%                  2,000,000                        -        (1,000,000)           1,000,000
+   26092021
+ SF Holding Investment Ltd 2.875%                                    -          3,200,000           (3,200,000)                      -
+   20022030
+ SHANGHAI PORT GROUP BVI                                  6,250,000                        -        (6,250,000)                      -
+   DEVELOPMENT CO LTD 3.375%
+   18062029
+
+
+
+
+                                                                - 39 -
+
+===PDF PAGE 42===
+                                                                                                 Semi-Annual Report (Unaudited)
+
+                                                                                         For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT    OF    MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+
+For the six months ended 30 June 2020
+
+                                                                              Movement in Holdings
+
+                                                       At 1 January                                                    At 30 June
+ Debt Securities (Continued)                                    2020            Additions            Disposals                2020
+ Shangrao Investment Holdings                                        -         2,800,000                        -       2,800,000
+   International Co Ltd 4.3% 16012023
+ Shaoxing Shangyu State-owned Capital                     3,790,000                       -          (790,000)          3,000,000
+   Investment Operation Co Ltd 4.18%
+   04122022
+ Sharjah Sukuk Program Ltd 2.942%                                    -         4,800,000           (4,800,000)                     -
+   10062027
+ Shell International Finance BV 2.375%                               -         1,630,000           (1,630,000)                     -
+   06042025
+ Shell International Finance BV 2.75%                                -         1,630,000           (1,630,000)                     -
+   06042030
+ SHENZHEN INTL HLDG 3.95% 29112049                        7,850,000            3,000,000           (1,850,000)          9,000,000
+ SHIMAO PROPERTY HLDGS 4.75%                              2,000,000                       -        (1,000,000)          1,000,000
+   03072022
+ SHIMAO PROPERTY HOLDINGS LTD                             5,000,000                       -        (3,000,000)          2,000,000
+   6.125% 21/02/2024
+ Shimao Property Holdings Ltd 6.375%                      6,600,000                       -        (6,600,000)                     -
+   15102021
+ Shinhan Bank Co Ltd 4.5% 26032028                                   -         2,000,000                        -       2,000,000
+   GMTN
+ SHOUGANG GROUP CO LTD 4%                                 7,900,000                       -        (3,900,000)          4,000,000
+   23052024
+ Shuifa International Holdings BVI Co Ltd                 5,490,000            3,010,000                        -       8,500,000
+   4.15% 17092022
+ Sichuan Communications Overseas                          2,000,000                       -        (1,000,000)          1,000,000
+   Development Co Ltd 4.75% 21112021
+ Sichuan Railway Investment Group Co Ltd                  4,260,000                       -        (1,000,000)          3,260,000
+   3.8% 27062022
+ SINO OCEAN LAND IV FLOAT                                 7,000,000                       -        (6,000,000)          1,000,000
+   31/07/2021
+ SINO TRENDY INVST 3.875% 25012021                        3,000,000                       -        (1,500,000)          1,500,000
+ Sino-Ocean Land Treasure IV Ltd 4.75%                    4,970,000            4,000,000                        -       8,970,000
+   05082029
+ SINO-OCEAN LAND TREASURE IV LTD                          4,520,000                       -        (1,000,000)          3,520,000
+   5.25% 30/04/2022
+ Sinopec Group Overseas Development                       4,000,000                       -        (4,000,000)                     -
+   2018 Ltd 2.95% 08082029 REGS
+ SMC Global Power Holdings Corp V5.7%                                -         1,630,000           (1,630,000)                     -
+   PERP
+ Soar Wise Ltd 3.50% 31052022                             5,000,000                       -        (5,000,000)                     -
+ Societe Generale SA 5% 17012024                                     -         4,000,000                        -       4,000,000
+   REGS
+ Southwest Airlines Co 4.75% 04052023                                -         3,000,000                        -         3,000,000
+ Southwest Airlines Co 5.125 20270615                                -         2,000,000                        -         2,000,000
+
+
+
+
+
+
+
+                                                                - 40 -
+
+===PDF PAGE 43===
+                                                                                                 Semi-Annual Report (Unaudited)
+
+                                                                                         For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT    OF    MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+
+For the six months ended 30 June 2020
+
+                                                                               Movement in Holdings
+
+                                                       At 1 January                                                     At 30 June
+ Debt Securities (Continued)                                    2020             Additions            Disposals                2020
+ Southwest Airlines Co 5.25% 04052025                                -          3,000,000                       -        3,000,000
+ SPIC 2018 USD SENIOR PERPETUAL                           2,000,000             1,555,000           (1,000,000)          2,555,000
+   BOND CO LTD 5.8% PERP
+ St Engineering Rhq Ltd 1.5% 29042025                                -            500,000             (500,000)                     -
+   EMTN
+ Standard Chartered PLC V3.516%                           6,190,000                        -        (2,190,000)          4,000,000
+   12022030 EMTN
+ Starbucks Corp 2.55% 15112030                                       -            500,000             (500,000)                     -
+ Starbucks Corp 3.5% 15112050                                        -          2,500,000           (2,500,000)                     -
+ State Bank of India/London      4.875%                              -          3,000,000                       -        3,000,000
+   17042024 REGS
+ State of Israel 3.8% 13052060                                       -          6,600,000           (4,600,000)          2,000,000
+ Sun Hung Kai Properties Capital Market                              -          4,370,000           (2,620,000)          1,750,000
+   Ltd 2.75% 13052030 EMTN
+ Sun Hung Kai Properties Capital Market                              -          1,590,000           (1,590,000)                     -
+   Ltd 2.875% 21012030 EMTN
+ Sunny Express Enterprises Corp 2.625%                               -            800,000             (800,000)                    -
+   23042025
+ Sunny Express Enterprises Corp V3.35%                    3,000,000                        -                    -        3,000,000
+   PERP
+ SUNNY OPTICAL TECH 3.75%                                 1,000,000                        -        (1,000,000)                    -
+   23012023
+ Sunshine Life Insurance Corp Ltd 4.5%                               -          2,900,000                       -        2,900,000
+   20042026
+ Swiss Re Finance Luxembourg SA                           6,800,000             2,000,000                       -        8,800,000
+   V4.25% PERP
+ Taiyuan Longcheng Development                                       -          6,000,000                       -        6,000,000
+   Investment Group Co Ltd 3.7%
+   20230626
+ Thaioil Treasury Center Co Ltd 3.75%                                -          1,000,000                       -        1,000,000
+   18062050 REGS
+ TOWNGAS FINANCE LTD 4.75% PERP                             970,000             3,030,000                       -        4,000,000
+ Turkey Government International Bond                                -          1,000,000           (1,000,000)                    -
+   5.25% 13032030
+ UBS AG/London 1.75% 21042022 REGS                                   -            730,000             (730,000)                    -
+ Volkswagen Group of America Finance                                 -          3,000,000           (3,000,000)                    -
+   LLC 3.35% 13052025 REGS
+ Volkswagen Group of America Finance                                 -          3,000,000                       -        3,000,000
+   LLC 3.75% 13052030 REGS
+ Wanda Properties Overseas Ltd 6.95%                                 -          2,000,000           (2,000,000)                      -
+   05122022
+ Weibo Corp 3.375% 20300708                                          -          3,340,000                       -         3,340,000
+
+
+
+
+
+
+
+
+
+                                                                - 41 -
+
+===PDF PAGE 44===
+                                                                                               Semi-Annual Report (Unaudited)
+
+                                                                                       For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT               OF    MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+
+For the six months ended 30 June 2020
+
+                                                                            Movement in Holdings
+
+                                                     At 1 January                                                    At 30 June
+ Debt Securities (Continued)                                  2020            Additions            Disposals               2020
+ Weichai International Hong Kong Energy                12,800,000                       -        (3,800,000)          9,000,000
+   Group Co Ltd3.75% 14092022
+ Wells Fargo & Co V1.654% 02062024                                 -          1,800,000          (1,800,000)                    -
+   MTN
+ Wells Fargo & Co V2.393% 02062028                                 -          2,000,000                      -        2,000,000
+   MTN
+ Westpac Banking Corp V4.11% 24072034                    3,000,000            5,000,000          (3,000,000)          5,000,000
+ Wharf REIC Finance BVI Ltd 2.375%                                 -          3,000,000          (2,000,000)          1,000,000
+   07052025 EMTN
+ Wharf REIC Finance BVI Ltd 2.875%                                 -          1,670,000          (1,670,000)                    -
+   07052030 EMTN
+ WING LUNG BANK LTD 3.75% 221127                         9,250,000                      -        (1,250,000)          8,000,000
+ WISDOM GLORY GROUP LTD 5.25%                                      -            400,000            (400,000)                    -
+   19072020
+ WUHAN ASSETS MANAGEMENT 3.80%                           6,400,000            5,000,000          (8,900,000)          2,500,000
+   18122020
+ WUHAN METRO GROUP CO LTD 5.98%                          4,800,000            4,250,000          (2,000,000)          7,050,000
+   PERP
+ Wuhan Real Estate Development &                         8,000,000                      -        (2,000,000)         6,000,000
+   Investment Group Co Ltd 5.7%
+   09082021
+ XI HAI AN 2019 Ltd 3.9% 18/11/2022                      5,850,000                      -        (1,000,000)         4,850,000
+ XI'AN MUNICIPAL INFRASTRUCTURE                          4,290,000            2,060,000          (1,000,000)         5,350,000
+   CONSTRUCTION INVESTMENT
+   GROUP CORP LTD 4% 24062022
+   EMTN
+ Xihui Haiwai I Investment Holdings Co Ltd               4,040,000                      -        (1,000,000)         3,040,000
+   4.5% 17042022
+ XUCH0 COMB                                                   (450)                  450                     -                  -
+ Yango Justice International Ltd 8.25%                             -            790,000            (790,000)                    -
+   25112023
+ YANGZHOU URBAN CONSTRUCT                              10,200,000                       -        (7,700,000)         2,500,000
+   4.375% 19122020
+ YINCHUAN TONGLIAN CAPITA 3.5%                           3,200,000                      -        (3,200,000)                    -
+   27072020
+ Yongda Investment Ltd 2.25% 16062025                              -          5,560,000                      -       5,560,000
+ YUNNAN ENERGY INST OVR 4.25%                            4,000,000                      -                    -       4,000,000
+   13122021
+ YUNNAN ENERGY INST OVR 4.25%                            1,000,000                      -                    -       1,000,000
+   14112022
+ Yunnan Energy Investment Overseas                       1,250,000                      -        (1,250,000)                    -
+   Finance Co Ltd 3.75% 14112020
+ Yunnan Energy Investment Overseas                       3,020,000            5,050,000          (4,070,000)           4,000,000
+   Finance Co Ltd 6.25% 29112021
+
+
+
+
+
+
+
+
+                                                              - 42 -
+
+===PDF PAGE 45===
+                                                                                                Semi-Annual Report (Unaudited)
+
+                                                                                        For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT    OF                   MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+
+For the six months ended 30 June 2020
+
+                                                                              Movement in Holdings
+
+                                                      At 1 January                                                     At 30 June
+ Debt Securities (Continued)                                   2020             Additions            Disposals                2020
+ Yuzhou Properties Co Ltd 7.375%                                    -          2,380,000           (2,380,000)                     -
+   13012026
+ Yuzhou Properties Co Ltd 7.7% 20022025                             -          4,500,000           (4,500,000)                     -
+ Yuzhou Properties Co Ltd 8.375%                                    -            400,000             (400,000)                     -
+   30102024
+ YXREIT 4.75% 27042021                                    1,500,000                       -        (1,500,000)                     -
+ ZGC International Investment Ltd 2.875%                            -          5,760,000           (1,760,000)          4,000,000
+   03022023
+ Zhangzhou Transportation Development                               -            500,000             (500,000)                     -
+   Group Co Ltd 6.5% 06/26/2022
+ Zhengzhou Metro Group Co Ltd 5.00%                       2,000,000                       -        (1,000,000)          1,000,000
+   20122021
+ Zhengzhou Real Estate Group Co Ltd                       3,900,000                       -                    -        3,900,000
+   3.95% 09102022
+ Zhengzhou Urban Construction                             6,010,000                       -        (1,010,000)          5,000,000
+   Investment Group Co Ltd 3.8%
+   14112022
+ Zhengzhou Urban Construction                                       -          3,800,000                       -        3,800,000
+   Investment Group Co Ltd 3.8%
+   16012025
+ Zhenro Properties Group Ltd 5.6%                                   -          1,640,000           (1,640,000)                    -
+   28022021
+ Zhenro Properties Group Ltd 7.875%                                 -          1,090,000           (1,090,000)                    -
+   14042024
+ ZHHFGR 5.4 09/07/21                                      4,250,000                       -        (1,500,000)         2,750,000
+ Zhuzhou City Construction Development                    5,000,000            9,500,000           (2,500,000)        12,000,000
+   Group Co Ltd 5.7% 24052022
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                               - 43 -
+
+===PDF PAGE 46===
+                                                                                                 Semi-Annual Report (Unaudited)
+
+                                                                                        For the six months ended 30 June 2020
+
+
+E FUND (HK) SELECT BOND FUND
+(A Sub-Fund of E Fund Selection Investment Series)
+STATEMENT    OF    MOVEMENT    IN    PORTFOLIO    HOLDINGS    (UNAUDITED)
+(CONTINUED)
+
+For the six months ended 30 June 2020
+
+                                                                                     Movement in Holdings
+
+                                                       At 1 January             Additions            Disposals         At 30 June
+                                                               2020                                                           2020
+ Futures
+ US 10Yr Note (CBT) Jun20                                            -              1,500               (1,500)                    -
+ US 10Yr Note (CBT) Mar20                                      (430)                   580                (150)                    -
+ US 10Yr Note (CBT) Sep20                                            -                 500              (1,400)               (900)
+ US 5YR NOTE (CBT) Jun20                                             -                 600                (600)                    -
+ US 5YR NOTE (CBT) Sep20                                             -                    -               (900)               (900)
+ US ULTRA BOND CBT Jun20                                             -                  30                  (30)                   -
+ US ULTRA BOND CBT Sep20                                             -                    -               (100)               (100)
+ USD/CNH FUTURES 0320                                          (660)                   660                      -                  -
+ USD/CNH FUTURES 0321                                                -                    -                 (77)               (77)
+ USD/CNH FUTURES 0620                                          (310)                1,448               (1,138)                    -
+ USD/CNH FUTURES 0920                                                -                    -               (185)              (185)
+ USD/CNH FUTURES 1220                                          (280)                      -                     -            (280)
+
+ Forward
+ CNH.f                                                  89,975,620          919,372,680                           1,009,348,300
+ USD.f                                                 (13,000,000)                       -     (126,000,000)      (139,000,000)
+
+ Repurchase Agreement
+ REPO USD Act/360                                     (32,333,617)                        -      (45,566,369)         (77,899,986)
+
+ Unit Trusts & Funds
+ E Fund Unit Trust Fund - E Fund HK                                  -         8,008,515                        -        8,008,515
+   Short-Duration Bond Fund
+ E FUND US DOLLAR M/M -I A USD                                       -            520,141            (520,141)                      -
+ E Fund(HK) Yield Enhanced Bond Fund                                 -            430,409                       -          430,409
+
+
+
+
+
+
+
+
+                                                                - 44 -

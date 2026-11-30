@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="en-US" id="root" class="en-US"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no">
+    <meta name="copyright" content="本页版权归博時國際所有。All Rights Reserved">
+    <meta name="version" content="2024">
+    <meta name="author" content="BOSERA FUNDS">
+    <meta name="keywords" content="博時國際,博時基金國際,博時基金(國際)有限公司,虛擬資產ETF,博時比特幣,博時以太幣,博時HashKey比特幣ETF,博時HashKey以太幣ETF,貨幣市場ETF,博時美元貨幣,
+    博时国际,博时基金国际,博时基金（国际）有限公司,虚拟资产ETF,博时比特币,博时以太币,博时HashKey比特币ETF,博时HashKey以太币ETF,货币市场ETF,博时美元货币
+    Bosera,Bosera Asset Management(International),Virtual Asset ETFs,Bosera HashKey Bitcoin ETF,Bosera HashKey Ether ETF">
+		<meta name="description" content="博時基金（國際）有限公司（「博時國際」）是博時基金管理有限公司（「博時基金」）和招商基金管理有限公司（「招商基金」）香港子公司。博時基金和招商基金均為中國內地位居前列的一流資產管理機構。博時國際於2010 年3月4日在香港成立，是首批在港開展資管業務的中資基金公司。成立以來，博時國際緊抓全球化資產配置機遇，堅守價值投資理念，形成以穩健的固定收益投資為主，涵蓋主動權益、被動指數等全面產品線，並積極與其他國際公司建立合作夥伴關係，為全球投資者提供雙向及跨境資產管理服務。博時國際服務的客戶遍佈美國、歐洲、韓國、新加坡、香港等核心金融區域。在港耕耘13年，博時國際已經成為香港最大中資資產管理公司之一。Bosera Asset Management (International) Co., Limited (“Bosera International”) is a subsidiary of Bosera Asset Management Co., Limited (“Bosera”) and China Merchants Fund Management Co., Ltd. (“China Merchants Fund”). Both Bosera and China Merchants Fund are the leading asset management institutions in Mainland China.Established on March 4, 2010, Bosera International is one of the first Chinese-based fund companies to launch an asset management business in Hong Kong. Since its establishment, Bosera International has grasped the opportunity of global asset allocation, adhered to the concept of value investment, formed a comprehensive product line with primarily focusing on stable fixed-income investment and covering active equity and passive index, and actively established partnerships with other international companies, to provide global investors with two-way and cross-border asset management services. Bosera International serves customers in major financial markets such as the United States, Europe, South Korea, Singapore, and Hong Kong. With 13 years of deep cultivation in Hong Kong, Bosera International has become one of the largest Chinese asset management companies in Hong Kong.">
+    <title>博時國際</title>
+    <base href="/en-US/">
+    <link id="favicon" rel="icon" type="image/x-icon" href="/en-US/favicon.ico">
+    <script>
+      function browserCheck() {
+        function IEVersion() {
+          var userAgent = navigator.userAgent; // 取得浏览器的userAgent字符串
+          var isIE = userAgent.indexOf('compatible') > -1 && userAgent.indexOf('MSIE') > -1; // 判断是否IE<11浏览器
+          var isEdge = userAgent.indexOf('Edge') > -1 && !isIE; // 判断是否IE的Edge浏览器
+          var isIE11 = userAgent.indexOf('Trident') > -1 && userAgent.indexOf('rv:11.0') > -1;
+          if (isIE) {
+            var reIE = new RegExp('MSIE (\\d+\\.\\d+);');
+            reIE.test(userAgent);
+            var fIEVersion = parseFloat(RegExp['$1']);
+            if (fIEVersion === 7) {
+              return 7;
+            } else if (fIEVersion === 8) {
+              return 8;
+            } else if (fIEVersion === 9) {
+              return 9;
+            } else if (fIEVersion === 10) {
+              return 10;
+            } else {
+              return 6; // IE版本<=7
+            }
+          } else if (isEdge) {
+            return 'edge'; // edge
+          } else if (isIE11) {
+            return 11; // IE11
+          } else {
+            return -1; // 不是ie浏览器
+          }
+        }
+        var ieVersion = IEVersion();
+        if (ieVersion === -1 || ieVersion === 'edge') {
+          return;
+        }
+        if (ieVersion === 11) {
+          window.alert(
+            'Unfortunately we do not support your current browser. For the best possible experience, please use Chrome or Firefox instead.'
+          );
+          document.getElementsByTagName('html')[0].className = 'ie-' + ieVersion;
+          return;
+        }
+        if (IEVersion() !== -1 || ieVersion === 10) {
+          window.alert(
+            'Unfortunately we do not support your current browser. For the best possible experience, please use Chrome or Firefox instead.'
+          );
+          window.location = 'https://browsehappy.com/';
+        }
+      }
+      // 浏览器版本检查
+      browserCheck();
+    </script>
+    <script>
+      var _hmt = _hmt || [];
+      (function() {
+        var hm = document.createElement("script");
+        hm.src = "https://hm.baidu.com/hm.js?f359c6b0ac273f9aed2fee1f8a5ef2fa";
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(hm, s);
+      })();
+      </script>
+    <!-- Google tag (gtag.js) -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-DSP6P7ZD3F"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-DSP6P7ZD3F');
+    </script>
+  <style>html,body{width:100%;height:100%}*,*:before,*:after{box-sizing:border-box}html{font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;-ms-overflow-style:scrollbar;-webkit-tap-highlight-color:rgba(0,0,0,0)}@-ms-viewport{width:device-width}body{margin:0;color:rgba(0,0,0,.85);font-size:14px;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,"Apple Color Emoji","Segoe UI Emoji",Segoe UI Symbol,"Noto Color Emoji";font-variant:tabular-nums;line-height:1.5715;background-color:#fff;font-feature-settings:"tnum","tnum"}html{--antd-wave-shadow-color:#d70c1a;--scroll-bar:0}:root{--swiper-theme-color:#007aff}:root{--swiper-navigation-size:44px}:root{--swiper-theme-color:#fff}*,:after,:before{box-sizing:border-box}body{margin:0;color:#333;font-size:14px;background-color:#333}</style><style>html,body{width:100%;height:100%}*,*:before,*:after{box-sizing:border-box}html{font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;-ms-overflow-style:scrollbar;-webkit-tap-highlight-color:rgba(0,0,0,0)}@-ms-viewport{width:device-width}body{margin:0;color:rgba(0,0,0,.85);font-size:14px;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,"Apple Color Emoji","Segoe UI Emoji",Segoe UI Symbol,"Noto Color Emoji";font-variant:tabular-nums;line-height:1.5715;background-color:#fff;font-feature-settings:"tnum","tnum"}html{--antd-wave-shadow-color:#d70c1a;--scroll-bar:0}:root{--swiper-theme-color:#007aff}:root{--swiper-navigation-size:44px}:root{--swiper-theme-color:#fff}*,:after,:before{box-sizing:border-box}body{margin:0;color:#333;font-size:14px;background-color:#333}.page-hide{display:none;opacity:0;transition:opacity .5s}</style><link rel="stylesheet" href="styles.1b6ba27f31f3a1fd.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles.1b6ba27f31f3a1fd.css"></noscript><style ng-transition="hk-web-fe">[_nghost-sc58]{position:relative;display:block;pointer-events:none}[_nghost-sc58]   .ngx-spinner[_ngcontent-sc58]{transition:.35s linear all;display:block;position:absolute;top:5px;left:0px}[_nghost-sc58]   .ngx-spinner[_ngcontent-sc58]   .ngx-spinner-icon[_ngcontent-sc58]{width:14px;height:14px;border:solid 2px transparent;border-top-color:inherit;border-left-color:inherit;border-radius:50%;-webkit-animation:loading-bar-spinner .4s linear infinite;animation:loading-bar-spinner .4s linear infinite}[_nghost-sc58]   .ngx-bar[_ngcontent-sc58]{transition:width .35s;position:absolute;top:0;left:0;width:100%;height:2px;border-bottom-right-radius:1px;border-top-right-radius:1px}[dir=rtl]   [_nghost-sc58]   .ngx-bar[_ngcontent-sc58]{right:0;left:unset}[fixed=true][_nghost-sc58]{z-index:10002}[fixed=true][_nghost-sc58]   .ngx-bar[_ngcontent-sc58]{position:fixed}[fixed=true][_nghost-sc58]   .ngx-spinner[_ngcontent-sc58]{position:fixed;top:10px;left:10px}[dir=rtl]   [fixed=true][_nghost-sc58]   .ngx-spinner[_ngcontent-sc58]{right:10px;left:unset}@-webkit-keyframes loading-bar-spinner{0%{transform:rotate(0)}to{transform:rotate(360deg)}}@keyframes loading-bar-spinner{0%{transform:rotate(0)}to{transform:rotate(360deg)}}</style></head>
+  <body>
+    <app-root ng-version="14.3.0" ng-server-context="other"><!----><div class="page-hide"><router-outlet></router-outlet><!----></div><ngx-loading-bar color="#1890ff" _nghost-sc58="" fixed="true" style="color:#1890ff;"><!----></ngx-loading-bar><nz-modal></nz-modal><!----></app-root>
+  <script src="runtime.83b90824bf02a8aa.js" type="module"></script><script src="polyfills.2f9ccb67b1e86a57.js" type="module"></script><script src="main.b9ab52c0d39953aa.js" type="module"></script>
+
+<script id="hk-web-fe-state" type="application/json">{&q;baseHref&q;:&q;/en-US/&q;,&q;proxyApi&q;:&q;/api&q;,&q;language&q;:&q;en-US&q;,&q;transfer-translate-en-US&q;:{&q;GLOBAL.APP_NAME&q;:&q;BOSERA FUNDS&q;,&q;GLOBAL.BUTTONS.REJECT&q;:&q;Reject&q;,&q;GLOBAL.BUTTONS.ACCEPT&q;:&q;Accept&q;,&q;GLOBAL.ZORRO.PAGINATION.TOTAL&q;:&q;Total&q;,&q;GLOBAL.ZORRO.PAGINATION.ITEMS&q;:&q;items&q;,&q;PAGES.PRODUCTS.DETAIL.YTD&q;:&q;YTD&q;,&q;PAGES.PRODUCTS.DETAIL.SINCE_INCEPTION&q;:&q;Since Inception&q;,&q;GLOBAL.BUTTONS.CONFIRM&q;:&q;OK&q;,&q;LAYOUT.FOOTER.CONTACT.TITLE&q;:&q;For more information, please contact Bosera Asset &l;br/&g; Management (International) Co., Limited directly.&q;,&q;LAYOUT.FOOTER.CONTACT.ADDRESS&q;:&q;Suite 4109, Jardine House, One Connaught Place, Central, Hong Kong&q;,&q;LAYOUT.FOOTER.FOLLOW_US.TITLE&q;:&q;Follow us&q;,&q;LAYOUT.FOOTER.NAV.PRODUCTS.TITLE&q;:&q;Products&q;,&q;LAYOUT.FOOTER.NAV.PRODUCTS.MUTUAL_FUNDS&q;:&q;Mutual Funds&q;,&q;LAYOUT.FOOTER.NAV.PRODUCTS.IO_FUNDS&q;:&q;Interval Offering Fund&q;,&q;LAYOUT.FOOTER.NAV.PRODUCTS.HK_ETF&q;:&q;HK Exchange Traded Funds (“ETFs”)&q;,&q;LAYOUT.FOOTER.NAV.PRODUCTS.LI_PRODUCTS&q;:&q;Leveraged &a; Inverse Products&q;,&q;LAYOUT.FOOTER.NAV.INSIGHTS.TITLE&q;:&q;Bosera Insights&q;,&q;LAYOUT.FOOTER.NAV.INSIGHTS.GLOBAL_INSIGHTS&q;:&q;Global Vision&q;,&q;LAYOUT.FOOTER.NAV.INSIGHTS.CHINA_INSIGHTS&q;:&q;China Vision&q;,&q;LAYOUT.FOOTER.NAV.EDUCATION.TITLE&q;:&q;Investor Education&q;,&q;LAYOUT.FOOTER.NAV.EDUCATION.EDUCATION&q;:&q;Investor Education&q;,&q;LAYOUT.FOOTER.NAV.ESG.TITLE&q;:&q;Responsible Investing&q;,&q;LAYOUT.FOOTER.NAV.ESG.OVERVIEW&q;:&q;ESG&q;,&q;LAYOUT.FOOTER.NAV.ESG.STATEMENT&q;:&q;Climate-Related Risk Management Statement&q;,&q;LAYOUT.FOOTER.NAV.ESG.MANAGRMENT&q;:&q;Engagement and Stewardship&q;,&q;LAYOUT.FOOTER.NAV.ESG.STRUCTURE&q;:&q;ESG Governance Structure&q;,&q;LAYOUT.FOOTER.NAV.ESG.NEWS&q;:&q;Latest News and Insights&q;,&q;LAYOUT.FOOTER.NAV.ESG.REPORT&q;:&q;Policies and Reports&q;,&q;LAYOUT.FOOTER.NAV.CAREERS.TITLE&q;:&q;Careers&q;,&q;LAYOUT.FOOTER.NAV.CAREERS.CULTURE&q;:&q;Our Culture&q;,&q;LAYOUT.FOOTER.NAV.CAREERS.SEARCH_JOB&q;:&q;Search Job&q;,&q;LAYOUT.FOOTER.NAV.CAREERS.INTERN&q;:&q;Intership Program&q;,&q;LAYOUT.FOOTER.NAV.ABOUT_US.TITLE&q;:&q;About us&q;,&q;LAYOUT.FOOTER.NAV.ABOUT_US.OVERVIEW&q;:&q;About Bosera&q;,&q;LAYOUT.FOOTER.NAV.ABOUT_US.MILESTONES&q;:&q;Milestones&q;,&q;LAYOUT.FOOTER.NAV.ABOUT_US.AWARDS&q;:&q;Awards&q;,&q;LAYOUT.FOOTER.NAV.ABOUT_US.RESPONSIBILITY&q;:&q;Social Responsibility&q;,&q;LAYOUT.FOOTER.NAV.ABOUT_US.NEWS&q;:&q;News &a; Announcements&q;,&q;LAYOUT.FOOTER.NAV.OTHER.TITLE&q;:&q;Other&q;,&q;LAYOUT.FOOTER.NAV.OTHER.BOSERA&q;:&q;Bosera&q;,&q;LAYOUT.FOOTER.NAV.OTHER.CAPITAL&q;:&q;Capital&q;,&q;GLOBAL.SLOGAN&q;:&q;BOSERA FUNDS Value Discoverer&q;,&q;LAYOUT.FOOTER.COPYRIGHT&q;:&q;Copyright：Bosera Asset Management (International) Co., Limited , All rights reserved&q;,&q;LAYOUT.FOOTER.TOS&q;:&q;Terms Of Use&q;,&q;LAYOUT.FOOTER.IVESTMENT_RISK_A&q;:&q;Investment involves risk. Past performance is not indicative of future performance. Investments are subject to risk and there is no guarantee that these investment objectives will be achieved. &q;,&q;LAYOUT.FOOTER.IVESTMENT_RISK_B&q;:&q;Please refer to the relevant offering documents for details, including the risk factors.This website is issued by Bosera Asset Management (International) Co., Limited and has not been reviewed by the Securities and Futures Commission of Hong Kong.&q;,&q;LAYOUT.HEADER.NAV.PRODUCTS&q;:&q;PRODUCTS&q;,&q;LAYOUT.HEADER.NAV.INSIGHTS&q;:&q;INSIGHTS&q;,&q;LAYOUT.HEADER.NAV.EDUCATION&q;:&q;INVESTOR EDUCATION&q;,&q;LAYOUT.HEADER.NAV.ESG&q;:&q;RESPONSIBLE INVESTING&q;,&q;LAYOUT.HEADER.NAV.CAREERS&q;:&q;CAREERS&q;,&q;LAYOUT.HEADER.NAV.ABOUT&q;:&q;ABOUT US&q;,&q;LAYOUT.HEADER.SUB_NAV.TRADE_LOGIN&q;:&q;Account Login&q;,&q;LAYOUT.HEADER.SUB_NAV.TRADE_ACCT_APPLY&q;:&q;Account Apply&q;,&q;LAYOUT.HEADER.SUB_NAV.BOSERA&q;:&q;Bosera&q;,&q;LAYOUT.HEADER.SUB_NAV.CAPITAL&q;:&q;Capital&q;,&q;LAYOUT.HEADER.SUB_NAV.ZH_HK&q;:&q;繁體&q;,&q;LAYOUT.HEADER.SUB_NAV.EN_US&q;:&q;ENG&q;,&q;LAYOUT.HEADER.SUB_NAV.KOREAN&q;:&q;한국어&q;,&q;LAYOUT.HEADER.NAV.TRADE_LOGIN&q;:&q;ACCOUNT LOGIN&q;,&q;GLOBAL.BUTTONS.BACK&q;:&q;Back&q;,&q;GLOBAL.HEADER.SEARCH.PLACEHOLDER&q;:&q;Search&q;,&q;PAGES.ABOUT.MEDIA_CONTACT&q;:&q;Media Contact&q;,&q;GLOBAL.BUTTONS.DOWNLOAD&q;:&q;Download&q;,&q;GLOBAL.BUTTONS.MORE&q;:&q;Learn More&q;,&q;PAGES.HOME.NEWS.TITLE&q;:&q;Latest News&q;,&q;PAGES.INFOS.DETAIL.BREADCRUMB.HOME&q;:&q;Home&q;,&q;PAGES.INFOS.DETAIL.BREADCRUMB.ARTICLE_DETAIL&q;:&q;Detail&q;,&q;PAGES.INFOS.DETAIL.PREV_ARTICLE&q;:&q;Prev&q;,&q;PAGES.INFOS.DETAIL.NEXT_ARTICLE&q;:&q;Next&q;,&q;PAGES.INFOS.DETAIL.AUTHOR&q;:&q;Author&q;,&q;PAGES.INFOS.DETAIL.PUBLISH_TIME&q;:&q;Date&q;,&q;PAGES.INFOS.DETAIL.ATTACHMENT&q;:&q;Attachment&q;,&q;ROUTES.INDEX&q;:&q;Home&q;,&q;PAGES.ERROR.NOT_FOUND&q;:&q;404 Page Not Found&q;,&q;PAGES.PRODUCTS.FUND_LITERATURE.FACTSHEET&q;:&q;FACTSHEET&q;,&q;PAGES.PRODUCTS.FUND_LITERATURE.OFFERING_DOCUMENT&q;:&q;OFFERING DOCUMENT&q;,&q;PAGES.PRODUCTS.FUND_LITERATURE.ANNOUNCEMENT&q;:&q;ANNOUNCEMENT&q;,&q;PAGES.PRODUCTS.FUND_LITERATURE.MONTHLY_RETURNS&q;:&q;MONTHLY RETURNS&q;,&q;PAGES.PRODUCTS.PRODUCT_SUB_TYPE_LABEL.FUND_CATEGORY&q;:&q;Category&q;,&q;PAGES.PRODUCTS.PRODUCT_SUB_TYPE_LABEL.PERFORMANCE&q;:&q;Performance&q;,&q;PAGES.PRODUCTS.PRODUCT_SUB_TYPE.NAV&q;:&q;NAV&q;,&q;PAGES.PRODUCTS.PRODUCT_SUB_TYPE.PERFORMANCE&q;:&q;Performance&q;,&q;ROUTES.INSIGHTS.LIST&q;:&q;Bosera Insights&q;,&q;ROUTES.INSIGHTS.DETAIL&q;:&q;Detail&q;,&q;ROUTES.NEWS.LIST&q;:&q;News &a; Announcements&q;,&q;ROUTES.NEWS.DETAIL&q;:&q;Detail&q;,&q;ROUTES.EDUCATION.LIST&q;:&q;Investor Education&q;,&q;ROUTES.EDUCATION.DETAIL&q;:&q;Detail&q;,&q;PAGES.ERROR.UNDEFINED&q;:&q;Unknown Error&q;,&q;ROUTES.PRODUCTS.LIST&q;:&q;Products&q;,&q;ROUTES.ESG&q;:&q;Responsible Investment&q;,&q;ROUTES.CAREERS&q;:&q;Careers&q;,&q;ROUTES.ABOUT&q;:&q;About Us&q;,&q;ROUTES.TOS&q;:&q;Terms Of Use&q;,&q;ROUTES.SEARCH&q;:&q;Search&q;,&q;ROUTES.ERROR&q;:&q;Error&q;,&q;ROUTES.NOT_FOUND&q;:&q;Not Found&q;,&q;PAGES.SEARCH.ALL&q;:&q;All&q;,&q;PAGES.SEARCH.FUND&q;:&q;Funds&q;,&q;PAGES.SEARCH.ARTICLE&q;:&q;Articles&q;}}</script></body></html>

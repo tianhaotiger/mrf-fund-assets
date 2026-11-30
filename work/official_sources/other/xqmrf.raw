@@ -1,0 +1,309 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>兴证全球基金</title>
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<style>
+	*{ margin:0px; padding:0px; outline:none; font-family: "微软雅黑", "黑体";}
+	body{ line-height: 30px; }
+	.contentbg1{ width:100%; background:url(images/top1bg-1200.png?3) top center no-repeat;}
+	
+	.contentbg2{ width:100%; background:#ffffff;padding: 0px 0;}
+	.contentbg3{ width:100%;background:#f4f5fb; padding: 0px 0;}
+	.contentbg4{ width:100%; background:#ffffff;}
+	.contentbg5{ width:100%; background:#f4f5fb; padding: 0px 0;}
+	.contentbg6{ width:100%;background:url(images/top6bg-1200.png) top center no-repeat; padding: 0px 0;}
+	.contentbg7{ width:100%;background:#ededee; padding: 0px 0;}
+	.contentbg8{ width:100%;background:#ffffff; padding: 0px 0;}
+	
+	.contentbg8 p{ margin:auto; margin-top:5px; width:1170px;}
+	
+	.content{ width:1200px; margin:auto; }
+	
+	.qa{ width:1036px; z-index:10; position:absolute; top:200px; display:none;}
+	
+	.videos{ width:1036px; z-index:10; position:absolute; top:200px; display:none;}
+	
+	
+	
+	.black{ background-color:rgba(0,0,0,0.8); opacity:0.8; display:none; position:fixed; z-index:5; width:100%; height:100%;}
+	
+	.title{  width:1200px; position:relative; margin:auto; text-align:center; padding:0px 0; margin-bottom: 30px; }
+	.title2{  width:1200px; position:relative; margin:auto; text-align:center; padding:0px 0; margin-bottom: 0px; }
+	
+	
+	.con3bg{ width:1140px; margin:auto;  background:url(images/newsbg.png) top center no-repeat; height:520px; color:#333333; font-size:30px; line-height: 62px; text-align: center; }
+	
+	.left{ float: left;}
+	.right{ float: right}
+	.clear{ clear:both; height: 0px; overflow: hidden;}
+	
+	.lcs1{ padding-top: 25px; }
+	
+	.lcs1 p:nth-child(2){ color: #333333; text-align: left; font-size: 26px; padding: 10px 20px; padding-top: 20px; line-height: 36px;}
+	.lcs1 p:nth-child(3){ color: #333333; text-align: left; font-size: 16px; padding: 0px 20px; line-height: 20px; }
+	
+	
+	
+	.lcs2{  text-align: left; margin-top: 20px; cursor: pointer; vertical-align: top;}
+	.lcs2 img{ float: left; display:inline-block; width: 160px;}
+	.lcstext{float: left; display:inline-block; width: 220px;}
+	.lcs2 p:nth-child(1){ color: #ffffff; text-align: left; font-size: 20px; padding: 0px 5px; padding-top: 0px; line-height: 36px;vertical-align: top;}
+	.lcs2 p:nth-child(2){color: #ffffff; text-align:justify; font-size: 18px; padding: 0px 10px; line-height: 25px; }
+	
+	a{text-decoration: none; }
+	a:hover{ text-decoration: none; }
+	
+	.con6bg{ width:1150px; margin:auto; color:#333333; font-size:30px; line-height: 62px; text-align: left; }
+	.con6bg a:hover{ text-decoration:underline; color:#17469c; }
+	
+	.cards{ width:32%; margin-right:1%; display:inline-block;}
+	.last{margin-right:0%; }
+	
+	.cards2{ padding:10px 0 60px 0;}
+	
+	
+	.swiper-container2 {
+      width: 100%;
+      height: 100%;
+	  overflow:hidden;
+	  margin:auto;
+	  margin-bottom:20px;
+	 
+    }
+    .swiper-container2 .swiper-slide {
+      background-position: center;
+      background-size: cover;
+      width: 800px;
+	  background-color:rgba(0,0,0,0)
+
+    }
+	.swiper-pagination-bullet {
+		 margin: 0 5px;
+	}
+	
+	
+	.lcs3{ padding-top:0px; }
+	
+	.lcs3 p:nth-child(2){ color: #17469c; text-align: center; font-size: 24px; padding: 10px 20px; padding-top: 20px; line-height: 36px;}
+	
+	
+	.lcs4{  text-align: left; margin-bottom:10px;     }
+	.lcs4text{}
+	.lcs4text span{ font-size: 24px;padding-right: 10px; font-weight: bold; color: #d7d7d7;}
+	.lcs4 p:nth-child(1){ color: #17469c; text-align: left; font-size: 22px; padding: 0px 3px; padding-top: 5px; line-height: 26px;}
+	
+	.con7bg{ width:1200px; margin:auto; text-align: center; color:#999999; }
+	.cases{ cursor:pointer;}
+	.cases p:nth-child(2){color:#17469c; font-size:24px; margin:10px 0 5px 0; }
+	.case1{ width:28%; float:left; display:inline-block;}
+	.case2{ width:28%; margin:auto;display:inline-block;}
+	.case3{ width:28%; float:right;display:inline-block;}
+	.lcs4text a{ color:#17469c;}
+</style>
+
+
+
+<script>
+	$(document).ready(function(){
+		if(IsPC()){
+			//window.location.href="";
+		}else{
+			window.location.href="https://cloud.xqfunds.com/index.php/Xqgjdl";
+		}
+		$('.qa').css({
+			"left":($(window).width()-1036)/2	
+		});
+		$('.videos').css({
+			"left":($(window).width()-1036)/2	
+		});
+		$('.black').css({
+			"height":$(window).height()*2	
+		});
+	});
+	function IsPC() {
+		var userAgentInfo = navigator.userAgent;
+		var Agents = ["Android", "iPhone","SymbianOS", "Windows Phone","iPad", "iPod","BlackBerry"];
+		var flag = true;
+		for (var v = 0; v < Agents.length; v++) {
+			if (userAgentInfo.indexOf(Agents[v]) > 0) {
+				flag = false;
+				break;
+			}
+		}
+		return flag;
+	}
+	function showQA(id,text){
+		videojs("my-video").ready(function(){
+			var myPlayer = this;
+			myPlayer.pause();
+		});
+		
+		$('.qa').css({
+			"top":$(document).scrollTop()+100	
+		});
+		$('.qa').show();	
+		$('.black').show();
+		$(".audiotext").html(text);
+		var myPlayer = videojs('my-audio');
+		videojs("my-audio").ready(function(){
+			var myPlayer = this;
+			
+			myPlayer.src(id);
+			myPlayer.load(id);
+			myPlayer.play(id);
+		});
+	}
+	function hideQA(){
+		$('.qa').hide();	
+		$('.black').hide();
+		videojs("my-audio").ready(function(){
+			var myPlayer = this;
+			myPlayer.pause();
+		});
+	}
+	
+	function showVideos(id,text){
+		videojs("my-video").ready(function(){
+			var myPlayer = this;
+			myPlayer.pause();
+		});
+		
+		$('.videos').css({
+			"top":$(document).scrollTop()+100	
+		});
+		$('.videos').show();	
+		$('.black').show();
+		$(".videotext").html(text);
+		var myPlayer = videojs('my-video');
+		videojs("my-video").ready(function(){
+			var myPlayer = this;
+			
+			myPlayer.src(id);
+			myPlayer.load(id);
+			myPlayer.play(id);
+		});
+	}
+	
+	function hideVideos(){
+		$('.videos').hide();	
+		$('.black').hide();
+		videojs("my-video").ready(function(){
+			var myPlayer = this;
+			myPlayer.pause();
+		});
+	}
+	function resize(){
+		$('.qa').css({
+			"left":($(window).width()-1036)/2	
+		});
+		$('.videos').css({
+			"left":($(window).width()-1036)/2	
+		});
+		$('.black').css({
+			"height":$(window).height()*2	
+		});	
+	}
+
+</script>
+</head>
+
+<body onResize="resize()">
+
+
+<div style=" position:fixed; display:none; left:50%; margin-left:580px; top:40%;"><a href="https://cloud.xqfunds.com/Xqpension/" target="_blank"><img src="images/jsq.png"/></a></div>
+<div class="black"></div>
+	
+<div class="contentbg1">	
+	<div class="content">
+		<div><img src="images/top1-1200.png" usemap="#Map"  border="0">
+		  <map name="Map"><area shape="rect" coords="825,477,1188,516" href="list.html" >
+          	<area shape="rect" coords="-17,18,218,82" href="https://www.xqfunds.com/" target="_blank">
+		    <area shape="rect" coords="1074,54,1130,81" href="https://www.xqfunds.com/" target="_blank">
+		    <area shape="rect" coords="1145,54,1195,80" href="https://trade.xqfunds.com/qy/static/h5/pc/login/login.html#/login" target="_blank">
+	      </map>
+		</div>
+	</div>
+</div>
+<div class="contentbg2">	
+	<div class="content">
+		<div><img src="images/top2.png?2" border="0" width="100%"></div> 
+	</div>
+</div>
+<div class="contentbg3">	
+	<div class="content">
+		<div><img src="images/top3.png" usemap="#MapMap" border="0" width="100%">
+		  <map name="MapMap">
+		    <area shape="rect" coords="1032,126,1207,178" href="list.html" >
+	      </map>
+		</div>
+		<div class="content" style="text-align:center; padding-bottom: 100px;">
+			<div class="cards cards1"><a href="https://www.xqfunds.com/contents/2025/11/26-B41535C7111749EE972906119BF7BCB8.html" target="_blank"><img src="images/rmjz_1.png" width="100%" ></a></div>
+        	<div class="cards cards2"><a href="https://www.xqfunds.com/contents/2024/9/13-C3B147ABC8CF4B0B8CB0CA52BC72A2A0.html" target="_blank"><img src="images/rmjz_2.png" width="100%" ></a></div>
+			<div class="cards cards3"><a href="https://www.xqfunds.com/contents/2024/5/17-F585A4B74057419AB93F7265A1DE45B2.html" target="_blank"><img src="images/rmjz_3.png" width="100%" ></a></div>
+			<div class="cards cards4"><a href="https://www.xqfunds.com/contents/2024/3/12-7A882381AF694404B49E8175115C0179.html" target="_blank"><img src="images/rmjz_4.png" width="100%" ></a></div>
+			<div class="cards cards5"><a href="https://www.xqfunds.com/contents/2023/12/21-58A940976336455988C224F9461639DD.html" target="_blank"><img src="images/rmjz_5.png" width="100%" ></a></div>
+			<div class="cards cards6"><a href="https://www.xqfunds.com/contents/2023/10/30-E9888F8244DC4CFC9B613DEC219E580B.html" target="_blank"><img src="images/rmjz_6.png" width="100%" ></a></div>
+         
+			<div class="clear"></div>
+  </div>
+  </div>
+</div>
+
+<div class="contentbg4">	
+	<div class="content">
+		<div><img src="images/top4_top.png" border="0"></div>
+    </div>
+    <div style="position:relative; width:1200px; margin:auto; height:750px; background:#ffffff;">
+    	<div style="width:620px;position:relative;  left:0px; float:left; display:inline-block; ">
+        	<img src="images/0.png">
+            <div style="position:relative; left:0px; top:20px; display:inline-block;"><img src="images/2.png?1" width="283"></div>
+            <div style="position:relative; left:30px;top:20px; display:inline-block;"><img src="images/1.png?1" width="283"></div>
+        </div>
+        <div style="width:278px;position:relative;  left:5px; float:left; display:inline-block; ">
+        	
+            <div style="position:relative; left:0px; top:0; display:inline-block;"><img src="images/3.png?1" width="278"></div>
+            <div style="position:relative; left:0px;top:27px; display:inline-block;"><img src="images/5.png?1" width="278"></div>
+        </div>
+         <div style="width:278px;position:relative;  left:25px; float:left; display:inline-block; ">
+        	
+            <div style="position:relative; left:0px; top:0; display:inline-block;"><img src="images/4.png?1" width="278"></div>
+            <div style="position:relative; left:0px;top:27px; display:inline-block;"><img src="images/6.png?1" width="278"></div>
+        </div>
+    </div>
+</div>	
+
+<div class="contentbg5">	
+	<div class="content">
+		<div><img src="images/top5.png" usemap="#MapMapMap" border="0" width="100%">
+		  <map name="MapMapMap">
+		    <area shape="rect" coords="1027,127,1202,179" href="tip.html" target="_blank">
+	      </map>
+		</div>
+    </div>
+</div>	
+
+<div class="contentbg6">	
+	<div class="content">
+		<div><img src="images/top6-1200.png" border="0"></div>
+    </div>
+</div>	
+
+	
+
+<!--baidu-->
+<script type="text/javascript">
+    var _bdhmProtocol = (("https:" == document.location.protocol) ? " https://" : " http://");
+    document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3Fdcb516e3c274642766105c07af1508c9' type='text/javascript'%3E%3C/script%3E"));
+</script>
+</div>
+
+
+<!--baidu-->
+<script type="text/javascript">
+    var _bdhmProtocol = (("https:" == document.location.protocol) ? " https://" : " http://");
+    document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3Fdcb516e3c274642766105c07af1508c9' type='text/javascript'%3E%3C/script%3E"));
+</script>
+</body>
+</html>

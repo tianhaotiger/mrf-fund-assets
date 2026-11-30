@@ -1,0 +1,16 @@
+The Sub-Fund held options as shown below:    AS AT 31 DECEMBER 2023 (CONTINUED)    BALANCED FUND (UNAUDITED)    DETAILS IN RESPECT OF FINANCIAL DERIVATIVE INSTRUMENTS - AMUNDI HK -    AMUNDI HK PORTFOLIOS
+15/03/2024 4450    PUT S&P 500 INDEX    15/03/2024 4050    PUT S&P 500 INDEX    23/02/2024 110.5    PUT US 10YR FUT OPTN    As at 31 December 2023
+S&P 500    S&P 500    US 10YR T note Long    assets    Underlying
+Long    held    Position Notional
+Short
+- 264 -
+value
+(112,863) Goldman Sachs
+350,013 Goldman Sachs    112,500 Goldman Sachs
+US$
+Counterparty
+Fair value
+3,212,977    (103,785)
+302,210    318,495
+87,500
+US$

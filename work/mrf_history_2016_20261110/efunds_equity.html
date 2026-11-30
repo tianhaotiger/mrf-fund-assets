@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+        <meta http-equiv="Pragma" content="no-cache" />
+        <meta http-equiv="Expires" content="0" />
+        <meta name="renderer" content="webkit">
+        <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />
+        <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+        <meta name="description" content="E Fund Management (Hong Kong) Co., Limited"/>
+        <link rel="icon" href="/favicon.ico" />
+        <link type="text/css" rel="stylesheet" href="/style/css/video-js.min.css?v=2.0.2" />
+        <link type="text/css" rel="stylesheet" href="/style/css/common_en.css?v=2.0.2" />
+        <link type="text/css" rel="stylesheet" href="/style/css/swiper-bundle.min.css?v=2.0.2" />
+        <script type="text/javascript" src="/js/jquery.min.js?v=2.0.2"></script>
+        <script type="text/javascript" src="/js/swiper-bundle.min.js?v=2.0.2"></script>
+        <script type="text/javascript" src="/js/device.min.js?v=2.0.2"></script>
+        <script type="text/javascript" src="/js/video.min.js?v=2.0.2"></script>
+        <script type="text/javascript" src="/js/zh-CN.js?v=2.0.2"></script>
+        <script type="text/javascript" src="/js/common.js?v=2.0.2"></script>
+        <script type="text/javascript" src="/js/strategy.js?v=2.0.2"></script>
+        <link type="text/css" rel="stylesheet" href="/style/css/strategy_en.css?v=2.0.2" />
+        <link type="text/css" rel="stylesheet" href="/style/css/moring_star.css?v=2.0.2" />
+        <style>
+        .container.pt-100 {
+            padding-top: 100px;
+        }
+        .tab-nav {
+            padding: 20px 0px;
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            width: 100%;
+        }
+        
+        .tab-nav a {
+            margin: 5px 2px;
+            font-size: 16px;
+            min-width: 112px;
+            line-height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #808080;
+            border: 1px solid #808080;
+            text-align: center;
+            background: #ffffff;
+        }
+        
+        .tab-nav a:hover {
+            color: #005097;
+        }
+        
+        .tab-nav a.on {
+            border: 1px solid #005097;
+            background: #005097;
+            color: #fff;
+        }
+        .sub-title-flex.skyFixPad {
+            padding: 10px 0 0;
+        }
+        .counterInfo {
+            width: 100%;
+        }
+        .counterInfo>.counterTitle {
+            font-size: 36px;
+            padding: 16px 0 16px 30px;
+            border-bottom: 1px solid white;
+        }
+        .counterInfo>.counterList {
+            display: flex;
+            padding: 28px 0;
+        }
+        .counterInfo>.counterList>div {
+            width: 400px;
+            text-align: center;
+        }
+        .counterInfo>.counterList .cntrCode {
+            font-size: 60px;
+            line-height: 1;
+        }
+        .counterInfo>.counterList .cntrCurrency {
+            font-size: 24px;
+            color: #b3ecff;
+        }
+        @media screen and (max-width: 768px) {
+            .container.pt-100 {
+                padding-top: 30px;
+            }
+            .sub-title-flex.skyFixPad {
+                padding: 0;
+            }
+            .counterInfo>.counterTitle {
+                font-size: 18px;
+                padding: 16px 0 16px 10px;
+            }
+            .counterInfo>.counterList {
+                display: flex;
+                padding: 18px 0;
+            }
+            .counterInfo>.counterList .cntrCode {
+                font-size: 30px;
+                line-height: 1;
+            }
+            .counterInfo>.counterList .cntrCurrency {
+                font-size: 16px;
+            }
+        }
+        </style>
+        <script type="text/javascript" src="/js/fund_info.js?v=2.0.2"></script>
+        <link type="text/css" rel="stylesheet" href="/style/css/fund_info.css?v=2.0.2" />
+        <title>
+            E Fund Management (Hong Kong) Co., Limited
+        </title>
+    </head>
+
+    <body>
+        <header>
+            <div class="container">
+                <div class="logo">
+                    <a href="/"><img src="/images/logo25_en.png" alt="logo"/></a>
+                </div>
+                <div class="language">
+                    <a href="/products/11/info" class="on">ENG</a>
+                    <a href="/tc/products/11/info" >繁</a>
+                    <a href="/sc/products/11/info" >简</a>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="/aboutus">About Us</a></li>
+                        <li><a href="/products">Products</a></li>
+                        <li><a href="/insights">Insights</a></li>
+                        <li><a href="/contactus">Contact Us</a></li>
+                    </ul>
+                </nav>
+                <div class="open-btn iconfont" id="open-btn">&#xe6b9;</div>
+            </div>
+        </header>
+        <div class="menu" id="menu">
+            <ul>
+                <li><a href="/aboutus">About Us</a></li>
+                <li><a href="/products">Products</a></li>
+                <li><a href="/insights">Insights</a></li>
+                <li><a href="/contactus">Contact Us</a></li>
+            </ul>
+            <div class="language">
+                <a href="/products/11/info" class="on">ENG</a>
+                <a href="/tc/products/11/info" >繁</a>
+                <a href="/sc/products/11/info" >简</a>
+            </div>
+        </div>
+        <div class="menu-cover"></div>        <div class="banner">
+            <div class="swiper-container">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" style="background-image:url('/uploadfiles/images/products.jpg');">
+                        <div class="title"><b>Products</b></div>
+                    </div>
+                </div>
+                <div class="swiper-pagination">
+                    <div class="swiper-pagination-btns"></div>
+                </div>
+            </div>
+        </div>
+        <div class="container pt-100">
+            <div class="sub-title-flex">
+                <div class="sub-title-left">E Fund (HK) China Equity Dividend Fund</div>
+            </div>
+            <div class="tab-nav">
+                <a href="/products/11/important"  style="max-width: 127px; width: 11.11%;min-height: 56px;">Important Notes</a>
+                <a href="/products/11/info" class="on" style="max-width: 127px; width: 11.11%;min-height: 56px;">Fund Information</a>
+                <a href="/products/11/portfolio"  style="max-width: 127px; width: 11.11%;min-height: 56px;">Portfolio Allocation</a>
+                <a href="/products/11/performance"  style="max-width: 127px; width: 11.11%;min-height: 56px;">Performance</a>
+                <a href="/products/11/distribution"  style="max-width: 127px; width: 11.11%;min-height: 56px;">Distribution History</a>
+                <a href="/products/11/announcements"  style="max-width: 127px; width: 11.11%;min-height: 56px;">Announcements Notices</a>
+                <a href="/products/11/documents"  style="max-width: 127px; width: 11.11%;min-height: 56px;">Documents</a>
+                <a href="/products/11/distributor"  style="max-width: 127px; width: 11.11%;min-height: 56px;">Distributors</a>
+                <a href="/products/11/faq"  style="max-width: 127px; width: 11.11%;min-height: 56px;">FAQ</a>
+            </div>
+        </div>
+        <div class="invest-container container">
+            <div class="invest-content">
+                <div class="special-tit">
+                    <span>Investment Objective and Strategy</span>
+                </div>
+                <div class="info-content">
+                    <div>
+                        <div
+                            style="white-space:normal;border-bottom:1px solid #CCCCCC;padding:10px 0px 20px 0;overflow:hidden;line-height:30px;color:#333333;margin-bottom: 20px;">
+                            <strong>Objective</strong><br> <br> 
+                            E Fund (HK) China Equity Dividend Fund seeks to achieve long-term capital appreciation primarily through equity-based investments in equity and equity-related securities of companies which are incorporated in, have their area of primary activity in or are related to the growth of Mainland China’s economy and are expected to achieve high dividend returns.
+                        </div>
+                        <div
+                            style="white-space:normal;border-bottom:1px solid #CCCCCC;padding:10px 0px 20px 0;overflow:hidden;line-height:30px;color:#333333;margin-bottom: 20px;">
+                            <strong>Investment Policies and Strategy</strong><br> <br> 
+                            The Sub-Fund seeks to invest at least 70% of its net assets in equity or equity-related securities of companies whose activities are closely related to the economic development and growth of Mainland China. These companies may be listed in developed or emerging markets (including but not limited to the stock exchanges of Mainland China, Hong Kong, Singapore, Taiwan and U.S.). Equity and equity-related securities include but are not limited to common stocks, preference shares, American Depository Receipts and Global Depository Receipts. The Sub-Fund may invest in equity or equity-related securities of companies of any capital size which satisfies the requirements set out in this paragraph.<br /><br />The above equity securities may include up to 15% of the Sub-Fund’s Net Asset Value in cornerstone investments. “Cornerstone investment” is a preferential placing to certain investors who are guaranteed to receive allocation of securities to be listed on a stock exchange irrespective of final offer price.<br /><br />For equity investments, the Sub-Fund does not focus on any particular market sector or industry and may invest in shares issued by companies of any level of capitalisation.<br /><br />The Sub-Fund may invest less than 20% of its Net Asset Value in the onshore market of Mainland China, including China A-Shares and B-Shares. Exposure to China A-Shares may be gained directly through the QFI status of the Manager and/or Stock Connect*. Exposure to the onshore market of Mainland China through the QFI status of the Manager will be less than 20% of the Sub-Fund’s Net Asset Value. For the avoidance of doubt, the Sub-Fund’s exposure to onshore market of Mainland China will be limited to investment in China A-Shares and B-Shares only.<br /><br />Up to 30% of the Sub-Fund’s net assets in aggregate may be invested in (i) other equity and equity-related securities issued by companies whose activities are not closely related to the economic development and growth of Mainland China; (ii) other investments, including but not limited to money market instruments, cash and cash based instruments (e.g. bank certificates of deposit, bank deposits and negotiated term deposits with banks) or exchange-traded funds; (iii) other collective investment schemes; (iv) convertible bonds (which may be RMB denominated) (the Sub-Fund may hold listed equities from the conversion of the convertible bonds but will not hold equities that are unlisted after conversion) and/or (v) derivatives such as options, warrants and futures for investment purposes (please refer to the sub-section headed “Investment and Borrowing Restrictions” in the section headed “Investment Considerations” and Schedule 1 in the Explanatory Memorandum for further details).<br /><br />The Sub-Fund may also invest in derivatives such as options, warrants and futures for hedging purposes.<br /><br />The Sub-Fund will not invest in: (i) urban investment bonds (城投債); (ii) debt instruments that are rated BB+ or below by one of the credit rating agencies in Mainland China or an internationally recognized credit agency or unrated; and (iii) securities issued and/or guaranteed by a single sovereign issuer which is rated BB+ or below (as rated by an internationally recognized credit rating agency) or unrated.<br /><br />It is not the Manager’s current intention to engage in securities financing transactions or invest in asset-backed securities (including asset-backed commercial papers) or mortgage-backed securities for the account of the Sub-Fund. If there is a change in such intention, the prior approval of the SFC will be sought and at least one month’s prior written notice will be given to the relevant Unitholders of the Sub-Fund.<br /><br />* “Stock Connect” includes Shanghai-Hong Kong Stock Connect and Shenzhen-Hong Kong Stock Connect.
+                        </div>
+                    </div>
+            
+                </div>
+            </div>            
+            <div class="invest-content">
+                <div class="special-tit">
+                    <span>Fund Information</span>
+                </div>
+                <div class="info-content">
+                    <div>
+                        <div class="currencyBtns">
+                            <div currency="HKD" class="currency_btn"><span>HKD</span><span class="border-triangle"></span></div>
+                            <div currency="RMB" class="currency_btn"><span>RMB</span><span class="border-triangle"></span></div>
+                            <div currency="USD" class="currency_btn"><span>USD</span><span class="border-triangle"></span></div>
+                        </div>
+                        <div class="mktBtns">
+                            <div class="mktInfo_btn hide" currency="HKD" scls="13"><span>Class A (Acc) HKD</span></div>
+                            <div class="mktInfo_btn hide" currency="HKD" scls="14"><span>Class A (Dis) HKD</span></div>
+                            <div class="mktInfo_btn hide" currency="HKD" scls="16"><span>Class I (Dis) HKD</span></div>
+                            <div class="mktInfo_btn hide" currency="USD" scls="109"><span>Class A (Acc) USD</span></div>
+                            <div class="mktInfo_btn hide" currency="RMB" scls="474"><span>Class A (Acc) RMB</span></div>
+                            <div class="mktInfo_btn hide" currency="RMB" scls="475"><span>Class A (Dis) RMB</span></div>
+                        </div>
+                        <div class="mktInfo" data-array='[[&quot;E Fund Management (Hong Kong) Co., Limited&quot;,&quot;20 Sept,2018&quot;,&quot;HKD&quot;,&quot;1.8%&quot;,&quot;Up to 3%&quot;,&quot;Up to 1%&quot;,&quot;Nil*&quot;,&quot;Daily&quot;,&quot;130.87&quot;,&quot;ICBC (Asia) Trustee Company Limited&quot;,&quot;/uploadfiles/data/E Fund (HK) China Equity Dividend Fund historical_nav_HKD.xls&quot;,&quot;HK0000252152&quot;,&quot;EFEDFAA HK&quot;,&quot;HKD&quot;],[&quot;E Fund Management (Hong Kong) Co., Limited&quot;,&quot;13 Nov,2015&quot;,&quot;HKD&quot;,&quot;1.8%&quot;,&quot;Up to 3%&quot;,&quot;Up to 1%&quot;,&quot;Nil*&quot;,&quot;Daily&quot;,&quot;116.25&quot;,&quot;ICBC (Asia) Trustee Company Limited&quot;,&quot;/uploadfiles/data/E Fund (HK) China Equity Dividend Fund historical_nav_HKD.xls&quot;,&quot;HK0000252160&quot;,&quot;EFEDFAD HK&quot;,&quot;HKD&quot;],[&quot;E Fund Management (Hong Kong) Co., Limited&quot;,&quot;21 May,2025&quot;,&quot;HKD&quot;,&quot;1.8%&quot;,&quot;Up to 3%&quot;,&quot;Up to 1%&quot;,&quot;Nil*&quot;,&quot;Daily&quot;,&quot;105.80&quot;,&quot;ICBC (Asia) Trustee Company Limited&quot;,&quot;/uploadfiles/data/E Fund (HK) China Equity Dividend Fund historical_nav_RMB.xls&quot;,&quot;HK0001143905&quot;,&quot;EFHCEDA HK&quot;,&quot;RMB&quot;],[&quot;E Fund Management (Hong Kong) Co., Limited&quot;,&quot;21 May,2025&quot;,&quot;HKD&quot;,&quot;1.8%&quot;,&quot;Up to 3%&quot;,&quot;Up to 1%&quot;,&quot;Nil*&quot;,&quot;Daily&quot;,&quot;97.26&quot;,&quot;ICBC (Asia) Trustee Company Limited&quot;,&quot;/uploadfiles/data/E Fund (HK) China Equity Dividend Fund historical_nav_RMB.xls&quot;,&quot;HK0001143913&quot;,&quot;EFHCDAD HK&quot;,&quot;RMB&quot;],[&quot;E Fund Management (Hong Kong) Co., Limited&quot;,&quot;28 Aug,2019&quot;,&quot;HKD&quot;,&quot;1.8%&quot;,&quot;Up to 3%&quot;,&quot;Up to 1%&quot;,&quot;Nil*&quot;,&quot;Daily&quot;,&quot;11.60&quot;,&quot;ICBC (Asia) Trustee Company Limited&quot;,&quot;/uploadfiles/data/E Fund (HK) China Equity Dividend Fund historical_nav_USD.xls&quot;,&quot;HK0000500386&quot;,&quot;EFEDAAU HK&quot;,&quot;USD&quot;],[&quot;E Fund Management (Hong Kong) Co., Limited&quot;,&quot;23 Oct,2015&quot;,&quot;HKD&quot;,&quot;1.5%&quot;,&quot;Up to 3%&quot;,&quot;Up to 1%&quot;,&quot;Nil*&quot;,&quot;Daily&quot;,&quot;119.33&quot;,&quot;ICBC (Asia) Trustee Company Limited&quot;,&quot;/uploadfiles/data/E Fund (HK) China Equity Dividend Fund historical_nav_HKD.xls&quot;,&quot;HK0000252186&quot;,&quot;EFEDFID HK&quot;,&quot;HKD&quot;]]' data-scls='{&quot;13&quot;:{&quot;pos&quot;:&quot;0&quot;,&quot;id&quot;:13,&quot;name&quot;:&quot;Class A (Acc) HKD&quot;,&quot;currency&quot;:&quot;HKD&quot;},&quot;14&quot;:{&quot;pos&quot;:&quot;1&quot;,&quot;id&quot;:14,&quot;name&quot;:&quot;Class A (Dis) HKD&quot;,&quot;currency&quot;:&quot;HKD&quot;},&quot;16&quot;:{&quot;pos&quot;:&quot;5&quot;,&quot;id&quot;:16,&quot;name&quot;:&quot;Class I (Dis) HKD&quot;,&quot;currency&quot;:&quot;HKD&quot;},&quot;109&quot;:{&quot;pos&quot;:&quot;4&quot;,&quot;id&quot;:109,&quot;name&quot;:&quot;Class A (Acc) USD&quot;,&quot;currency&quot;:&quot;USD&quot;},&quot;474&quot;:{&quot;pos&quot;:&quot;2&quot;,&quot;id&quot;:474,&quot;name&quot;:&quot;Class A (Acc) RMB&quot;,&quot;currency&quot;:&quot;RMB&quot;},&quot;475&quot;:{&quot;pos&quot;:&quot;3&quot;,&quot;id&quot;:475,&quot;name&quot;:&quot;Class A (Dis) RMB&quot;,&quot;currency&quot;:&quot;RMB&quot;}}'>
+                            <dd data-field="fund_manager">
+                                <div class="tit">
+                                    Manager
+                                                        </div>
+                                <div class="txt">
+                                </div>
+                            </dd>
+                            <dd data-field="inception_date">
+                                <div class="tit">
+                                    Inception Date **
+                                                        </div>
+                                <div class="txt">
+                                </div>
+                            </dd>
+                            <dd data-field="fund_base_currency">
+                                <div class="tit">
+                                    Base Currency
+                                                        </div>
+                                <div class="txt">
+                                </div>
+                            </dd>
+                            <dd data-field="mngmt_fee">
+                                <div class="tit">
+                                    Management Fee (p.a.)
+                                    *<br />(% Net Asset Value of the Sub-Fund per annum)<br />
+                                                        </div>
+                                <div class="txt">
+                                </div>
+                            </dd>
+                            <dd data-field="sub_fee">
+                                <div class="tit">
+                                    Subscription Fee
+                                                        </div>
+                                <div class="txt">
+                                </div>
+                            </dd>
+                            <dd data-field="swtch_fee">
+                                <div class="tit">
+                                    Switching Fee
+                                                        </div>
+                                <div class="txt">
+                                </div>
+                            </dd>
+                            <dd data-field="redemp_fee">
+                                <div class="tit">
+                                    Redemption Fee
+                                                        </div>
+                                <div class="txt">
+                                </div>
+                            </dd>
+                            <dd data-field="fund_dealing_frequency">
+                                <div class="tit">
+                                    Dealing &amp; Trading Frequency
+                                                        </div>
+                                <div class="txt">
+                                </div>
+                            </dd>
+                            <dd data-field="sc_nav_unit">
+                                <div class="tit">
+                                    Current NAV Per Unit
+                                    (<span id="currency"></span>)<br> as of  9 Nov,2026
+                                                        </div>
+                                <div class="txt">
+                                </div>
+                            </dd>
+                            <dd data-field="trustee">
+                                <div class="tit">
+                                    Trustee
+                                                        </div>
+                                <div class="txt">
+                                </div>
+                            </dd>
+                            <dd data-field="historical_nav">
+                                <div class="tit">
+                                    Historical NAV
+                                                        </div>
+                                <div class="txt">
+                                    <a href="#" target="_blank">Download</a>
+                                </div>
+                            </dd>
+                            <dd data-field="scls_isin">
+                                <div class="tit">
+                                    ISIN
+                                                        </div>
+                                <div class="txt">
+                                </div>
+                            </dd>
+                            <dd data-field="scls_bloomberg">
+                                <div class="tit">
+                                    Bloomberg Ticker
+                                                        </div>
+                                <div class="txt">
+                                </div>
+                            </dd>
+                        </div>
+                        <span class="site-note">
+                            *You should note that some fees may be increased, up to a specified permitted maximum 3%, by giving Unitholders at least one month’s prior notice. For details please refer to the related section in the Explanatory Memorandum/Prospectus.<br />** "Inception Date" denotes the launch date of the class. In the event of a full redemption followed by a relaunch, it refers to the date of the latest relaunch.
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="disclaimer-content container">
+            <div class="disclaimer-tit">Disclaimer</div>
+            <div class="disclaimer-txt">
+                <b style="white-space:normal;color:#337FE5;font-size:16px;line-height:24px;display:block;overflow:hidden;">
+                    </b>
+                    <p style="white-space:normal;overflow:hidden;line-height:16px;color:#333333;text-align:justify;">
+                        <span style="text-indent:0em;padding:10px 0 0 0em;display:block;overflow:hidden;line-height:16px;font-size:12px;color:#333;text-align:left;">
+                            Unless otherwise stated, E Fund Management (Hong Kong) Co., Limited is the issuer of the content of this material. This material is neither an offer nor solicitation to purchase units of the fund. Applications for units may only be made on forms of application available with the offering documents. <br />Investment involves risk.  Fund value may go up and down. Past performance is not indicative of future performance. Investors should read carefully the offering documents (including the risk factors) for the relevant risks associated with the investment in the fund before investing.<br /><br />Distribution of the material herein may be restricted in certain jurisdictions. This material does not constitute the distribution of any information in any jurisdiction in which such distribution is unlawful. This material has not been reviewed by the Securities and Futures Commission of Hong Kong.<br /><br />SFC authorization is not a recommendation or endorsement of a scheme nor does it guarantee the commercial merits of a scheme or its performance. It does not mean the scheme is suitable for all investors nor is it an endorsement of its suitability for any particular investor or class of investors.
+                        </span>
+                    </p>
+            </div>
+        </div>
+        <footer>
+            <div class="footer-01 container">
+                <div class="footer-01-left">
+                    <img src="/images/logo_02_en.png" class="footer-logo" />
+                    <div class="footer-01-left-tips">
+                        <p>This website has not been reviewed by the Securities and Futures Commission of Hong Kong (SFC) and may contain information of funds not authorized by the SFC.</p>
+                    </div>
+                </div>
+                <div class="footer-01-mid">
+                    <ul class="footer-nav">
+                        <li><a href="/aboutus">About Us</a></li>
+                        <li><a href="/products">Products</a></li>
+                        <li><a href="/insights">Insights</a></li>
+                        <li><a href="/contactus">Contact Us</a></li>
+                    </ul>
+                    <div class="footer-link">
+                        <a href="https://www.efunds.com.cn/en/" target="_blank">E Fund Management </a>
+                        <a href="https://www.efunds.com.cn/lm/zszqsy/" target="_blank">E Fund Index Fund</a><br /><br />
+                        <a href="http://www.efamc.com.cn/" target="_blank">E Fund Asset Management</a>
+                    </div>
+                </div>
+                <div class="footer-01-mid2">
+                        <p>Feel free to scan the QR code to visit "E Fund HK" WeChat Official Account<br /><br />This Wechat has not been reviewed by the Securities and Futures Commission of Hong Kong(SFC) and may contain information of funds not authorized by the SFC.</p>
+                </div>
+                <div class="footer-01-right">				
+                    <img src="/images/qcode_14.jpg" class="footer-qcode" />
+                </div>
+                
+            </div>
+            <div class="footer-02" >
+                <div class="container">
+                    <p class="footer-02-left">Copyright © 2026 E Fund Management (Hong Kong) Co., Limited All rights reserved.</p>
+                    <p class="footer-02-mid">Publisher: E Fund Management (Hong Kong) Co., Limited</p>
+                    <p style="display:"  class="footer-02-right">
+                    </p>
+                </div>
+            </div>
+        </footer>
+        <div class="to-top iconfont" id="top">&#xe83d;</div>
+    </body>
+</html>

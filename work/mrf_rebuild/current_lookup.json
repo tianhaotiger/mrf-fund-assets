@@ -1,0 +1,272 @@
+{
+  "HK0000600756": [
+    {
+      "morningstar_id": "F0000186XB",
+      "investment_name": "E Fund (HK) Select Bond M USD Acc",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000600749": [
+    {
+      "morningstar_id": "F0000186XA",
+      "investment_name": "E Fund (HK) Select Bond M RMB Hdg Acc",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000600731": [
+    {
+      "morningstar_id": "F0000186X9",
+      "investment_name": "E Fund (HK) Select Bond M RMB Acc",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0001062840": [
+    {
+      "morningstar_id": "F00001NPEE",
+      "investment_name": "Schroder Asian Asset Income M Dis CNY",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000276136": [
+    {
+      "morningstar_id": "F00000ZCSJ",
+      "investment_name": "Schroder Asian Asset Income M Acc CNH H",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000276144": [
+    {
+      "morningstar_id": "F00001NPEC",
+      "investment_name": "Schroder Asian Asset Income M Dis CNY H",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0001062832": [
+    {
+      "morningstar_id": "F00001NPED",
+      "investment_name": "Schroder Asian Asset Income M Acc CNY",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0001042800": [
+    {
+      "morningstar_id": "F00001O6LT",
+      "investment_name": "JPMorgan SAR Hong Kong PRC Hedged",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0001042776": [
+    {
+      "morningstar_id": "F00001O6LS",
+      "investment_name": "JPMorgan SAR Hong Kong - PRC",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0001042784": [
+    {
+      "morningstar_id": "F00001RFX1",
+      "investment_name": "JPMorgan SAR Hong Kong - PRC acc - USD",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000259678": [
+    {
+      "morningstar_id": "F00000WYPG",
+      "investment_name": "JPMorgan Pacific Sec (PRC) (acc) - USD",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000259660": [
+    {
+      "morningstar_id": "F00000WYPF",
+      "investment_name": "JPMorgan Pacific Sec (PRC) (acc) - RMB H",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0001066692": [
+    {
+      "morningstar_id": "F00001NPF2",
+      "investment_name": "JPMorgan Pacific Sec (PRC) (acc) - RMB",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000555778": [
+    {
+      "morningstar_id": "F000014JRZ",
+      "investment_name": "JPMorgan Pacific Tech (PRC) (acc) - USD",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000555752": [
+    {
+      "morningstar_id": "F000014JRX",
+      "investment_name": "JPMorgan Pacific Tech (PRC) (acc) - RMBH",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000555760": [
+    {
+      "morningstar_id": "F000014JRY",
+      "investment_name": "JPMorgan Pacific Tech (PRC) (acc) - RMB",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0001290698": [
+    {
+      "morningstar_id": "F000026E1B",
+      "investment_name": "JPMorgan Global Bd (PRC) (icn) RMBH",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000479870": [
+    {
+      "morningstar_id": "F000013F3E",
+      "investment_name": "JPMorgan Global Bd (PRC) (mth) RMB H",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000479912": [
+    {
+      "morningstar_id": "F000013F3C",
+      "investment_name": "JPMorgan Global Bd (PRC) (mth) USD",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000479862": [
+    {
+      "morningstar_id": "F000013F3D",
+      "investment_name": "JPMorgan Global Bd (PRC) (acc) RMB H",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000479888": [
+    {
+      "morningstar_id": "F000013F39",
+      "investment_name": "JPMorgan Global Bd (PRC) (acc) RMB",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000479896": [
+    {
+      "morningstar_id": "F000013F3A",
+      "investment_name": "JPMorgan Global Bd (PRC) (mth) RMB",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0000479904": [
+    {
+      "morningstar_id": "F000013F3B",
+      "investment_name": "JPMorgan Global Bd (PRC) (acc) USD",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0001303756": [
+    {
+      "morningstar_id": "F00002JJE0",
+      "investment_name": "JPMorgan Asia Eqty Hi Inc PRC (icn) RMBH",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0001226049": [
+    {
+      "morningstar_id": "F00001TIKQ",
+      "investment_name": "JPMorgan Asia Equity Hi Inc PRC Acc USD",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0001226023": [
+    {
+      "morningstar_id": "F00001TIKO",
+      "investment_name": "JPMorgan Asia Equity Hi Inc PRC Acc RMB",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0001226015": [
+    {
+      "morningstar_id": "F00001TIKM",
+      "investment_name": "JPMorgan Asia Equity Hi Inc PRC MTHRMBH",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0001226031": [
+    {
+      "morningstar_id": "F00001TIKP",
+      "investment_name": "JPMorgan Asia Equity Hi Inc PRC MTH RMB",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0001226056": [
+    {
+      "morningstar_id": "F00001TIKR",
+      "investment_name": "JPMorgan Asia Equity Hi Inc PRC MTH USD",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ],
+  "HK0001226007": [
+    {
+      "morningstar_id": "F00001TIKK",
+      "investment_name": "JPMorgan Asia Equity Hi Inc PRC AccRMBH",
+      "ticker_symbol": null,
+      "investment_type": "FO",
+      "message": null
+    }
+  ]
+}

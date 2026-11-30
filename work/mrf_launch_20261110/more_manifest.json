@@ -1,0 +1,114 @@
+[
+  {
+    "id": "jpm_div_old",
+    "url": "https://www.cifm.com/fund/968048/announce/202204/P020220429350909548926.pdf",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/jpm_div_old.pdf",
+    "pages": 3
+  },
+  {
+    "id": "jpm_atrb_old",
+    "url": "https://www.cifm.com/fund/968000/announce/202501/P020250120544944061338.pdf",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/jpm_atrb_old.pdf",
+    "pages": 4
+  },
+  {
+    "id": "jpm_bond_old",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-03-18/1222826308.PDF",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/jpm_bond_old.pdf",
+    "pages": 3
+  },
+  {
+    "id": "jpm_tech_old",
+    "url": "https://www.cifm.com/fund/968062/announce/202507/P020250711641879467749.pdf",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/jpm_tech_old.pdf",
+    "pages": 4
+  },
+  {
+    "id": "jpm_growth_old",
+    "url": "https://www.cifm.com/fund/968073/announce/202507/P020250711644016067303.pdf",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/jpm_growth_old.pdf",
+    "pages": 4
+  },
+  {
+    "id": "jpm_pacific_old",
+    "url": "https://www.cifm.com/fund/968010/announce/202507/P020250711642620515164.pdf",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/jpm_pacific_old.pdf",
+    "pages": 4
+  },
+  {
+    "id": "jpm_pacific_new2024",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-10-29/1221547933.PDF",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/jpm_pacific_new2024.pdf",
+    "pages": 6
+  },
+  {
+    "id": "jpm_atrb_icn",
+    "url": "https://www.cifm.com/fund/968000/announce/202604/P020260421694871306112.pdf",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/jpm_atrb_icn.pdf",
+    "pages": 11
+  },
+  {
+    "id": "jpm_bond_icn",
+    "url": "https://www.cifm.com/fund/968052/announce/202604/P020260421697935526100.pdf",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/jpm_bond_icn.pdf",
+    "pages": 10
+  },
+  {
+    "id": "jpm_div_icn",
+    "url": "https://pdf.dfcfw.com/pdf/H2_AN202604221821413646_1.pdf",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/jpm_div_icn.pdf",
+    "pages": 10
+  },
+  {
+    "id": "jpm_aehi_icn",
+    "url": "https://www.cifm.com/fund/968213/announce/202606/P020260611312014320216.pdf",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/jpm_aehi_icn.pdf",
+    "pages": 8
+  },
+  {
+    "id": "schroder_new2024",
+    "url": "https://pdf.dfcfw.com/pdf/H2_AN202411251641045353_1.pdf",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/schroder_new2024.pdf",
+    "pages": 12
+  },
+  {
+    "id": "pictet_new2025jan",
+    "url": "https://pdf.dfcfw.com/pdf/H2_AN202501101641878500_1.pdf",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/pictet_new2025jan.pdf",
+    "pages": 12
+  },
+  {
+    "id": "pictet_new2025jul",
+    "url": "https://pdf.dfcfw.com/pdf/H2_AN202506271698406432_1.pdf",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/pictet_new2025jul.pdf",
+    "pages": 12
+  },
+  {
+    "id": "hsbc_highincome_initial",
+    "url": "https://pdf.dfcfw.com/pdf/H2_AN202007091390505829_1.pdf",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/hsbc_highincome_initial.pdf",
+    "pages": 35
+  },
+  {
+    "id": "hsbc_wave_notice",
+    "url": "https://pdf.dfcfw.com/pdf/H2_AN202505281680692462_1.pdf",
+    "status": "downloaded",
+    "path": "work/mrf_launch_20261110/sources/hsbc_wave_notice.pdf",
+    "pages": 3
+  }
+]

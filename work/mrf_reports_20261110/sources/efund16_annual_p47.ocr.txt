@@ -1,0 +1,89 @@
+0.0838	0.0985	E FUND (HK) SELECT BOND FUND
+0.0979	0.0985	(A sub-fund of E Fund Selection Investment Series)
+0.1246	0.0985	NOTES TO THE FINANCIAL STATEMENTS
+0.1506	0.0985	31 December 2025
+0.1936	0.1006	11.
+0.1930	0.1529	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES (continued)
+0.2218	0.1572	Credit and counterparty risk (continued)
+0.2350	0.1571	Counterparty risk (continued)
+0.2604	0.1572	As at 31 December 2024
+0.2604	0.5870	USD
+0.2619	0.6685	Credit rating
+0.2485	0.8260	Source of
+0.2619	0.8110	credit rating
+0.2893	0.1550	Custodian
+0.3027	0.1551	Industrial and Commercial Bank of China (Asia)
+0.3160	0.1696	Limited
+0.3286	0.1866	- Financial assets at FVPL
+0.3433	0.1863	- Cash at bank
+0.3153	0.7358	A1
+0.3160	0.8344	Moody's
+0.3294	0.5134	1,932,893,698
+0.3439	0.5362	22,801,56zśł
+0.3835	0.1572	BNP Paribas
+0.3969	0.1845	- Amounts due from brokers
+0.4117	0.1551	GF FUTURES (HONG KONG) CO., LIMITED *
+0.4237	0.1844	- Financial assets at FVPL
+0.4384	0.1845	- Amounts due from brokers
+0.4533	0.1551	Citigroup Global Markets Limited
+0.4654	0.1823	- Amounts due from brokers
+0.3969	0.5597	200,000
+0.4236	0.5597	100,245
+0.4392	0.5343	15,768,352
+0.4659	0.5765	3,670
+0.4785	0.1551	Societe Generale Paris
+0.4941	0.1824	- Financial assets at FVPL pledged under
+0.5074	0.1845	repurchase agreements
+0.5200	0.1845	- Amounts due from brokers
+0.5059	0.5346	82,006,965
+0.5200	0.5534	286,966
+0.5326	0.1551	Nomura International PLC
+0.5482	0.1824	- Financial assets at FVPL pledged under
+0.5608	0.1845	repurchase agreements
+0.5734	0.1824	- Amounts due from brokers
+0.5601	0.5344	22,194,966
+0.5734	0.5576	704,874
+0.5883	0.1530	Barclays Bank PLC
+0.6031	0.1803	- Financial assets at FVPL pledged under
+0.6157	0.1824	repurchase agreements
+0.6157	0.5429	1,922,46îź
+0.6298	0.1530	The Hongkong and Shanghai Banking Corporation LTD
+0.6424	0.1824	- Financial assets at FVPL pledged under
+0.6573	0.1824	repurchase agreements
+0.6573	0.5325	38,639,317
+0.6714	0.1468	J.P. Morgan Securities plc
+0.6847	0.1782	- Financial assets at FVPL pledged under
+0.6981	0.1803	repurchase agreements
+0.7114	0.1426	Huatai (Hong Kong) Futures Limited **
+0.7248	0.1803	- Amounts due from brokers
+0.3850	0.7338	A1
+0.3850	0.8340	Moody's
+0.4117	0.7170	AAA China Chengxin
+0.4518	0.7338	A1
+0.4792	0.7338	A1
+0.4533	0.8322	Moody's
+0.4800	0.8321	Moody's
+0.5334	0.7296	АЗ
+0.5341	0.8300	Moody's
+0.5883	0.7338	A1
+0.5883	0.8301	Moody's
+0.6298	0.7191	Аа3
+0.6291	0.8302	Moody's
+0.6699	0.7212	Aа3
+0.6706	0.8302	Moody's
+0.6988	0.5324	19,974,700
+0.7114	0.7191	Baa1
+0.7131	0.8296	Moody's
+0.7270	0.5430	3,612,362
+0.7545	0.1488	*Note: There was no credit rating for the entity; however, the Manager is of the opinion that the
+0.7664	0.1487	affiliated or holding companies are applicable and appropriate for reference. Rating represented that
+0.7790	0.1505	of GF Securities Co., Ltd.
+0.8079	0.1468	** Note: There was no credit rating for the entity; however, the Manager is of the opinion that the
+0.8216	0.1467	affiliated or holding companies are applicable and appropriate for reference. Rating represented that
+0.8346	0.1488	of Huatai Securities Co., Ltd
+0.8620	0.1468	As at 31 December 2025, financial assets at fair value through profit or loss amounted to
+0.8768	0.1488	USD403,917,892 (2024: USD164,738,408) was pledged for the accounts payable under repurchase
+0.8887	0.1488	agreements.
+0.9036	0.1488	The maximum exposure to credit risk is represented by the carrying amount of each financial asset
+0.9154	0.1488	in the statement of financial position.
+0.9407	0.4654	- 45 -

@@ -1,0 +1,32 @@
+0.0712	0.1150	EY#*
+0.1505	0.1006	INDEPENDENT AUDITOR'S REPORT (continued)
+0.1781	0.1006	To the Unitholders of E Fund (HK) Select Bond Fund
+0.1917	0.0986	(A Sub-Fund of E Fund Selection Investment Series, an open-ended unit trust established as an umbrella fund
+0.2062	0.1004	under the laws of Hong Kong)
+0.2326	0.1006	Auditor's responsibilities for the audit of the financial statements (continued)
+0.2608	0.1150	Conclude on the appropriateness of the Manager's use of the going concern basis of accounting and,
+0.2741	0.1294	based on the audit evidence obtained, whether a material uncertainty exists related to events or conditions
+0.2880	0.1294	that may cast significant doubt on the Sub-Fund's ability to continue as a going concern. If we conclude
+0.3023	0.1273	that a material uncertainty exists, we are required to draw attention in our auditor's report to the related
+0.3153	0.1294	disclosures in the financial statements or, if such disclosures are inadequate, to modify our opinion. Our
+0.3284	0.1272	conclusions are based on the audit evidence obtained up to the date of our auditor's report. However,
+0.3432	0.1273	future events or conditions may cause the Sub-Fund to cease to continue as a going concern.
+0.3568	0.0965	• Evaluate the overall presentation, structure and content of the financial statements, including the
+0.3698	0.1294	disclosures, and whether the financial statements represent the underlying transactions and events in a
+0.3837	0.1294	manner that achieves fair presentation.
+0.4107	0.0985	We communicate with the Manager and the Trustee regarding, among other matters, the planned scope and
+0.4250	0.0986	timing of the audit and significant audit findings, including any significant deficiencies in internal control that
+0.4389	0.0965	we identify during our audit.
+0.4651	0.0986	Report on matters under the relevant disclosure provisions of the Trust Deeds and the relevant
+0.4795	0.0965	disclosure provisions of Appendix E of the SFC Code
+0.5066	0.0965	In our opinion, the financial statements have been properly prepared, in all material respects, in accordance
+0.5196	0.0986	with the relevant disclosure provisions of the Trust Deeds and the relevant disclosure provisions of Appendix
+0.5319	0.0982	E of the SFC Code.
+0.5611	0.0986	The engagement partner on the audit resulting in this independent auditor's report is WONG, Man Kin
+0.5743	0.0924	(practising certificate number: P07316).
+0.6402	0.1189	Entitong
+0.6824	0.0965	Certified Public Accountants
+0.6984	0.0923	Hong Kong
+0.7113	0.0924	29 April 2026
+0.9354	0.4784	- 5 -
+0.9717	0.1027	A member firm of Ernst & Young Global Limited

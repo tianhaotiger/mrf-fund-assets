@@ -1,0 +1,625 @@
+
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head><title>
+	HSBC Fund Express
+</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><script type="text/javascript">window.NREUM||(NREUM={});NREUM.info = {"beacon":"bam.nr-data.net","errorBeacon":"bam.nr-data.net","licenseKey":"NRBR-15a8bf6747fb2acf21f","applicationID":"1280172856","transactionName":"b1IAMUdZDxBWVk1ZDlYYIzZlFwcWWVFdXwJNWgcLQUtPAkRFQQ==","queueTime":0,"applicationTime":3774,"agent":"","atts":"QxUDRw9DQw1FG01CCEh+BkcPGgRXBgINBlJeAQZUUwhZAgMXRE0="}</script><script type="text/javascript">(window.NREUM||(NREUM={})).init={privacy:{cookies_enabled:true},ajax:{deny_list:["bam.nr-data.net"]},feature_flags:["rum_v2"],distributed_tracing:{enabled:true}};(window.NREUM||(NREUM={})).loader_config={agentID:"1386008365",accountID:"1550263",trustKey:"35894",xpid:"VQMCUVRVCxABVllSBgYFXlEH",licenseKey:"NRBR-15a8bf6747fb2acf21f",applicationID:"1280172856",browserID:"1386008365"};window.NREUM||(NREUM={}),__nr_require=function(t,e,n){function r(n){if(!e[n]){var o=e[n]={exports:{}};t[n][0].call(o.exports,function(e){var o=t[n][1][e];return r(o||e)},o,o.exports)}return e[n].exports}if("function"==typeof __nr_require)return __nr_require;for(var o=0;o<n.length;o++)r(n[o]);return r}({1:[function(t,e,n){function r(t){try{s.console&&console.log(t)}catch(e){}}var o,i=t("ee"),a=t(31),s={};try{o=localStorage.getItem("__nr_flags").split(","),console&&"function"==typeof console.log&&(s.console=!0,o.indexOf("dev")!==-1&&(s.dev=!0),o.indexOf("nr_dev")!==-1&&(s.nrDev=!0))}catch(c){}s.nrDev&&i.on("internal-error",function(t){r(t.stack)}),s.dev&&i.on("fn-err",function(t,e,n){r(n.stack)}),s.dev&&(r("NR AGENT IN DEVELOPMENT MODE"),r("flags: "+a(s,function(t,e){return t}).join(", ")))},{}],2:[function(t,e,n){function r(t,e,n,r,s){try{l?l-=1:o(s||new UncaughtException(t,e,n),!0)}catch(f){try{i("ierr",[f,c.now(),!0])}catch(d){}}return"function"==typeof u&&u.apply(this,a(arguments))}function UncaughtException(t,e,n){this.message=t||"Uncaught error with no additional information",this.sourceURL=e,this.line=n}function o(t,e){var n=e?null:c.now();i("err",[t,n])}var i=t("handle"),a=t(32),s=t("ee"),c=t("loader"),f=t("gos"),u=window.onerror,d=!1,p="nr@seenError";if(!c.disabled){var l=0;c.features.err=!0,t(1),window.onerror=r;try{throw new Error}catch(h){"stack"in h&&(t(14),t(13),"addEventListener"in window&&t(7),c.xhrWrappable&&t(15),d=!0)}s.on("fn-start",function(t,e,n){d&&(l+=1)}),s.on("fn-err",function(t,e,n){d&&!n[p]&&(f(n,p,function(){return!0}),this.thrown=!0,o(n))}),s.on("fn-end",function(){d&&!this.thrown&&l>0&&(l-=1)}),s.on("internal-error",function(t){i("ierr",[t,c.now(),!0])})}},{}],3:[function(t,e,n){var r=t("loader");r.disabled||(r.features.ins=!0)},{}],4:[function(t,e,n){function r(){U++,L=g.hash,this[u]=y.now()}function o(){U--,g.hash!==L&&i(0,!0);var t=y.now();this[h]=~~this[h]+t-this[u],this[d]=t}function i(t,e){E.emit("newURL",[""+g,e])}function a(t,e){t.on(e,function(){this[e]=y.now()})}var s="-start",c="-end",f="-body",u="fn"+s,d="fn"+c,p="cb"+s,l="cb"+c,h="jsTime",m="fetch",v="addEventListener",w=window,g=w.location,y=t("loader");if(w[v]&&y.xhrWrappable&&!y.disabled){var x=t(11),b=t(12),E=t(9),R=t(7),O=t(14),T=t(8),S=t(15),P=t(10),M=t("ee"),C=M.get("tracer"),N=t(23);t(17),y.features.spa=!0;var L,U=0;M.on(u,r),b.on(p,r),P.on(p,r),M.on(d,o),b.on(l,o),P.on(l,o),M.buffer([u,d,"xhr-resolved"]),R.buffer([u]),O.buffer(["setTimeout"+c,"clearTimeout"+s,u]),S.buffer([u,"new-xhr","send-xhr"+s]),T.buffer([m+s,m+"-done",m+f+s,m+f+c]),E.buffer(["newURL"]),x.buffer([u]),b.buffer(["propagate",p,l,"executor-err","resolve"+s]),C.buffer([u,"no-"+u]),P.buffer(["new-jsonp","cb-start","jsonp-error","jsonp-end"]),a(T,m+s),a(T,m+"-done"),a(P,"new-jsonp"),a(P,"jsonp-end"),a(P,"cb-start"),E.on("pushState-end",i),E.on("replaceState-end",i),w[v]("hashchange",i,N(!0)),w[v]("load",i,N(!0)),w[v]("popstate",function(){i(0,U>1)},N(!0))}},{}],5:[function(t,e,n){function r(){var t=new PerformanceObserver(function(t,e){var n=t.getEntries();s(v,[n])});try{t.observe({entryTypes:["resource"]})}catch(e){}}function o(t){if(s(v,[window.performance.getEntriesByType(w)]),window.performance["c"+p])try{window.performance[h](m,o,!1)}catch(t){}else try{window.performance[h]("webkit"+m,o,!1)}catch(t){}}function i(t){}if(window.performance&&window.performance.timing&&window.performance.getEntriesByType){var a=t("ee"),s=t("handle"),c=t(14),f=t(13),u=t(6),d=t(23),p="learResourceTimings",l="addEventListener",h="removeEventListener",m="resourcetimingbufferfull",v="bstResource",w="resource",g="-start",y="-end",x="fn"+g,b="fn"+y,E="bstTimer",R="pushState",O=t("loader");if(!O.disabled){O.features.stn=!0,t(9),"addEventListener"in window&&t(7);var T=NREUM.o.EV;a.on(x,function(t,e){var n=t[0];n instanceof T&&(this.bstStart=O.now())}),a.on(b,function(t,e){var n=t[0];n instanceof T&&s("bst",[n,e,this.bstStart,O.now()])}),c.on(x,function(t,e,n){this.bstStart=O.now(),this.bstType=n}),c.on(b,function(t,e){s(E,[e,this.bstStart,O.now(),this.bstType])}),f.on(x,function(){this.bstStart=O.now()}),f.on(b,function(t,e){s(E,[e,this.bstStart,O.now(),"requestAnimationFrame"])}),a.on(R+g,function(t){this.time=O.now(),this.startPath=location.pathname+location.hash}),a.on(R+y,function(t){s("bstHist",[location.pathname+location.hash,this.startPath,this.time])}),u()?(s(v,[window.performance.getEntriesByType("resource")]),r()):l in window.performance&&(window.performance["c"+p]?window.performance[l](m,o,d(!1)):window.performance[l]("webkit"+m,o,d(!1))),document[l]("scroll",i,d(!1)),document[l]("keypress",i,d(!1)),document[l]("click",i,d(!1))}}},{}],6:[function(t,e,n){e.exports=function(){return"PerformanceObserver"in window&&"function"==typeof window.PerformanceObserver}},{}],7:[function(t,e,n){function r(t){for(var e=t;e&&!e.hasOwnProperty(u);)e=Object.getPrototypeOf(e);e&&o(e)}function o(t){s.inPlace(t,[u,d],"-",i)}function i(t,e){return t[1]}var a=t("ee").get("events"),s=t("wrap-function")(a,!0),c=t("gos"),f=XMLHttpRequest,u="addEventListener",d="removeEventListener";e.exports=a,"getPrototypeOf"in Object?(r(document),r(window),r(f.prototype)):f.prototype.hasOwnProperty(u)&&(o(window),o(f.prototype)),a.on(u+"-start",function(t,e){var n=t[1];if(null!==n&&("function"==typeof n||"object"==typeof n)){var r=c(n,"nr@wrapped",function(){function t(){if("function"==typeof n.handleEvent)return n.handleEvent.apply(n,arguments)}var e={object:t,"function":n}[typeof n];return e?s(e,"fn-",null,e.name||"anonymous"):n});this.wrapped=t[1]=r}}),a.on(d+"-start",function(t){t[1]=this.wrapped||t[1]})},{}],8:[function(t,e,n){function r(t,e,n){var r=t[e];"function"==typeof r&&(t[e]=function(){var t=i(arguments),e={};o.emit(n+"before-start",[t],e);var a;e[m]&&e[m].dt&&(a=e[m].dt);var s=r.apply(this,t);return o.emit(n+"start",[t,a],s),s.then(function(t){return o.emit(n+"end",[null,t],s),t},function(t){throw o.emit(n+"end",[t],s),t})})}var o=t("ee").get("fetch"),i=t(32),a=t(31);e.exports=o;var s=window,c="fetch-",f=c+"body-",u=["arrayBuffer","blob","json","text","formData"],d=s.Request,p=s.Response,l=s.fetch,h="prototype",m="nr@context";d&&p&&l&&(a(u,function(t,e){r(d[h],e,f),r(p[h],e,f)}),r(s,"fetch",c),o.on(c+"end",function(t,e){var n=this;if(e){var r=e.headers.get("content-length");null!==r&&(n.rxSize=r),o.emit(c+"done",[null,e],n)}else o.emit(c+"done",[t],n)}))},{}],9:[function(t,e,n){var r=t("ee").get("history"),o=t("wrap-function")(r);e.exports=r;var i=window.history&&window.history.constructor&&window.history.constructor.prototype,a=window.history;i&&i.pushState&&i.replaceState&&(a=i),o.inPlace(a,["pushState","replaceState"],"-")},{}],10:[function(t,e,n){function r(t){function e(){f.emit("jsonp-end",[],l),t.removeEventListener("load",e,c(!1)),t.removeEventListener("error",n,c(!1))}function n(){f.emit("jsonp-error",[],l),f.emit("jsonp-end",[],l),t.removeEventListener("load",e,c(!1)),t.removeEventListener("error",n,c(!1))}var r=t&&"string"==typeof t.nodeName&&"script"===t.nodeName.toLowerCase();if(r){var o="function"==typeof t.addEventListener;if(o){var a=i(t.src);if(a){var d=s(a),p="function"==typeof d.parent[d.key];if(p){var l={};u.inPlace(d.parent,[d.key],"cb-",l),t.addEventListener("load",e,c(!1)),t.addEventListener("error",n,c(!1)),f.emit("new-jsonp",[t.src],l)}}}}}function o(){return"addEventListener"in window}function i(t){var e=t.match(d);return e?e[1]:null}function a(t,e){var n=t.match(l),r=n[1],o=n[3];return o?a(o,e[r]):e[r]}function s(t){var e=t.match(p);return e&&e.length>=3?{key:e[2],parent:a(e[1],window)}:{key:t,parent:window}}var c=t(23),f=t("ee").get("jsonp"),u=t("wrap-function")(f);if(e.exports=f,o()){var d=/[?&](?:callback|cb)=([^&#]+)/,p=/(.*)\.([^.]+)/,l=/^(\w+)(\.|$)(.*)$/,h=["appendChild","insertBefore","replaceChild"];Node&&Node.prototype&&Node.prototype.appendChild?u.inPlace(Node.prototype,h,"dom-"):(u.inPlace(HTMLElement.prototype,h,"dom-"),u.inPlace(HTMLHeadElement.prototype,h,"dom-"),u.inPlace(HTMLBodyElement.prototype,h,"dom-")),f.on("dom-start",function(t){r(t[0])})}},{}],11:[function(t,e,n){var r=t("ee").get("mutation"),o=t("wrap-function")(r),i=NREUM.o.MO;e.exports=r,i&&(window.MutationObserver=function(t){return this instanceof i?new i(o(t,"fn-")):i.apply(this,arguments)},MutationObserver.prototype=i.prototype)},{}],12:[function(t,e,n){function r(t){var e=i.context(),n=s(t,"executor-",e,null,!1),r=new f(n);return i.context(r).getCtx=function(){return e},r}var o=t("wrap-function"),i=t("ee").get("promise"),a=t("ee").getOrSetContext,s=o(i),c=t(31),f=NREUM.o.PR;e.exports=i,f&&(window.Promise=r,["all","race"].forEach(function(t){var e=f[t];f[t]=function(n){function r(t){return function(){i.emit("propagate",[null,!o],a,!1,!1),o=o||!t}}var o=!1;c(n,function(e,n){Promise.resolve(n).then(r("all"===t),r(!1))});var a=e.apply(f,arguments),s=f.resolve(a);return s}}),["resolve","reject"].forEach(function(t){var e=f[t];f[t]=function(t){var n=e.apply(f,arguments);return t!==n&&i.emit("propagate",[t,!0],n,!1,!1),n}}),f.prototype["catch"]=function(t){return this.then(null,t)},f.prototype=Object.create(f.prototype,{constructor:{value:r}}),c(Object.getOwnPropertyNames(f),function(t,e){try{r[e]=f[e]}catch(n){}}),o.wrapInPlace(f.prototype,"then",function(t){return function(){var e=this,n=o.argsToArray.apply(this,arguments),r=a(e);r.promise=e,n[0]=s(n[0],"cb-",r,null,!1),n[1]=s(n[1],"cb-",r,null,!1);var c=t.apply(this,n);return r.nextPromise=c,i.emit("propagate",[e,!0],c,!1,!1),c}}),i.on("executor-start",function(t){t[0]=s(t[0],"resolve-",this,null,!1),t[1]=s(t[1],"resolve-",this,null,!1)}),i.on("executor-err",function(t,e,n){t[1](n)}),i.on("cb-end",function(t,e,n){i.emit("propagate",[n,!0],this.nextPromise,!1,!1)}),i.on("propagate",function(t,e,n){this.getCtx&&!e||(this.getCtx=function(){if(t instanceof Promise)var e=i.context(t);return e&&e.getCtx?e.getCtx():this})}),r.toString=function(){return""+f})},{}],13:[function(t,e,n){var r=t("ee").get("raf"),o=t("wrap-function")(r),i="equestAnimationFrame";e.exports=r,o.inPlace(window,["r"+i,"mozR"+i,"webkitR"+i,"msR"+i],"raf-"),r.on("raf-start",function(t){t[0]=o(t[0],"fn-")})},{}],14:[function(t,e,n){function r(t,e,n){t[0]=a(t[0],"fn-",null,n)}function o(t,e,n){this.method=n,this.timerDuration=isNaN(t[1])?0:+t[1],t[0]=a(t[0],"fn-",this,n)}var i=t("ee").get("timer"),a=t("wrap-function")(i),s="setTimeout",c="setInterval",f="clearTimeout",u="-start",d="-";e.exports=i,a.inPlace(window,[s,"setImmediate"],s+d),a.inPlace(window,[c],c+d),a.inPlace(window,[f,"clearImmediate"],f+d),i.on(c+u,r),i.on(s+u,o)},{}],15:[function(t,e,n){function r(t,e){d.inPlace(e,["onreadystatechange"],"fn-",s)}function o(){var t=this,e=u.context(t);t.readyState>3&&!e.resolved&&(e.resolved=!0,u.emit("xhr-resolved",[],t)),d.inPlace(t,y,"fn-",s)}function i(t){x.push(t),m&&(E?E.then(a):w?w(a):(R=-R,O.data=R))}function a(){for(var t=0;t<x.length;t++)r([],x[t]);x.length&&(x=[])}function s(t,e){return e}function c(t,e){for(var n in t)e[n]=t[n];return e}t(7);var f=t("ee"),u=f.get("xhr"),d=t("wrap-function")(u),p=t(23),l=NREUM.o,h=l.XHR,m=l.MO,v=l.PR,w=l.SI,g="readystatechange",y=["onload","onerror","onabort","onloadstart","onloadend","onprogress","ontimeout"],x=[];e.exports=u;var b=window.XMLHttpRequest=function(t){var e=new h(t);try{u.emit("new-xhr",[e],e),e.addEventListener(g,o,p(!1))}catch(n){try{u.emit("internal-error",[n])}catch(r){}}return e};if(c(h,b),b.prototype=h.prototype,d.inPlace(b.prototype,["open","send"],"-xhr-",s),u.on("send-xhr-start",function(t,e){r(t,e),i(e)}),u.on("open-xhr-start",r),m){var E=v&&v.resolve();if(!w&&!v){var R=1,O=document.createTextNode(R);new m(a).observe(O,{characterData:!0})}}else f.on("fn-end",function(t){t[0]&&t[0].type===g||a()})},{}],16:[function(t,e,n){function r(t){if(!s(t))return null;var e=window.NREUM;if(!e.loader_config)return null;var n=(e.loader_config.accountID||"").toString()||null,r=(e.loader_config.agentID||"").toString()||null,f=(e.loader_config.trustKey||"").toString()||null;if(!n||!r)return null;var h=l.generateSpanId(),m=l.generateTraceId(),v=Date.now(),w={spanId:h,traceId:m,timestamp:v};return(t.sameOrigin||c(t)&&p())&&(w.traceContextParentHeader=o(h,m),w.traceContextStateHeader=i(h,v,n,r,f)),(t.sameOrigin&&!u()||!t.sameOrigin&&c(t)&&d())&&(w.newrelicHeader=a(h,m,v,n,r,f)),w}function o(t,e){return"00-"+e+"-"+t+"-01"}function i(t,e,n,r,o){var i=0,a="",s=1,c="",f="";return o+"@nr="+i+"-"+s+"-"+n+"-"+r+"-"+t+"-"+a+"-"+c+"-"+f+"-"+e}function a(t,e,n,r,o,i){var a="btoa"in window&&"function"==typeof window.btoa;if(!a)return null;var s={v:[0,1],d:{ty:"Browser",ac:r,ap:o,id:t,tr:e,ti:n}};return i&&r!==i&&(s.d.tk=i),btoa(JSON.stringify(s))}function s(t){return f()&&c(t)}function c(t){var e=!1,n={};if("init"in NREUM&&"distributed_tracing"in NREUM.init&&(n=NREUM.init.distributed_tracing),t.sameOrigin)e=!0;else if(n.allowed_origins instanceof Array)for(var r=0;r<n.allowed_origins.length;r++){var o=h(n.allowed_origins[r]);if(t.hostname===o.hostname&&t.protocol===o.protocol&&t.port===o.port){e=!0;break}}return e}function f(){return"init"in NREUM&&"distributed_tracing"in NREUM.init&&!!NREUM.init.distributed_tracing.enabled}function u(){return"init"in NREUM&&"distributed_tracing"in NREUM.init&&!!NREUM.init.distributed_tracing.exclude_newrelic_header}function d(){return"init"in NREUM&&"distributed_tracing"in NREUM.init&&NREUM.init.distributed_tracing.cors_use_newrelic_header!==!1}function p(){return"init"in NREUM&&"distributed_tracing"in NREUM.init&&!!NREUM.init.distributed_tracing.cors_use_tracecontext_headers}var l=t(28),h=t(18);e.exports={generateTracePayload:r,shouldGenerateTrace:s}},{}],17:[function(t,e,n){function r(t){var e=this.params,n=this.metrics;if(!this.ended){this.ended=!0;for(var r=0;r<p;r++)t.removeEventListener(d[r],this.listener,!1);return e.protocol&&"data"===e.protocol?void g("Ajax/DataUrl/Excluded"):void(e.aborted||(n.duration=a.now()-this.startTime,this.loadCaptureCalled||4!==t.readyState?null==e.status&&(e.status=0):i(this,t),n.cbTime=this.cbTime,s("xhr",[e,n,this.startTime,this.endTime,"xhr"],this)))}}function o(t,e){var n=c(e),r=t.params;r.hostname=n.hostname,r.port=n.port,r.protocol=n.protocol,r.host=n.hostname+":"+n.port,r.pathname=n.pathname,t.parsedOrigin=n,t.sameOrigin=n.sameOrigin}function i(t,e){t.params.status=e.status;var n=v(e,t.lastSize);if(n&&(t.metrics.rxSize=n),t.sameOrigin){var r=e.getResponseHeader("X-NewRelic-App-Data");r&&(t.params.cat=r.split(", ").pop())}t.loadCaptureCalled=!0}var a=t("loader");if(a.xhrWrappable&&!a.disabled){var s=t("handle"),c=t(18),f=t(16).generateTracePayload,u=t("ee"),d=["load","error","abort","timeout"],p=d.length,l=t("id"),h=t(24),m=t(22),v=t(19),w=t(23),g=t(25).recordSupportability,y=NREUM.o.REQ,x=window.XMLHttpRequest;a.features.xhr=!0,t(15),t(8),u.on("new-xhr",function(t){var e=this;e.totalCbs=0,e.called=0,e.cbTime=0,e.end=r,e.ended=!1,e.xhrGuids={},e.lastSize=null,e.loadCaptureCalled=!1,e.params=this.params||{},e.metrics=this.metrics||{},t.addEventListener("load",function(n){i(e,t)},w(!1)),h&&(h>34||h<10)||t.addEventListener("progress",function(t){e.lastSize=t.loaded},w(!1))}),u.on("open-xhr-start",function(t){this.params={method:t[0]},o(this,t[1]),this.metrics={}}),u.on("open-xhr-end",function(t,e){"loader_config"in NREUM&&"xpid"in NREUM.loader_config&&this.sameOrigin&&e.setRequestHeader("X-NewRelic-ID",NREUM.loader_config.xpid);var n=f(this.parsedOrigin);if(n){var r=!1;n.newrelicHeader&&(e.setRequestHeader("newrelic",n.newrelicHeader),r=!0),n.traceContextParentHeader&&(e.setRequestHeader("traceparent",n.traceContextParentHeader),n.traceContextStateHeader&&e.setRequestHeader("tracestate",n.traceContextStateHeader),r=!0),r&&(this.dt=n)}}),u.on("send-xhr-start",function(t,e){var n=this.metrics,r=t[0],o=this;if(n&&r){var i=m(r);i&&(n.txSize=i)}this.startTime=a.now(),this.listener=function(t){try{"abort"!==t.type||o.loadCaptureCalled||(o.params.aborted=!0),("load"!==t.type||o.called===o.totalCbs&&(o.onloadCalled||"function"!=typeof e.onload))&&o.end(e)}catch(n){try{u.emit("internal-error",[n])}catch(r){}}};for(var s=0;s<p;s++)e.addEventListener(d[s],this.listener,w(!1))}),u.on("xhr-cb-time",function(t,e,n){this.cbTime+=t,e?this.onloadCalled=!0:this.called+=1,this.called!==this.totalCbs||!this.onloadCalled&&"function"==typeof n.onload||this.end(n)}),u.on("xhr-load-added",function(t,e){var n=""+l(t)+!!e;this.xhrGuids&&!this.xhrGuids[n]&&(this.xhrGuids[n]=!0,this.totalCbs+=1)}),u.on("xhr-load-removed",function(t,e){var n=""+l(t)+!!e;this.xhrGuids&&this.xhrGuids[n]&&(delete this.xhrGuids[n],this.totalCbs-=1)}),u.on("xhr-resolved",function(){this.endTime=a.now()}),u.on("addEventListener-end",function(t,e){e instanceof x&&"load"===t[0]&&u.emit("xhr-load-added",[t[1],t[2]],e)}),u.on("removeEventListener-end",function(t,e){e instanceof x&&"load"===t[0]&&u.emit("xhr-load-removed",[t[1],t[2]],e)}),u.on("fn-start",function(t,e,n){e instanceof x&&("onload"===n&&(this.onload=!0),("load"===(t[0]&&t[0].type)||this.onload)&&(this.xhrCbStart=a.now()))}),u.on("fn-end",function(t,e){this.xhrCbStart&&u.emit("xhr-cb-time",[a.now()-this.xhrCbStart,this.onload,e],e)}),u.on("fetch-before-start",function(t){function e(t,e){var n=!1;return e.newrelicHeader&&(t.set("newrelic",e.newrelicHeader),n=!0),e.traceContextParentHeader&&(t.set("traceparent",e.traceContextParentHeader),e.traceContextStateHeader&&t.set("tracestate",e.traceContextStateHeader),n=!0),n}var n,r=t[1]||{};"string"==typeof t[0]?n=t[0]:t[0]&&t[0].url?n=t[0].url:window.URL&&t[0]&&t[0]instanceof URL&&(n=t[0].href),n&&(this.parsedOrigin=c(n),this.sameOrigin=this.parsedOrigin.sameOrigin);var o=f(this.parsedOrigin);if(o&&(o.newrelicHeader||o.traceContextParentHeader))if("string"==typeof t[0]||window.URL&&t[0]&&t[0]instanceof URL){var i={};for(var a in r)i[a]=r[a];i.headers=new Headers(r.headers||{}),e(i.headers,o)&&(this.dt=o),t.length>1?t[1]=i:t.push(i)}else t[0]&&t[0].headers&&e(t[0].headers,o)&&(this.dt=o)}),u.on("fetch-start",function(t,e){this.params={},this.metrics={},this.startTime=a.now(),this.dt=e,t.length>=1&&(this.target=t[0]),t.length>=2&&(this.opts=t[1]);var n,r=this.opts||{},i=this.target;if("string"==typeof i?n=i:"object"==typeof i&&i instanceof y?n=i.url:window.URL&&"object"==typeof i&&i instanceof URL&&(n=i.href),o(this,n),"data"!==this.params.protocol){var s=(""+(i&&i instanceof y&&i.method||r.method||"GET")).toUpperCase();this.params.method=s,this.txSize=m(r.body)||0}}),u.on("fetch-done",function(t,e){if(this.endTime=a.now(),this.params||(this.params={}),"data"===this.params.protocol)return void g("Ajax/DataUrl/Excluded");this.params.status=e?e.status:0;var n;"string"==typeof this.rxSize&&this.rxSize.length>0&&(n=+this.rxSize);var r={txSize:this.txSize,rxSize:n,duration:a.now()-this.startTime};s("xhr",[this.params,r,this.startTime,this.endTime,"fetch"],this)})}},{}],18:[function(t,e,n){var r={};e.exports=function(t){if(t in r)return r[t];if(0===(t||"").indexOf("data:"))return{protocol:"data"};var e=document.createElement("a"),n=window.location,o={};e.href=t,o.port=e.port;var i=e.href.split("://");!o.port&&i[1]&&(o.port=i[1].split("/")[0].split("@").pop().split(":")[1]),o.port&&"0"!==o.port||(o.port="https"===i[0]?"443":"80"),o.hostname=e.hostname||n.hostname,o.pathname=e.pathname,o.protocol=i[0],"/"!==o.pathname.charAt(0)&&(o.pathname="/"+o.pathname);var a=!e.protocol||":"===e.protocol||e.protocol===n.protocol,s=e.hostname===document.domain&&e.port===n.port;return o.sameOrigin=a&&(!e.hostname||s),"/"===o.pathname&&(r[t]=o),o}},{}],19:[function(t,e,n){function r(t,e){var n=t.responseType;return"json"===n&&null!==e?e:"arraybuffer"===n||"blob"===n||"json"===n?o(t.response):"text"===n||""===n||void 0===n?o(t.responseText):void 0}var o=t(22);e.exports=r},{}],20:[function(t,e,n){function r(){}function o(t,e,n,r){return function(){return u.recordSupportability("API/"+e+"/called"),i(t+e,[f.now()].concat(s(arguments)),n?null:this,r),n?void 0:this}}var i=t("handle"),a=t(31),s=t(32),c=t("ee").get("tracer"),f=t("loader"),u=t(25),d=NREUM;"undefined"==typeof window.newrelic&&(newrelic=d);var p=["setPageViewName","setCustomAttribute","setErrorHandler","finished","addToTrace","inlineHit","addRelease"],l="api-",h=l+"ixn-";a(p,function(t,e){d[e]=o(l,e,!0,"api")}),d.addPageAction=o(l,"addPageAction",!0),d.setCurrentRouteName=o(l,"routeName",!0),e.exports=newrelic,d.interaction=function(){return(new r).get()};var m=r.prototype={createTracer:function(t,e){var n={},r=this,o="function"==typeof e;return i(h+"tracer",[f.now(),t,n],r),function(){if(c.emit((o?"":"no-")+"fn-start",[f.now(),r,o],n),o)try{return e.apply(this,arguments)}catch(t){throw c.emit("fn-err",[arguments,this,t],n),t}finally{c.emit("fn-end",[f.now()],n)}}}};a("actionText,setName,setAttribute,save,ignore,onEnd,getContext,end,get".split(","),function(t,e){m[e]=o(h,e)}),newrelic.noticeError=function(t,e){"string"==typeof t&&(t=new Error(t)),u.recordSupportability("API/noticeError/called"),i("err",[t,f.now(),!1,e])}},{}],21:[function(t,e,n){function r(t){if(NREUM.init){for(var e=NREUM.init,n=t.split("."),r=0;r<n.length-1;r++)if(e=e[n[r]],"object"!=typeof e)return;return e=e[n[n.length-1]]}}e.exports={getConfiguration:r}},{}],22:[function(t,e,n){e.exports=function(t){if("string"==typeof t&&t.length)return t.length;if("object"==typeof t){if("undefined"!=typeof ArrayBuffer&&t instanceof ArrayBuffer&&t.byteLength)return t.byteLength;if("undefined"!=typeof Blob&&t instanceof Blob&&t.size)return t.size;if(!("undefined"!=typeof FormData&&t instanceof FormData))try{return JSON.stringify(t).length}catch(e){return}}}},{}],23:[function(t,e,n){var r=!1;try{var o=Object.defineProperty({},"passive",{get:function(){r=!0}});window.addEventListener("testPassive",null,o),window.removeEventListener("testPassive",null,o)}catch(i){}e.exports=function(t){return r?{passive:!0,capture:!!t}:!!t}},{}],24:[function(t,e,n){var r=0,o=navigator.userAgent.match(/Firefox[\/\s](\d+\.\d+)/);o&&(r=+o[1]),e.exports=r},{}],25:[function(t,e,n){function r(t,e){var n=[a,t,{name:t},e];return i("storeMetric",n,null,"api"),n}function o(t,e){var n=[s,t,{name:t},e];return i("storeEventMetrics",n,null,"api"),n}var i=t("handle"),a="sm",s="cm";e.exports={constants:{SUPPORTABILITY_METRIC:a,CUSTOM_METRIC:s},recordSupportability:r,recordCustom:o}},{}],26:[function(t,e,n){function r(){return s.exists&&performance.now?Math.round(performance.now()):(i=Math.max((new Date).getTime(),i))-a}function o(){return i}var i=(new Date).getTime(),a=i,s=t(33);e.exports=r,e.exports.offset=a,e.exports.getLastTimestamp=o},{}],27:[function(t,e,n){function r(t,e){var n=t.getEntries();n.forEach(function(t){"first-paint"===t.name?l("timing",["fp",Math.floor(t.startTime)]):"first-contentful-paint"===t.name&&l("timing",["fcp",Math.floor(t.startTime)])})}function o(t,e){var n=t.getEntries();if(n.length>0){var r=n[n.length-1];if(f&&f<r.startTime)return;var o=[r],i=a({});i&&o.push(i),l("lcp",o)}}function i(t){t.getEntries().forEach(function(t){t.hadRecentInput||l("cls",[t])})}function a(t){var e=navigator.connection||navigator.mozConnection||navigator.webkitConnection;if(e)return e.type&&(t["net-type"]=e.type),e.effectiveType&&(t["net-etype"]=e.effectiveType),e.rtt&&(t["net-rtt"]=e.rtt),e.downlink&&(t["net-dlink"]=e.downlink),t}function s(t){if(t instanceof w&&!y){var e=Math.round(t.timeStamp),n={type:t.type};a(n),e<=h.now()?n.fid=h.now()-e:e>h.offset&&e<=Date.now()?(e-=h.offset,n.fid=h.now()-e):e=h.now(),y=!0,l("timing",["fi",e,n])}}function c(t){"hidden"===t&&(f=h.now(),l("pageHide",[f]))}if(!("init"in NREUM&&"page_view_timing"in NREUM.init&&"enabled"in NREUM.init.page_view_timing&&NREUM.init.page_view_timing.enabled===!1)){var f,u,d,p,l=t("handle"),h=t("loader"),m=t(30),v=t(23),w=NREUM.o.EV;if("PerformanceObserver"in window&&"function"==typeof window.PerformanceObserver){u=new PerformanceObserver(r);try{u.observe({entryTypes:["paint"]})}catch(g){}d=new PerformanceObserver(o);try{d.observe({entryTypes:["largest-contentful-paint"]})}catch(g){}p=new PerformanceObserver(i);try{p.observe({type:"layout-shift",buffered:!0})}catch(g){}}if("addEventListener"in document){var y=!1,x=["click","keydown","mousedown","pointerdown","touchstart"];x.forEach(function(t){document.addEventListener(t,s,v(!1))})}m(c)}},{}],28:[function(t,e,n){function r(){function t(){return e?15&e[n++]:16*Math.random()|0}var e=null,n=0,r=window.crypto||window.msCrypto;r&&r.getRandomValues&&(e=r.getRandomValues(new Uint8Array(31)));for(var o,i="xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx",a="",s=0;s<i.length;s++)o=i[s],"x"===o?a+=t().toString(16):"y"===o?(o=3&t()|8,a+=o.toString(16)):a+=o;return a}function o(){return a(16)}function i(){return a(32)}function a(t){function e(){return n?15&n[r++]:16*Math.random()|0}var n=null,r=0,o=window.crypto||window.msCrypto;o&&o.getRandomValues&&Uint8Array&&(n=o.getRandomValues(new Uint8Array(t)));for(var i=[],a=0;a<t;a++)i.push(e().toString(16));return i.join("")}e.exports={generateUuid:r,generateSpanId:o,generateTraceId:i}},{}],29:[function(t,e,n){function r(t,e){if(!o)return!1;if(t!==o)return!1;if(!e)return!0;if(!i)return!1;for(var n=i.split("."),r=e.split("."),a=0;a<r.length;a++)if(r[a]!==n[a])return!1;return!0}var o=null,i=null,a=/Version\/(\S+)\s+Safari/;if(navigator.userAgent){var s=navigator.userAgent,c=s.match(a);c&&s.indexOf("Chrome")===-1&&s.indexOf("Chromium")===-1&&(o="Safari",i=c[1])}e.exports={agent:o,version:i,match:r}},{}],30:[function(t,e,n){function r(t){function e(){t(s&&document[s]?document[s]:document[i]?"hidden":"visible")}"addEventListener"in document&&a&&document.addEventListener(a,e,o(!1))}var o=t(23);e.exports=r;var i,a,s;"undefined"!=typeof document.hidden?(i="hidden",a="visibilitychange",s="visibilityState"):"undefined"!=typeof document.msHidden?(i="msHidden",a="msvisibilitychange"):"undefined"!=typeof document.webkitHidden&&(i="webkitHidden",a="webkitvisibilitychange",s="webkitVisibilityState")},{}],31:[function(t,e,n){function r(t,e){var n=[],r="",i=0;for(r in t)o.call(t,r)&&(n[i]=e(r,t[r]),i+=1);return n}var o=Object.prototype.hasOwnProperty;e.exports=r},{}],32:[function(t,e,n){function r(t,e,n){e||(e=0),"undefined"==typeof n&&(n=t?t.length:0);for(var r=-1,o=n-e||0,i=Array(o<0?0:o);++r<o;)i[r]=t[e+r];return i}e.exports=r},{}],33:[function(t,e,n){e.exports={exists:"undefined"!=typeof window.performance&&window.performance.timing&&"undefined"!=typeof window.performance.timing.navigationStart}},{}],ee:[function(t,e,n){function r(){}function o(t){function e(t){return t&&t instanceof r?t:t?f(t,c,a):a()}function n(n,r,o,i,a){if(a!==!1&&(a=!0),!l.aborted||i){t&&a&&t(n,r,o);for(var s=e(o),c=m(n),f=c.length,u=0;u<f;u++)c[u].apply(s,r);var p=d[y[n]];return p&&p.push([x,n,r,s]),s}}function i(t,e){g[t]=m(t).concat(e)}function h(t,e){var n=g[t];if(n)for(var r=0;r<n.length;r++)n[r]===e&&n.splice(r,1)}function m(t){return g[t]||[]}function v(t){return p[t]=p[t]||o(n)}function w(t,e){l.aborted||u(t,function(t,n){e=e||"feature",y[n]=e,e in d||(d[e]=[])})}var g={},y={},x={on:i,addEventListener:i,removeEventListener:h,emit:n,get:v,listeners:m,context:e,buffer:w,abort:s,aborted:!1};return x}function i(t){return f(t,c,a)}function a(){return new r}function s(){(d.api||d.feature)&&(l.aborted=!0,d=l.backlog={})}var c="nr@context",f=t("gos"),u=t(31),d={},p={},l=e.exports=o();e.exports.getOrSetContext=i,l.backlog=d},{}],gos:[function(t,e,n){function r(t,e,n){if(o.call(t,e))return t[e];var r=n();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(t,e,{value:r,writable:!0,enumerable:!1}),r}catch(i){}return t[e]=r,r}var o=Object.prototype.hasOwnProperty;e.exports=r},{}],handle:[function(t,e,n){function r(t,e,n,r){o.buffer([t],r),o.emit(t,e,n)}var o=t("ee").get("handle");e.exports=r,r.ee=o},{}],id:[function(t,e,n){function r(t){var e=typeof t;return!t||"object"!==e&&"function"!==e?-1:t===window?0:a(t,i,function(){return o++})}var o=1,i="nr@id",a=t("gos");e.exports=r},{}],loader:[function(t,e,n){function r(){if(!T++){var t=O.info=NREUM.info,e=m.getElementsByTagName("script")[0];if(setTimeout(f.abort,3e4),!(t&&t.licenseKey&&t.applicationID&&e))return f.abort();c(E,function(e,n){t[e]||(t[e]=n)});var n=a();s("mark",["onload",n+O.offset],null,"api"),s("timing",["load",n]);var r=m.createElement("script");0===t.agent.indexOf("http://")||0===t.agent.indexOf("https://")?r.src=t.agent:r.src=l+"://"+t.agent,e.parentNode.insertBefore(r,e)}}function o(){"complete"===m.readyState&&i()}function i(){s("mark",["domContent",a()+O.offset],null,"api")}var a=t(26),s=t("handle"),c=t(31),f=t("ee"),u=t(29),d=t(21),p=t(23),l=d.getConfiguration("ssl")===!1?"http":"https",h=window,m=h.document,v="addEventListener",w="attachEvent",g=h.XMLHttpRequest,y=g&&g.prototype,x=!1;NREUM.o={ST:setTimeout,SI:h.setImmediate,CT:clearTimeout,XHR:g,REQ:h.Request,EV:h.Event,PR:h.Promise,MO:h.MutationObserver};var b=""+location,E={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net",agent:"js-agent.newrelic.com/nr-spa-1216.min.js"},R=g&&y&&y[v]&&!/CriOS/.test(navigator.userAgent),O=e.exports={offset:a.getLastTimestamp(),now:a,origin:b,features:{},xhrWrappable:R,userAgent:u,disabled:x};if(!x){t(20),t(27),m[v]?(m[v]("DOMContentLoaded",i,p(!1)),h[v]("load",r,p(!1))):(m[w]("onreadystatechange",o),h[w]("onload",r)),s("mark",["firstbyte",a.getLastTimestamp()],null,"api");var T=0}},{}],"wrap-function":[function(t,e,n){function r(t,e){function n(e,n,r,c,f){function nrWrapper(){var i,a,u,p;try{a=this,i=d(arguments),u="function"==typeof r?r(i,a):r||{}}catch(l){o([l,"",[i,a,c],u],t)}s(n+"start",[i,a,c],u,f);try{return p=e.apply(a,i)}catch(h){throw s(n+"err",[i,a,h],u,f),h}finally{s(n+"end",[i,a,p],u,f)}}return a(e)?e:(n||(n=""),nrWrapper[p]=e,i(e,nrWrapper,t),nrWrapper)}function r(t,e,r,o,i){r||(r="");var s,c,f,u="-"===r.charAt(0);for(f=0;f<e.length;f++)c=e[f],s=t[c],a(s)||(t[c]=n(s,u?c+r:r,o,c,i))}function s(n,r,i,a){if(!h||e){var s=h;h=!0;try{t.emit(n,r,i,e,a)}catch(c){o([c,n,r,i],t)}h=s}}return t||(t=u),n.inPlace=r,n.flag=p,n}function o(t,e){e||(e=u);try{e.emit("internal-error",t)}catch(n){}}function i(t,e,n){if(Object.defineProperty&&Object.keys)try{var r=Object.keys(t);return r.forEach(function(n){Object.defineProperty(e,n,{get:function(){return t[n]},set:function(e){return t[n]=e,e}})}),e}catch(i){o([i],n)}for(var a in t)l.call(t,a)&&(e[a]=t[a]);return e}function a(t){return!(t&&t instanceof Function&&t.apply&&!t[p])}function s(t,e){var n=e(t);return n[p]=t,i(t,n,u),n}function c(t,e,n){var r=t[e];t[e]=s(r,n)}function f(){for(var t=arguments.length,e=new Array(t),n=0;n<t;++n)e[n]=arguments[n];return e}var u=t("ee"),d=t(32),p="nr@original",l=Object.prototype.hasOwnProperty,h=!1;e.exports=r,e.exports.wrapFunction=s,e.exports.wrapInPlace=c,e.exports.argsToArray=f},{}]},{},["loader",2,17,5,3,4]);</script><link rel="stylesheet" type="text/css" href="css/Main.css" /><link rel="stylesheet" type="text/css" href="css/FundChange.css" />
+   
+    <script type="text/javascript" src="js/top_section.js"></script>
+    <script type="text/javascript"> 
+        function ImageChange(objName,imgstring)
+        {   
+            var button=document.getElementById(objName);
+            button.src=imgstring;
+        }
+     </script>
+
+ <style type="text/css">
+.mainright {
+_padding:0;
+_position:relative;
+_width:795px;
+
+}
+
+DIV.containerLogoArea {
+	WIDTH: 350px; FLOAT: left; CLEAR: left
+}
+
+DIV.hsbcDivletLogo {
+	WIDTH: 500px; HEIGHT: 52px
+}
+DIV.hsbcDivletLogo .hsbcDivletLogoImage {
+	PADDING-BOTTOM: 0px; PADDING-LEFT: 10px; WIDTH: auto; PADDING-RIGHT: 0px; FLOAT: left; PADDING-TOP: 13px
+}
+DIV.hsbcDivletLogo .hsbcDivletLogoTagLine {
+	PADDING-BOTTOM: 0px; PADDING-LEFT: 12px; PADDING-RIGHT: 0px; FONT: bold 14px Arial, Helvetica, sans-serif; FLOAT: left; COLOR: #f00; VERTICAL-ALIGN: middle; PADDING-TOP: 3px;padding:18px 0 0 12px; _padding:0px 0 0 12px; *padding:3px 0 0 12px;
+}
+DIV.containerGlobal {
+	POSITION: relative; WIDTH: 985px
+}
+DIV.containerControlPopup {
+	WIDTH: 100% !important
+}
+DIV.containerControlPopup .containerMain {
+	WIDTH: 985px
+}
+
+#top_bar_button {
+*width:135px;
+}
+
+</style>
+<link href="App_Themes/ENMain/autocomplete.css" type="text/css" rel="stylesheet" /><link href="App_Themes/ENMain/Compare.css" type="text/css" rel="stylesheet" /><link href="App_Themes/ENMain/fundselector.css" type="text/css" rel="stylesheet" /><link href="App_Themes/ENMain/header.css" type="text/css" rel="stylesheet" /><link href="App_Themes/ENMain/hsbccss.css" type="text/css" rel="stylesheet" /><link href="App_Themes/ENMain/jquery-ui-1.8.5.custom.css" type="text/css" rel="stylesheet" /><link href="App_Themes/ENMain/Main.css" type="text/css" rel="stylesheet" /><link href="App_Themes/ENMain/mainpage.css" type="text/css" rel="stylesheet" /><link href="App_Themes/ENMain/MSJsChart.css" type="text/css" rel="stylesheet" /><link href="App_Themes/ENMain/MSLineChart.css" type="text/css" rel="stylesheet" /><link href="App_Themes/ENMain/Overview.css" type="text/css" rel="stylesheet" /><link href="App_Themes/ENMain/quickrank.css" type="text/css" rel="stylesheet" /></head>
+<body  class="body">
+
+
+    <form name="aspnetForm" method="post" action="./FundDocuments.aspx?code=&amp;fund=968084&amp;query=fixed" id="aspnetForm" onsubmit="return GoRank();">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="D307406F" />
+        <script language="javascript" type="text/javascript">
+        HSBC.SITE.rgn="Asia Pacific";
+        HSBC.SITE.subrgn="Rest of Asia Pacific";
+        HSBC.SITE.cnty="Singapore";
+        HSBC.SITE.ent="The Hongkong & Shanghai Banking Corporation Ltd";
+        HSBC.SITE.brand="HSBC";
+        HSBC.DCS.ID="dcsx9m64k00000shsjxao9c9p_9v5e";
+        HSBC.DCS.Doms="www.hsbc.com.sg,www.fundsinfo.hsbc.com.sg";
+        HSBC.SITE.custgrp="PFS";
+        HSBC.SITE.busline="General";
+        HSBC.SITE.prodline="Investments";
+        HSBC.SITE.site="Public";
+        HSBC.SITE.ibtype="No IBType";
+        HSBC.PAGE.cg_n="Public;No IBType";
+        var lang = '0L00000082' ;
+        var la
+        if(lang =="0L00000122")
+        {
+            la="en";
+        }
+        else if(lang=="0L00000082")
+        {
+            la="zh";
+        }
+        else if(lang=="0L00000482")
+        {
+            la="zhHK";
+        }
+        else
+        {
+                la="en";
+        }
+        HSBC.SITE.language=la;
+        
+        HSBC.SITE.cam="0";
+    </script>
+    <div id="container">
+    <a name="top"></a>
+           
+            <div id="head">
+                
+                <div style="float:left;vertical-align:top; padding-bottom:2px; width:100px;"><span>中国</span></div>
+                <div style="float:right; vertical-align:bottom; padding-top:2px; width:400px; text-align:right;">
+                   
+                    
+                  <img src="images/bgEntityTabDivider.gif" style="display:none;" border="0" />
+                    <a id="ctl00_linkContactus" href="http://www.hsbc.com.cn/1/2/misc-cn/contact-us?WABFormEntryCommand=cmd_prefill" target="_blank">联络我们</a>&nbsp;
+              </div>
+               
+            </div>
+            
+            <div class="clear"></div>
+            
+            <div  class="containerGlobal containerControlPopup">
+            
+            <div class=containerLogoArea>
+                <div class=hsbcDivletLogo>
+                 <span class=hsbcDivletLogoImage title="HSBC"><img src="./images/logo_cn.gif" border="0" /></span>&nbsp;&nbsp;
+              </div>
+            </div>
+
+               
+            <div id="topright"  >
+                 
+                
+                
+                &nbsp;&nbsp;
+               <a href="javascript:window.open('about:blank','_self').close();" title="关闭窗口"><img src="./images/Close_cht.gif" border="0" /></a>
+            </div>
+                
+             
+            
+            <div class="clear"></div>
+             
+            <div id="topline">&nbsp;</div>
+            
+           <div class="ms_space_row" style="height:10px"></div>
+            
+            <div>
+
+                <span id="ctl00_Label2"><font style=" font-weight:700;">内地证券投资基金及香港互认基金（代销）</font><br/><br/>汇聚全球视野，掌握市场脉搏，我们始终秉承以客户需求为中心的财富管理理念，旨在帮助您捕捉全球投资机会，分散投资风险，满足您的多样化投资理财需求。</span>
+            </div>
+            <div>
+                
+<div class="ms_space_row" style="height:10px"></div>
+<script type="text/javascript">  
+    function GoRank() {
+        return true;
+    }     
+</script>
+
+
+<div id="menuhead">    
+    <div style="width:988px; float:left;">
+         <a id="tabFundSearch" class="ms_header_tab_inactive_left" style="color:#FFFFFF; " href="/RBWM/Quickrank.aspx">
+            <div style="padding-top:10px; text-align:center;"><span id="ctl00_ContentPlaceHolder1_MenuHeader_Label1">基金搜索易</span></div></a>
+
+         <a id="tabNews" class="ms_header_tab_inactive_bg" style="color:#FFFFFF;display:none;" href="/RBWM/EMarketNews.aspx">
+            <div style="padding-top:10px; text-align:center;"><span id="ctl00_ContentPlaceHolder1_MenuHeader_Label2">行业要闻</span></div>
+         </a>    
+        <a id="tabFundDocument" class="ms_header_tab_inactive_bg" style="color:#FFFFFF;" href="/RBWM/FundDocuments.aspx">
+            <div style="padding-top:10px; text-align:center;"><span id="ctl00_ContentPlaceHolder1_MenuHeader_Label18">基金公告</span></div></a>
+         <a id="tabFundChange" class="ms_header_tab_inactive_bg" style="color:#FFFFFF;" href="/RBWM/FundChange.aspx">
+            <div style="padding-top:10px; text-align:center;"><span id="ctl00_ContentPlaceHolder1_MenuHeader_Label3">基金变动</span></div>
+         </a>
+        <a id="tabLaws" class="ms_header_tab_inactive_bg" style="color:#FFFFFF;" href="/RBWM/ELawsAndRegulations.aspx">
+            <div style="padding-top:10px; text-align:center;"><span id="ctl00_ContentPlaceHolder1_MenuHeader_Label4">法律法规</span></div>
+         </a>
+         <a id="tabKnowledge" class="ms_header_tab_inactive_bg" style="color:#FFFFFF;" href="/RBWM/EInvestorEducation.aspx">
+            <div style="padding-top:10px; text-align:center;"><span id="ctl00_ContentPlaceHolder1_MenuHeader_Label5">基金基础知识</span></div>
+         </a>
+	</div>
+     <div class="MenuRightCorner">
+       &nbsp;
+    </div>
+    
+    <script language="javascript">
+        function onloadFun()
+        {
+            var link = document.getElementById("tabFundDocument");
+            if (link == null)
+            {
+            
+            }
+            else if(link=='tabFundSearch')
+            {
+                link.style.color = "#333333";
+                link.className="ms_header_tab_active_left";
+            }else
+            {
+                link.style.color = "#333333";
+                link.className="ms_header_tab_active_bg";
+            }
+
+
+        }
+
+        document.addEventListener("DOMContentLoaded", onloadFun, false);
+
+        if (document.all) {
+            //window.attachEvent("onload", onloadFun);
+        } else {
+            //window.addEventListener("load", onloadFun, false);
+        }
+    </script>
+</div>
+
+<div class="divLeft953px">
+   <div id="divImportantInformation" class="divLeft749px">
+   
+    <div id="searchDocBox" class="searchDocBox" style="display: block;">
+        <!--start search-->
+        <div class="searchDocBox_table">
+            <div class="search_left_col">
+                <span id="ctl00_ContentPlaceHolder1_Label2">基金公司</span></div>
+            <div class="search_col2">
+                <select name="ctl00$ContentPlaceHolder1$ddlFundHouse" id="ctl00_ContentPlaceHolder1_ddlFundHouse" class="ms_textbox">
+	<option value="">请选择基金管理公司</option>
+	<option value="0C00001M5D">华夏基金管理有限公司</option>
+	<option value="0C00001NVU">广发基金管理有限公司</option>
+	<option value="0C00001O6L">嘉实基金管理有限公司</option>
+	<option value="0C00001OGN">工银瑞信基金管理有限公司</option>
+	<option value="0C00001LNH">博时基金管理有限公司</option>
+	<option value="0C00001N0M">易方达基金管理有限公司</option>
+	<option value="0C00001SYK">富国基金管理有限公司</option>
+	<option value="0C00001O3H">国泰基金管理有限公司</option>
+	<option value="0C00001OOH">景顺长城基金管理有限公司</option>
+	<option value="0C00001M5P">摩根基金管理（中国）有限公司</option>
+	<option value="0C00001M5S">招商基金管理有限公司</option>
+	<option value="0C00001ODA">汇丰晋信基金管理有限公司</option>
+	<option value="0C00001M5Y">南方基金管理股份有限公司</option>
+	<option value="0C00001M5Z">汇添富基金管理股份有限公司</option>
+	<option value="0C0000B7RD">恒生前海基金管理有限公司</option>
+	<option value="0C00001KBS">宏利基金管理有限公司</option>
+	<option value="0C00001NLH">海富通基金管理有限公司</option>
+	<option value="0C000034G2">交银施罗德基金管理有限公司</option>
+	<option value="0C000091ZA">摩根基金（亚洲）有限公司</option>
+	<option value="0C00001O57">恒生投资管理有限公司</option>
+	<option value="0C00001T08">施罗德投资管理(香港)有限公司</option>
+	<option value="0C00001SY9">东方汇理资产管理香港有限公司</option>
+	<option value="0C00001UBT">东亚联丰投资管理有限公司</option>
+	<option value="0C00001T0R">汇丰投资基金（香港）有限公司</option>
+	<option value="0C00001TBH">惠理基金管理香港有限公司</option>
+	<option value="0C00009MH9">瑞士百达资产管理(香港)有限公司</option>
+	<option value="0C00001OU2">摩根资产管理(亚太)有限公司</option>
+	<option value="0C00001NF3">富达基金(香港)有限公司</option>
+
+</select>
+            </div>
+            
+            <div class="search_col1" style="width:80px">
+                        <span>基金代码/名称</span>
+            </div>
+            <div class="search_col2">
+                <input name="ctl00$ContentPlaceHolder1$txtFund" type="text" value="968084" id="ctl00_ContentPlaceHolder1_txtFund" />
+            </div>  
+            <div style="padding-left: 8px; padding-top: 2px; float: left">
+                <input type="image" name="ctl00$ContentPlaceHolder1$searchfund" id="ctl00_ContentPlaceHolder1_searchfund" title="搜寻" src="./images/btnSearchRed-gb.gif" border="0" />
+            </div>
+        </div>
+        <!--end search-->
+    </div>
+    
+
+<script language="javascript">
+
+    function onloadFun2() {
+        var elId = "tabFixedDoc";
+        var link = document.getElementById(elId);
+        if (link != null) {
+            link.style.color = "#333333";
+            if (elId == "tabRestriction") {
+                link.className = "ms_header_tab_active_bg4";
+            } else {
+                link.className = "ms_header_tab_active_bg3";
+            }
+        }
+    }
+
+    document.addEventListener("DOMContentLoaded", onloadFun2, false);
+    /*if (document.all) {
+        window.attachEvent("onload", onloadFun2);
+    } else {
+        window.addEventListener("load", onloadFun2, false);
+    }*/
+</script>
+
+<div id="menuhead2">    
+    <div class="divLeft749px">
+         <a id="tabAllDoc" class="ms_header_tab_inactive_bg3" style="color:#000000; " href="/RBWM/FundDocuments.aspx?query=all&fund=968084">
+            <div class="ms_header_tab_item2 ms_header_left_s"><span id="ctl00_ContentPlaceHolder1_Menu2_Label1">全部</span></div></a>   
+        <a id="tabOperationDoc" class="ms_header_tab_inactive_bg3" style="color:#000000; "  href="/RBWM/FundDocuments.aspx?query=operation&fund=968084">
+            <div class="ms_header_tab_item2 ms_header_left_s"><span id="ctl00_ContentPlaceHolder1_Menu2_Label18">发行运作</span></div></a>
+        <a id="tabFixedDoc" class="ms_header_tab_inactive_bg3" style="color:#000000;" href="/RBWM/FundDocuments.aspx?query=fixed&code=&fund=968084">
+            <div class="ms_header_tab_item2 ms_header_left_s"><span id="ctl00_ContentPlaceHolder1_Menu2_Label4">定期公告</span></div>
+         </a>
+        <a id="tabRestriction" class="ms_header_tab_inactive_bg4" style="color:#000000;" href="/RBWM/FundDocuments.aspx?query=restriction&code=&fund=968084">
+            <div class="ms_header_tab_item3 ms_header_left_s"><span id="ctl00_ContentPlaceHolder1_Menu2_Label2">限制及恢复大额交易公告</span></div>
+         </a>
+        <a id="tabHoliday" class="ms_header_tab_inactive_bg3" style="color:#000000;" href="/RBWM/FundDocuments.aspx?query=holiday&code=&fund=968084">
+            <div class="ms_header_tab_item2 ms_header_left_s"><span id="ctl00_ContentPlaceHolder1_Menu2_Label3">假期公告</span></div>
+         </a>
+         <a id="tabOtherDoc" class="ms_header_tab_inactive_bg3" style="color:#000000;" href="/RBWM/FundDocuments.aspx?query=other&fund=968084">
+            <div class="ms_header_tab_item2 ms_header_left_s ms_header_right_s"><span id="ctl00_ContentPlaceHolder1_Menu2_Label5">其它公告</span></div>
+         </a>
+	</div>
+     
+    
+    
+</div>
+    
+     <table class="Width729px FixedLayout">
+                
+                <tr class="TableTitle">
+	<td class="First" width="8%">968084</td>
+	<td class="LongText" width="15%" align="center">汇丰投资基金(香港)有限公司</td>
+	<td class="LongText" width="68%" align="center"><a target="_blank" title="汇丰亚洲高入息债券基金2026年年报"  href="Casdocument.aspx?documentid=673119699">汇丰亚洲高入息债券基金2026年年报 </a></td>
+	<td class="First" width="9%">2026-07-31</td>
+</tr>
+                                          
+                      
+                <tr class="TableTitle">
+	<td class="First" width="8%">968084</td>
+	<td class="LongText" width="15%" align="center">汇丰投资基金(香港)有限公司</td>
+	<td class="LongText" width="68%" align="center"><a target="_blank" title="汇丰亚洲高入息债券基金2025年中期报告"  href="Casdocument.aspx?documentid=633467741">汇丰亚洲高入息债券基金2025年中期报告 </a></td>
+	<td class="First" width="9%">2025-09-30</td>
+</tr>
+                                          
+                      
+                <tr class="TableTitle">
+	<td class="First" width="8%">968084</td>
+	<td class="LongText" width="15%" align="center">汇丰投资基金(香港)有限公司</td>
+	<td class="LongText" width="68%" align="center"><a target="_blank" title="汇丰集合投资信托——汇丰亚洲高入息债券基金2025年年度报告"  href="Casdocument.aspx?documentid=607369199">汇丰集合投资信托——汇丰亚洲高入息债券基金2025年年度报告 </a></td>
+	<td class="First" width="9%">2025-03-31</td>
+</tr>
+                                          
+                      
+                <tr class="TableTitle">
+	<td class="First" width="8%">968084</td>
+	<td class="LongText" width="15%" align="center">汇丰投资基金(香港)有限公司</td>
+	<td class="LongText" width="68%" align="center"><a target="_blank" title="汇丰亚洲高入息债券基金2024年中期报告"  href="Casdocument.aspx?documentid=576494430">汇丰亚洲高入息债券基金2024年中期报告 </a></td>
+	<td class="First" width="9%">2024-09-30</td>
+</tr>
+                                          
+                      
+                <tr class="TableTitle">
+	<td class="First" width="8%">968084</td>
+	<td class="LongText" width="15%" align="center">汇丰投资基金(香港)有限公司</td>
+	<td class="LongText" width="68%" align="center"><a target="_blank" title="汇丰集合投资信托—汇丰亚洲高入息债券基金2024年年度报告"  href="Casdocument.aspx?documentid=531417631">汇丰集合投资信托—汇丰亚洲高入息债券基金2024年年度报告 </a></td>
+	<td class="First" width="9%">2024-03-31</td>
+</tr>
+                                          
+                      
+                <tr class="TableTitle">
+	<td class="First" width="8%">968084</td>
+	<td class="LongText" width="15%" align="center">汇丰投资基金(香港)有限公司</td>
+	<td class="LongText" width="68%" align="center"><a target="_blank" title="汇丰集合投资信托—汇丰亚洲高入息债券基金2023年年度报告"  href="Casdocument.aspx?documentid=460141732">汇丰集合投资信托—汇丰亚洲高入息债券基金2023年年度报告 </a></td>
+	<td class="First" width="9%">2023-03-31</td>
+</tr>
+                                          
+                      
+                <tr class="TableTitle">
+	<td class="First" width="8%">968084</td>
+	<td class="LongText" width="15%" align="center">汇丰投资基金(香港)有限公司</td>
+	<td class="LongText" width="68%" align="center"><a target="_blank" title="汇丰集合投资信托——汇丰亚洲高入息债券基金2022年中期报告"  href="Casdocument.aspx?documentid=420095516">汇丰集合投资信托——汇丰亚洲高入息债券基金2022年中期报告 </a></td>
+	<td class="First" width="9%">2022-09-30</td>
+</tr>
+                                          
+                      
+                <tr class="TableTitle">
+	<td class="First" width="8%">968084</td>
+	<td class="LongText" width="15%" align="center">汇丰投资基金(香港)有限公司</td>
+	<td class="LongText" width="68%" align="center"><a target="_blank" title="汇丰晋信汇丰亚洲高入息债券基金2022年年度报告"  href="Casdocument.aspx?documentid=402144831">汇丰晋信汇丰亚洲高入息债券基金2022年年度报告 </a></td>
+	<td class="First" width="9%">2022-03-31</td>
+</tr>
+                                          
+                      
+                <tr class="TableTitle">
+	<td class="First" width="8%">968084</td>
+	<td class="LongText" width="15%" align="center">汇丰投资基金(香港)有限公司</td>
+	<td class="LongText" width="68%" align="center"><a target="_blank" title="汇丰集合投资信托-汇丰亚洲高入息债券基金2021年中期报告"  href="Casdocument.aspx?documentid=490882123">汇丰集合投资信托-汇丰亚洲高入息债券基金2021年中期报告 </a></td>
+	<td class="First" width="9%">2021-09-30</td>
+</tr>
+                                          
+                      
+                <tr class="TableTitle">
+	<td class="First" width="8%">968084</td>
+	<td class="LongText" width="15%" align="center">汇丰投资基金(香港)有限公司</td>
+	<td class="LongText" width="68%" align="center"><a target="_blank" title="汇丰集合投资信托—汇丰亚洲高入息债券基金2021年年度报告"  href="Casdocument.aspx?documentid=348179505">汇丰集合投资信托—汇丰亚洲高入息债券基金2021年年度报告 </a></td>
+	<td class="First" width="9%">2021-03-31</td>
+</tr>
+                                          
+                      
+                <tr class="TableTitle">
+	<td class="First" width="8%">968084</td>
+	<td class="LongText" width="15%" align="center">汇丰投资基金(香港)有限公司</td>
+	<td class="LongText" width="68%" align="center"><a target="_blank" title="汇丰亚洲高入息债券基金2020年中期报告"  href="Casdocument.aspx?documentid=310562757">汇丰亚洲高入息债券基金2020年中期报告 </a></td>
+	<td class="First" width="9%">2020-09-30</td>
+</tr>
+                                          
+                      
+                <tr class="TableTitle">
+	<td class="First" width="8%">968084</td>
+	<td class="LongText" width="15%" align="center">汇丰投资基金(香港)有限公司</td>
+	<td class="LongText" width="68%" align="center"><a target="_blank" title="汇丰集合投资信托－汇丰亚洲高入息债券基金年度报告"  href="Casdocument.aspx?documentid=291285994">汇丰集合投资信托－汇丰亚洲高入息债券基金年度报告 </a></td>
+	<td class="First" width="9%">2020-03-31</td>
+</tr>
+                                          
+                      
+                <tr class="TableTitle">
+	<td class="First" width="8%">968084</td>
+	<td class="LongText" width="15%" align="center">汇丰投资基金(香港)有限公司</td>
+	<td class="LongText" width="68%" align="center"><a target="_blank" title="汇丰集合投资信托－汇丰亚洲高入息债券基金中期报告"  href="Casdocument.aspx?documentid=273656803">汇丰集合投资信托－汇丰亚洲高入息债券基金中期报告 </a></td>
+	<td class="First" width="9%">2019-09-30</td>
+</tr>
+                                          
+                      
+                <tr class="TableTitle">
+	<td class="First" width="8%">968084</td>
+	<td class="LongText" width="15%" align="center">汇丰投资基金(香港)有限公司</td>
+	<td class="LongText" width="68%" align="center"><a target="_blank" title="汇丰集合投资信托－汇丰亚洲高入息债券基金年度报告"  href="Casdocument.aspx?documentid=273656857">汇丰集合投资信托－汇丰亚洲高入息债券基金年度报告 </a></td>
+	<td class="First" width="9%">2019-03-31</td>
+</tr>
+                                          
+                
+            <tr class="divHeight20px"></tr>
+            <tr>         
+                <td colspan="4">          
+                      
+<!-- AspNetPager V7.2 for VS2005 & VS2008  Copyright:2003-2008 Webdiyer (www.webdiyer.com) -->
+<!--记录总数只有一页，AspNetPager已自动隐藏，若需在只有一页数据时显示AspNetPager，请将AlwaysShow属性值设为true！-->
+<!-- AspNetPager V7.2 for VS2005 & VS2008 End -->
+
+ 
+                </td>
+            </tr>
+    </table>    
+         
+     <div class="divHeight20px"></div>
+     <div class="divHeight20px"><!--横线-->
+     <table class="Width729px">   
+         <tr><td><hr style="color:#C4C8CB" id="HR2"/></td></tr>
+     </table>
+     </div>       
+
+     <div class="divWidth729px">
+     </div> 
+   
+   </div>
+
+   <div class="divLeft180px">
+        
+
+<script language="JavaScript" type="text/javascript">
+        function openForm(formURL) {
+            var pos=formURL.indexOf("?");
+            
+            if (pos == -1) 
+            {
+	            newURL = formURL;
+	        }
+	        else  
+	        {
+	            newURL = formURL;
+	        }    
+    	       
+            window.open(newURL, '_blank', 'status=no,location=no,menubar=no,resizable=no,scrollbars=yes,toolbar=no,width=1024,height=640,screenX=' + (screen.availWidth - 1024 - 9) + ',left=0' + (screen.availWidth - 1024 - 9) + ',,screenY=0,top=64'); 
+        }
+</script>
+        <div class="pageContent">
+            <div class="contentStyle05e">
+              
+                <ul class="noBullet">
+                    <li class="callStyle01">致电我们：<br /><span class="textStyle9" title="致电我们">95366</span><br />*若您在海外或港澳台地区，请在号码前加拨中国国际电话区号+86 (21)</li></ul>
+                <ul class="noBullet">
+                    <li class="redButton1">
+                        <a title ="电话回复" onclick="javascript:openForm(href);return false" href="http://www.hsbc.com.cn/1/2/misc-cn/appointment-forms/pfs-callmebackinv7-wform?WABFormEntryCommand=cmd_prefill" >电话回复</a>
+                    </li>
+                </ul>
+                <ul class="noBullet">
+                    <li>
+                        <a title="分行/自助银行网络 " onclick="window.open(this.href, '_blank', 'status =no,location=no,menubar=no,resizable=yes,scrollbars=yes,toolbar=no,width=1024,height=768,screenX=' + (screen.availWidth - 635 - 9) + ',left=0' + (screen.availWidth - 635 - 9) + ',,screenY=0,top=0'); return false;" href="http://www.hsbc.com.cn/1/2/misc-cn/branches-and-atms">分行/自助银行网络</a></li>
+                 </ul>
+                 <ul class="noBullet">
+                    <li>
+                        <a title="基金销售网点及销售人员资质信息"  href="/RBWM/Localization/Upload/Network.pdf">基金销售网点及销售人员资质信息</a></li>
+                 </ul>
+                 <ul class="noBullet">
+                    <li>
+                        <a title="汇丰银行经营证券期货业务许可证"  href="/RBWM/Localization/Upload/SaleLicense.pdf">汇丰银行经营证券期货业务许可证</a></li>
+                 </ul>
+
+                 <ul class="noBullet">
+                    <li>                       
+                       <a title="财富管理及个人银行部基金销售负责人"  href="/RBWM/Localization/Upload/AnnouncementBySalesManager.pdf">财富管理及个人银行部基金销售负责人</a>
+                    </li>
+                 </ul>
+              
+            </div>
+        </div>
+        
+        <script language="JavaScript" type="text/javascript">
+            document.addEventListener("DOMContentLoaded", function () {
+                var links = document.getElementsByTagName("a");
+                for (var i = 0; i < links.length; i++) {
+                    var href = links[i].getAttribute("href");
+                    if (!href) {
+                        continue;
+                    }
+
+                    var lowerHref = href.toLowerCase();
+                    if (lowerHref.indexOf(".xls") === lowerHref.length - 4 || lowerHref.indexOf(".pdf") === lowerHref.length - 4) {
+                        links[i].href = links[i].href + "?nocache=" + Math.random();
+                    }
+                }
+            });
+        </script>
+   </div>
+   
+
+</div>
+
+            </div>
+            
+            <div class="ms_space_row" style="height:10px"></div>
+            
+            <hr color="#C4C8CB" id="HR1"/>
+            
+             <div class="Disclaimer" style="text-align:justify;margin-left:5px;margin-right:5px;">
+                <span id="ctl00_lbFooterDisclaimer">
+    <br/> 
+   <p>声明：</p> 
+     <br/> 
+     <p>此网页上有关于基金的信息资料，除非另行明确注明为其他来源，均由晨星资讯（深圳）有限公司(“资料供应商”)向汇丰银行（中国）有限公司 (“本行”)提供。基于技术性理由，部份由资料供应商提供的基金信息资料可能与各基金公司所提供的基金信息资料有所差异。资料供应商及本行对资料供应商提供的信息资料的准确性、可靠性、完整性、充分性以及信息资料的更新状况概不作出任何保证或认可。本行并未对该等信息资料进行独立核证。本行就此网页所提供的信息资料的任何错误、遗漏、不准确、不充分或未及时更新不承担任何责任。本行就因使用或未能使用此网页的信息资料或与之相关的其他错误、运行中断、运作上的延误或未能完整传送、线路上或系统上的故障而导致之损失或损害不承担任何责任。此网页的信息资料只供作非商业用途及仅供参考之用，该等信息资料并非旨在提供专业意见，而本行提供该等信息资料并不旨在就基金提供任何意见或建议。此网页的资料不构成（也不应被解释为）邀请、促使或建议任何人认购或申购任何基金或其他投资项目或投资产品或存款。该等信息资料不得被复制或以任何方式转载或分发给他人。</p> 
+      <br/> 
+     <p>投资涉及风险。过去的业绩并不代表或预示将来的表现。请参阅基金合同、基金招募说明书和相关信息披露，以确保了解基金的条款、条件、特征以及有关风险因素。如果投资者的常用货币不是基金投资/计价货币，投资者需理解和承受因汇率波动可能带来的风险。此网页所载信息资料只适用于根据中国法律法规和相关基金招募说明书规定可以购买基金的投资者，不构成也不可视为向任何法律禁止的司法管辖区（特别是美国）进行分销或发出任何销售或购买邀请、建议或要约。您应查阅<a href="#" onclick="javascript:window.open('Disclaimer_site.aspx?type=1','' , 'resizable=yes,scrollbars=yes,width=800,height=600') " style="color:blue;">此网页声明</a>以取得详细资料。 </p> 
+     <br/>
+     <p>此网页上使用的术语具有“词汇”中定义的含义，请查阅<a href="#" onclick="javascript:window.open('Glossary.aspx?type=FundReport', 'glossary', 'resizable=yes,scrollbars=yes,width=850,height=600');" style="color:blue;">“词汇”</a>以了解详情。</p>
+     <br/>
+     <p >对于此网页提及的基金风险等级，请<a href="#" onclick="javascript:window.open('Disclaimer_site.aspx?type=2','risk' , 'resizable=yes,scrollbars=yes,width=800,height=600')" style="color:blue;">按此</a>了解其评价方法和定义。</p> 
+    <br/>
+    
+    
+   </span>
+            </div>
+            
+            <div class="Disclaimer"  >
+                    <img src="images/poweredby.gif" />&nbsp;&nbsp;<span id="ctl00_Label1">[<a href="#" onclick="javascript:window.open('disclaimer.aspx', 'dislaimer', 'resizable=yes,scrollbars=no,width=450,height=300')">免责声明</a>]</span>
+            </div>
+                
+            
+            
+            <div class="hsbcFooter">				
+                <div>
+                <ul>
+                <li>
+		                <a title="保密及安全" onclick="window.open('https://www.hsbc.com.cn/1/2/misc-cn/privacy-and-security', '_blank', 'status=yes,location=no,menubar=no,resizable=yes,scrollbars=yes,toolbar=no,width=635,height=545,screenX=0,left=0,screenY=0,top=0'); return false;" target="_blank" href="https://www.hsbc.com.cn/1/2/misc-cn/privacy-and-security">保密及安全</a>
+                </li>
+                <li>	
+		                <a title="使用条款" onclick="window.open('https://www.hsbc.com.cn/1/2/misc-cn/terms-of-use', '_blank', 'status=yes,location=no,menubar=no,resizable=yes,scrollbars=yes,toolbar=no,width=635,height=545,screenX=0,left=0,screenY=0,top=0'); return false;" target="_blank" href="https://www.hsbc.com.cn/1/2/misc-cn/terms-of-use">使用条款</a>
+                </li>
+                <li>	
+		                <a title="网站链接政策" onclick="window.open('https://www.hsbc.com.cn/1/2/misc-cn/hyperlink-policy', '_blank', 'status=yes,location=no,menubar=no,resizable=yes,scrollbars=yes,toolbar=no,width=635,height=545,screenX=0,left=0,screenY=0,top=0'); return false;" target="_blank" href="https://www.hsbc.com.cn/1/2/misc-cn/hyperlink-policy">网站链接政策</a>
+                </li>
+                <li class="last">	
+		                <a title="汇丰中国"  href="https://www.hsbc.com.cn/1/2/hsbc-china-cn">汇丰中国</a>
+                </li>
+                </ul>
+
+                <p><span id="ctl00_lbCopyRight">&copy;版权所有。汇丰银行（中国）有限公司 2026。不得转载。</span></p>
+
+                </div>
+	      </div>	
+            
+    </div>
+</div>
+
+<script language="Javascript" type="text/javascript"><!--
+gVersion="1.0";
+//-->
+</script>
+<script language="Javascript1.1" type="text/javascript"><!--
+gVersion="1.1";
+//-->
+</script>
+<script language="Javascript1.2" type="text/javascript"><!--
+gVersion="1.2";
+var RE={"%09":/\t/g,"%20":/ /g,"%23":/\#/g,"%26":/\&/g,"%2B":/\+/g,"%3F":/\?/g,"%5C":/\\/g};
+//-->
+</script>
+<script language="Javascript1.3" type="text/javascript"><!--
+gVersion="1.3";
+//-->
+</script>
+<script language="Javascript1.4" type="text/javascript"><!--
+gVersion="1.4";
+//-->
+</script>
+<script language="Javascript1.5" type="text/javascript"><!--
+gVersion="1.5";
+//-->
+</script>
+</form>
+    
+    <script type="text/javascript">
+        //Google Analytic
+        var _gaq = _gaq || [];
+        _gaq.push(['_setAccount', 'UA-7294738-18']);
+        _gaq.push(['_trackPageview']);
+     
+        (function() {
+            var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+            ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+            var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+        })();
+    </script>
+    <noscript>
+        <img name="dcsimg" width="1" height="1" alt="" src="http://www1.member-hsbc-group.com/dcsx9m64k00000shsjxao9c9p_9v5e/njs.gif?dcsuri=/nojavascript&amp;WT.js=No" />
+    </noscript>
+    <script type="text/javascript" src="js/bottom_section.js" charset="gb2312"></script>
+</body>
+</html>

@@ -1,0 +1,407 @@
+{
+  "source_counts": {
+    "website_mrf": 185,
+    "native_retrieved": 181,
+    "cny_retrieved": 180,
+    "website_unmatched_ids": [
+      "F000014WMX",
+      "F000014WN7",
+      "F000014WNH",
+      "F000014WNI"
+    ]
+  },
+  "status_counts": {
+    "Active": 180,
+    "Obsolete(Merged or Liquidated)": 1
+  },
+  "fund_count_all": 50,
+  "fund_count_active": 49,
+  "metric_coverage": {
+    "OS013": {
+      "native": 116,
+      "cny": 116
+    },
+    "OS99B": {
+      "native": 116,
+      "cny": 0
+    },
+    "OF00S": {
+      "native": 116,
+      "cny": 0
+    },
+    "OF009": {
+      "native": 180,
+      "cny": 180
+    },
+    "OF99A": {
+      "native": 181,
+      "cny": 0
+    },
+    "OF010": {
+      "native": 180,
+      "cny": 0
+    },
+    "OS006": {
+      "native": 0,
+      "cny": 0
+    },
+    "UC042": {
+      "native": 64,
+      "cny": 0
+    },
+    "UC044": {
+      "native": 64,
+      "cny": 0
+    }
+  },
+  "share_assets_date_range": [
+    "2009-12-31",
+    "2026-11-06"
+  ],
+  "fund_size_date_range": [
+    "2026-01-30",
+    "2026-11-06"
+  ],
+  "same_fund_same_date_usd_conflicts": [
+    {
+      "fund_id": "FSUSA0BGJK",
+      "date": "2026-11-06",
+      "usd_min": 2655422721.0,
+      "usd_max": 2687783645.0,
+      "range_pct_of_max": 1.204000331656159,
+      "records": [
+        {
+          "sec_id": "F00001NPEE",
+          "fund_id": "FSUSA0BGJK",
+          "name": "Schroder Asian Asset Income M Dis CNY",
+          "status": "Active",
+          "base_currency": "CNY",
+          "fund_size_native": 17928726414.0,
+          "fund_size_usd": 2687783645.0,
+          "fund_size_cny": 17928726414.0,
+          "fund_size_date": "2026-11-06",
+          "share_assets_native": 451492882.0,
+          "share_assets_usd": 68421268.0,
+          "share_assets_cny": 451492882.0,
+          "share_assets_date": "2026-11-06"
+        },
+        {
+          "sec_id": "F00001NPED",
+          "fund_id": "FSUSA0BGJK",
+          "name": "Schroder Asian Asset Income M Acc CNY",
+          "status": "Active",
+          "base_currency": "CNY",
+          "fund_size_native": 17928726414.0,
+          "fund_size_usd": 2687783645.0,
+          "fund_size_cny": 17928726414.0,
+          "fund_size_date": "2026-11-06",
+          "share_assets_native": 78857893.0,
+          "share_assets_usd": 11928358.0,
+          "share_assets_cny": 78857893.0,
+          "share_assets_date": "2026-11-06"
+        },
+        {
+          "sec_id": "F00001NPEC",
+          "fund_id": "FSUSA0BGJK",
+          "name": "Schroder Asian Asset Income M Dis CNY H",
+          "status": "Active",
+          "base_currency": "CNY",
+          "fund_size_native": 17928726414.0,
+          "fund_size_usd": 2687783645.0,
+          "fund_size_cny": 17928726414.0,
+          "fund_size_date": "2026-11-06",
+          "share_assets_native": 81655084.0,
+          "share_assets_usd": 12370826.0,
+          "share_assets_cny": 81655084.0,
+          "share_assets_date": "2026-11-06"
+        },
+        {
+          "sec_id": "F00000ZCSJ",
+          "fund_id": "FSUSA0BGJK",
+          "name": "Schroder Asian Asset Income M Acc CNH H",
+          "status": "Active",
+          "base_currency": "CNH",
+          "fund_size_native": 17714324971.0,
+          "fund_size_usd": 2655422721.0,
+          "fund_size_cny": 17713395573.0477,
+          "fund_size_date": "2026-11-06",
+          "share_assets_native": 311385956.0,
+          "share_assets_usd": 47161832.0,
+          "share_assets_cny": 311369618.85645,
+          "share_assets_date": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "fund_id": "FSUSA08DY0",
+      "date": "2026-11-06",
+      "usd_min": 956654379.0,
+      "usd_max": 987862926.0,
+      "range_pct_of_max": 3.1591981213798483,
+      "records": [
+        {
+          "sec_id": "F00001MFTU",
+          "fund_id": "FSUSA08DY0",
+          "name": "Value Partners Classic P HKD",
+          "status": "Active",
+          "base_currency": "HKD",
+          "fund_size_native": 7501222651.0,
+          "fund_size_usd": 956654379.0,
+          "fund_size_cny": 6381506533.12586,
+          "fund_size_date": "2026-11-06",
+          "share_assets_native": 820259.0,
+          "share_assets_usd": 105355.0,
+          "share_assets_cny": 745840.85051,
+          "share_assets_date": "2025-11-28"
+        },
+        {
+          "sec_id": "F000015CDH",
+          "fund_id": "FSUSA08DY0",
+          "name": "Value Partners Classic P USD",
+          "status": "Active",
+          "base_currency": "USD",
+          "fund_size_native": 987862926.0,
+          "fund_size_usd": 987862926.0,
+          "fund_size_cny": 6589687827.3219,
+          "fund_size_date": "2026-11-06",
+          "share_assets_native": 8170331.0,
+          "share_assets_usd": 8170331.0,
+          "share_assets_cny": 57839815.73175,
+          "share_assets_date": "2025-11-28"
+        },
+        {
+          "sec_id": "F00000WC1S",
+          "fund_id": "FSUSA08DY0",
+          "name": "Value Partners Classic P RMB",
+          "status": "Active",
+          "base_currency": "CNY",
+          "fund_size_native": 6381506533.0,
+          "fund_size_usd": 956654379.0,
+          "fund_size_cny": 6381506533.0,
+          "fund_size_date": "2026-11-06",
+          "share_assets_native": 170196720.0,
+          "share_assets_usd": 24041631.0,
+          "share_assets_cny": 170196720.0,
+          "share_assets_date": "2025-11-28"
+        },
+        {
+          "sec_id": "F000013MSK",
+          "fund_id": "FSUSA08DY0",
+          "name": "Value Partners Classic P RMB H",
+          "status": "Active",
+          "base_currency": "CNY",
+          "fund_size_native": 6589490254.0,
+          "fund_size_usd": 987862926.0,
+          "fund_size_cny": 6589490254.0,
+          "fund_size_date": "2026-11-06",
+          "share_assets_native": 764138903.0,
+          "share_assets_usd": 107940657.0,
+          "share_assets_cny": 764138903.0,
+          "share_assets_date": "2025-11-28"
+        }
+      ]
+    }
+  ],
+  "share_assets_before_2026": [
+    {
+      "sec_id": "F00001CNMJ",
+      "fund_id": "FS0000E1M6",
+      "name": "Gaoteng Asian Income M CNH Acc",
+      "status": "Active",
+      "base_currency": "CNH",
+      "fund_size_native": 5702006650.0,
+      "fund_size_usd": 857000000.0,
+      "fund_size_cny": 5703934900.0,
+      "fund_size_date": "2026-10-30",
+      "share_assets_native": 8188709.0,
+      "share_assets_usd": 1212639.0,
+      "share_assets_cny": 8169791.83077,
+      "share_assets_date": "2022-07-29"
+    },
+    {
+      "sec_id": "F00001CNMM",
+      "fund_id": "FS0000E1M6",
+      "name": "Gaoteng Asian Income M CNH Acc H",
+      "status": "Active",
+      "base_currency": "CNH",
+      "fund_size_native": 5702006650.0,
+      "fund_size_usd": 857000000.0,
+      "fund_size_cny": 5703934900.0,
+      "fund_size_date": "2026-10-30",
+      "share_assets_native": 34394265.0,
+      "share_assets_usd": 5093333.0,
+      "share_assets_cny": 34314808.99153,
+      "share_assets_date": "2022-07-29"
+    },
+    {
+      "sec_id": "F00001CNMN",
+      "fund_id": "FS0000E1M6",
+      "name": "Gaoteng Asian Income M USD Acc",
+      "status": "Active",
+      "base_currency": "USD",
+      "fund_size_native": 857000000.0,
+      "fund_size_usd": 857000000.0,
+      "fund_size_cny": 5703934900.0,
+      "fund_size_date": "2026-10-30",
+      "share_assets_native": 1669357.0,
+      "share_assets_usd": 1669357.0,
+      "share_assets_cny": 11112492.20975,
+      "share_assets_date": "2022-05-31"
+    },
+    {
+      "sec_id": "F00001MFTU",
+      "fund_id": "FSUSA08DY0",
+      "name": "Value Partners Classic P HKD",
+      "status": "Active",
+      "base_currency": "HKD",
+      "fund_size_native": 7501222651.0,
+      "fund_size_usd": 956654379.0,
+      "fund_size_cny": 6381506533.12586,
+      "fund_size_date": "2026-11-06",
+      "share_assets_native": 820259.0,
+      "share_assets_usd": 105355.0,
+      "share_assets_cny": 745840.85051,
+      "share_assets_date": "2025-11-28"
+    },
+    {
+      "sec_id": "F000015CDH",
+      "fund_id": "FSUSA08DY0",
+      "name": "Value Partners Classic P USD",
+      "status": "Active",
+      "base_currency": "USD",
+      "fund_size_native": 987862926.0,
+      "fund_size_usd": 987862926.0,
+      "fund_size_cny": 6589687827.3219,
+      "fund_size_date": "2026-11-06",
+      "share_assets_native": 8170331.0,
+      "share_assets_usd": 8170331.0,
+      "share_assets_cny": 57839815.73175,
+      "share_assets_date": "2025-11-28"
+    },
+    {
+      "sec_id": "F000015CDG",
+      "fund_id": "FS0000CIIX",
+      "name": "Value Partners Hi-Div Stks P USD Acc",
+      "status": "Active",
+      "base_currency": "USD",
+      "fund_size_native": 1625472299.0,
+      "fund_size_usd": 1625472299.0,
+      "fund_size_cny": 10842956791.32435,
+      "fund_size_date": "2026-11-06",
+      "share_assets_native": 10962932.0,
+      "share_assets_usd": 10962932.0,
+      "share_assets_cny": 77609336.361,
+      "share_assets_date": "2025-11-28"
+    },
+    {
+      "sec_id": "F0000156J1",
+      "fund_id": "FS0000CIIX",
+      "name": "Value Partners Hi-Div Stks P RMB Mdis",
+      "status": "Active",
+      "base_currency": "CNY",
+      "fund_size_native": 10842956791.0,
+      "fund_size_usd": 1625472299.0,
+      "fund_size_cny": 10842956791.0,
+      "fund_size_date": "2026-11-06",
+      "share_assets_native": 439212936.0,
+      "share_assets_usd": 62042297.0,
+      "share_assets_cny": 439212936.0,
+      "share_assets_date": "2025-11-28"
+    },
+    {
+      "sec_id": "F0000156J0",
+      "fund_id": "FS0000CIIX",
+      "name": "Value Partners Hi-Div Stks P RMB Acc",
+      "status": "Active",
+      "base_currency": "CNY",
+      "fund_size_native": 10842956791.0,
+      "fund_size_usd": 1625472299.0,
+      "fund_size_cny": 10842956791.0,
+      "fund_size_date": "2026-11-06",
+      "share_assets_native": 305320325.0,
+      "share_assets_usd": 43128908.0,
+      "share_assets_cny": 305320325.0,
+      "share_assets_date": "2025-11-28"
+    },
+    {
+      "sec_id": "F0000156J3",
+      "fund_id": "FS0000CIIX",
+      "name": "Value Partners Hi-Div Stks P RMB H Mdis",
+      "status": "Active",
+      "base_currency": "CNY",
+      "fund_size_native": 10842956791.0,
+      "fund_size_usd": 1625472299.0,
+      "fund_size_cny": 10842956791.0,
+      "fund_size_date": "2026-11-06",
+      "share_assets_native": 159983841.0,
+      "share_assets_usd": 22598981.0,
+      "share_assets_cny": 159983841.0,
+      "share_assets_date": "2025-11-28"
+    },
+    {
+      "sec_id": "F0000156J2",
+      "fund_id": "FS0000CIIX",
+      "name": "Value Partners Hi-Div Stks P RMB H Acc",
+      "status": "Active",
+      "base_currency": "CNY",
+      "fund_size_native": 10842956791.0,
+      "fund_size_usd": 1625472299.0,
+      "fund_size_cny": 10842956791.0,
+      "fund_size_date": "2026-11-06",
+      "share_assets_native": 144451490.0,
+      "share_assets_usd": 20404914.0,
+      "share_assets_cny": 144451490.0,
+      "share_assets_date": "2025-11-28"
+    },
+    {
+      "sec_id": "F00000WC1S",
+      "fund_id": "FSUSA08DY0",
+      "name": "Value Partners Classic P RMB",
+      "status": "Active",
+      "base_currency": "CNY",
+      "fund_size_native": 6381506533.0,
+      "fund_size_usd": 956654379.0,
+      "fund_size_cny": 6381506533.0,
+      "fund_size_date": "2026-11-06",
+      "share_assets_native": 170196720.0,
+      "share_assets_usd": 24041631.0,
+      "share_assets_cny": 170196720.0,
+      "share_assets_date": "2025-11-28"
+    },
+    {
+      "sec_id": "F000013MSK",
+      "fund_id": "FSUSA08DY0",
+      "name": "Value Partners Classic P RMB H",
+      "status": "Active",
+      "base_currency": "CNY",
+      "fund_size_native": 6589490254.0,
+      "fund_size_usd": 987862926.0,
+      "fund_size_cny": 6589490254.0,
+      "fund_size_date": "2026-11-06",
+      "share_assets_native": 764138903.0,
+      "share_assets_usd": 107940657.0,
+      "share_assets_cny": 764138903.0,
+      "share_assets_date": "2025-11-28"
+    },
+    {
+      "sec_id": "F000002BUB",
+      "fund_id": "FSUSA09JE7",
+      "name": "BEA Union Inv Asian Bd &Ccy A Acc",
+      "status": "Active",
+      "base_currency": "USD",
+      "fund_size_native": 227800000.0,
+      "fund_size_usd": 227800000.0,
+      "fund_size_cny": 1519528510.0,
+      "fund_size_date": "2026-11-05",
+      "share_assets_native": 33402242.0,
+      "share_assets_usd": 33402242.0,
+      "share_assets_cny": 228037106.134,
+      "share_assets_date": "2009-12-31"
+    }
+  ],
+  "recommendation": {
+    "fund_representative": "Restrict to Active classes for current fund list. Choose maximum valid Fund Size Date with available fund assets. Compare Fund Size In USD across all records tied at that latest date. If they agree within rounding tolerance, choose a deterministic source SecID and retain it. If they materially disagree, expose the alternative amounts or flag the single summary amount as conflicting. Do not sum Fund Size over share classes.",
+    "currency": "Use data_cny OS013/OF009 directly as CNY amounts and divide by 1e8. Preserve native base currency and native/USD values separately. Date-specific conversion ratios vary, including real CNH/CNY differences. No obvious unit-scale currency conversion error found.",
+    "staleness": "Latest available share assets include 2009/2022/2025 dates. Always show each asset date. OS006 has zero data and should not be represented as a supplied metric."
+  }
+}

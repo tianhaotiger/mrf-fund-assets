@@ -1,0 +1,370 @@
+{
+  "key": "ccb_reports_page",
+  "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html",
+  "final_url": "https://www.ccbintl.com.hk/English/drivenfundreport.html",
+  "status": 200,
+  "links": [
+    {
+      "text": "",
+      "url": "https://www.ccbintl.com.hk/English.html"
+    },
+    {
+      "text": "Home",
+      "url": "https://www.ccbintl.com.hk/English.html"
+    },
+    {
+      "text": "About CCBI",
+      "url": "https://www.ccbintl.com.hk/English/company.html"
+    },
+    {
+      "text": "News",
+      "url": "https://www.ccbintl.com.hk/English/news.html"
+    },
+    {
+      "text": "Business",
+      "url": "https://www.ccbintl.com.hk/English/business.html"
+    },
+    {
+      "text": "Research Report",
+      "url": "https://www.ccbintl.com.hk/English/reportfree.html"
+    },
+    {
+      "text": "Customer Trading",
+      "url": "https://www.ccbintl.com.hk/English/securities2.html"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.ccbintl.com.hk/English/contact.html"
+    },
+    {
+      "text": "English ",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html"
+    },
+    {
+      "text": "Company Profile",
+      "url": "https://www.ccbintl.com.hk/English/company.html"
+    },
+    {
+      "text": "Profile of CCB",
+      "url": "http://group.ccb.com/cn/investor/corporate_governance/list_corporate_governance.html?tab0"
+    },
+    {
+      "text": "Global Distribution",
+      "url": "https://www.ccbintl.com.hk/English/distribution.html"
+    },
+    {
+      "text": "Social Responsibility",
+      "url": "https://www.ccbintl.com.hk/English/socia_responsibility.html"
+    },
+    {
+      "text": "Awards",
+      "url": "https://www.ccbintl.com.hk/English/honor.html"
+    },
+    {
+      "text": "Corporate Finance & Capital Market Services",
+      "url": "https://www.ccbintl.com.hk/English/invest.html"
+    },
+    {
+      "text": "Investment Business",
+      "url": "https://www.ccbintl.com.hk/English/management.html"
+    },
+    {
+      "text": "Asset Management Business",
+      "url": "https://www.ccbintl.com.hk/English/management7.html"
+    },
+    {
+      "text": "Institutional Sales & Research",
+      "url": "https://www.ccbintl.com.hk/English/securities.html"
+    },
+    {
+      "text": "Overseas Business",
+      "url": "https://www.ccbintl.com.hk/English/oversea.html"
+    },
+    {
+      "text": "Domestic Corporations & Finance Services",
+      "url": "https://www.ccbintl.com.hk/English/domestic.html"
+    },
+    {
+      "text": "Securities Deal",
+      "url": "https://www.ccbintl.com.hk/English/securities2.html"
+    },
+    {
+      "text": "Anti-Fraud Information",
+      "url": "https://www.ccbintl.com.hk/English/antifraud.html"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.ccbintl.com.hk/English/contact.html"
+    },
+    {
+      "text": "Recruitment",
+      "url": "https://www.ccbintl.com.hk/English/join.html"
+    },
+    {
+      "text": "Links",
+      "url": "https://www.ccbintl.com.hk/English/links.html"
+    },
+    {
+      "text": "繁體中文",
+      "url": "https://www.ccbintl.com.hk/Big5/drivenfundreport.html"
+    },
+    {
+      "text": "简体中文",
+      "url": "https://www.ccbintl.com.hk/Cn/drivenfundreport.html"
+    },
+    {
+      "text": "English",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html"
+    },
+    {
+      "text": "",
+      "url": "https://www.ccbintl.com.hk/English.html"
+    },
+    {
+      "text": "English ",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html"
+    },
+    {
+      "text": "Home",
+      "url": "https://www.ccbintl.com.hk/English.html"
+    },
+    {
+      "text": "About CCBI",
+      "url": "javascript:void(0);"
+    },
+    {
+      "text": "Company Profile",
+      "url": "https://www.ccbintl.com.hk/English/company.html"
+    },
+    {
+      "text": "Profile of CCB",
+      "url": "http://group.ccb.com/cn/investor/corporate_governance/list_corporate_governance.html?tab0"
+    },
+    {
+      "text": "Global Distribution",
+      "url": "https://www.ccbintl.com.hk/English/distribution.html"
+    },
+    {
+      "text": "Social Responsibility",
+      "url": "https://www.ccbintl.com.hk/Cn/socia_responsibility.html"
+    },
+    {
+      "text": "Awards",
+      "url": "https://www.ccbintl.com.hk/English/honor.html"
+    },
+    {
+      "text": "NEWS",
+      "url": "https://www.ccbintl.com.hk/English/news.html"
+    },
+    {
+      "text": "Business",
+      "url": "javascript:void(0);"
+    },
+    {
+      "text": "Business",
+      "url": "https://www.ccbintl.com.hk/English/business.html"
+    },
+    {
+      "text": "Corporate Finance & Capital Market Services",
+      "url": "https://www.ccbintl.com.hk/English/invest.html"
+    },
+    {
+      "text": "Investment Business",
+      "url": "https://www.ccbintl.com.hk/English/management.html"
+    },
+    {
+      "text": "Asset Management Business",
+      "url": "https://www.ccbintl.com.hk/English/management7.html"
+    },
+    {
+      "text": "Institutional Sales & Research",
+      "url": "https://www.ccbintl.com.hk/English/securities.html"
+    },
+    {
+      "text": "Overseas Business",
+      "url": "https://www.ccbintl.com.hk/English/oversea.html"
+    },
+    {
+      "text": "Domestic Corporations & Finance Services",
+      "url": "https://www.ccbintl.com.hk/English/domestic.html"
+    },
+    {
+      "text": "Research Report",
+      "url": "https://www.ccbintl.com.hk/English/reportfree.html"
+    },
+    {
+      "text": "Customer Trading",
+      "url": "https://www.ccbintl.com.hk/English/securities2.html"
+    },
+    {
+      "text": "Securities Deal",
+      "url": "https://www.ccbintl.com.hk/English/securities2.html"
+    },
+    {
+      "text": "Anti-Fraud Information",
+      "url": "https://www.ccbintl.com.hk/English/antifraud.html"
+    },
+    {
+      "text": "Contact Us",
+      "url": "javascript:void(0);"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.ccbintl.com.hk/English/contact.html"
+    },
+    {
+      "text": "Recruitment",
+      "url": "https://www.ccbintl.com.hk/English/join.html"
+    },
+    {
+      "text": "Links",
+      "url": "https://www.ccbintl.com.hk/English/links.html"
+    },
+    {
+      "text": "繁體中文",
+      "url": "https://www.ccbintl.com.hk/Big5/drivenfundreport.html"
+    },
+    {
+      "text": "简体中文",
+      "url": "https://www.ccbintl.com.hk/Cn/drivenfundreport.html"
+    },
+    {
+      "text": "English",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html"
+    },
+    {
+      "text": "",
+      "url": "https://www.ccbintl.com.hk/English/business.html"
+    },
+    {
+      "text": "Business",
+      "url": "https://www.ccbintl.com.hk/English/business.html"
+    },
+    {
+      "text": "Corporate Finance & Capital Market Services",
+      "url": "https://www.ccbintl.com.hk/English/invest.html"
+    },
+    {
+      "text": "Investment Business",
+      "url": "https://www.ccbintl.com.hk/English/management.html"
+    },
+    {
+      "text": "Asset Management Business",
+      "url": "https://www.ccbintl.com.hk/English/management7.html"
+    },
+    {
+      "text": "Institutional Sales & Research",
+      "url": "https://www.ccbintl.com.hk/English/securities.html"
+    },
+    {
+      "text": "Overseas Business",
+      "url": "https://www.ccbintl.com.hk/English/oversea.html"
+    },
+    {
+      "text": "Domestic Corporations & Business",
+      "url": "https://www.ccbintl.com.hk/English/domestic.html"
+    },
+    {
+      "text": "2026",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2026"
+    },
+    {
+      "text": "2025",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2025"
+    },
+    {
+      "text": "2024",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2024"
+    },
+    {
+      "text": "2023",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2023"
+    },
+    {
+      "text": "2022",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2022"
+    },
+    {
+      "text": "2021",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2021"
+    },
+    {
+      "text": "2020",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2020"
+    },
+    {
+      "text": "2019",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2019"
+    },
+    {
+      "text": "2018",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2018"
+    },
+    {
+      "text": "2017",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2017"
+    },
+    {
+      "text": "2016",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2016"
+    },
+    {
+      "text": "2015",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2015"
+    },
+    {
+      "text": "2014",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2014"
+    },
+    {
+      "text": "2013",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2013"
+    },
+    {
+      "text": "2012",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2012"
+    },
+    {
+      "text": "2011",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2011"
+    },
+    {
+      "text": "2010",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2010"
+    },
+    {
+      "text": "2009",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2009"
+    },
+    {
+      "text": "2008",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2008"
+    },
+    {
+      "text": "2007",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2007"
+    },
+    {
+      "text": "2006",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2006"
+    },
+    {
+      "text": "2005",
+      "url": "https://www.ccbintl.com.hk/English/drivenfundreport.html?year=2005"
+    },
+    {
+      "text": "Interim Report 2026 06-30",
+      "url": "https://www.ccbintl.com.hk/English/down.html?id=34235&type=1"
+    },
+    {
+      "text": "Terms And Conditions",
+      "url": "https://www.ccbintl.com.hk/English/disclaimer.html"
+    }
+  ],
+  "scripts": [
+    "https://www.ccbintl.com.hk/js/jquery-3.5.1.min.js",
+    "https://www.ccbintl.com.hk/js/jquery.SuperSlide.2.1.3.js",
+    "https://www.ccbintl.com.hk/js/layui/layui.js",
+    "https://www.ccbintl.com.hk/js/Encryption.js"
+  ]
+}

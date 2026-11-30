@@ -1,0 +1,47 @@
+0.0698	0.1150	EY#*
+0.1491	0.0943	INDEPENDENT AUDITOR'S REPORT (continued)
+0.1766	0.0945	To the Unitholders of E Fund (HK) Select Bond Fund
+0.1914	0.0923	(A Sub-Fund of E Fund Selection Investment Series, an open-ended unit trust established as an umbrella fund
+0.2050	0.0924	under the laws of Hong Kong)
+0.2318	0.0923	Responsibilities of Manager and the Trustee for the financial statements
+0.2589	0.0944	The Manager of the Sub-Fund is responsible for the preparation of the financial statements that give a true
+0.2734	0.0924	and fair view in accordance with HKFRS Accounting Standards as issued by the HKICPA, and for such internal
+0.2871	0.0923	control as the Manager and the Trustee determine are necessary to enable the preparation of financial
+0.2996	0.0923	statements that are free from material misstatement, whether due to fraud or error.
+0.3278	0.0903	In preparing the financial statements, the Manager of the Sub-Fund is responsible for assessing the Sub-
+0.3424	0.0924	Fund's ability to continue as a going concern, disclosing, as applicable, matters related to going concern and
+0.3538	0.0924	using the going concern basis of accounting unless the Manager and the Trustee either intend to liquidate the
+0.3683	0.0943	Sub-Fund or to cease operations, or has no realistic alternative but to do so.
+0.3951	0.0924	In addition, the Manager of the Sub-Fund is required to ensure that the financial statements have been properly
+0.4084	0.0923	prepared in accordance with the relevant disclosure provisions of the Trust Deed dated 14 August 2014 trust
+0.4227	0.0923	deed and as amended and supplemented from time to time, (collectively, 'Trust Deeds) and the relevant
+0.4353	0.0903	disclosure provisions of Appendix E of the Code on Unit Trusts and Mutual Funds (the "SFC Code") issued
+0.4491	0.0903	by the Hong Kong Securities and Futures Commission.
+0.4773	0.0924	The Trustee of the Sub-Fund has fiduciary duties and is responsible for overseeing the Manager's preparation
+0.4906	0.0903	of financial statements. The Trustee is also responsible to approve the financial statements.
+0.5160	0.0903	Auditor's responsibilities for the audit of the financial statements
+0.5443	0.0903	Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free
+0.5586	0.0882	from material misstatement, whether due to fraud or error, and to issue an auditor's report that includes our
+0.5730	0.0882	opinion. Our report is made solely to you, as a body, and for no other purpose. We do not assume responsibility
+0.5856	0.0883	towards or accept liability to any other person for the contents of this report.
+0.6136	0.0902	Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in
+0.6265	0.0883	accordance with HKSAs will always detect a material misstatement when it exists. Misstatements can arise
+0.6412	0.0882	from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be
+0.6542	0.0862	expected to influence the economic decisions of users taken on the basis of these financial statements. In
+0.6680	0.0862	addition, we are required to assess whether the financial statements of the Sub-Fund have been properly
+0.6841	0.0861	prepared, in all material respects, in accordance with the relevant disclosure provisions of the Trust Deeds
+0.6955	0.0862	and the relevant disclosure provisions of Appendix E of the SFC Code.
+0.7231	0.0862	As part of an audit in accordance with HKSAs, we exercise professional judgement and maintain professional
+0.7356	0.0862	scepticism throughout the audit. We also:
+0.7644	0.0841	• Identify and assess the risks of material misstatement of the financial statements, whether due to fraud or
+0.7784	0.1149	error, design and perform audit procedures responsive to those risks, and obtain audit evidence that is
+0.7909	0.1149	sufficient and appropriate to provide a basis for our opinion. The risk of not detecting a material
+0.8045	0.1150	misstatement resulting from fraud is higher than for one resulting from error, as fraud may involve
+0.8186	0.1149	collusion, forgery, intentional omissions, misrepresentations, or the override of internal control.
+0.8328	0.0821	• Obtain an understanding of internal control relevant to the audit in order to design audit procedures that
+0.8467	0.1150	are appropriate in the circumstances, but not for the purpose of expressing an opinion on the effectiveness
+0.8591	0.1148	of the Sub-Fund's internal control.
+0.8749	0.0800	• Evaluate the appropriateness of accounting policies used and the reasonableness of accounting estimates
+0.8876	0.1128	and related disclosures made by the Manager.
+0.9350	0.4653	-4 -
+0.9703	0.1006	A member firm of Ernst & Young Global Lin

@@ -1,0 +1,37 @@
+{
+  "title": "NAV information <br> ( 06 Nov 2026 )",
+  "shortTitle": "NAV information",
+  "items": [
+    {
+      "title": "12 month high",
+      "value": "7.71 HKD",
+      "link": null,
+      "refreshFrequency": null,
+      "componentId": null
+    },
+    {
+      "title": "12 month low",
+      "value": "7.16 HKD",
+      "link": null,
+      "refreshFrequency": null,
+      "componentId": null
+    },
+    {
+      "title": "Fund AUM",
+      "value": "1,474,835,032 USD",
+      "link": null,
+      "refreshFrequency": null,
+      "componentId": null
+    },
+    {
+      "title": "Share class AUM",
+      "value": "925,729,699 HKD",
+      "link": null,
+      "refreshFrequency": null,
+      "componentId": null
+    }
+  ],
+  "display": true,
+  "disclaimer": null,
+  "messages": []
+}

@@ -1,0 +1,71 @@
+0.8672	0.0922	E FUND (HK) SELECT BOND FUND
+0.8294	0.1105	(A sub-fund of E Fund Selection Investment Series)
+0.8464	0.1497	NOTES TO THE FINANCIAL STATEMENTS
+0.9139	0.1908	31 December 2025
+0.9547	0.2474	11.
+0.7070	0.2449	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES (continued)
+0.6921	0.2850	Offsetting and amounts subject to master netting arrangements and similar agreements
+0.4985	0.3038	The Sub-Fund present the fair value of its derivative assets and liabilities on a gross basis, and no such assets or liabilities have been offset in the statement of
+0.6224	0.3249	financial position. Certain derivative financial instruments are subject to enforceable master netting arrangements.
+0.4993	0.3615	The arrangements allow for offsetting following an event of default, but not in the ordinary course of business, and the Sub-Fund does not intend to settle these
+0.6966	0.3825	transactions on a net basis or settle the assets and liabilities on a simultaneous basis.
+0.4993	0.4192	The tables below set out the carrying amounts of recognised financial assets and liabilities that are subject to the above arrangement, together with collateral held
+0.7084	0.4390	or pledged against these assets and liabilities as at 31 December 2025 and 2024:
+0.8509	0.5912	As at 31 December 2025
+0.8709	0.6289	Financial assets
+0.8739	0.6499	Margin deposits
+0.8717	0.6688	Derivative assets
+0.8605	0.6862	Debt securities under
+0.8390	0.7045	agreements to repurchase
+0.9028	0.7275	Total
+0.6803	0.5545	Gross carrying
+0.6825	0.5744	amounts before
+0.6654	0.5925	offsetting
+0.6506	0.6143	USD
+0.5497	0.5577	Amount offset in
+0.5497	0.5786	accordance with
+0.5519	0.5948	offsetting criteria
+0.5148	0.6164	USD
+0.3976	0.5409	Net amount
+0.4006	0.5618	presented in
+0.4006	0.5786	statement of
+0.4140	0.5973	financial position
+0.3783	0.6184	USD
+0.2537	0.4814	Effect of remaining
+0.2656	0.5031	rights of set-off that do
+0.2552	0.5241	not meet criteria for
+0.2448	0.5404	offsetting in the
+0.2611	0.5618	statement of financial
+0.2693	0.5828	position - cash and non-
+0.2634	0.5996	cash held as collateral
+0.2129	0.6184	USD
+0.0942	0.6205	asn
+0.6684	0.6520	49,625,132
+0.6654	0.6709	9,089,477
+0.6714	0.7002	403,917,89п
+0.3947	0.6562	49,625,132
+0.3924	0.6751	9,089,477
+0.3991	0.7044	403,917,892
+0.3984	0.7338	462,632,501
+0.2315	0.6771	(2,054,350)
+0.2374	0.7065	(363,655,749)
+0.2381	0.7358	(365,710,099)
+0.1113	0.6583	49,625,132
+0.1083	0.6771	7,035,127
+0.1113	0.7065	40,262,143
+0.1113	0.7358	96,922,402
+0.8642	0.7673	Financial liabilities
+0.8642	0.7862	Derivative Liabilities
+0.8531	0.8071	Accounts payable under
+0.8487	0.8227	repurchase agreement
+0.9028	0.8449	Total
+0.6647	0.7904	2,054,350
+0.6714	0.8176	363,655,749
+0.6714	0.8470	365,710,099
+0.3917	0.7945	2,054,350
+0.3991	0.8201	363,655,749
+0.3984	0.8495	365,710,099
+0.2315	0.7945	(2,054,350)
+0.2374	0.8239	(363,655,749)
+0.2374	0.8532	(365,710,099)
+0.5208	0.8973	- 46 -

@@ -1,0 +1,27 @@
+# Local runtime dependencies and generated caches
+node_modules
+.python_lib/
+deps/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.playwright-cli/
+.DS_Store
+~$*
+
+# Browser session material and local authentication files
+work/official_sources/other/haitong_cookie.raw
+.env
+.env.*
+*.pem
+*.key
+
+# Retired delivery archive and upload-operation logs
+*.zip
+*.zip.partial
+outputs/MRF工作流与数据包_20261130/
+work/mrf_package_20261130/
+work/mrf_github_upload_20261130/

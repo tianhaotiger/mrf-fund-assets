@@ -1,0 +1,70 @@
+{
+  "issues": [],
+  "info": {
+    "xl/worksheets/sheet1.xml": {
+      "cell_count": 3684,
+      "conditional_format_rules": 2,
+      "empty_cf_formula_rules": 2
+    },
+    "xl/worksheets/sheet2.xml": {
+      "cell_count": 10438,
+      "conditional_format_rules": 1,
+      "empty_cf_formula_rules": 1
+    },
+    "xl/comments1.xml": {
+      "count": 117,
+      "max_text_length": 585
+    },
+    "xl/drawings/vmldrawing.vml": {
+      "shapes": 117,
+      "shapes_without_ids": 117
+    },
+    "xl/worksheets/sheet3.xml": {
+      "cell_count": 42386,
+      "conditional_format_rules": 1,
+      "empty_cf_formula_rules": 1
+    },
+    "xl/comments2.xml": {
+      "count": 1105,
+      "max_text_length": 420
+    },
+    "xl/drawings/vmldrawing2.vml": {
+      "shapes": 1105,
+      "shapes_without_ids": 1105
+    },
+    "xl/worksheets/sheet4.xml": {
+      "cell_count": 2168,
+      "conditional_format_rules": 1,
+      "empty_cf_formula_rules": 1
+    }
+  },
+  "target": "outputs/MRF历史规模统计_20261110/MRF基金2021年以来规模统计_内地首售口径.xlsx",
+  "sha256": "a51dc796f1be36e917880ffa1552bc99935a1b429a53262a6d6069e368908d2a",
+  "compatibility_findings": [
+    {
+      "finding": "containsText conditional-format rules omit formula",
+      "count": 5,
+      "classification": "Office semantic compatibility defect candidate",
+      "parts": [
+        "xl/worksheets/sheet1.xml",
+        "xl/worksheets/sheet2.xml",
+        "xl/worksheets/sheet3.xml",
+        "xl/worksheets/sheet4.xml"
+      ],
+      "repair": "Add formula implementing SEARCH for text, or expression rule with ISNUMBER(SEARCH(text,top_left_cell)). Preserve sqref, priority and dxfId.",
+      "source": "https://learn.microsoft.com/en-us/openspecs/office_standards/ms-xlsx/025ea6e4-ad42-43ea-a016-16f4e4688ac8"
+    },
+    {
+      "finding": "legacy-note VML shape objects omit shape IDs and idmap layout",
+      "count": 1222,
+      "classification": "Office semantic compatibility defect candidate",
+      "parts": [
+        "xl/drawings/vmldrawing.vml",
+        "xl/drawings/vmldrawing2.vml"
+      ],
+      "repair": "Allocate unique Office shape IDs in nonshared 1024-value sheet clusters and add o:shapelayout/o:idmap. Keep all ClientData Row/Column/Anchor and comment text.",
+      "source": "https://learn.microsoft.com/en-us/openspecs/office_standards/ms-oe376/532e9dcf-b2b8-4a17-937c-f25cf97574ef"
+    }
+  ],
+  "caveat": "No native Excel causal isolation was performed by this read-only package audit. XML parsability and index/relationship checks do not establish Excel-open compatibility."
+}
