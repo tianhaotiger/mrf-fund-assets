@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://cms.hangseng.com/ods/0c00001ock/odir/0c00001ockodir1315973e_20210930.pdf",
+    "path": "work/mrf_history_20261110/sources/jpm/hsbc_cit_hangseng_0c00001ockodir1315973e_2021.pdf",
+    "status": 403,
+    "size": 324
+  },
+  {
+    "url": "https://cms.hangseng.com/ods/0c00001ock/odir/0c00001ockodir1315973e_20220930.pdf",
+    "path": "work/mrf_history_20261110/sources/jpm/hsbc_cit_hangseng_0c00001ockodir1315973e_2022.pdf",
+    "status": 403,
+    "size": 324
+  },
+  {
+    "url": "https://cms.hangseng.com/ods/0c00001ock/odir/0c00001ockodir1315973e_20230930.pdf",
+    "path": "work/mrf_history_20261110/sources/jpm/hsbc_cit_hangseng_0c00001ockodir1315973e_2023.pdf",
+    "status": 200,
+    "size": 1036351,
+    "pages": 144,
+    "start": "HSBC Collective Investment Trust\nInterim Report 2023\n"
+  },
+  {
+    "url": "https://cms.hangseng.com/ods/0c00001ock/odir/0c00001ockodir1320887e_20210930.pdf",
+    "path": "work/mrf_history_20261110/sources/jpm/hsbc_cit_hangseng_0c00001ockodir1320887e_2021.pdf",
+    "status": 403,
+    "size": 324
+  },
+  {
+    "url": "https://cms.hangseng.com/ods/0c00001ock/odir/0c00001ockodir1320887e_20220930.pdf",
+    "path": "work/mrf_history_20261110/sources/jpm/hsbc_cit_hangseng_0c00001ockodir1320887e_2022.pdf",
+    "status": 403,
+    "size": 324
+  },
+  {
+    "url": "https://cms.hangseng.com/ods/0c00001ock/odir/0c00001ockodir1320887e_20230930.pdf",
+    "path": "work/mrf_history_20261110/sources/jpm/hsbc_cit_hangseng_0c00001ockodir1320887e_2023.pdf",
+    "status": 200,
+    "size": 989502,
+    "pages": 144,
+    "start": "HSBC Collective Investment Trust\nInterim Report 2023\n"
+  }
+]

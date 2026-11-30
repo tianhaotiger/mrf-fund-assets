@@ -1,0 +1,59 @@
+0.8626	0.0878	E FUND (HK) SELECT BOND FUND
+0.8219	0.1067	(A Sub-Fund of E Fund Selection Investment Series)
+0.7057	0.1444	STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS (continued)
+0.8765	0.1889	Year ended 31 December 2025
+0.7769	0.2402	Note
+0.9215	0.2854	At 1 January 2024
+0.9179	0.3018	Subscription of units
+0.9186	0.3162	Redemption of units
+0.8997	0.3284	Net Subscription/(Redemption)
+0.8888	0.3470	Increase in net assets attributable to
+0.8939	0.3585	unitholders during the year
+0.9070	0.3881	At 31 December 2024 and
+0.9157	0.4025	1 January 2025
+0.9179	0.4333	Subscription of units
+0.9186	0.4475	Redemption of units
+0.8983	0.4641	Net Subscription/(Redemption)
+0.8888	0.4784	Increase in net assets attributable to
+0.8939	0.4898	unitholders during the year
+0.9157	0.5195	At 31 December 2025
+0.6977	0.2300	RMB Class MRF M -
+0.6751	0.2423	Hedged
+0.6708	0.2546	USD
+0.6860	0.2875	335,781,355
+0.6831	0.2977	524,442,359
+0.6853	0.3183	(558,405,305)
+0.6846	0.3306	(33,962,946)
+0.6839	0.3614	10,401,243ł
+0.6868	0.4025	312,219,652
+0.5690	0.2300	Class X USD
+0.5698	0.2420	Accumulation
+0.5538	0.2587	USD
+0.4331	0.2464	Tota!
+0.4331	0.2567	USD
+0.4528	0.2875	1,639,979,110
+0.4528	0.3018	1,940,700,757
+0.4535	0.3203	(1,613,594,082)
+0.4499	0.3326	327,106.675
+0.4469	0.3634	47,486,787ł
+0.6808	0.4861	58,137,493
+0.6868	0.5216	1,040,579,253
+0.4477	0.4949	313,682,202
+0.4506	0.5236	3,899,591,660
+0.6672	0.5729	Unit
+0.5531	0.5688	Unit
+0.9215	0.5996	At 1 January 2024
+0.9179	0.6137	Subscription of units
+0.9186	0.6304	Redemption of units
+0.9070	0.6591	At 31 December 2024 and
+0.9164	0.6694	1 January 2025
+0.9179	0.7043	Subscription of units
+0.9186	0.7187	Redemption of units
+0.9157	0.7454	At 31 December 2025
+0.6868	0.6712	22,100,532.97
+0.6860	0.7064	59,087,111.88
+0.6882	0.7147	(14,461,058.77)_
+0.6860	0.7495	66,726,586.08
+0.5632	0.7064	65,582.49
+0.5647	0.7183	(65,582.49)
+0.5262	0.8932	- 11 -
