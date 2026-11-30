@@ -1,0 +1,47 @@
+[
+  {
+    "key": "csop_arch_c_us_dollar_bond_2981",
+    "url": "https://web.archive.org/web/20220124141017id_/http://www.csopasset.com/assets/pdf/resources/us_dollar_bond/c_us_dollar_bond_2981.pdf",
+    "original_url": "http://www.csopasset.com/assets/pdf/resources/us_dollar_bond/c_us_dollar_bond_2981.pdf",
+    "capture_time": "20220124141017",
+    "status": 429,
+    "bytes": 620,
+    "is_pdf": false
+  },
+  {
+    "key": "csop_arch_c_us_dollar_bond_4031",
+    "url": "https://web.archive.org/web/20220121173220id_/http://www.csopasset.com/assets/pdf/resources/us_dollar_bond/c_us_dollar_bond_4031.pdf",
+    "original_url": "http://www.csopasset.com/assets/pdf/resources/us_dollar_bond/c_us_dollar_bond_4031.pdf",
+    "capture_time": "20220121173220",
+    "status": 429,
+    "bytes": 620,
+    "is_pdf": false
+  },
+  {
+    "key": "csop_arch_c_us_dollar_bond_4131",
+    "url": "https://web.archive.org/web/20220124133511id_/http://www.csopasset.com/assets/pdf/resources/us_dollar_bond/c_us_dollar_bond_4131.pdf",
+    "original_url": "http://www.csopasset.com/assets/pdf/resources/us_dollar_bond/c_us_dollar_bond_4131.pdf",
+    "capture_time": "20220124133511",
+    "status": 200,
+    "bytes": 232959,
+    "is_pdf": true
+  },
+  {
+    "key": "csop_arch_e.Notice_USDB_audited_reports_2017_20180430",
+    "url": "https://web.archive.org/web/20200110034745id_/http://www.csopasset.com:80/assets/pdf/resources/us_dollar_bond/e.Notice_USDB%20audited%20reports%202017_20180430.pdf",
+    "original_url": "http://www.csopasset.com:80/assets/pdf/resources/us_dollar_bond/e.Notice_USDB%20audited%20reports%202017_20180430.pdf",
+    "capture_time": "20200110034745",
+    "status": 200,
+    "bytes": 272467,
+    "is_pdf": true
+  },
+  {
+    "key": "csop_arch_e_us_dollar_bond_3423",
+    "url": "https://web.archive.org/web/20191206125717id_/http://www.csopasset.com:80/assets/pdf/resources/us_dollar_bond/e_us_dollar_bond_3423.pdf",
+    "original_url": "http://www.csopasset.com:80/assets/pdf/resources/us_dollar_bond/e_us_dollar_bond_3423.pdf",
+    "capture_time": "20191206125717",
+    "status": 200,
+    "bytes": 227131,
+    "is_pdf": true
+  }
+]

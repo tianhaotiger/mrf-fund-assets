@@ -1,0 +1,41 @@
+0.0816	0.0964	GAOTENG ASIAN INCOME FUND
+0.0972	0.0943	(A sub-fund of GaoTeng WeFund)
+0.1239	0.0964	NOTES TO THE FINANCIAL STATEMENTS
+0.1506	0.0964	31 December 2025
+0.1921	0.0943	2.4 MATERIAL SIGNIFICANT ACCOUNTING POLICIES
+0.2210	0.1549	Financial instruments
+0.2337	0.1950	Classification
+0.2478	0.1929	The Sub-Fund classifies its financial assets and liabilities at initial recognition into the categories
+0.2604	0.1950	of financial assets and financial liabilities discussed below.
+0.2945	0.1908	In applying that classification, a financial asset or financial liability is considered to be held for
+0.3077	0.1925	trading if:
+0.3405	0.1866	• It is acquired or incurred principally for the purpose of selling or repurchasing it in the near
+0.3509	0.2201	term, or
+0.3650	0.1887	• On initial recognition, it is part of a portfolio of identified financial instruments that are managed
+0.3761	0.2201	together and for which, there is evidence of a recent actual pattern of short-term profit-taking,
+0.3999	0.1908	• It is a derivative (except for a derivative that is a financial guarantee contract or a designated
+0.4120	0.2221	and effective hedging instrument)
+0.4414	0.1908	Financial assets
+0.4555	0.1929	The Sub-Fund classifies its financial assets as subsequently measured at amortised cost or
+0.4700	0.1928	measured at fair value through profit or loss on the basis of both:
+0.4982	0.2138	The entity's business model for managing the financial assets
+0.5076	0.1905	•The contractual cash flow characteristics of the financial asset
+0.5408	0.1929	Financial assets measured at amortised cost
+0.5548	0.1928	Debt instruments are measured at amortised cost if it is held within a business model whose
+0.5697	0.1908	objective is to hold financial assets in order to collect contractual cash flows and its contractual
+0.5838	0.1908	terms give rise on specified dates to cash flows that are solely payments of principal and interest
+0.5979	0.1908	("SPPI) on the principal amount outstanding. The Sub-Fund includes in this category interest
+0.6135	0.1908	receivables, amount due from brokers, subscription receivable and cash and cash equivalents.
+0.6454	0.1908	Financial assets measured at FVPL
+0.6602	0.1907	A financial asset is measured at FVPL if:
+0.6727	0.1886	• Its contractual terms do not give rise to cash flows on specified dates that are SPPI on the
+0.6856	0.2137	principal amount outstanding, or
+0.6970	0.1886	• It is not held within a business model whose objective is either to collect contractual cash
+0.7092	0.2180	flows, or to both collect contractual cash flows and sell, or
+0.7233	0.1887	• At initial recognition, it is irrevocably designated as measured at FVPL when doing so
+0.7374	0.2201	eliminates or significantly reduces a measurement or recognition inconsistency that would
+0.7522	0.2201	otherwise arise from measuring assets or liabilities or recognising the gains and losses on
+0.7650	0.2221	them on different bases.
+0.7938	0.1908	The Sub-Fund includes debt securities in this category that are held under a business model to
+0.8063	0.1886	manage them on a fair value basis for investments income and fair value gains.
+0.9407	0.4675	- 16 -

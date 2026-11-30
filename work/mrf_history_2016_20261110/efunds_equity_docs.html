@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+        <meta http-equiv="Pragma" content="no-cache" />
+        <meta http-equiv="Expires" content="0" />
+        <meta name="renderer" content="webkit">
+        <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />
+        <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+        <meta name="description" content="E Fund Management (Hong Kong) Co., Limited"/>
+        <link rel="icon" href="/favicon.ico" />
+        <link type="text/css" rel="stylesheet" href="/style/css/video-js.min.css?v=2.0.2" />
+        <link type="text/css" rel="stylesheet" href="/style/css/common_en.css?v=2.0.2" />
+        <link type="text/css" rel="stylesheet" href="/style/css/swiper-bundle.min.css?v=2.0.2" />
+        <script type="text/javascript" src="/js/jquery.min.js?v=2.0.2"></script>
+        <script type="text/javascript" src="/js/swiper-bundle.min.js?v=2.0.2"></script>
+        <script type="text/javascript" src="/js/device.min.js?v=2.0.2"></script>
+        <script type="text/javascript" src="/js/video.min.js?v=2.0.2"></script>
+        <script type="text/javascript" src="/js/zh-CN.js?v=2.0.2"></script>
+        <script type="text/javascript" src="/js/common.js?v=2.0.2"></script>
+        <script type="text/javascript" src="/js/strategy.js?v=2.0.2"></script>
+        <link type="text/css" rel="stylesheet" href="/style/css/strategy_en.css?v=2.0.2" />
+        <link type="text/css" rel="stylesheet" href="/style/css/moring_star.css?v=2.0.2" />
+        <style>
+        .container.pt-100 {
+            padding-top: 100px;
+        }
+        .tab-nav {
+            padding: 20px 0px;
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            width: 100%;
+        }
+        
+        .tab-nav a {
+            margin: 5px 2px;
+            font-size: 16px;
+            min-width: 112px;
+            line-height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #808080;
+            border: 1px solid #808080;
+            text-align: center;
+            background: #ffffff;
+        }
+        
+        .tab-nav a:hover {
+            color: #005097;
+        }
+        
+        .tab-nav a.on {
+            border: 1px solid #005097;
+            background: #005097;
+            color: #fff;
+        }
+        .sub-title-flex.skyFixPad {
+            padding: 10px 0 0;
+        }
+        .counterInfo {
+            width: 100%;
+        }
+        .counterInfo>.counterTitle {
+            font-size: 36px;
+            padding: 16px 0 16px 30px;
+            border-bottom: 1px solid white;
+        }
+        .counterInfo>.counterList {
+            display: flex;
+            padding: 28px 0;
+        }
+        .counterInfo>.counterList>div {
+            width: 400px;
+            text-align: center;
+        }
+        .counterInfo>.counterList .cntrCode {
+            font-size: 60px;
+            line-height: 1;
+        }
+        .counterInfo>.counterList .cntrCurrency {
+            font-size: 24px;
+            color: #b3ecff;
+        }
+        @media screen and (max-width: 768px) {
+            .container.pt-100 {
+                padding-top: 30px;
+            }
+            .sub-title-flex.skyFixPad {
+                padding: 0;
+            }
+            .counterInfo>.counterTitle {
+                font-size: 18px;
+                padding: 16px 0 16px 10px;
+            }
+            .counterInfo>.counterList {
+                display: flex;
+                padding: 18px 0;
+            }
+            .counterInfo>.counterList .cntrCode {
+                font-size: 30px;
+                line-height: 1;
+            }
+            .counterInfo>.counterList .cntrCurrency {
+                font-size: 16px;
+            }
+        }
+        </style>
+        <title>
+            E Fund Management (Hong Kong) Co., Limited
+        </title>
+    </head>
+
+    <body>
+        <header>
+            <div class="container">
+                <div class="logo">
+                    <a href="/"><img src="/images/logo25_en.png" alt="logo"/></a>
+                </div>
+                <div class="language">
+                    <a href="/products/11/documents" class="on">ENG</a>
+                    <a href="/tc/products/11/documents" >繁</a>
+                    <a href="/sc/products/11/documents" >简</a>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="/aboutus">About Us</a></li>
+                        <li><a href="/products">Products</a></li>
+                        <li><a href="/insights">Insights</a></li>
+                        <li><a href="/contactus">Contact Us</a></li>
+                    </ul>
+                </nav>
+                <div class="open-btn iconfont" id="open-btn">&#xe6b9;</div>
+            </div>
+        </header>
+        <div class="menu" id="menu">
+            <ul>
+                <li><a href="/aboutus">About Us</a></li>
+                <li><a href="/products">Products</a></li>
+                <li><a href="/insights">Insights</a></li>
+                <li><a href="/contactus">Contact Us</a></li>
+            </ul>
+            <div class="language">
+                <a href="/products/11/documents" class="on">ENG</a>
+                <a href="/tc/products/11/documents" >繁</a>
+                <a href="/sc/products/11/documents" >简</a>
+            </div>
+        </div>
+        <div class="menu-cover"></div>        <div class="banner">
+            <div class="swiper-container">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" style="background-image:url('/uploadfiles/images/products.jpg');">
+                        <div class="title"><b>Products</b></div>
+                    </div>
+                </div>
+                <div class="swiper-pagination">
+                    <div class="swiper-pagination-btns"></div>
+                </div>
+            </div>
+        </div>
+        <div class="container pt-100">
+            <div class="sub-title-flex">
+                <div class="sub-title-left">E Fund (HK) China Equity Dividend Fund</div>
+            </div>
+            <div class="tab-nav">
+                <a href="/products/11/important"  style="max-width: 127px; width: 11.11%;min-height: 56px;">Important Notes</a>
+                <a href="/products/11/info"  style="max-width: 127px; width: 11.11%;min-height: 56px;">Fund Information</a>
+                <a href="/products/11/portfolio"  style="max-width: 127px; width: 11.11%;min-height: 56px;">Portfolio Allocation</a>
+                <a href="/products/11/performance"  style="max-width: 127px; width: 11.11%;min-height: 56px;">Performance</a>
+                <a href="/products/11/distribution"  style="max-width: 127px; width: 11.11%;min-height: 56px;">Distribution History</a>
+                <a href="/products/11/announcements"  style="max-width: 127px; width: 11.11%;min-height: 56px;">Announcements Notices</a>
+                <a href="/products/11/documents" class="on" style="max-width: 127px; width: 11.11%;min-height: 56px;">Documents</a>
+                <a href="/products/11/distributor"  style="max-width: 127px; width: 11.11%;min-height: 56px;">Distributors</a>
+                <a href="/products/11/faq"  style="max-width: 127px; width: 11.11%;min-height: 56px;">FAQ</a>
+            </div>
+        </div>
+        <div class="invest-container container">
+            <script type="text/javascript" src="/js/sky-document.js?v=2.0.2"></script>
+            
+            <div class="special-tit">
+                <span>Documents</span>
+            </div>
+            <div class="download-list">
+                <ul>
+                    <li>
+                        <div class="tit">E Fund (HK) China Equity Dividend Fund-Compositions of Dividend Payments</div>
+                        <div class="choose">
+                            <span class="iconfont">&#xe83d;</span>
+                            <select i="Product.Documents.DividentPayments">
+                                <option value="/uploadfiles/files/2026_10_29/1oKG71M_XQs.pdf">2026-10-29</option>
+                            </select>
+                        </div>
+                        <a href="javascript:void(0)" i="Product.Documents.DividentPayments" class="btn iconfont">Download</a>
+                    </li>
+                    <li>
+                        <div class="tit">E Fund (HK) China Equity Dividend Fund-Monthly Fund Fact Sheet</div>
+                        <div class="choose">
+                            <span class="iconfont">&#xe83d;</span>
+                            <select i="Product.Documents.MonthlyFact">
+                                <option value="/uploadfiles/files/2026_10_26/KS_xR5pBUHo.pdf">2026-09-30</option>
+                            </select>
+                        </div>
+                        <a href="javascript:void(0)" i="Product.Documents.MonthlyFact" class="btn iconfont">Download</a>
+                    </li>
+                    <li>
+                        <div class="tit">E Fund (HK) China Equity Dividend Fund-Semi Annual Report</div>
+                        <div class="choose">
+                            <span class="iconfont">&#xe83d;</span>
+                            <select i="Product.Documents.SemiAnnualReport">
+                                <option value="/uploadfiles/files/2026_09_11/JPgvFeAm6gU.pdf">2026-08-31</option>
+                            </select>
+                        </div>
+                        <a href="javascript:void(0)" i="Product.Documents.SemiAnnualReport" class="btn iconfont">Download</a>
+                    </li>
+                    <li>
+                        <div class="tit">E Fund (HK) China Equity Dividend Fund-Annual Report</div>
+                        <div class="choose">
+                            <span class="iconfont">&#xe83d;</span>
+                            <select i="Product.Documents.AnnualReport">
+                                <option value="/uploadfiles/files/2026_04_30/cr2Cyp9T18o.pdf">2026-04-30</option>
+                            </select>
+                        </div>
+                        <a href="javascript:void(0)" i="Product.Documents.AnnualReport" class="btn iconfont">Download</a>
+                    </li>
+                    <li>
+                        <div class="tit">E Fund (HK) China Equity Dividend Fund-Product Key Facts</div>
+                        <div class="choose">
+                            <span class="iconfont">&#xe83d;</span>
+                            <select i="Product.Documents.KeyFacts">
+                                <option value="/uploadfiles/files/2026_04_30/t-5wK1gGlr0.pdf">2026-04-30</option>
+                                <option value="/uploadfiles/files/2025_12_29/JUJRfzCawxg.pdf">2025-12-29</option>
+                                <option value="/uploadfiles/files/2025_09_22/sPIJpM6HW5c.pdf">2025-09-22</option>
+                                <option value="/uploadfiles/files/2025_05_20/GO6naVzVUNQ.pdf">2025-05-20</option>
+                                <option value="/uploadfiles/files/2025_05_12/cTQ7o1mX2k0.pdf">2025-05-12</option>
+                                <option value="/uploadfiles/files/2025_04_30/eUtqPXyZ_-k.pdf">2025-04-30</option>
+                                <option value="/uploadfiles/pdf/2024_10_10/YK8lT4WcaLM.pdf">2024-10-10</option>
+                                <option value="/uploadfiles/pdf/2024_08_05/cbOFkm4aHYc.pdf">2024-08-05</option>
+                                <option value="/uploadfiles/pdf/2024_07_02/1WFKcIg2MOs.pdf">2024-06-28</option>
+                                <option value="/uploadfiles/pdf/2024_05_27/hCHwTW_fqiY.pdf">2024-05-27</option>
+                                <option value="/uploadfiles/pdf/2024_04_30/dFZ9i8mDmvs.pdf">2024-04-30</option>
+                                <option value="/uploadfiles/file/20230427101947_6220.pdf">2023-04-27</option>
+                                <option value="/uploadfiles/file/20220427162118_2155.pdf">2022-04-27</option>
+                                <option value="/uploadfiles/file/20210422154542_5283.pdf">2021-04-22</option>
+                                <option value="/uploadfiles/file/20200427152805_9717.pdf">2020-04-27</option>
+                                <option value="/uploadfiles/file/20191231175910_4474.pdf">2019-12-31</option>
+                                <option value="/uploadfiles/file/20190503124812_3827.pdf">2019-05-03</option>
+                                <option value="/uploadfiles/file/20190429173241_7644.pdf">2019-04-29</option>
+                                <option value="/uploadfiles/file/20181116153911_9481.pdf">2018-11-16</option>
+                                <option value="/uploadfiles/file/20180801144114_2618.pdf">2018-08-01</option>
+                                <option value="/uploadfiles/file/20180430100108_9324.pdf">2018-04-30</option>
+                                <option value="/uploadfiles/file/20180129101524_6609.pdf">2018-01-29</option>
+                                <option value="/uploadfiles/file/20171106120625_3254.pdf">2017-11-06</option>
+                                <option value="/uploadfiles/file/20171023121807_9757.pdf">2017-10-23</option>
+                                <option value="/uploadfiles/file/20170428184558_7207.pdf">2017-04-28</option>
+                                <option value="/uploadfiles/file/20161219154700_3045.pdf">2016-12-16</option>
+                                <option value="/uploadfiles/file/20160429094527_7872.pdf">2016-04-29</option>
+                                <option value="/uploadfiles/file/20151022170214_9635.pdf">2015-10-23</option>
+                            </select>
+                        </div>
+                        <a href="javascript:void(0)" i="Product.Documents.KeyFacts" class="btn iconfont">Download</a>
+                    </li>
+                    <li>
+                        <div class="tit">E Fund (HK) China Equity Dividend Fund-Carbon Footprint Information</div>
+                        <div class="choose">
+                            <span class="iconfont">&#xe83d;</span>
+                            <select i="Product.Documents.Carbon">
+                                <option value="/uploadfiles/files/2026_04_29/m3svO2bmxK0.pdf">2026-04-29</option>
+                                <option value="/uploadfiles/files/2025_04_24/CZqkpdIXHKs.pdf">2025-04-24</option>
+                                <option value="/uploadfiles/pdf/2024_04_30/hQxaQM-9PDc.pdf">2024-04-30</option>
+                                <option value="/uploadfiles/file/20230428142843_7554.pdf">2023-04-28</option>
+                            </select>
+                        </div>
+                        <a href="javascript:void(0)" i="Product.Documents.Carbon" class="btn iconfont">Download</a>
+                    </li>
+                    <li>
+                        <div class="tit">E Fund (HK) China Equity Dividend Fund-Explanatory Memorandum</div>
+                        <div class="choose">
+                            <span class="iconfont">&#xe83d;</span>
+                            <select i="Product.Documents.Memorandum">
+                                <option value="/uploadfiles/files/2025_10_21/AL7TSgBZ_ew.pdf">2025-10-21</option>
+                                <option value="/uploadfiles/files/2025_09_22/jdrKFfebp0Y.pdf">2025-09-22</option>
+                                <option value="/uploadfiles/files/2025_07_30/0hAdA_K7QeI.pdf">2025-07-30</option>
+                                <option value="/uploadfiles/files/2025_06_04/3AVDCWzUtL4.pdf">2025-06-04</option>
+                                <option value="/uploadfiles/files/2025_05_12/p8GunQpc6c8.pdf">2025-05-12</option>
+                                <option value="/uploadfiles/pdf/2024_12_06/5ucDBlvqTTA.pdf">2024-12-06</option>
+                                <option value="/uploadfiles/pdf/2024_11_06/9DJdIIeRtxQ.pdf">2024-11-06</option>
+                                <option value="/uploadfiles/pdf/2024_10_10/nKHSyZ4O2ME.pdf">2024-10-10</option>
+                                <option value="/uploadfiles/pdf/2024_08_05/N6-G4rnTJTQ.pdf">2024-08-05</option>
+                                <option value="/uploadfiles/images/2024_08_01/95M7Ss7gpAY.pdf">2024-08-01</option>
+                                <option value="/uploadfiles/pdf/2024_06_28/FpOhAeMqJVU.pdf">2024-06-28</option>
+                                <option value="/uploadfiles/pdf/2024_06_04/whA8vU325y0.pdf">2024-05-27</option>
+                                <option value="/uploadfiles/pdf/2024_05_20/7xcOT8sQ4RI.pdf">2024-04-11</option>
+                                <option value="/uploadfiles/pdf/2024_03_28/e8zpEt8jLTI.pdf">2024-03-28</option>
+                                <option value="/uploadfiles/pdf/2024_01_24/20DB68ekljQ.pdf">2024-01-24</option>
+                                <option value="/uploadfiles/file/20230427101919_5510.pdf">2023-04-27</option>
+                                <option value="/uploadfiles/file/20221013163727_3065.pdf">2022-10-13</option>
+                                <option value="/uploadfiles/file/20220815211930_7601.pdf">2022-08-15</option>
+                                <option value="/uploadfiles/file/20220427095246_8093.pdf">2022-04-27</option>
+                                <option value="/uploadfiles/file/20210513113211_4375.pdf">2021-05-12</option>
+                                <option value="/uploadfiles/file/20210401102654_1632.pdf">2021-04-01</option>
+                                <option value="/uploadfiles/file/20201124150504_7774.pdf">2020-11-24</option>
+                                <option value="/uploadfiles/file/20201112194334_6276.pdf">2020-11-12</option>
+                                <option value="/uploadfiles/file/20200327153956_6519.pdf">2020-03-27</option>
+                                <option value="/uploadfiles/file/20200107234211_2430.pdf">2019-12-31</option>
+                                <option value="/uploadfiles/file/20191226121226_7480.pdf">2019-12-26</option>
+                                <option value="/uploadfiles/file/20190503124555_3355.pdf">2019-05-03</option>
+                                <option value="/uploadfiles/file/20181116153853_9697.pdf">2018-11-16</option>
+                                <option value="/uploadfiles/file/20180801144050_8207.pdf">2018-08-01</option>
+                                <option value="/uploadfiles/file/20180719165817_9958.pdf">2018-07-19</option>
+                                <option value="/uploadfiles/file/20180619114052_4919.pdf">2018-06-19</option>
+                                <option value="/uploadfiles/file/20180129101501_6220.pdf">2018-01-29</option>
+                                <option value="/uploadfiles/file/20180115120106_2904.pdf">2018-01-15</option>
+                                <option value="/uploadfiles/file/20171106120606_2574.pdf">2017-11-06</option>
+                                <option value="/uploadfiles/file/20171023121915_2764.pdf">2017-10-23</option>
+                                <option value="/uploadfiles/file/20170201172130_3589.pdf">2017-02-01</option>
+                                <option value="/uploadfiles/file/20160115181540_7688.pdf">2016-01-15</option>
+                                <option value="/uploadfiles/file/20151022164738_5020.pdf">2015-10-23</option>
+                            </select>
+                        </div>
+                        <a href="javascript:void(0)" i="Product.Documents.Memorandum" class="btn iconfont">Download</a>
+                    </li>
+                </ul>
+            </div>        </div>
+        <div class="disclaimer-content container">
+            <div class="disclaimer-tit">Disclaimer</div>
+            <div class="disclaimer-txt">
+                <b style="white-space:normal;color:#337FE5;font-size:16px;line-height:24px;display:block;overflow:hidden;">
+                    </b>
+                    <p style="white-space:normal;overflow:hidden;line-height:16px;color:#333333;text-align:justify;">
+                        <span style="text-indent:0em;padding:10px 0 0 0em;display:block;overflow:hidden;line-height:16px;font-size:12px;color:#333;text-align:left;">
+                            Unless otherwise stated, E Fund Management (Hong Kong) Co., Limited is the issuer of the content of this material. This material is neither an offer nor solicitation to purchase units of the fund. Applications for units may only be made on forms of application available with the offering documents. <br />Investment involves risk.  Fund value may go up and down. Past performance is not indicative of future performance. Investors should read carefully the offering documents (including the risk factors) for the relevant risks associated with the investment in the fund before investing.<br /><br />Distribution of the material herein may be restricted in certain jurisdictions. This material does not constitute the distribution of any information in any jurisdiction in which such distribution is unlawful. This material has not been reviewed by the Securities and Futures Commission of Hong Kong.<br /><br />SFC authorization is not a recommendation or endorsement of a scheme nor does it guarantee the commercial merits of a scheme or its performance. It does not mean the scheme is suitable for all investors nor is it an endorsement of its suitability for any particular investor or class of investors.
+                        </span>
+                    </p>
+            </div>
+        </div>
+        <footer>
+            <div class="footer-01 container">
+                <div class="footer-01-left">
+                    <img src="/images/logo_02_en.png" class="footer-logo" />
+                    <div class="footer-01-left-tips">
+                        <p>This website has not been reviewed by the Securities and Futures Commission of Hong Kong (SFC) and may contain information of funds not authorized by the SFC.</p>
+                    </div>
+                </div>
+                <div class="footer-01-mid">
+                    <ul class="footer-nav">
+                        <li><a href="/aboutus">About Us</a></li>
+                        <li><a href="/products">Products</a></li>
+                        <li><a href="/insights">Insights</a></li>
+                        <li><a href="/contactus">Contact Us</a></li>
+                    </ul>
+                    <div class="footer-link">
+                        <a href="https://www.efunds.com.cn/en/" target="_blank">E Fund Management </a>
+                        <a href="https://www.efunds.com.cn/lm/zszqsy/" target="_blank">E Fund Index Fund</a><br /><br />
+                        <a href="http://www.efamc.com.cn/" target="_blank">E Fund Asset Management</a>
+                    </div>
+                </div>
+                <div class="footer-01-mid2">
+                        <p>Feel free to scan the QR code to visit "E Fund HK" WeChat Official Account<br /><br />This Wechat has not been reviewed by the Securities and Futures Commission of Hong Kong(SFC) and may contain information of funds not authorized by the SFC.</p>
+                </div>
+                <div class="footer-01-right">				
+                    <img src="/images/qcode_14.jpg" class="footer-qcode" />
+                </div>
+                
+            </div>
+            <div class="footer-02" >
+                <div class="container">
+                    <p class="footer-02-left">Copyright © 2026 E Fund Management (Hong Kong) Co., Limited All rights reserved.</p>
+                    <p class="footer-02-mid">Publisher: E Fund Management (Hong Kong) Co., Limited</p>
+                    <p style="display:"  class="footer-02-right">
+                    </p>
+                </div>
+            </div>
+        </footer>
+        <div class="to-top iconfont" id="top">&#xe83d;</div>
+    </body>
+</html>
