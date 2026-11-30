@@ -1,0 +1,95 @@
+E FUND (HK) SELECT BOND FUND (previously known as E Fund Select Bond Fund)
+(A sub-fund of E Fund Selection Investment Series)
+NOTES TO THE FINANCIAL STATEMENTS
+For the year ended 31 December 2018
+2.2
+CHANGES IN ACCOUNTING POLICIES AND DISCLOSURES (continued)
+HKFRS 9 Financial Instruments (continued)
+Impact of adoption of HKFRS 9
+The classification and measurement requirements of HKFRS 9 have been adopted retrospectively as
+of the date of initial application on 1 January 2018. However, the Sub-Fund has chosen to take
+advantage of the option not to restate comparatives. Therefore, the 2017 figures are presented and
+measured under HKAS 39. The following table shows the original measurement categories in
+accordance with HKAS 39 and the new measurement categories under HKFRS 9 for the Sub-Fund's
+financial assets and financial liabilities as at 1 January 2018:
+HKAS 39
+HKFRS 9
+measurement
+HKFRS 9
+measurement
+HKAS 39 classification
+USD
+classification
+USD
+1 January 2018
+Financial assets
+Financial assets at
+FVPL
+Held for trading at FVPL
+205,091,715
+FVPL
+205,091,715
+Amounts due from
+Loans and receivables
+2,443,776
+Amortised cost
+2,443,776
+brokers
+Interest receivable on
+Loans and receivables
+1,733,16ł
+Amortised cost
+1,733,167
+financial at FVPL
+Interest receivable on
+Loans and receivables
+256
+Amortised cost
+256
+bank deposits
+Loans and receivables
+2,755,549
+Amortised cost
+2,755,549
+Margin deposits
+Cash at bank
+Loans and receivables
+11,219,40ęł
+Amortised cost
+11,219,40ęł
+Financial liabilities
+Management fees
+payable
+Other financial liabilities
+887,406
+Amortised cost
+887,406
+Trustee fees payable
+Other financial liabilities
+59,194
+Amortised cost
+59,194
+Other financial liabilities
+Amounts due to
+brokers
+7,022,737
+Amortised cost
+7,022,73šîę
+Formation costs
+Other financial liabilities
+79,602
+Amortised cost
+79,602
+payable
+Other payables
+Other financial liabilities
+10,305
+Amortised cost
+10,305
+In line with the characteristics of the Sub-Fund's financial instruments as well as its approach to their
+management, the Sub-Fund neither revoked nor made any new designations on the date of initial
+application. HKFRS 9 has not resulted in changes in the carrying amount of the Sub-Fund's financial
+instruments due to changes in measurement categories. All financial assets that were classified as
+FVPL under HKAS 39 are still classified as FVPL under HKFRS 9. All financial assets that were
+classified as loans and receivables and measured at amortised cost continue to be.
+- 14 -

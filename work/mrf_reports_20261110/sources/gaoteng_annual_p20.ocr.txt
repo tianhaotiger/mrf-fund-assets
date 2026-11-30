@@ -1,0 +1,48 @@
+0.0824	0.1025	GAOTENG ASIAN INCOME FUND
+0.0974	0.1025	(A sub-fund of GaoTeng WeFund)
+0.1236	0.1026	NOTES TO THE FINANCIAL STATEMENTS
+0.1511	0.1003	31 December 2025
+0.1914	0.0985	2.4
+0.1931	0.1591	MATERIAL ACCOUNTING POLICIES (continued)
+0.2209	0.1613	Financial instruments (continued)
+0.2351	0.1613	(IV) Subsequent measurement (continued)
+0.2500	0.1949	The effective interest method is a method of calculating the amortised cost of a financial asset or
+0.2642	0.1948	a financial liability and of allocating and recognising the interest income or interest expense in
+0.2763	0.1949	profit or loss over the relevant period. The effective interest rate is the rate that exactly discounts
+0.2904	0.1949	estimated future cash payments or receipts through the expected life of the financial asset or
+0.3041	0.1927	financial liability to the gross carrying amount of the financial asset or to the amortised cost of the
+0.3174	0.1927	financial liability. When calculating the effective interest rate, the Sub-Fund estimates cash flows
+0.3306	0.1927	considering all contractual terms of the financial instruments, but does not consider expected
+0.3443	0.1928	credit losses. The calculation includes all fees paid or received between parties to the contract
+0.3579	0.1927	that are an integrai part of the effective interest rate, transaction costs and all other premiums or
+0.3972	0.1864	Derecognition
+0.4119	0.1907	A financial asset (or, where applicable, a part of a financial asset or part of a group of similar
+0.4249	0.1905	financial assets) is derecognised where:
+0.4533	0.2096	The rights to receive cash flows from the asset have expired; or
+0.4643	0.1862	• The Sub-Fund has transferred its rights to receive cash flows from the asset, or has assumed
+0.4826	0.2221	an obligation to pay the received cash flows in full without material delay to a third party under
+0.4958	0.2222	a pass-through arrangement; and either (a) the Sub-Fund has transferred substantially all the
+0.5089	0.2222	risks and rewards of the asset, or (b) the Sub-Fund has neither transferred nor retained
+0.5222	0.2222	substantially all the risks and rewards of the asset, but has transferred control of the asset.
+0.5495	0.1886	When the Sub-Fund has transferred its rights to receive cash flows from an asset (or has entered
+0.5634	0.1886	into a pass-through arrangement) and has neither transferred nor retained substantially all the
+0.5767	0.1865	risks and rewards of the asset nor transferred control of the asset, the asset is recognised to the
+0.5913	0.1865	extent of the Sub-Fund's continuing involvement in the asset. In that case, the Sub-Fund also
+0.6045	0.1844	recognises an associated liability. The transferred asset and the associated liability are measured
+0.6193	0.1844	on a basis that reflects the rights and obligations that the Sub-Fund has retained.
+0.6460	0.1864	The Sub-Fund derecognises a financial liability when the obligation under the liability is discharged,
+0.6588	0.1845	cancelled or expired
+0.6866	0.1486	Fair value measurement
+0.7019	0.1487	The Sub-Fund measures financial instruments at fair value at each reporting date.
+0.7287	0.1466	Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly
+0.7422	0.1466	transaction between market participants at the measurement date. The fair value measurement is
+0.7556	0.1466	based on the presumption that the transaction to sell the asset or transfer the liability takes place either
+0.7701	0.1466	in the principal market for the asset or liability or, in the absence of a principal market, in the most
+0.7836	0.1466	advantageous market for the asset or liability. The principal or the most advantageous market must be
+0.7961	0.1466	accessible to the Sub-Fund. The fair value of an asset or a liability is measured using the assumptions
+0.8097	0.1444	that market participants would use when pricing the asset or liability, assuming that market participants
+0.8212	0.1468	act in their economic best interest.
+0.8507	0.1445	The fair value for financial instruments traded in active markets at the reporting date is based on their
+0.8657	0.1445	quoted price (bid price for long positions and ask price for short positions), without any deduction for
+0.8755	0.1463	transaction costs.
+0.9429	0.4675	- 18 -

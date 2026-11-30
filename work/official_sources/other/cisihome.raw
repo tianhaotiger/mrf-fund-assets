@@ -1,0 +1,104 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"/><link rel="icon" href="/favicon.ico"><title>兴证国际金融集团有限公司</title><meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no"/><meta name="keywords" content="兴证国际、兴业证券、兴港通、港股、美股、港美股交易、一站式金融服务平台、全球证券及期货、机构销售与研究、企业融资、自营业务、资产管理、私人财富管理、保险中介"/><meta name="description" content="兴证国际位于香港，是一家集全球证券及期货、机构销售与研究、企业融资、自营业务、资产管理、私人财富管理及保险中介等投融资业务于一体的综合性金融集团，通过其下全资子公司持有香港证监会颁发的第 1、2、4、5、6、9 类受规管活动牌照、及香港保险业监管局、强积金监管局牌照。"/><meta name="apple-mobile-web-app-capable" content="no"/><meta name="format-detection" content="telephone=no"/><meta http-equiv="content-security-policy" content="policy"><meta name="renderer" content="webkit"/><meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1"/><script>function Navigator() {
+            var Sys = {},
+                ua = navigator.userAgent.toLowerCase(),
+                s;
+            (s = ua.match(/msie ([\d.]+)/)) ? Sys.ie = s[1]:
+                (s = ua.match(/firefox\/([\d.]+)/)) ? Sys.firefox = s[1] :
+                (s = ua.match(/chrome\/([\d.]+)/)) ? Sys.chrome = s[1] :
+                (s = ua.match(/opera.([\d.]+)/)) ? Sys.opera = s[1] :
+                (s = ua.match(/version\/([\d.]+).*safari/)) ? Sys.safari = s[1] : 0;
+            //以下进行测试
+            var appName, appVersion;
+            if (Sys.ie) {
+                appName = "IE";
+                appVersion = Sys.ie;
+            }
+            if (Sys.firefox) {
+                appName = "Firefox";
+                appVersion = Sys.firefox;
+            }
+            if (Sys.chrome) {
+                appName = "Chrome";
+                appVersion = Sys.chrome;
+            }
+            if (Sys.opera) {
+                appName = "Opera";
+                appVersion = Sys.opera;
+            }
+            if (Sys.safari) {
+                appName = "Safari";
+                appVersion = Sys.safari;
+            }
+            return {
+                "appName": appName,
+                "appVersion": appVersion
+            }
+        }
+        (function (window) {
+            var theUA = Navigator();
+            var flag = true;
+            var version = theUA.appVersion.split(".")[0]
+            switch (theUA.appName) {
+                case "IE":
+                    if (version < 9) {
+                        flag = false;
+                    }
+                    break;
+                case "Firefox":
+                    if (version < 109) {
+                        flag = false;
+                    }
+                    break;
+                case "Chrome":
+                    if (version < 79) {
+                        flag = false;
+                    }
+                    break;
+                case "Safari":
+                    if (version < 10) {
+                        flag = false;
+                    }
+                    break;
+                case "Opera":
+                    if (version < 10) {
+                        flag = false;
+                    }
+                    break;
+            }
+            if (!flag) {
+                // 版本过低 停止加载js
+                window.alert("您好，您当前的浏览器安装版本过低，请先升级浏览器后再打开网站，谢谢！")
+                document.execCommand("Stop");
+                window.stop();
+            } else {
+                console.log("浏览器合格")
+            }
+        })(window);</script><script>(function(w, d, s, q) { 
+        w[q] =w[q] || []; 
+        var f=d.getElementsByTagName(s)[0],j=d.createElement(s); 
+        j.async=true; 
+        j.id='beacon-aplus'; 
+        j.src='/js/aplus.js'; 
+        f.parentNode.insertBefore(j, f);
+      })(window, document, 'script', 'aplus_queue');
+      const isProd = window.location.origin === "https://www.xyzq.com.hk";
+      let appKey = ''
+      let aplus_rhost_v=""
+      if(isProd){
+        appKey='myeewjm3unofn7nbemr9wdkb'
+        aplus_rhost_v="aplus-log-api.xyzq.cn:9443"
+      }else{
+        appKey='p6z9ilzbkp2bwi5o0g0mtr6o'
+        aplus_rhost_v="aplusdev-log-api.xyzq.cn:9443"
+      }
+      //集成应用的appKey
+      aplus_queue.push({ action: 'aplus.setMetaInfo', arguments: ['appKey', appKey]  }) 
+  
+      //如果是私有云部署还需要在上面那段JS后面紧接着添加日志域名埋点
+      //通常私有云日志服务端域名类似于：quickaplus-web-api.xxx.com.cn, 具体域名要找交付同学要
+      aplus_queue.push({ action: 'aplus.appendMetaInfo', arguments: ['aplus-rhost-v', aplus_rhost_v]  });
+      aplus_queue.push({ action: 'aplus.appendMetaInfo', arguments: ['DEBUG', false]  }) 
+      aplus_queue.push({
+        action: 'aplus.appendMetaInfo',
+        arguments: ['aplus-autotrack-enable', true]
+      });</script><script defer="defer" src="/static/js/vendors.93e109c4.js"></script><script defer="defer" src="/static/js/main.1e025f66.js"></script><link href="/static/css/vendors.93e109c4.css" rel="stylesheet"><link href="/static/css/main.1e025f66.css" rel="stylesheet"></head><body><div id="root"></div></body></html>

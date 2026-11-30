@@ -1,0 +1,185 @@
+=== PDF PAGE 1 ===
+Value Partners Fund Series
+Value Partners Asian Income Fund
+NAV per unit : Class A USD Unhedged Acc - USD20.41 Class UA USD Unhedged Acc - USD11.08
+                 Class UA2 USD Unhedged Acc - USD9.77
+Fund size : USD1063.2 million
+
+
+ ★★★★★                                    CIES Eligible △                                     September 2026    Morningstar Rating™*
+           As at 30-09-2026
+  •  Value Partners Asian Income Fund (The "Fund") invests primarily in Asian equity and/or fixed income securities including convertible bonds and to deliver lower portfolio
+  volatility.
+  • The Fund is subject to concentration risk as a result of the concentration of its investments in the Asian markets. The Fund may be more volatile than a broadly based fund as it
+   is more susceptible to fluctuation in value resulting from adverse conditions in the Asian market.
+  • The Fund may invest in small and mid-capitalization companies. The stocks of such companies may have lower liquidity and their prices are more volatile to adverse economic
+  developments than those of larger capitalization companies in general.
+  •  The Fund may invest in debt securities including those that are below investment grade/unrated, and may involve greater risks, including credit risk, issuer-specific risk,
+  counterparty risk and sovereign debt risk. The Fund may also invest in derivatives which can involve material risks, e.g. counterparty default risk, insolvency or liquidity risk. All
+  these may expose the Fund to significant losses.
+  • Investment in fixed income securities may include contingent convertible bonds whose structure is innovative and untested. These instruments may be subject to conversion
+  risk e.g. compulsory conversion by the issuer upon uncontrollable triggering events and hence the Fund may experience losses.
+  •  In respect of the distribution units for the Fund, the Manager currently intends to make monthly dividend distribution. However, the distribution rate is not guaranteed.
+  Distribution yield is not indicative of the return of the Fund. Distribution may be paid from capital of the Fund. Investors should note that where the payment of distributions are
+  paid out of capital, this represents and amounts to a return or withdrawal of part of the amount you originally invested or capital gains attributable to that and may result in an
+  immediate decrease in the value of units.
+  • You should not make investment decision on the basis of this material alone. Please read the explanatory memorandum for details and risk factors.
+Investment objectiveThe Fund aims to maximize return and income by investing in Asian equities,    Dividend information – Class MDis²
+Asian fixed income securities and other assets relating to Asian companies      (Aims to pay dividend on monthly basis. Dividend is not guaranteed. Dividend may
+that are listed in Asia, or have registered offices in Asia or generate a     be paid out of capital. Please refer to risk disclosure information in the above.)
+predominant share of their sales and/or their profits in Asia. The Fund also                                                                       Classes ¹                 Dividend  Annualized  Ex-dividendaims to achieve lower portfolio volatility by actively screening and selecting a
+combination of lower volatility equities and fixed income securities.                               amount /     yield       date
+                                                                                                    unit
+Performance since launch                                                Class A AUD Hedged MDis       0.0416     4.2%     30-09-2026
+                                                                                       Class A CAD Hedged MDis       0.0315     3.1%     30-09-2026
+  %                                                                                   Class A HKD Unhedged MDis     0.0455     4.2%     30-09-2026
+                                                                                       Class A NZD Hedged MDis       0.0301     3.1%     30-09-2026
+                                                                                       Class A RMB Hedged MDis       0.0257     2.5%     30-09-2026
+                                                                                       Class A RMB Unhedged MDis     0.0493     4.4%     30-09-2026
+                                                                                       Class A USD Unhedged MDis     0.0456     4.2%     30-09-2026
+                                                                                       Class A SGD Unhedged MDis     0.0421     4.7%     30-09-2026
+                                                                                       Class UA HKD Unhedged MDis    0.0619     6.9%     30-09-2026
+                                                                                       Class UA USD Unhedged MDis    0.0619     6.9%     30-09-2026
+                                                                                       Class UA2 HKD Unhedged MDis   0.0532     6.6%     30-09-2026
+Performance update                                                        Class UA2 USD Unhedged MDis   0.0532     6.6%     30-09-2026
+                                       The Fund          Top holdings – equities ³
+                                        (Class A USD Unhedged Acc)                                                 Name                  Industry ⁴     Country /     % Year-to-date                                    +22.1%                                                                                                           region One month                                         -1.1%                                                                            Taiwan Semiconductor       Information      Taiwan               5.7
+ One year                                       +29.7%                   Manufacturing Co Ltd        Technology
+ Three years                                    +82.7%                 SK Hynix Inc                 Information      South Korea          3.7
+ Five years                                      +50.6%                                             Technology
+ Total return since launch                         +104.1%                Samsung Electronics Co Ltd   Information      South Korea          2.6
+ Annualized return since launch ^                    +8.4%                                              Technology
+NAVs & codes                                                            Tencent Holdings Ltd        Communication  Hong Kong            1.7                                                                                                                      Services Classes ¹              NAV        ISIN       Bloomberg                                                                    Wiwynn Corp                Information      Taiwan               1.5
+ Class A USD Unhedged Acc          20.41       HK0000352374   VPUSUAU HK                                    Technology Class A AUD Hedged MDis           11.75       HK0000352259   VPAAHMU HK
+ Class A CAD Hedged MDis           12.01       HK0000352267   VPACHMU HK     Top holdings – fixed income ³ Class A HKD Unhedged MDis        13.02       HK0000352291   VPAHUMU HK
+ Class A NZD Hedged MDis           11.80       HK0000352309   VPANHMU HK     Name                  Sector ⁴       Country /     %
+ Class A RMB Hedged MDis           12.49       HK0000352317   VPARHMU HK                                              region
+ Class A RMB Unhedged MDis        13.42       HK0000352325   VPARUMU HK         United States Treasury Bill    Sovereign        United States         1.9
+ Class A USD Unhedged MDis        12.94       HK0000352382   VPAUHMU HK        0.00% 12/24/2026
+ Class A HKD Unhedged Acc          20.55       HK0000352283   VPAHUAU HK         Fortune Star Bvi Ltd 6.80%    Industrials       China                 0.6
+ Class A SGD Hedged Acc            12.44       HK0000352333   VPASHAU HK         09/09/2029 Class A SGD Unhedged MDis        10.85       HK0000352366   VPASUMU HK
+ Class UA HKD Unhedged Acc        11.10       HK0001283875   VPVPCUA HK          Rlgh Finance Bermuda Ltd    Financials        Japan                 0.6
+ Class UA HKD Unhedged MDis       10.79       HK0001283883   VPVPCUH HK         6.88% PERP
+ Class UA USD Unhedged Acc         11.08       HK0001283917   VPVPUUA HK         Cas Capital No 2 Ltd 6.25%   Communication  Hong Kong            0.5
+ Class UA USD Unhedged MDis       10.78       HK0001283925   VPVPCUU HK        PERP                         Services
+ Class UA2 HKD Unhedged Acc        9.77       HK0001320560    VAPAIUA HK            Hikari Tsushin Inc 6.13%       Utilities          Japan                 0.5
+ Class UA2 HKD Unhedged MDis       9.66       HK0001320578   VAPAIUM HK          9/18/2035
+ Class UA2 USD Unhedged Acc        9.77       HK0001320586   VAPASUA HK
+ Class UA2 USD Unhedged MDis       9.66       HK0001320594   VAPAIUU HK
+The Fund – Class A USD Unhedged Acc: Monthly performance
+Year       Jan       Feb      Mar      Apr     May       Jun         Jul      Aug      Sep       Oct      Nov      Dec       Annual
+2017      N/A       N/A       N/A       N/A       N/A       N/A       N/A       N/A       N/A       N/A      +0.7%     +1.8%       +2.5%
+2018      +4.8%      -2.8%      -1.0%      -0.8%      -1.8%      -1.8%     +1.8%     +0.1%     +0.5%      -3.5%      -0.2%     +0.8%        -3.9%
+2019      +2.4%     +1.4%     +1.6%     +0.1%      -3.5%     +3.6%      -1.0%      -1.6%     +0.3%     +3.0%      -0.6%     +4.3%       +10.4%
+2020       -4.4%      -0.9%     -10.6%     +5.5%     +2.2%     +5.6%     +7.4%     +1.0%      -0.2%     +0.1%     +8.1%     +4.0%       +17.6%
+2021      +3.8%     +3.2%      -1.5%     +2.7%     +0.8%     +0.7%      -4.1%     +3.3%      -2.5%      -1.2%      -2.8%     +1.5%       +3.3%
+2022       -3.6%      -0.9%      -2.2%      -5.4%     +1.0%      -6.2%      -3.0%     +0.9%      -6.3%      -4.8%     +11.5%    +0.9%       -17.8%
+2023      +7.9%      -4.6%     +2.3%      -0.7%      -3.2%     +2.3%     +4.1%      -3.6%      -1.0%      -2.5%     +4.3%     +2.7%       +7.6%
+2024      +0.0%     +3.3%     +0.6%     +1.1%     +2.8%     +2.2%      -1.2%     +1.3%     +2.2%      -2.0%      -1.9%     +2.3%       +11.0%
+2025      +0.5%     +1.1%      -0.3%      -1.4%     +5.1%     +5.5%     +3.6%     +2.6%     +3.3%     +4.8%      -1.0%     +2.4%       +29.0%
+2026      +6.0%     +5.8%      -8.8%     +14.6%    +9.4%      -0.8%      -8.5%     +6.1%      -1.1%                                    +22.1%
+△The Fund is one of the eligible collective investment schemes for the purpose of the New Capital Investment Entrant Scheme (New CIES) in Hong Kong with effect from 1 March 2024.
+^ Annualized return is calculated from inception based on published NAV.
+
+
+
+
+
+43rd Floor, The Center, 99 Queen's Road Central, Hong Kong | www.valuepartners-group.com                                                   Follow us on
+Hotline: Hong Kong (852) 2143 0688 | Singapore (65) 6864 3801 | Email: fis@vp.com.hk
+
+=== PDF PAGE 2 ===
+ Value Partners Asian Income Fund                                                  September 2026
+
+ Portfolio characteristics                         5                                      Fund facts  Portfolio yield                                    4.2%
+                                                      The Fund              Manager:           Value Partners Hong Kong Limited
+                                                           (Class A USD Unhedged Acc)                                                  6                                              Base currency:     USD
+ Annualized volatility (3 years)                       14.9%
+                                                                                         Trustee:          HSBC Institutional Trust Services (Asia) Limited
+ Asset type by geography (%) ³                                    Launch date: 13– ClassNov A2017USD Unhedged Acc    9– ClassApr 2026UA HKD Unhedged Acc
+                           Equities        Fixed Income          Total                            – Class A AUD Hedged MDis     – Class UA HKD Unhedged MDis                                                                                                         – Class A CAD Hedged MDis     – Class UA USD Unhedged Acc
+  Taiwan                  25.0                0.7               25.7                             – Class A HKD Unhedged MDis   – Class UA USD Unhedged MDis
+  South Korea             13.0                1.9               14.9                             –– ClassClass AA NZDRMB HedgedHedged MDisMDis    3– ClassJul 2026UA2 HKD Unhedged Acc
+  Hong Kong                9.0                4.0               13.0                             – Class A RMB Unhedged MDis   – Class UA2 HKD Unhedged MDis
+                                                                                                         – Class A USD Unhedged MDis   – Class UA2 USD Unhedged Acc
+  Japan                     5.0                6.1               11.1                             – Class A HKD Unhedged Acc    – Class UA2 USD Unhedged MDis
+  India                                  -                 5.5                5.5                          25 Nov 2025                                                                                                         – Class A SGD Hedged Acc
+ H Shares                  5.0                         -                 5.0                          8 Apr 2026
+  United States              1.0                2.8                3.8                             – Class A SGD Unhedged MDis
+                                                                                    Dealing frequency:   Daily  Australia                  1.0                2.6                3.6
+  China                                 -                 3.5                3.5          Fee structure & Subscription information (Class A)
+  Red Chips                 2.0                         -                 2.0
+  Thailand                             -                 1.9                1.9             Share classes                             Acc            MDis
+  Singapore                 1.0                0.7                1.7                                                             Unhedged:           Unhedged:
+  Indonesia                           -                 1.2                1.2                                                      HKD/SGD/USD     HKD/RMB/SGD/USD                                                                                                                                                Hedged:             Hedged:
+  Macao                               -                 1.2                1.2                                                      SGD         AUD/CAD/EUR/NZD/
+  Mongolia                            -                 1.2                1.2                                                                       RMB/SGD
+  China A Shares            1.0                         -                 1.0            Minimum subscription                      USD10,000 or equivalent
+  Pakistan                             -                 0.5                0.5            Minimum subsequent subscription            USD5,000 or equivalent
+  Malaysia                            -                 0.3                0.3               Subscription fee                            Up to 5%
+  Philippines                         -                 0.2                0.2                                                                                Redemption fee                                                 Nil
+  Brazil                                 -                 0.1                0.1                                                                          Management fee                                 1.5% p.a.
+  Sri Lanka                            -                 0.1                0.1
+                                                                                   Performance fee                                  N/A
+  Others                    0.2                         -                 0.2
+  Cash 7                                 -                           -                 2.3         Senior investment staff
+  Total                    63.2              34.5             100.0          Senior Investment Director: Norman Ho, CFA
+                                                                        Chief Investment Officer, Multi Assets: Kelly Chung, CFA
+ Asset type by sector (%) ⁴                                    Investment Directors: Luo Jing, CFA; Michelle Yu, CFA
+                           Equities        Fixed Income          Total         Fund Managers: Willie Wu, CFA
+  Information              37.0                0.4               37.4        Key fund and corporate awards
+  Technology                                                                              Best Performer Mutual Fund
+  Financials                 7.1               13.6              20.7                              (Total Return 1-Year – Asia Allocation)
+  Industrials                 6.0                2.6                8.6                          ~ Bloomberg Businessweek/Chinese Edition “Top Funds”
+                                                                                          2025  Communication           4.0                2.0                6.0                                                                                       Outstanding Performer Mutual Funds
+  Services                                                                                                       (Total Return 5-Years – Asia Allocation)
+  Consumer                 2.0                3.5                5.5                          ~ Bloomberg Businessweek/Chinese Edition “Top Funds”
+  Discretionary                                                                            2025
+  Materials                  2.1                3.4                5.5                           Best Performer 11
+                                                                                              Asia Allocation - Mutual Funds (5 years)  Sovereign                           -                 3.4                3.4                                                                                       ~ Bloomberg Businessweek/Chinese Top Funds 2024
+  Utilities                    1.0                2.3                3.3                          Outstanding Performer 12
+  Consumer staples         2.0                0.6                2.6                        Mixed Allocation – Asia Pacific Mutual Funds (1 year)
+  Energy                    1.0                1.4                2.4                          ~ Bloomberg Businessweek/Chinese Top Funds To Watch
+  Real Estate                1.0                1.2                2.2                           2023
+                                                                                          Best Performer 13  Health Care                        -                 0.1                0.1           7                                                                           Mixed Allocation – Asia Pacific Mutual Funds (5 years)
+  Cash                                  -                           -                 2.3                          ~ Bloomberg Businessweek/Chinese Top Funds To Watch
+  Total                    63.2              34.5             100.0                          2023
+ Credit ratings of fixed income ⁸
+  Investment grade                                          17.7%                      Scan QR code14:
+  High yield and non-rated                                    16.8%
+  Average credit rating ¹⁰                                 BBB
+                                                                                                                                               Fund                      Fund
+                                                                                                                                               documents                       notices
+
+
+Source: Value Partners, HSBC Institutional Trust Services (Asia) Limited, FactSet and Bloomberg, data as at the last valuation date of the month as stated above, unless stated otherwise. Performance is calculated on NAV to NAV in base
+currency with dividend reinvested and net of fees. All indices are for reference only. Our portfolio disclosure policy can be obtained from the Investment Manager upon request to email fis@vp.com.hk.
+* © Morningstar 2026. All Rights Reserved. The information contained herein: (1) is proprietary to Morningstar and/or its content providers; (2) may not be copied or distributed; and (3) is not warranted to be accurate, complete or
+timely. Neither Morningstar nor its content providers are responsible for any damages or losses arising from any use of this information. 1. Each hedged share class will hedge the Fund’s base currency back to its currency of
+denomination on a best efforts basis. However, the volatility of the hedged classes measured in the Fund’s base currency may be higher than that of the equivalent class denominated in the Fund’s base currency. The hedged classes
+may be suitable for investors who wish to reduce the impact of changes in exchange rates between their local currency and the Fund’s base currency. 2. As dividends may be paid out from capital, this may result in an immediate
+decrease in the NAV per share/unit and may reduce the capital available for the Fund for future investment and capital growth. Distributions are not guaranteed and may fluctuate. Past distributions are not necessarily indicative of
+future trends, which may be lower. Distribution payouts and its frequency are determined by the manager. The payment of distributions should not be confused with the Fund’s performance, rate of return or yield. Positive distribution
+yield does not imply positive return. Annualized yield of MDis Class is calculated as follows: (Latest dividend amount/NAV as at exdividend date) x 12. Please refer to the offering document further details including the distribution
+policy. 3. Equities are classified by country of listing and fixed income securities are classified by country of risk. 4. Classification is based on Global Industry Classification Standard (GICS). 5. Source: FactSet & Bloomberg. It refers to the
+weighted average of dividend yield (equities) & Yield to Worst (fixed income securities). 6. Volatility is a measure of the theoretical risk in terms of standard deviation, based on monthly return over the past 3 years. 7. Cash includes
+receivables and payables (except cash for collaterals and margins). 8. The lowest credit rating assigned by internationally recognised rating agencies will be used. Issuer rating may be used for unrated securities. 9. Including bonds
+whose issuers do not seek credit ratings. 10. The weighted average credit rating is derived by taking the weighted average of the credit rating for each underlying bond in the portfolio. Issuer rating may be used for unrated securities.
+The average credit rating is determined by assigning a sequential integer to all credit ratings from AAA (highest) to D (lowest), taking a simple, asset-weighted average of debt holdings by market value and rounding to the nearest
+rating. As the risk of default increases disproportionately as a bond’s rating decreases, the simple weighted average of credit ratings is not a statistical measurement of the portfolio’s default risk. 11. Awards are based on historical
+data available on the Bloomberg Terminal. Mutual Funds (5 years) are measured by 5 years of historical pricing data , which measuring period was from 1 Oct 2019 to 30 Sep 2024, ranking is based on 5 years total return figure. 12.
+Awards are based on historical data available on the Bloomberg Terminal. Mutual Funds (1 year) are measured by 1 year of historical pricing data , which measuring period was from 1 Oct 2022 to 30 Sep 2023, ranking is based on 1
+year total return figure. 13. Awards are based on historical data available on the Bloomberg Terminal. Mutual Funds (5 years) are measured by 5 years of historical pricing data , which measuring period was from 1 Oct 2018 to 30 Sep
+2023, ranking is based on 5 years total return figure. 14. For Hong Kong investors only.
+Investors should note investment involves risk. The price of units may go down as well as up and past performance is not indicative of future results. Investors should read the explanatory memorandum for details and risk factors in
+particular those associated with investment in emerging markets. Information herein has been obtained from sources believed to be reliable but Value Partners Hong Kong Limited does not guarantee the accuracy or completeness of
+the information provided by third parties. Investors should seek advice from a financial adviser before making any investment. In the event that you choose not to do so, you should consider whether the investment selected is suitable
+for you.
+For Macau investors: The Fund has been authorized by the Securities and Futures Commission in Hong Kong (the “SFC”) and Macau Monetary Authority (“AMCM”) as foreign investment fund. However, SFC and AMCM authorization are
+not recommendation or endorsement of an investment fund nor do they guarantee the commercial merits of an investment fund or its performance. They do not mean the investment fund is suitable for all investors nor is it an
+endorsement of its suitability for any particular investor or class of investors. The Fund is not established under the law of the Macao Special Administrative Region, and may be subject to different regulatory, governance and investor‑
+protection standards than Macau‑domiciled funds. The Fund is not protected by the Deposit Protection Scheme in Macau. Manager: Value Partners Hong Kong Limited (SFC CE Reference AFJ002)/Value Partners Limited (SFC CE
+Reference ABN759). The document has not been reviewed by AMCM.
+For Singapore investors: The Fund is registered as a restricted foreign scheme in Singapore and will only be distributed to (i) institutional investors and (ii) accredited investors and certain other persons in Singapore in accordance with
+section 304 and 305 of the Securities and Futures Act. Value Partners Asset Management Singapore Pte Ltd, Singapore Company Registration No. 200808225G. This advertisement has not been reviewed by the Monetary Authority of
+Singapore.This document has not been reviewed by the Securities and Futures Commission of Hong Kong. Issuer: Value Partners Hong Kong Limited.                                            2
