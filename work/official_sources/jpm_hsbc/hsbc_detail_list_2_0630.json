@@ -1,0 +1,16 @@
+{
+  "title": "Identifiers",
+  "shortTitle": "Identifiers",
+  "items": [
+    {
+      "title": "ISIN",
+      "value": "HK0000349511",
+      "link": null,
+      "refreshFrequency": null,
+      "componentId": null
+    }
+  ],
+  "display": true,
+  "disclaimer": null,
+  "messages": []
+}

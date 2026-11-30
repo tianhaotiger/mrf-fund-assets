@@ -1,0 +1,94 @@
+=== PDF PAGE 1 ===
+Bosera Emerging Opportunities Bond Fund
+
+
+                                                                                                                         Eligible Collective Investment Schemes under the New Capital Investment Entrant Scheme1
+
+
+ Monthly Factsheet                                                                                                                 As of 30 Sep 2026
+ Important Information
+ Investment involves risk. Past performance is not indicative of future performance. Investors should not make any investment decision solely based on the information provided on this material. Investors should
+  refer to the Prospectus and the Key Facts Statement of the Sub-Fund for further details, including the product features and risk factors before making any investment decisions.
+  1.    The Bosera Emerging Opportunities Bond Fund (the “Sub-Fund”) is a sub-fund of Bosera Investment Funds which is a unit trust established by a trust deed (the “Trust Deed”) dated 5 January 2012 as an
+       umbrella fund under the laws of Hong Kong.
+  2.    Investment in the Sub-Fund is subject to normal market fluctuations and other risks inherent in the Sub-Fund’s assets. Accordingly, there is a risk that you may not recoup the original amount invested in the
+      Sub-Fund or may lose a substantial part or all of your investment. Although the Sub-Fund has to comply with various investment restrictions, the concentration of investments in emerging markets debt
+        securities may subject the Sub-Fund to greater volatility than portfolios which comprise broad-based global investments.
+  3.    The Sub-Fund will invest in emerging markets, which are subject to higher risks (for example, liquidity risk, currency risk, political risk, regulatory risk and economic risk) and higher volatility than more
+      developed markets. Some emerging markets securities may be subject to brokerage or stock transfer taxes levied by governments, which would have the effect of increasing the cost of investment and which
+     may reduce the realized gain or increase the loss on such securities at the time of sale.
+  4.    The currency exposure of the Sub-Fund’s investments is often different from the base currency of the Sub-Fund (USD), which gives rise to foreign currency risks. Foreign currency risks include, but are not
+        limited to, convertibility risk, market volatility and potential interference by foreign governments through regulation of local markets, foreign investment or particular transactions in foreign currencies.
+       Foreign exchange rates may be especially volatile during times of financial turmoil. These circumstances could affect exchange rates and, consequently, the performance of the Sub-Fund’s portfolio.
+  5.    The Sub-Fund is subject to risks pertaining to fixed-income instruments, including interest rate risk, Credit risk and risk of credit rating downgrades, Valuation Risk, Risks of investing in unrated or lower rated
+       bonds, Sovereign debt risk and liquidity risk.
+  6.    The Sub-Fund may use financial derivative instruments for investment, hedging, risk management, and efficient portfolio management purpose. The use of derivatives exposes the Sub-Fund to additional
+         risks, including for example liquidity risk, correlation risk, counterparty risk, legal risks and settlement risk.
+  7.    Investment involves risk. Past performance is not indicative of future performance. Investors should not make any investment decisions solely based on the information provided on this material. Investors
+       should refer to the Explanatory Memorandum and the key facts statement of the Fund for further details, including the product features and risk factors before making any investment decisions.
+
+ This material has not been reviewed by the Securities and Futures Commission of Hong Kong.
+ Investment Objective
+ The Sub-Fund aims to achieve income and capital appreciation through primarily investing in global emerging-markets debt securities and emerging market currencies.
+ Fund Information                       Fund Performance* (%)
+ Fund Manager                      Bosera Asset Management                         YTD        1Mth       3Mth       6Mth        1Y      Since Inception
+                                           (International) Co., Limited                                                                    Class A USD                -1.25%        -1.17%       -1.06%      -0.59%      -0.75%      -21.99%
+ Launch Date (DD/MM/YYYY)                      09/05/2016   Class I USD                 -1.17%        -1.16%       -1.02%      -0.53%      -0.65%      -19.50%
+ Base Currency                                USD  MRF PRC Class A RMB       -5.19%        -1.32%       -2.23%      -3.51%      -6.72%      -27.67%
+ Fund Size（USD Million）                                31.43   * The MRF PRC Class I RMB Shares have been fully redeemed as of August 2025 with no new subscriptions, hence no fund performance data
+                                                                                                             is currently available. As of the last valuation date of this month, the net asset value per unit for this share class was 1.
+ NAV Price                                  Class A USD – 7.8014  A smaller fund size and a primary focus on cash positions resulted in a higher proportion of fixed operating costs for the period of 2024/1-
+                                              Class I USD – 8.0503  2024/11, which contributed significantly to the decline in net value. In alignment with the investment objectives outlined in the product
+                        MRF PRC Class A RMB - 0.7233  documentation, the fund implemented a new investment strategy by the end of December 2024. Based on assessments of current and future
+                       MRF PRC Class I RMB* - 10.0000  market conditions, combined with the fund's risk appetite and strategic positioning, the Manager now focuses its investments on high-quality                                                                                short-duration investment-grade bonds. The performance returns following the strategy update better reflect actual investment operations
+ Subscription Fee^                             Class A - Up to 5%  under current operating framework of the fund.
+                                                Class I - Up to 3%
+                                                                     The above fund data is for information only; where no figure is shown there was insufficient data available.
+ Switching Fee^                          Class A/Class I: Up to 1%  Performance is calculated on NAV-NAV basis  , in respective currencies with dividends re-invested. Cumulative performance is calculated since
+                                                                              the launch date for each share class.
+ Redemption Fee^                                                 Nil
+                                                  Portfolio Allocation4,5    Portfolio Characteristics4  Sector Breakdown4 Management Fee^                       Class A USD: 1.00% p.a.
+                                                                       Fixed Income            97.70%   Fixed Income                        Fixed Income                                            Class I USD: 0.75% p.a.
+                                                              Cash and Others           2.30%   Average Duration (Years)         2.41    Financial                       55.81% Bloomberg Code                     Class A USD – BOSEOBA HK
+                                        Class I USD – BOSEOBI HK Geographic Allocation3,4  Average Maturity (Years)          4.69   Communications                 9.04%
+                    MRF PRC Class A RMB – BOSEPCA HK  Fixed Income                          Yield to Maturity (%)              5.61   Consumer, Cyclical                5.34%
+                     MRF PRC Class I RMB – BOSEPCI HK  China                   29.48%   Average Credit Rating2(%)      BBB+     Utilities                         4.94%
+ ISIN Code                          Class A USD – HK0000284007  United Kingdom           8.63%          AA+              3.67%    Basic Materials                   4.00%
+                                      Class I USD – HK0000284015  Hong Kong              18.76%          AA               3.18%    Industrial                       3.76%
+                  MRF PRC Class A RMB – HK0000552163  Korea (South)              6.06%            AA-               0.94%   Government                     3.67%
+                   MRF PRC Class I RMB – HK0000552171  Saudi Arabia              1.87%          A+               5.09%   Technology                     3.25%
+ Distribution Frequency                    Discretionary（If any）  United States of America    5.26%           A                8.04%   Energy                         2.60%
+                                                                                                                                                    Real                                                                                                                                                                   Estate                                                                                                                                                                 2.54%                                                                                                            A-                                                                                                                          6.01%                                                                     France                                                                                       3.16%   You should             note that                   some                               fees                          may be                                            increased,                                          up                                                        to a                                                                specified ^                                                                                                                                     Consumer,                                                                                                                                                                      Non-cyclical                                                                                                                                                                 1.53% permitted         maximum,                   by                         giving                                affected                                        unitholders                                                        at                                                             least                                                 one                                                         month’s prior                                                                                                                         14.89%                                                                               Australia                                                                                       2.61%          BBB+
+ notice.        For details                  please refer to the section headed “Expenses and Charges” in                                                               Macao, SAR China          1.49%           BBB              37.06%    Diversified                      1.23% the Explanatory             Memorandum.
+                                                                                                          BBB-             12.33%    Total                        97.69%                                                                  Japan                    7.69%
+                                                                                                  BB               1.55%                                                                       Taiwan, Republic of China    0.63%
+                                                                                             N/A               4.92%  Top 5 Holdings                                                                      Indonesia                 1.44%
+                                                                                                                   Total            97.69%   CCAMCL Float 11/13/30            4.80%                                                                        Switzerland               1.31%
+                                                                    Qatar                    0.63%                                                          TII 1 1/4 04/15/31                 3.67%
+                                                                    United Arab Emirates       1.83%                                 BNKEA 5 3/8 05/13/32             3.38%
+                                                                   Singapore                  1.8%                               SHCMBK 6 3/8 02/28/33           3.20%
+                                                                   Kazakhstan                1.20%                                 LGENSO Float 04/02/31            2.88%
+                                                                       Thailand                  3.19%
+                                                             Canada                   0.64%
+                                                                   Total                  97.69%
+
+
+
+ Remarks
+Source: Bosera Asset Management (International) Co. Limited and Bloomberg unless specified otherwise.
+ 1. For the list of Eligible Collective Investment Schemes under New CIES, please refer to SFC website (https://www.sfc.hk/en/Regulatory-functions/Products/List-of-Eligible-Collective-Investment-Schemes-under-
+new-CIES) for most updated information. For further details of the New CIES, please refer to the website of the New CIES hosted by Invest Hong Kong
+ 2. The fund itself has not been rated by an independent rating agency. Credit ratings on underlying securities of the fund are received from Moody‘s, Standard & Poor’s and Fitch and represents the highest rating of each
+ security. If a fixed income security is unrated, then reference will be made to the credit rating of the issuer of the fixed income security. Unrated securities do not necessarily indicate low quality. Ratings and portfolio credit
+ quality may change over time.
+ 3. Geographic allocation for fixed income is based on the issuer’s country of risk, and for equities is based on listing market.
+ 4. The distribution and Portfolio features coves only applicable asset class and excluded derivatives. Fund allocations are a percentage of investments in asset categories (i.e. net assets attributable to unitholders) as of the
+end of the period. The asset category of the Fund is based on its predominant investments under normal market conditions. The Fund may shift allocations among asset classes at any time without prior notice. Percentage
+may not equal 100% due to rounding.
+ 5. For more details, please refer to the official website(https://www.bosera.com.hk/en-US/products/fund/detail/SLIEO).
+Disclaimer
+Unless stated otherwise, all information as at the last valuation date of the month. The performance chart and data are compiled to include all dividends that have been distributed. Past performance is not indicative of
+future performance. Investors may not get back the full amount invested. Investments are subject to risk and there is no guarantee that these investment objectives will be achieved. The value of investments and the
+income from them can fall as well as rise and investors may not get back the full amount originally invested. All views expressed cannot be construed as an offer or recommendation by Bosera Asset Management
+ (International) Co., Limited. Bosera Asset Management (International) Co., Limited shall not be held liable for damages arising out of any person’s reliance upon this information. This material is issued by Bosera Asset
+Management (International) Co., Limited and is not reviewed by the Securities and Futures Commission of Hong Kong. Please refer to the offering documents for details including the risk factors.(https://www.newcies.gov.hk/en/index.html)

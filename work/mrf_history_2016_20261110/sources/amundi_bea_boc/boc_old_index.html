@@ -1,0 +1,3222 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+	
+		
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<title>BOCHK Asset Management Limited</title>
+<!-- <script type="text/javascript" src="../js/jquery.js"></script>
+<script type="text/javascript" src="../js/jquery.jscrollpane.js"></script>
+<script type="text/javascript" src="../js/jquery.mousewheel.js"></script>
+<script type="text/javascript" src="../js/jquery.fancybox-1.3.4.js"></script> -->
+<script type="text/javascript" src="common/head.js"></script>
+<script type="text/javascript" src="../js/init.js"></script>
+<script type="text/javascript" src="../en/common/left_menu.js"></script>
+
+	<script type="text/javascript" src="../js/jquery.printElement.js"></script>
+	<link href="../css/en/style.css" rel="stylesheet" type="text/css" media="all" />
+
+
+
+<script type="text/javascript">
+leftmenuSetup = false
+$(function() {
+
+$("#PopupandLeaveopen").click(function() {
+	
+	$printItem = $(this)
+	
+	printElem({ leaveOpen: true, printMode: 'popup', pageTitle: 'BOCHK Asset Management Limited', 
+	overrideElementCSS:['../css/en/print.css',{ href:'../css/en/print.css',media:'print'}]
+    });
+});
+});
+function printElem(options){
+$('.main-container').printElement(options);
+}
+var fundStatus=new Array();
+function showFunds(doc,id){
+	var text = doc.innerText.substring(0,doc.innerText.length-1);
+	if(fundStatus[id]==null || fundStatus[id]=="hide"){		
+		$(".fundId_"+id).show();
+		fundStatus[id]="show";
+		doc.innerText = text + "︿";
+	}else{
+		$(".fundId_"+id).hide();
+		fundStatus[id]="hide";	
+		doc.innerText = text + "﹀";
+	}
+	$('.alternative-bg').eq(0).find(" tbody tr").removeClass('odd');
+	$('.alternative-bg').eq(0).find(" tbody tr").filter(":visible").filter(":even").addClass('odd');
+}
+</script>
+
+<script>
+    $(document).ready(function(){
+    	$('.alternative-bg').eq(0).find(" tbody tr").removeClass('odd');
+    	$('.alternative-bg').eq(0).find(" tbody tr").filter(":visible").filter(":even").addClass('odd');
+        chkTnc();
+    })
+</script>
+</head>
+
+
+<body onload="MM_preloadImages('../images/en/btn-backToTop-on.jpg')">
+<div class="wrapper"> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script language="Javascript">
+
+function setLocale(lang) { 
+    var url = document.URL;
+    var targetUrl = url;
+    var pattern=/(.*)lang=(.*)/;
+    var pattern2=/\&(.*)/;
+    var pattern3 = /(ftp|http|https):\/\/(\w+:{0,1}\w*@)?(\S+)(:[0-9]+)?(\/|\/([\w#!:.?+=&%@!\-\/]))?/;
+    var matches;
+    var prefix;
+    var remain;
+    var suffix;
+    var params;
+
+    if( !( lang == 'en' || lang == 'zh' || lang == 'cn') ) { 
+        return;    
+    } else {    
+	    if( url.indexOf("lang=") >= 0 ) { 
+	    
+	        matches = url.match(pattern);
+	        prefix = matches[1];
+	        remain = matches[2]; // abc
+	        params = remain.match(pattern2);
+	
+	        if( params instanceof Array ) {
+	        
+	            suffix = params[0];
+	        } else {
+	            suffix = params;
+	        
+	        }
+	
+	        if( params == null ) {
+	            suffix = '';
+	        }
+	
+	        targetUrl = prefix + 'lang=' + lang + suffix;
+	        
+	        if (targetUrl.match(pattern3))
+	        	window.location = targetUrl;
+	    } else if( url.indexOf("lang=") == -1 ){ 
+	        if( targetUrl.indexOf('?') > 0 ) {
+	        	if (lang == 'en') { 
+	            	targetUrl = url + "&lang=en";
+	            } else if (lang == 'cn') { 
+	            	targetUrl = url + "&lang=cn";
+	            } else if (lang == 'zh') { 
+	            	targetUrl = url + "&lang=zh";            	
+	            } 
+	        } else { 
+	        	if (lang == 'en') { 
+	            	targetUrl = url + "?lang=en";
+	            } else if (lang == 'cn') { 
+	            	targetUrl = url + "?lang=cn";
+	            } else if (lang == 'zh') { 
+	            	targetUrl = url + "?lang=zh";            	
+	            }                        
+	        }
+	        
+	        if (targetUrl.match(pattern3))
+	        	window.location = targetUrl;
+	    }				    	    
+					
+	}
+}
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="header">
+    <div class="navBar noPrint">
+      <ul class="clearfix">
+        <li class="floatL"><a href="../en/index.html">HOME</a></li>
+        <li><a href="javascript:void(0);" id="PopupandLeaveopen"><img src="../images/icon-print.jpg" alt="" width="15" height="14" /></a></li>
+        <li><a href="../en/sitemap.html">SITEMAP</a></li>
+        <li><a href="../en/contact-us.html">CONTACT US</a></li>
+         
+	        <li><a href="javascript:setLocale('cn')">简体</a></li>
+	        <li><a href="javascript:setLocale('zh')">繁體</a></li>
+        
+        
+        
+      </ul>
+    </div>
+    <div class="banner">
+      <table>
+        <tr>
+          <td><img alt="" src="../images/header-banner01.jpg" width="387" height="70" /></td>
+          <td class="extend-bg"><img alt="" src="../images/header-banner02.jpg" width="179" height="70" /></td>
+          <td class="noPrint"><img alt="" src="../images/header-banner03.jpg" width="434" height="70" /></td>
+        </tr>
+        <tr>
+          <td><img alt="" src="../images/header-banner04.jpg" width="387" height="10" /></td>
+          <td class="extend-bg"><img alt="" src="../images/header-banner05.jpg" width="179" height="10" /></td>
+          <td><img alt="" src="../images/header-banner06.jpg" width="434" height="10" /></td>
+        </tr>
+        <tr>
+          <td class="noPrint"><img alt="" src="../images/header-banner07.jpg" width="387" height="40" /></td>
+          <td class="extend-bg noPrint"><img alt="" src="../images/header-banner08.jpg" width="179" height="40" /></td>
+          <td class="noPrint"><img alt="" src="../images/header-banner09.jpg" width="434" height="40" /></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="main-container">
+    <table>
+      <tr> 
+        
+   		
+        <script type="text/javascript">
+			if(leftmenuSetup == false){
+			    leftMenuInsert("menuItem01a");
+				leftmenuSetup = true
+			}
+		</script>
+		
+		
+       
+        <td class="main-content"><table>
+            <tr>
+              <td class="display-banner"><table>
+                  <tr>
+                    <td><img alt="" src="../images/banner-bg-latestFund.jpg" width="320" height="89" /></td>
+                    <td class="extend-bg"><img alt="" src="../images/banner-bg-repeat.jpg" width="1" height="89" /></td>
+                    <td><div class="banner-title"><img alt="" src="../images/banner-bg-r.jpg" width="280" height="89" />
+                        <h1>Latest Fund Information</h1>
+                      </div></td>
+                  </tr>
+                </table></td>
+            </tr>
+            <tr>
+              <td class="content"><table>
+                  
+                  
+                  <tr>
+                    <td class="toggle-record"><table class="record-list">
+					    <tr><td><a id="fundPrices"></a></td></tr>
+                        <tr>
+                          <td><table class="title">
+                              <tr>
+                                <td class="valignB"><img alt="" src="../images/title-arrow-off.gif" width="13" height="18"/></td>
+                                <td class="extend-bg"><h2>Latest Prices</h2></td>
+                                <td class="valignB btn-toggle"></td>
+                              </tr>
+                            </table></td>
+                        </tr>
+                        <tr>
+                          <td><table class="records headingAlignCenter alternative-bg">
+                              <thead>
+                                <tr>
+                                  <td class="alignL" width="30%" align="center">Fund Name</td>
+                                  <td  width="20%" align="center">ISIN</td>
+                                  <td class="noBreak" width="15%" align="center">As Of<br />
+                                    <p class="remarks">YYYY/MM/DD</p></td>
+                                  <td width="15%" align="center">Currency</td>
+                                  <td width="20%" align="center">Fund Price</td>
+                                </tr>
+                              </thead>
+                              <tbody>
+	                          
+                              
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-asian-ex-japan.html" style="color:#990000">BOCHK All Weather Asia (ex-Japan) Equity Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,7)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_7" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-asian-ex-japan.html">
+	                                          BOCHK All Weather Asia (ex-Japan) Equity Fund - A7, RMB-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000324894
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												9.06&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_7" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-asian-ex-japan.html">
+	                                          BOCHK All Weather Asia (ex-Japan) Equity Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000324837
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												9.91&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_7" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-asian-ex-japan.html">
+	                                          BOCHK All Weather Asia (ex-Japan) Equity Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000324845
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												9.98&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-aphi.html" style="color:#990000">BOCHK All Weather Asia Pacific High Income Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,9)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_9" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-aphi.html">
+	                                          BOCHK All Weather Asia Pacific High Income Fund - A4, AUD-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000388873
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">AUD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												4.67&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_9" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-aphi.html">
+	                                          BOCHK All Weather Asia Pacific High Income Fund - A8, RMB-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000388915
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												5.18&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_9" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-aphi.html">
+	                                          BOCHK All Weather Asia Pacific High Income Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000388840
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												5.66&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_9" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-aphi.html">
+	                                          BOCHK All Weather Asia Pacific High Income Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000388857
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												5.65&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-asian.html" style="color:#990000">BOCHK All Weather Asian Bond Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,6)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_6" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-asian.html">
+	                                          BOCHK All Weather Asian Bond Fund - A7, RMB-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000303054
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.08&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_6" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-asian.html">
+	                                          BOCHK All Weather Asian Bond Fund - C3, RMB-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000314101
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.78&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_6" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-asian.html">
+	                                          BOCHK All Weather Asian Bond Fund - C4
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0001033460
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.88&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_6" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-asian.html">
+	                                          BOCHK All Weather Asian Bond Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000302999
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.21&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_6" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-asian.html">
+	                                          BOCHK All Weather Asian Bond Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000303005
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.29&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-asian-high-yield.html" style="color:#990000">BOCHK All Weather Asian High Yield Bond Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,13)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_13" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-asian-high-yield.html">
+	                                          BOCHK All Weather Asian High Yield Bond Fund - A10, EUR-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000613312
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">EUR
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												5.48&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_13" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-asian-high-yield.html">
+	                                          BOCHK All Weather Asian High Yield Bond Fund - A4, AUD-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000613254
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">AUD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												5.37&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_13" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-asian-high-yield.html">
+	                                          BOCHK All Weather Asian High Yield Bond Fund - A7, GBP-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000613288
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">GBP
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												5.49&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_13" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-asian-high-yield.html">
+	                                          BOCHK All Weather Asian High Yield Bond Fund - A9, RMB-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000613304
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												5.76&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_13" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-asian-high-yield.html">
+	                                          BOCHK All Weather Asian High Yield Bond Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000613221
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												5.64&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_13" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-asian-high-yield.html">
+	                                          BOCHK All Weather Asian High Yield Bond Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000613239
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												5.71&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-belt-and-road.html" style="color:#990000">BOCHK All Weather Belt and Road Bond Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,10)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_10" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-belt-and-road.html">
+	                                          BOCHK All Weather Belt and Road Bond Fund - A8, RMB-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000417086
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.02&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_10" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-belt-and-road.html">
+	                                          BOCHK All Weather Belt and Road Bond Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000417011
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.45&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_10" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-belt-and-road.html">
+	                                          BOCHK All Weather Belt and Road Bond Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000417029
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.44&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-cny-equity.html" style="color:#990000">BOCHK All Weather CNY Equity Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,5)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_5" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-cny-equity.html">
+	                                          BOCHK All Weather CNY Equity Fund - A9, HKD-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000326873
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												8.59&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_5" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-cny-equity.html">
+	                                          BOCHK All Weather CNY Equity Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000210283
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												9.75&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_5" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-cny-equity.html">
+	                                          BOCHK All Weather CNY Equity Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000210291
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												9.07&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_5" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-cny-equity.html">
+	                                          BOCHK All Weather CNY Equity Fund - CLASS A3
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000210309
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												9.18&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-authorisedrmb.html" style="color:#990000">BOCHK All Weather China High Yield Bond Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,3)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_3" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-authorisedrmb.html">
+	                                          BOCHK All Weather China High Yield Bond Fund - A4, AUD-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000206646
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">AUD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												5.20&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_3" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-authorisedrmb.html">
+	                                          BOCHK All Weather China High Yield Bond Fund - A8, USD-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000277647
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												5.25&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_3" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-authorisedrmb.html">
+	                                          BOCHK All Weather China High Yield Bond Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000140340
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												5.47&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_3" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-authorisedrmb.html">
+	                                          BOCHK All Weather China High Yield Bond Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000140357
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												5.05&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_3" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-authorisedrmb.html">
+	                                          BOCHK All Weather China High Yield Bond Fund - CLASS A3
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000140365
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												5.12&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-china-income.html" style="color:#990000">BOCHK All Weather China Income Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,8)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_8" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-china-income.html">
+	                                          BOCHK All Weather China Income Fund - A8, RMB-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000345824
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												4.33&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_8" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-china-income.html">
+	                                          BOCHK All Weather China Income Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000345758
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												4.59&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_8" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-china-income.html">
+	                                          BOCHK All Weather China Income Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000345766
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												4.57&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-china-new-dynamic.html" style="color:#990000">BOCHK All Weather China New Dynamic Equity Fund </a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,15)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_15" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-china-new-dynamic.html">
+	                                          BOCHK All Weather China New Dynamic Equity Fund  - A8, RMB-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000875101
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.76&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_15" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-china-new-dynamic.html">
+	                                          BOCHK All Weather China New Dynamic Equity Fund  - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000875036
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												8.78&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_15" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-china-new-dynamic.html">
+	                                          BOCHK All Weather China New Dynamic Equity Fund  - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000875044
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												8.79&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-esg-multi-asset.html" style="color:#990000">BOCHK All Weather ESG Multi-Asset Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,14)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_14" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-esg-multi-asset.html">
+	                                          BOCHK All Weather ESG Multi-Asset Fund - A10, EUR-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000730900
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">EUR
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.65&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_14" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-esg-multi-asset.html">
+	                                          BOCHK All Weather ESG Multi-Asset Fund - A4, AUD-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000730843
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">AUD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.45&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_14" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-esg-multi-asset.html">
+	                                          BOCHK All Weather ESG Multi-Asset Fund - A7, GBP-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000730876
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">GBP
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.72&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_14" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-esg-multi-asset.html">
+	                                          BOCHK All Weather ESG Multi-Asset Fund - A9, RMB-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000730892
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.93&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_14" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-esg-multi-asset.html">
+	                                          BOCHK All Weather ESG Multi-Asset Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000730819
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												8.03&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_14" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-esg-multi-asset.html">
+	                                          BOCHK All Weather ESG Multi-Asset Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000730827
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												8.10&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-global-investment-grade.html" style="color:#990000">BOCHK All Weather Global Investment Grade Bond Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,19)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_19" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-global-investment-grade.html">
+	                                          BOCHK All Weather Global Investment Grade Bond Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0001165676
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												9.50&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_19" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-global-investment-grade.html">
+	                                          BOCHK All Weather Global Investment Grade Bond Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0001165684
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												9.53&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_19" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-global-investment-grade.html">
+	                                          BOCHK All Weather Global Investment Grade Bond Fund - CLASS A3
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0001165692
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												9.33&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_19" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-global-investment-grade.html">
+	                                          BOCHK All Weather Global Investment Grade Bond Fund - CLASS C1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0001165809
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												9.74&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_19" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-global-investment-grade.html">
+	                                          BOCHK All Weather Global Investment Grade Bond Fund - CLASS C2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0001165817
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												9.78&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_19" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-global-investment-grade.html">
+	                                          BOCHK All Weather Global Investment Grade Bond Fund - Class A4-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0001165700
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">AUD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												9.54&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_19" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-global-investment-grade.html">
+	                                          BOCHK All Weather Global Investment Grade Bond Fund - Class A7-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0001165734
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">GBP
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												9.51&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_19" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-global-investment-grade.html">
+	                                          BOCHK All Weather Global Investment Grade Bond Fund - Class A9-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0001165759
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												9.48&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather.html" style="color:#990000">BOCHK All Weather Global Opportunities Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,2)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_2" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather.html">
+	                                          BOCHK All Weather Global Opportunities Fund - A3, AUD-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000206885
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">AUD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												22.31&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_2" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather.html">
+	                                          BOCHK All Weather Global Opportunities Fund - A7, RMB-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000206927
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												11.22&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_2" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather.html">
+	                                          BOCHK All Weather Global Opportunities Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000122496
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												19.14&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_2" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather.html">
+	                                          BOCHK All Weather Global Opportunities Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000122504
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												19.35&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-greater-bay-area.html" style="color:#990000">BOCHK All Weather Greater Bay Area Strategy Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,12)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_12" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-greater-bay-area.html">
+	                                          BOCHK All Weather Greater Bay Area Strategy Fund - A11, RMB-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000484177
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												6.57&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_12" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-greater-bay-area.html">
+	                                          BOCHK All Weather Greater Bay Area Strategy Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000484078
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.02&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_12" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-greater-bay-area.html">
+	                                          BOCHK All Weather Greater Bay Area Strategy Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000484086
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.02&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_12" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-greater-bay-area.html">
+	                                          BOCHK All Weather Greater Bay Area Strategy Fund - CLASS A3
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000484094
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">MOP
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.02&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_12" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-greater-bay-area.html">
+	                                          BOCHK All Weather Greater Bay Area Strategy Fund - CLASS A4
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000484102
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												6.98&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-money-market.html" style="color:#990000">BOCHK All Weather HKD Money Market Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,16)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_16" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-money-market.html">
+	                                          BOCHK All Weather HKD Money Market Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000897014
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/09
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+												11.3285&nbsp;   
+	                                      
+										  
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_16" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-money-market.html">
+	                                          BOCHK All Weather HKD Money Market Fund - CLASS P1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0001330346
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/09
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+												11.3226&nbsp;   
+	                                      
+										  
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_16" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-money-market.html">
+	                                          BOCHK All Weather HKD Money Market Fund - CLASS T1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0001221990
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/09
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+												11.3377&nbsp;   
+	                                      
+										  
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-hkchn.html" style="color:#990000">BOCHK All Weather Hong Kong Equity Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,4)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_4" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-hkchn.html">
+	                                          BOCHK All Weather Hong Kong Equity Fund - A3, AUD-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000206778
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">AUD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												7.75&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_4" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-hkchn.html">
+	                                          BOCHK All Weather Hong Kong Equity Fund - A7, RMB-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000206810
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												8.20&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_4" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-hkchn.html">
+	                                          BOCHK All Weather Hong Kong Equity Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000153848
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												8.21&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_4" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-hkchn.html">
+	                                          BOCHK All Weather Hong Kong Equity Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000153855
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+										  
+												8.12&nbsp;  
+	                                      
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-rmb-money-market.html" style="color:#990000">BOCHK All Weather RMB Money Market Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,18)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_18" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-rmb-money-market.html">
+	                                          BOCHK All Weather RMB Money Market Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0001028239
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/09
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+												10.3297&nbsp;   
+	                                      
+										  
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-short-term.html" style="color:#990000">BOCHK All Weather Short Term Bond Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,11)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_11" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-short-term.html">
+	                                          BOCHK All Weather Short Term Bond Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000441698
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+												11.1474&nbsp;   
+	                                      
+										  
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_11" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-short-term.html">
+	                                          BOCHK All Weather Short Term Bond Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000441706
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+												11.1490&nbsp;   
+	                                      
+										  
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_11" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-short-term.html">
+	                                          BOCHK All Weather Short Term Bond Fund - Class A3
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000441714
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+												10.7889&nbsp;   
+	                                      
+										  
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_11" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-short-term.html">
+	                                          BOCHK All Weather Short Term Bond Fund - Class A4-H
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000441722
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/06
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+												11.2200&nbsp;   
+	                                      
+										  
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   
+	                                   	<tr><td colspan="5"><a href="/en/fund-detail-auth-all-weather-usd-money-market.html" style="color:#990000">BOCHK All Weather USD Money Market Fund</a><span style="cursor:pointer;color:#990000;" onclick="showFunds(this,17)" >  ﹀</span> </td></tr>
+	                                   	
+	                                   	                                  
+									  <tr class="fundId_17" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-usd-money-market.html">
+	                                          BOCHK All Weather USD Money Market Fund - CLASS A1
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000930427
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/09
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">USD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+												11.5909&nbsp;   
+	                                      
+										  
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_17" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-usd-money-market.html">
+	                                          BOCHK All Weather USD Money Market Fund - CLASS A2
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0000971058
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/09
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">RMB
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+												10.5739&nbsp;   
+	                                      
+										  
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+	                                   
+	                                   	                                  
+									  <tr class="fundId_17" style="display:none;">
+	                                      <td class="noBreak" width="30%" align="center">
+	                                          
+	                                          
+	                                          
+	                                          <a href="/en/fund-detail-auth-all-weather-usd-money-market.html">
+	                                          BOCHK All Weather USD Money Market Fund - CLASS A3
+	                                           </a>
+	                                          
+	                                          
+	                                      </td>
+	                                      <td class="noBreak" width="20%" align="center">
+	                                        HK0001189411
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">
+	                                      
+	                                      
+	                                      2026/11/09
+	                                      
+	                                      </td>
+	                                      <td class="noBreak" width="15%" align="center">HKD
+	                                      </td>
+	                                      <td class="noBreak" colspan="4" width="20%" align="center">
+										  <!--
+	                                      
+										  -->
+	                                      
+												10.4825&nbsp;   
+	                                      
+										  
+										  
+	                                      </td>
+	                                  </tr>
+									  
+                                  
+                              
+                              
+                              </tbody>
+                            </table></td>
+                        </tr>
+                        <tr>
+                          <td class="table-note"> Source: BOCHK Asset Management Limited.<br />
+                            Notes:
+                            <ul class="subNum">
+                              <li>                              
+                               				   						   		
+							    Fund prices are available on this Site and/or published regularly in South China Morning Post and Hong Kong Economic Times.
+							   
+							   
+                              </li>                                                            
+                              <li>All prices shown are in the class currency of the respective funds/sub-funds.</li>
+                              <li>If investment returns are not denominated in USD or HKD, USD or HKD based investors are exposed to exchange rate fluctuations.</li>                              
+                              <li>Please refer to the "Fund Performance" section of this webpage for viewing the "Minimum Performance Information". </li>
+                              <li>If you wish to obtain more information about the fund in which you have invested, please contact us.</li>
+                            </ul></td>
+                        </tr>
+                      </table></td>
+                  </tr>
+                  
+                  <tr>
+                    <td><table class="record-list table-with-tab">
+					    <tr><td><a id="fundPerformance"></a></td></tr>
+                        <tr>
+                          <td><table class="title">
+                              <tr>
+                                <td class="valignB"><img alt="" src="../images/title-arrow-off.gif" width="13" height="18"/></td>
+                                <td class="extend-bg"><h2>Fund Performance</h2></td>
+                              </tr>
+                            </table></td>
+                        </tr>
+                        <tr>
+                          <td><table class="tab">
+                              <tr>
+							  <td><menu class="clearfix">
+                                  <li class="selected"><a href="javascript:void(0);" style="cursor:default;" id="calendar-year-performance">Calendar Year Performance (%)</a></li>
+                                </menu></td>
+                              </tr>
+                            </table></td>
+                        </tr>
+                        <tr>
+                          <td><table class="records headingAlignCenter alternative-bg">
+                             	<script type="text/javascript">
+									           	 getFundlist();
+					                	</script>
+                            </table></td>
+                        </tr>
+                        <tr>
+                          <td class="table-note"> Source: BOCHK Asset Management Limited.<br />
+                            Notes:
+                           		 <script type="text/javascript">
+									 getLastFundDate();
+					             </script>
+                            	 <p class="subNot">Past performance information is not indicative of future performance. Investors may not get back the full amount invested. The computation basis of the performance is based on the calendar year end, NAV to NAV, with dividend reinvested. These figures show by how much the fund increased or decreased in value during the calendar year being shown. Performance data has been calculated in fund currency, including ongoing charges and excluding subscription fee and redemption fee you might have to pay. Where no past performance is shown there was insufficient data available in that year to provide performance.Please refer to the “Launch Date” of the fund’s launch date.</p>
+								 <p class="subNot"><sup>^</sup>The BOCHK All Weather RMB High Yield Bond Fund has been renamed as BOCHK All Weather China High Yield Bond Fund on 4 May 2015.</p>
+								 <p class="subNot"><sup>^^</sup>The BOCHK All Weather HK & China Equity Fund has been renamed as BOCHK All Weather Hong Kong Equity Fund on 1 September 2017.</p>
+                            </td>
+                        </tr>
+                      </table></td>
+                  </tr>
+                  <tr>
+                    <td><table class="record-list">
+					    <tr><td><a id="fundNews"></a></td></tr>
+                        <tr>
+                          <td><table class="title">
+                              <tr>
+                                <td class="valignB"><img alt="" src="../images/title-arrow-off.gif" /></td>
+                                <td class="extend-bg"><h2>Announcement/ Circulars/ Notices/ News</h2></td>
+                              </tr>
+                            </table></td>
+                        </tr>
+                        <tr>
+                          <td><table class="records">
+                          	
+                          	<script type="text/javascript">
+									           	 getText();
+					                	</script>
+                            </table></td>
+                        </tr>
+                      </table></td>
+                  </tr>
+                </table></td>                
+            </tr>
+            
+            <tr>
+              <td class="back-top"><a href="#"><img alt="" src="../images/en/btn-backToTop.jpg" width="80" height="25" id="Image1" onmouseover="MM_swapImage('Image1','','../images/en/btn-backToTop-on.jpg',1)" onmouseout="MM_swapImgRestore()" /></a></td>
+            </tr>
+            <tr>
+              <td>
+               <b><p class="darkRemarks">By accepting the <span class="redBold"><a href="../en/terms-condition.html">Terms and Conditions</a></span> as set out on https://www.bochkam.com</b>, you shall be deemed as users of this Site and acknowledge that you are responsible for ensuring that the legislation applicable to you in your jurisdiction permits you to consult this Site and you represent and warrant that you have the necessary means and skills to access this Site and use it in the intended manner only. The <span class="redBold"><a href="../en/terms-condition.html">Terms and Conditions</a></span> are subject to change without prior notice; and <strong>you should conduct your own verification of the information contained herein. Investment involves risk. Past performance is not indicative of future performance</strong>. Please refer to the respective fund documents for further information, including <strong>but not limited to the risk factors before investing</strong>. Printed copies of the fund documents or other information of the funds/sub-funds are available from the distributors of the respective funds/sub-funds  and BOCHK Asset Management Limited. <strong>The above information does not constitute any offer or recommendation to implement or liquidate an investment or to carry out any other transaction.</strong> Investors should not solely rely on this Site to make any investment decision or any other decision. Any investment decision should be based on appropriate professional advice specific to the investors needs. The advertisement contained herein has been issued by BOCHK Asset Management Limited and has not been reviewed by SFC.</p><p class="darkRemarks">This webpage has not been reviewed by SFC.</p>
+              </td>
+            </tr>
+          </table></td>
+          <td class="right-promotionBox noPrint" valign="top"><table valign="top" border="0" height="204">
+          	<tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather-rmb-money-market.html"><img alt="" src="../images/en/banner17.jpg" width="170" height="102" /></a></td>
+			</tr>
+			<tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather-usd-money-market.html"><img alt="" src="../images/en/banner16.jpg" width="170" height="102" /></a></td>
+			</tr>
+			<tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather-money-market.html"><img alt="" src="../images/en/banner15.jpg" width="170" height="102" /></a></td>
+			</tr>		    
+			<tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather-china-new-dynamic.html"><img alt="" src="../images/en/banner14.jpg" width="170" height="102" /></a></td>
+			</tr>
+		    <tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-esg-multi-asset.html"><img alt="" src="../images/en/banner13.jpg" width="170" height="102" /></a></td>		  
+		    </tr>			
+		    <tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather-asian-high-yield.html"><img alt="" src="../images/en/banner12.jpg" width="170" height="102" /></a></td>		  
+		    </tr>
+			<tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather-greater-bay-area.html"><img alt="" src="../images/en/banner11.jpg" width="170" height="102" /></a></td>
+			</tr>
+			<tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather-belt-and-road.html"><img alt="" src="../images/en/banner9.jpg" width="170" height="102" /></a></td>			
+			</tr>
+			<tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather-short-term.html"><img alt="" src="../images/en/banner10.jpg" width="170" height="102" /></a></td>
+			</tr>
+	        <tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather-aphi.html"><img alt="" src="../images/en/banner8.jpg" width="170" height="102" /></a></td>
+			</tr>
+			<tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather-china-income.html"><img alt="" src="../images/en/banner7.jpg" width="170" height="102" /></a></td>
+			</tr>
+			<tr height="102"><td height="102"><a href="../en/fund-detail-authorisedrmb.html"><img alt="" src="../images/en/banner3.jpg" width="170" height="102" /></a></td>
+			</tr>
+			<tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather-asian-ex-japan.html"><img alt="" src="../images/en/banner6.jpg" width="170" height="102" /></a></td>
+			</tr>	   
+		    <tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather-asian.html"><img alt="" src="../images/en/eBanner_new.jpg" width="170" height="102" /></a></td>
+			</tr>	
+			<tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather-hkchn.html"><img alt="" src="../images/en/banner4.jpg" width="170" height="102" /></a></td>
+			</tr>			
+			<tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather-cny-equity.html"><img alt="" src="../images/en/banner5.jpg" width="170" height="102" /></a></td>
+			</tr>
+			<tr height="102"><td height="102"><a href="../en/fund-detail-auth-all-weather.html"><img alt="" src="../images/en/banner2.jpg" width="170" height="102" /></a></td>
+			</tr>
+			
+		  </table>
+		</td>
+      </tr>
+    </table>
+  </div>
+  <script type="text/javascript" src="../en/common/footer.js"></script> 
+</div>
+
+
+    <script type="text/javascript" src="../en/common/tnc.js"></script>
+
+
+
+
+
+</body>
+</html>
+

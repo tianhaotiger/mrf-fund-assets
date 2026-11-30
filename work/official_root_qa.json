@@ -1,0 +1,269 @@
+{
+  "review_date": "2026-11-09",
+  "assets_reference_date": "2026-06-30",
+  "review_scope": "Read-only independent source, arithmetic, currency and original-code QA.",
+  "root_classes_reviewed": 68,
+  "root_funds_reviewed": 7,
+  "additional_fidelity_classes_reviewed": 3,
+  "summary": {
+    "direct_verified_root_classes": 20,
+    "approximate_verified_root_positive_classes": 24,
+    "verified_zero_root_classes": 1,
+    "june_assets_missing_pictet_classes": 19,
+    "ubs_candidate_assets_withheld_classes": 4,
+    "additional_fidelity_approximate_classes": 3
+  },
+  "fund_checks": [
+    {
+      "group_id": 30,
+      "fund_name": "易方达（香港）精选债券基金",
+      "classes_reviewed": 12,
+      "reference_date": "2026-06-30",
+      "asset_currency": "USD",
+      "candidate_class_assets_sum": 2340377930.0,
+      "reported_fund_assets": 2340377930.0,
+      "class_sum_minus_fund": 0.0,
+      "relative_difference_pct": 0.0,
+      "status": "pass_direct_assets",
+      "method": "Direct class net assets in the changes-in-net-assets statement.",
+      "source_pdf_pages": [
+        7,
+        8
+      ],
+      "source": "work/official_sources/root/efund16_semiannual.pdf",
+      "reconciliation": "Class sums exactly match reported fund net assets.",
+      "unit_nav_currency_rule": "unit_nav is in share_currency, while direct class assets use the financial-report currency.",
+      "metadata_fix": "All classes have positive June-30 units. issued_date should be June-30, rather than the November current-NAV observation date."
+    },
+    {
+      "group_id": 48,
+      "fund_name": "易方达（香港）中国股票股息基金",
+      "classes_reviewed": 8,
+      "reference_date": "2026-06-30",
+      "asset_currency": "HKD",
+      "candidate_class_assets_sum": 418991223.0,
+      "reported_fund_assets": 418991223.0,
+      "class_sum_minus_fund": 0.0,
+      "relative_difference_pct": 0.0,
+      "status": "pass_direct_assets",
+      "method": "Direct class net assets in the changes-in-net-assets statement.",
+      "source_pdf_pages": [
+        6,
+        7
+      ],
+      "source": "work/official_sources/root/efund11_semiannual.pdf",
+      "reconciliation": "Class sums exactly match reported fund net assets.",
+      "unit_nav_currency_rule": "unit_nav is in share_currency, while direct class assets use the financial-report currency.",
+      "metadata_fix": "All classes have positive June-30 units. issued_date should be June-30, rather than the November current-NAV observation date."
+    },
+    {
+      "group_id": 2,
+      "fund_name": "恒生中国企业指数基金",
+      "classes_reviewed": 7,
+      "reference_date": "2026-06-30",
+      "asset_currency": "HKD",
+      "candidate_class_assets_sum": 343360987.011,
+      "reported_fund_assets": 343307025.0,
+      "class_sum_minus_fund": 53962.0109999905,
+      "relative_difference_pct": 0.015718295015952705,
+      "half_last_displayed_decimal_nav_rounding_bound": 65108.26275,
+      "unit_nav_currency_rule": "unit_nav is in asset_currency, even when share_currency is different.",
+      "status": "pass_approximate_assets",
+      "method": "Same-day reported units times same-day reported financial-currency NAV.",
+      "source": "work/official_sources/root/hangseng_interim.pdf",
+      "source_pdf_pages": [
+        206
+      ],
+      "total_source_pdf_pages": [
+        199
+      ],
+      "finding": "Residual falls within the bound from displayed NAV precision. All seven positive outstanding classes are represented.",
+      "basis_note": "PDF206 contains a general warning that published-price principles may differ from HKFRS financial-reporting assets. Retain approximate-value label and disclose this basis limitation. Do not scale class products to force fund-level reconciliation."
+    },
+    {
+      "group_id": 11,
+      "fund_name": "恒生指数基金",
+      "classes_reviewed": 7,
+      "reference_date": "2026-06-30",
+      "asset_currency": "HKD",
+      "candidate_class_assets_sum": 3286080823.3589,
+      "reported_fund_assets": 3286129881.0,
+      "class_sum_minus_fund": -49057.641099962,
+      "relative_difference_pct": -0.001492869815755222,
+      "half_last_displayed_decimal_nav_rounding_bound": 601931.14855,
+      "unit_nav_currency_rule": "unit_nav is in asset_currency, even when share_currency is different.",
+      "status": "pass_approximate_assets",
+      "method": "Same-day reported units times same-day reported financial-currency NAV.",
+      "source": "work/official_sources/root/hangseng_interim.pdf",
+      "source_pdf_pages": [
+        209
+      ],
+      "total_source_pdf_pages": [
+        203
+      ],
+      "finding": "Residual falls within the bound from displayed NAV precision. All seven positive outstanding classes are represented.",
+      "basis_note": "PDF206 contains a general warning that published-price principles may differ from HKFRS financial-reporting assets. Retain approximate-value label and disclose this basis limitation. Do not scale class products to force fund-level reconciliation."
+    },
+    {
+      "group_id": 19,
+      "fund_name": "海通亚洲总收益债券基金",
+      "classes_reviewed": 11,
+      "reference_date": "2026-06-30",
+      "asset_currency": "USD",
+      "candidate_class_assets_sum": 610580477.7991999,
+      "reported_fund_assets": 610597667.0,
+      "class_sum_minus_fund": -17189.2008000205,
+      "relative_difference_pct": -0.0028151435436160124,
+      "half_last_displayed_decimal_nav_rounding_bound": 28850.8877,
+      "unit_nav_currency_rule": "unit_nav is in asset_currency, even when share_currency is different.",
+      "status": "pass_approximate_assets",
+      "method": "Same-day units times financial-table NAV. Both tables use USD for all classes.",
+      "source": "work/official_sources/root/haitong_semiannual.pdf",
+      "source_pdf_pages": [
+        5,
+        6,
+        9
+      ],
+      "finding": "Ten positive classes are complete. Residual is within displayed-NAV rounding bounds. H USD has zero beginning and ending units in PDF9, so zero class assets are supported and unit NAV remains null.",
+      "mother_assets_basis": "USD610597667 is explicitly the prospectus-basis net assets."
+    },
+    {
+      "group_id": 24,
+      "fund_name": "百达策略收益基金",
+      "classes_reviewed": 19,
+      "status": "pass_with_date_gap",
+      "assets_selected_policy": "All 19 June-30 asset values remain null.",
+      "issued_evidence_date": "2026-03-31",
+      "issued_evidence_pdf_pages": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "issued_evidence_printed_pages": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "source": "work/official_sources/root/pictet_semiannual_mirror.pdf",
+      "finding": "All 19 classes have positive March-31 units. This proves March issuance only, with June-30 existence and assets unverified. No March asset value may fill June.",
+      "page_fix": "issued_source_page14-17 should read PDF15-18, or printed13-16. Z HKD/USD appear on PDF18."
+    },
+    {
+      "group_id": 36,
+      "fund_name": "瑞银（香港）中国机会股票基金（美元）",
+      "classes_reviewed": 4,
+      "reference_date": "2026-06-30",
+      "asset_currency": "USD",
+      "candidate_class_assets_sum": 44998267.23027,
+      "reported_fund_assets": 45035732.0,
+      "class_sum_minus_fund": -37464.769729999,
+      "relative_difference_pct": -0.08318898809060991,
+      "half_last_displayed_decimal_nav_rounding_bound": 1533.429787,
+      "unit_nav_currency_rule": "unit_nav is in asset_currency, even when share_currency is different.",
+      "status": "hold_unverified_estimates",
+      "selected_assets_policy": "All four selected asset amounts must be null. Preserve original units, NAV and candidate products in the audit data.",
+      "source": "work/official_sources/jpm_hsbc/ubs_china_630.pdf",
+      "source_url": "https://cdn-thweb.tianhongjijin.com.cn/fundnotice/瑞银（香港）中国机会股票基金（美元）2026年半年度报告.pdf",
+      "source_pdf_pages": [
+        7,
+        8,
+        9,
+        11
+      ],
+      "source_printed_pages": [
+        6,
+        7,
+        8,
+        10
+      ],
+      "finding": "Official PDF confirms all extracted values. The USD37464.77 gap exceeds the USD1533.43 rounding bound by 24.4x. No report note explains a different accounting/valuation basis. Do not attribute this gap solely to display precision or allocate the residual.",
+      "source_origin_fix": "Use Tianhong official original PDF. Sina text is only the discovery path."
+    },
+    {
+      "group_id": 47,
+      "fund_name": "太平大中华新动力股票基金",
+      "classes_reviewed": 1,
+      "reference_date": "2026-06-30",
+      "asset_currency": "HKD",
+      "candidate_class_assets_sum": 423758508.0,
+      "reported_fund_assets": 423758508.0,
+      "class_sum_minus_fund": 0.0,
+      "relative_difference_pct": 0.0,
+      "half_last_displayed_decimal_nav_rounding_bound": 23369.375,
+      "unit_nav_currency_rule": "unit_nav is in asset_currency, even when share_currency is different."
+    }
+  ],
+  "additional_fidelity_check": {
+    "group_id": 45,
+    "classes_reviewed": 3,
+    "fund_name": "Fidelity Global Investment Fund - Hong Kong Bond Fund",
+    "reference_date": "2026-06-30",
+    "asset_currency": "HKD",
+    "candidate_class_assets_sum": 1914884393.15505,
+    "reported_fund_assets": 1915806000.0,
+    "reported_fund_minus_class_sum": 921606.84495,
+    "relative_gap_pct": 0.048105436821369175,
+    "half_cent_nav_rounding_bound": 610639.52935,
+    "one_cent_nav_truncation_bound": 1221279.0587,
+    "status": "pass_with_explicit_truncation_assumption",
+    "assets_source": "work/official_sources/other/fid_interim.pdf",
+    "assets_source_pdf_page": 271,
+    "assets_source_printed_page": 270,
+    "precision_policy_source": "work/official_sources/other/fid_hkbond_prospectus_qa.pdf",
+    "precision_policy_source_url": "https://www.fidelity.com.cn/media/Fund_Report/MRF/fgif-hk-bond-zhao-mu-shuo-ming-shu-mrf.pdf",
+    "precision_policy_pdf_pages": [
+      123,
+      124
+    ],
+    "precision_policy_printed_pages": [
+      59,
+      60
+    ],
+    "finding": "NAV-times-units products are below the fund by HKD921606.84495. This exceeds half-cent rounding but is within one-cent downward truncation. The official prospectus explicitly sets subscription/redemption prices equal to class NAV truncated to two decimals, except money-market funds. The report shows two-decimal NAVs. The reporting table does not separately state its own truncation policy.",
+    "selection_recommendation": "The three products can remain approximate June-30 class assets with the contractual truncation assumption stated. Keep them distinct from directly disclosed exact class assets. Never force reconciliation by allocating residual.",
+    "not_applicable_original_rows": [
+      {
+        "code": "968209.OF",
+        "launch_date": "2026-08-10",
+        "june_assets": null
+      },
+      {
+        "code": "968212.OF",
+        "launch_date": "2026-08-10",
+        "june_assets": null
+      }
+    ]
+  },
+  "original_code_mappings_checked": {
+    "968119.OF": "E Fund Bond M USD",
+    "968117.OF": "E Fund Bond M RMB",
+    "968118.OF": "E Fund Bond M RMB Hedged",
+    "968008.OF": "Hang Seng China Enterprises A HKD Accumulation",
+    "968007.OF": "Hang Seng China Enterprises M RMB Hedged Accumulation",
+    "968029.OF": "Hang Seng Index M RMB Hedged Accumulation",
+    "968056.OF": "Haitong H RMB Distribution",
+    "968112.OF": "Haitong H RMB Hedged Distribution",
+    "968113.OF": "Haitong H USD Distribution, zero units",
+    "968151.OF": "UBS M RMB acc",
+    "968168.OF": "Pictet M RMB",
+    "968076.OF": "Pictet M USD",
+    "968175.OF": "Pictet M dm RMB",
+    "968075.OF": "Pictet HM RMB",
+    "968176.OF": "Pictet HM dm RMB"
+  },
+  "taiping_correction": {
+    "group_id": 47,
+    "status": "prior_conflict_retracted_after_visual_review",
+    "visual_source": "work/official_sources/taiping/taiping_p5_qa.png",
+    "assets_20260630_hkd": 423758508,
+    "assets_20251231_hkd": 452583054,
+    "june_total_assets_hkd": 425115434,
+    "june_liabilities_hkd": 1356926,
+    "june_class_b_units": 4673875,
+    "june_class_b_nav_hkd": 90.67,
+    "finding": "Image confirms left column is June30 and right is December31. Earlier unsorted-text extraction reversed their association. Only B units are shown, so June fund net assets are also B-class net assets. Prior conflict should not be retained."
+  },
+  "source_mutations": "None. Corrections are communicated to the parent for integration."
+}
