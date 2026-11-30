@@ -1,0 +1,23 @@
+The Sub-Fund held options as shown below:    The Sub-Fund held the outstanding forward foreign exchange contracts as shown below:    AS AT 31 DECEMBER 2023    GROWTH FUND (UNAUDITED)    DETAILS IN RESPECT OF FINANCIAL DERIVATIVE INSTRUMENTS - AMUNDI HK -    AMUNDI HK PORTFOLIOS
+15/03/2024 4450    PUT S&P 500 INDEX    15/03/2024 4050    PUT S&P 500 INDEX    As at 31 December 2023    CNH173,653ŚŘ    CNH3,100,000    Financial liabilities:    USD3,898,625    USD3,019,420    USD1,710,421    USD93,237    USD72,167    USD40,905    USD6,905    USD745    USD824    USD807    USD136    USD135    USD19    USD20    USD136    USD165    USD18    CNH71,982    Financial assets:    As at 31 December 2023    deliver    Contract to
+CNH291,220    EUR761    GBP15    AUD27    In exchange for
+USD24,340    USD425,636    CNH27,965,605    CNH21,658,894    CNH12,269,187    CNH663,788    CNH513,784    CNH49,528    AUD1,132    GBP642    CNH970    CNH970    EUR18    CNH970    CNH1,176    USD10,148
+S&P 500    S&P 500    assets    Underlying
+31 January 2024    19 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    31 January 2024    Settlement date
+- 265-
+Long    Short    held    Position
+value    Notional
+(13,278) Goldman Sachs
+41,178 Goldman Sachs
+US$
+HSBC    BNP Paribas    HSBC    HSBC    HSBC    HSBC    HSBC    HSBC    HSBC    HSBC    HSBC    HSBC    HSBC    HSBC    HSBC    HSBC    HSBC    HSBC    HSBC    HSBC    Counterparty
+Counterparty Fair value
+Fair value
+(12,210)    (10,256)
+25,260    (10,355)
+97,302    37,470    36,986
+72,042    82,397    28,645    16,227
+US$
+(99)    US$
+178    138
+78    66    29    18
