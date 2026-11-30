@@ -1,0 +1,198 @@
+[
+  {
+    "name": "Class A1 USD",
+    "units": 4260934,
+    "currency": "USD",
+    "nav": 150.47,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class A Acc HKD Hedged",
+    "units": 664545,
+    "currency": "HKD",
+    "nav": 12.68,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class A Acc RMB hedged",
+    "units": 956829,
+    "currency": "RMB",
+    "nav": 19.95,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class A Acc RMB Unhedged",
+    "units": 164830,
+    "currency": "RMB",
+    "nav": 24.91,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class A2 MDis USD",
+    "units": 24999387,
+    "currency": "USD",
+    "nav": 12.66,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class A2 MDis HKD",
+    "units": 163103691,
+    "currency": "HKD",
+    "nav": 11.68,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class A2 MDis AUD Hedged",
+    "units": 12996454,
+    "currency": "AUD",
+    "nav": 9.91,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class A2 MDis CAD Hedged",
+    "units": 2916097,
+    "currency": "CAD",
+    "nav": 10.45,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class A2 MDis GBP Hedged",
+    "units": 1798749,
+    "currency": "GBP",
+    "nav": 9.89,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class A2 MDis NZD Hedged",
+    "units": 4297761,
+    "currency": "NZD",
+    "nav": 9.96,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class A2 MDis RMB Hedged",
+    "units": 25494637,
+    "currency": "RMB",
+    "nav": 10.59,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class A2 MDis RMB Unhedged",
+    "units": 4048802,
+    "currency": "RMB",
+    "nav": 11.88,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class A2 MDis SGD Hedged",
+    "units": 1563199,
+    "currency": "SGD",
+    "nav": 11.53,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class B MDis USD",
+    "units": 6681769,
+    "currency": "USD",
+    "nav": 13.6,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class B MDis HKD",
+    "units": 30999493,
+    "currency": "HKD",
+    "nav": 13.7,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class B MDis AUD Hedged",
+    "units": 748588,
+    "currency": "AUD",
+    "nav": 13.38,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class B MDis CAD Hedged",
+    "units": 408655,
+    "currency": "CAD",
+    "nav": 13.33,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class B MDis GBP Hedged",
+    "units": 209337,
+    "currency": "GBP",
+    "nav": 13.37,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class B MDis NZD",
+    "units": 385537,
+    "currency": "NZD",
+    "nav": 13.02,
+    "pdf_page": 10
+  },
+  {
+    "name": "Class B MDis RMB Hedged",
+    "units": 3545224,
+    "currency": "RMB",
+    "nav": 13.38,
+    "pdf_page": 11
+  },
+  {
+    "name": "Class I Acc USD Unhedged",
+    "units": 3200000,
+    "currency": "USD",
+    "nav": 10.32,
+    "pdf_page": 11
+  },
+  {
+    "name": "– Class P MDis RMB",
+    "units": 25214815,
+    "currency": "RMB",
+    "nav": 12.9491,
+    "pdf_page": 11
+  },
+  {
+    "name": "Class P MDis RMB Hedged",
+    "units": 14896840,
+    "currency": "RMB",
+    "nav": 12.8662,
+    "pdf_page": 11
+  },
+  {
+    "name": "Class P Acc RMB",
+    "units": 23717140,
+    "currency": "RMB",
+    "nav": 17.5645,
+    "pdf_page": 11
+  },
+  {
+    "name": "Class P Acc RMB Hedged",
+    "units": 23541776,
+    "currency": "RMB",
+    "nav": 17.0552,
+    "pdf_page": 11
+  },
+  {
+    "name": "Class P Acc USD",
+    "units": 1427084,
+    "currency": "USD",
+    "nav": 13.5165,
+    "pdf_page": 11
+  },
+  {
+    "name": "Class X Acc USD Unhedged",
+    "units": 0,
+    "currency": null,
+    "nav": null,
+    "pdf_page": 11
+  },
+  {
+    "name": "Class Z",
+    "units": 441733,
+    "currency": "USD",
+    "nav": 24.73,
+    "pdf_page": 11
+  }
+]

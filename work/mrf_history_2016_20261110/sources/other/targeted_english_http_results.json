@@ -1,0 +1,37 @@
+[
+  {
+    "key": "csop_en_home",
+    "url": "https://www.csopasset.com/en/home",
+    "status": 403,
+    "bytes": 196,
+    "is_pdf": false
+  },
+  {
+    "key": "csop_en_product",
+    "url": "https://www.csopasset.com/en/products/selected-usd-bond",
+    "status": 403,
+    "bytes": 196,
+    "is_pdf": false
+  },
+  {
+    "key": "fidelity_en_report",
+    "url": "https://www.fidelityinternational.com/legal/documents/FGIF/HK-en/ar.fgif.HK-en.HK.pdf",
+    "status": 403,
+    "bytes": 468,
+    "is_pdf": false
+  },
+  {
+    "key": "fidelity_hk_reports",
+    "url": "https://www.fidelity.com.hk/en/our-funds/other-funds/fidelity-global-investment-fund",
+    "status": 403,
+    "bytes": 463,
+    "is_pdf": false
+  },
+  {
+    "key": "fidelity_en_report2",
+    "url": "https://www.fidelity.com.hk/static/hongkong/media/pdf/reports/fgif-ar-en.pdf",
+    "status": 403,
+    "bytes": 455,
+    "is_pdf": false
+  }
+]

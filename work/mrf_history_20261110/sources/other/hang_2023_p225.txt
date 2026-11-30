@@ -1,0 +1,69 @@
+Statement of Assets and Liabilities (continued)
+as at 31 December 2023
+
+
+
+
+
+                                                    Hang Seng Global         Hang Seng Global         Hang Seng Global     Hang Seng Global Financial
+                                                               Balanced Fund             Bond Fund              Conservative Fund           Sector Bond Fund
+
+                                                            31-12-2023    31-12-2022    31-12-2023    31-12-2022    31-12-2023    31-12-2022    31-12-2023    31-12-2022
+                                               Notes         (USD)        (USD)        (USD)        (USD)        (USD)        (USD)        (USD)        (USD)
+
+
+ Assets
+ Financial assets at fair value through
+     profit or loss                                         5,6,17     19,589,303     16,798,192     3,694,982     3,722,690     3,973,926     3,907,942     7,954,797    10,280,225
+ Distributions receivable                                             –         4,682         3,479          9,281            –          1,349            –            –
+ Amounts receivable on subscription of units                           11,410          85           1,103             13            –            –            –            –
+ Amounts receivable on sale of investments           10(b)        597,279            –            –       104,860       549,651            –            –            –
+ Other accounts receivable                                            1,733          1,786            8            –            –            6       132,768       143,420
+ Cash and cash equivalents                             10(d)          53,515       888,321        56,125            –         6,968        127,157         31,971       123,865
+
+ Total assets                                               20,253,240    17,693,066     3,755,697     3,836,844     4,530,545     4,036,454      8,119,536     10,547,510
+
+ Liabilities
+ Financial liabilities at fair value through
+     profit or loss                                         5,6,17                   1            –            –            –                 1            –            –            9
+ Bank overdrafts                                         10(c),13             –            –            –         5,469            –            –            –            –
+ Amounts payable on purchase of investments        10(b)        458,130            –            –            –       528,110            –            –            –
+ Amounts payable on redemption of units                          67,515         276          8,516             13         655       47,642            –            –
+ Distributions payable to unitholders                   12               13            –           75          48             10            –       32,598        42,631
+ Accrued expenses and other payables              10(a)&(h)       29,536         22,141         8,088         8,350         8,288         7,253        81,949       87,032
+
+ Total liabilities (excluding net assets
+    attributable to unitholders)                                 555,195        22,417        16,679        13,880      537,064       54,895       114,547       129,672
+
+ Net assets attributable to unitholders               12       19,698,045    17,670,649     3,739,018     3,822,964     3,993,481     3,981,559     8,004,989     10,417,838
+
+ Representing:
+ Financial liability-Net assets attributable
+   to unitholders                                             19,698,045    17,670,649     3,739,018     3,822,964     3,993,481            –     8,004,989     10,417,838
+
+ Total equity                                                      –            –            –            –            –     3,981,559            –            –
+
+ Total number of units in issue                            11
+ Class A Unit                                                 572,674      586,378            –            –       148,481        161,187            –            –
+ Class A USD Unit                                                  –            –            –            –            –            –       874,218      1,165,354
+ Income unit – Class A Unit                                          –            –         5,389         5,406            –            –            –            –
+ Income unit – Class A HKD Unit                                      1,970            –            –            –         498            –            –            –
+ Income unit – Class A USD Unit                                  64            –            –            –          64            –            –            –
+ Income unit – Class A RMB (Hedged) Unit                        449            –            –            –         449            –       28,837        39,199
+ Class D HKD Unit                                             10,983,667    12,244,359            –            –            –            –            –            –
+ Accumulation unit – Class A Unit                                    –            –       210,160       227,951            –            –            –            –
+ Accumulation unit – Class D HKD Unit                                –            –     2,690,966     2,785,895            –            –            –            –
+ Net asset value per unit                                                                                                                          –            –
+ Class A Unit                                                         31.43         27.33            –            –         26.88         24.70            –            –
+ Class A USD Unit                                                  –            –            –            –            –            –           9.12          8.90
+ Income unit – Class A Unit                                          –            –          10.49          10.06            –            –            –            –
+ Income unit – Class A HKD Unit                                         1.33            –            –            –           1.32            –            –            –
+ Income unit – Class A USD Unit                                      10.37            –            –            –           10.31            –            –            –
+ Income unit – Class A RMB (Hedged) Unit                              1.46            –            –            –           1.45            –             1.17             1.17
+ Class D HKD Unit                                                 0.1546        0.1344            –            –            –            –            –            –
+ Accumulation unit – Class A Unit                                    –            –           16.01           15.17            –            –            –            –
+ Accumulation unit – Class D HKD Unit                                –            –         0.1180          0.1118            –            –            –            –
+
+The notes on page 255 to page 340 form part of the financial statements.
+
+224    Hang Seng Investment
