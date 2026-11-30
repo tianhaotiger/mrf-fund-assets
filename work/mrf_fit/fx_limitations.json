@@ -1,0 +1,36 @@
+{
+  "official_non_cnh_complete": true,
+  "month_range": [
+    "2024-01",
+    "2026-09"
+  ],
+  "observed_date": "2026-11-09",
+  "cnH_available": false,
+  "cnH_missing_months": 33,
+  "cnH_rate_action": "原始fx_monthly保留null，未设1:1或插值。",
+  "attempts": [
+    {
+      "source": "HKMA official API",
+      "result": "请求超时，官方文档仅CNY不区分CNH。"
+    },
+    {
+      "source": "TMA official USD/CNY(HK) fixing",
+      "url": "https://benchmark.tma.org.hk/benchmark/history/usd-cny-spot-rate",
+      "result": "公开SSR仅最近5个工作日，未取得33月历史。"
+    },
+    {
+      "source": "Yahoo Finance",
+      "tickers": [
+        "CNH=X",
+        "USDCNH=X",
+        "CNHCNY=X"
+      ],
+      "result": "返回当前报价，无历史timestamp。"
+    },
+    {
+      "source": "Stooq USDCNH",
+      "url": "https://stooq.com/q/d/?s=usdcnh",
+      "result": "正常浏览器加载完成，触发下载的文件为空，未取得可用历史。"
+    }
+  ]
+}

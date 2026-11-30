@@ -1,0 +1,64 @@
+Statement of Assets and Liabilities (continued)
+as at 31 December 2023
+
+
+
+
+
+                                                   Hang Seng Consumer     Hang Seng Continental     Hang Seng Corporate      Hang Seng Financial
+                                                                Sector FlexiPower Fund      European Index Fund       Sustainability Index Fund     Sector FlexiPower Fund
+
+                                                            31-12-2023    31-12-2022    31-12-2023    31-12-2022    31-12-2023    31-12-2022    31-12-2023    31-12-2022
+                                               Notes         (HKD)        (HKD)        (USD)        (USD)        (HKD)        (HKD)        (HKD)        (HKD)
+
+
+ Assets
+ Financial assets at fair value through
+     profit or loss                                         5,6,17     81,854,773   103,492,149     3,354,563     3,284,273    27,474,505    42,245,365    65,978,601   102,948,656
+ Distributions receivable                                           17,455            –            –            –            –            –        13,767          11,515
+ Amounts receivable on subscription of units                          –       148,493         4,957            –           1,019            –            –            –
+ Amounts receivable on sale of investments           10(b)        679,237     2,184,705        60,174            –            –            –            –     3,576,023
+ Other accounts receivable                                        9,656         9,887            –                 1             31           4         4,467          4,561
+ Cash and cash equivalents                             10(d)       1,548,068     2,144,537       80,078        15,833       241,280       194,790       927,160       603,147
+ Margin deposits                                          10(e), 14                         –            –            –            –            –            –            –
+
+ Total assets                                                   84,109,189   107,979,771     3,499,772     3,300,107    27,716,835    42,440,159    66,923,995   107,143,902
+
+ Liabilities
+ Financial liabilities at fair value through
+     profit or loss                                         5,6,17             –            –            –            –            –            –            –            –
+ Bank overdrafts                                         10(c),13             –            –            –            –            –            –            –            –
+ Amounts payable on purchase of investments        10(b)        407,760            –       60,244            –        76,073            –            –      3,131,808
+ Amounts payable on redemption of units                            21,194            –        63,132            –          1,804       28,444            –       172,957
+ Distributions payable to unitholders                   12               –            –            –            –            –            –            –            –
+ Accrued expenses and other payables             10(a)& (h)       184,716       232,183         5,420         3,939        74,109       84,266       139,632       190,826
+
+ Total liabilities (excluding net assets
+    attributable to unitholders)                                 613,670       232,183       128,796         3,939       151,986        112,710       139,632     3,495,591
+
+ Net assets attributable to unitholders               12       83,495,519   107,747,588     3,370,976     3,296,168    27,564,849    42,327,449    66,784,363    103,648,311
+
+ Representing:
+ Financial liability-Net assets attributable
+   to unitholders                                             83,495,519   107,747,588            –            –    27,564,849    42,327,449            –            –
+
+ Total equity                                                      –            –     3,370,976     3,296,168            –            –    66,784,363    103,648,311
+
+ Total number of units in issue                            11
+ Class A Unit                                                       –            –       141,002       167,205      1,707,677     2,746,544     1,643,243     2,359,642
+ Class D HKD Unit                                                  –            –            –            –     6,725,230     6,893,780            –            –
+ Accumulation unit – Class A1 HKD Unit                           4,081,190      4,441,175            –            –            –            –            –            –
+ Accumulation unit – Class A1 USD Unit                              91,414       47,827            –            –            –            –            –            –
+ Net asset value per unit                                                                                                                          –
+ Class A Unit                                                       –            –          23.91           19.71           11.94          12.59         40.64         43.93
+ Class D HKD Unit                                                  –            –            –            –         1.0671         1.1250            –            –
+ Accumulation unit – Class A1 HKD Unit                               18.98         23.38            –            –            –            –            –            –
+ Accumulation unit – Class A1 USD Unit                             66.06          81.38            –            –            –            –            –            –
+
+The notes on page 255 to page 340 form part of the financial statements.
+
+
+
+
+
+Reports and Financial Statements                                                                                                  223
