@@ -1,0 +1,68 @@
+0.0856	0.1703	INCOME PARTNERS MANAGED VOLATILITY HIGH YIELD BOND FUND
+0.1011	0.1704	(Sub-Fund of Income Partners Strategy Fund)
+0.1250	0.1704	STATEMENT OF FINANCIAL POSITION
+0.1417	0.1704	AS AT 31 DECEMBER 2023
+0.1672	0.5893	Notes
+0.1952	0.1806	Assets - current assets
+0.2242	0.1785	Financial assets at fair value through profit or loss
+0.2355	0.1828	Derivative financial instruments
+0.2493	0.1807	Interest receivable
+0.2651	0.1784	Prepayments
+0.2776	0.1807	Other receivables
+0.2899	0.1807	Amounts due from brokers
+0.3052	0.1786	Margin deposits
+0.3183	0.1807	Bank balances
+0.3452	0.1786	Total assets
+0.3729	0.1786	Liabilities - current liabilities
+0.3998	0.1807	Derivative financial instruments
+0.4135	0.1786	Amounts due to brokers
+0.4268	0.1806	Other liabilities and accrued expenses
+0.4419	0.1786	Redemptions payable
+0.4688	0.1786	Total Liabilities (excluding net assets
+0.4819	0.1867	attributable to unitholders)
+0.5225	0.1807	Net assets attributable to unitholders
+0.2224	0.6057	3(a)
+0.2362	0.6057	3(а)
+0.2783	0.6160	14
+0.1686	0.7310	2023
+0.1802	0.7331	RMB
+0.2224	0.6856	195,112,570
+0.2362	0.7146	770,171
+0.2500	0.6961	3,322,682
+0.2638	0.7083	822,528
+0.2776	0.7104	222,507
+0.2907	0.7001	1,582,97îšę
+0.3052	0.6877	18,454,683
+0.3183	0.7021	4,118,76łł
+0.3452	0.6734	224,406,885
+0.1686	0.8684	2022
+0.1810	0.8706	RMB
+0.2224	0.8192	371,825,676
+0.2368	0.8394	2,711,55zîź
+0.2507	0.8314	8,568,80îșŘ
+0.2631	0.8500	686,515ł
+0.2783	0.8497	265,617
+0.2918	0.8330	2,893,95łł
+0.3052	0.8275	15,990,154
+0.3183	0.8254	21,123,88šęŚ
+0.3459	0.8151	424,066,164
+0.4004	0.6037	3(а)
+0.4281	0.6181	12
+0.5225	0.6160	10
+0.4012	0.7145	141,095
+0.4142	0.7125	931,593
+0.4273	0.7002	1,309,587
+0.4404	0.7185	56,444
+0.4811	0.7000	2,438,71ął
+0.5225	0.6795	221,968,166
+0.3997	0.8459	838,014
+0.4142	0.8377	1,550,22ł
+0.4273	0.8336	1,204,987
+0.4411	0.8335	2,359,63ął
+0.4815	0.8346	5,952,861
+0.5233	0.8192	418,113,303
+0.5785	0.1704	Approved and authorised for issue by the Manager on 29 April 2024.
+0.7329	0.1702	For and on behalf of the Manager
+0.7507	0.1702	Income Partners Asset Management (HK) Limited
+0.9273	0.1725	The accompanying notes form an integral part of these financial statements.
+0.9600	0.5236	- 11 -

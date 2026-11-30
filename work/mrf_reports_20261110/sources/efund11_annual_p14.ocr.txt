@@ -1,0 +1,39 @@
+0.0793	0.0883	E FUND (HK) CHINA EQUITY DIVIDEND FUND
+0.0916	0.0883	(A Sub-Fund of E Fund Selection Investment Series)
+0.1205	0.0862	NOTES TO THE FINANCIAL STATEMENTS
+0.1484	0.0883	31 December 2025
+0.5320	0.0821	2.1
+0.1889	0.1458	THE FUND AND THE SUB-FUND
+0.2182	0.1458	E Fund Selection Investment Series (theFund) was constituted as an open-ended unit trust
+0.2313	0.1457	established as an umbrella fund under the laws of Hong Kong pursuant to a trust deed dated 14
+0.2441	0.1458	August 2014 and as amended and supplemented from time to time. E Fund (HK) China Equity
+0.2580	0.1458	Dividend Fund (the "Sub-Fund") is a sub-fund under the Fund.
+0.2868	0.1458	The manager of the Fund is E Fund Management (Hong Kong) Co., Limited (the 'Manager®) and the
+0.2979	0.1437	trustee is ICBC (Asia) Trustee Company Limited (the "Trustee"). The custodian is Industrial and
+0.3132	0.1437	Commercial Bank of China (Asia) Limited (the "Custodian') and the Qualified Foreign Investors (the
+0.3271	0.1437	"QFI") custodian is China Construction Bank Corporation (the "QFI Custodian").
+0.3538	0.1458	The Fund and the Sub-Fund have been authorised by the Securities and Futures Commission of Hong
+0.3691	0.1458	Kong (the &SFC) under section 104(1) of the Hong Kong Securities and Futures Ordinance and are
+0.3810	0.1437	required to comply with the SFC Code. Authorisation by the SFC does not imply official approval or
+0.3946	0.1458	recommendation. The Sub-Fund was launched on 23 October 2015. As at 31 December 2025, the
+0.4083	0.1437	Fund has two sub-funds namely E Fund (HK) Select Bond Fund and E Fund (HK) China Equity
+0.4221	0.1458	Dividend Fund (the "Sub-Funds"), in respect of which separate class of unit was issued.
+0.4500	0.1458	The investment objective of the Sub-Fund is to achieve long-term capital appreciation primarily
+0.4637	0.1458	through equity-based investments in equity and equity-related securities of companies which are
+0.4773	0.1437	incorporated in, have their area of primary activity in or are related to the growth of Mainland China's
+0.4906	0.1458	economy and are expected to achieve high dividend returns.
+0.5304	0.1437	BASIS OF PREPARATION
+0.5583	0.1458	The financial statements have been prepared in accordance with HKFRS Accounting Standards which
+0.5736	0.1417	include all Hong Kong Financial Reporting Standards, Hong Kong Accounting Standards ("HKASs)
+0.5870	0.1417	and Interpretations issued by the Hong Kong Institute of Certified Public Accountants (HKICPA").
+0.6128	0.1458	The financial statements of the Sub-Fund have been prepared in accordance with HKFRS Accounting
+0.6265	0.1437	Standards as issued by the HKICPA and the relevant disclosure provisions of the Trust Deeds and
+0.6407	0.1437	the relevant disclosure provisions specified in Appendix E to the SFC Code.
+0.6686	0.1437	The financial statements have been prepared on a historical basis, except for financial assets and
+0.6817	0.1416	liabilities at fair value through profit or loss (IFVPL) that have been measured at fair value. The
+0.6955	0.1417	financial statements are presented in Hong Kong dollars (HKD) and all values are rounded to the
+0.7099	0.1437	nearest Hong Kong dollars ("HKDi) except where otherwise indicated.
+0.7366	0.1437	Certain prior year balances are adjusted to conform with current year presentation. This change in
+0.7500	0.1437	presentation does not affect previously reported net asset attributable to the unitholders as at 31
+0.7644	0.1437	December 2024.
+0.9528	0.4578	- 12 -

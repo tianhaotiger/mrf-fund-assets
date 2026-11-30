@@ -1,0 +1,253 @@
+{
+  "checked_at": "2026-11-10",
+  "report_file": "amundi_history.json",
+  "qa_summary": {
+    "fund_count": 15,
+    "target_slots": 75,
+    "class_slots": 190,
+    "report_slots_with_date": 73,
+    "reports_with_total": 63,
+    "classes_with_assets": 57,
+    "classes_not_issued": 117,
+    "class_values_not_issued": 117,
+    "class_values_missing_raw_report": 16,
+    "class_values_direct": 29,
+    "class_values_approximate": 18,
+    "reports_with_unverified_later_within_year": 8,
+    "fund_not_established_slots": 1
+  },
+  "missing_mother_slots": [
+    {
+      "fund_id": "FS0000D18L",
+      "fund_name": "东亚联丰亚洲策略债券基金",
+      "year": 2016,
+      "actual_report_end": null,
+      "reason": "母基金尚未成立",
+      "notes": [
+        "2018年报PDF65明列亚洲策略债券基金发行日2017-02-24，2016年母基金未成立，不将母基金资产填0。"
+      ],
+      "source_url": "https://www.buim.com/images/data/Fundinfo/AR/Annual_Report_2018_BEA_Union_Investment_Series.pdf",
+      "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/amundi_bea_boc/bea_series_2018.pdf"
+    },
+    {
+      "fund_id": "FSUSA0BBON",
+      "fund_name": "东方汇理香港灵活配置均衡基金",
+      "year": 2016,
+      "actual_report_end": "2016-12-31",
+      "reason": "已取到当年伞基金定报摘录，母基金规模尚缺",
+      "notes": [
+        "内地旧年度报告为已获批子基金的摘录，审计范围及封面列出平稳/均衡，但正文删减了其财务报表。继续检索官网、恒生英文报告镜像及汇丰披露存档，尚未取得包含该子基金母规模的完整旧伞报告。"
+      ],
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202007091390506144_1.pdf",
+      "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/amundi_bea_boc/968014_20171213_AN202007091390506144.pdf"
+    },
+    {
+      "fund_id": "FSUSA0BBON",
+      "fund_name": "东方汇理香港灵活配置均衡基金",
+      "year": 2017,
+      "actual_report_end": "2017-12-31",
+      "reason": "已取到当年伞基金定报摘录，母基金规模尚缺",
+      "notes": [
+        "内地旧年度报告为已获批子基金的摘录，审计范围及封面列出平稳/均衡，但正文删减了其财务报表。继续检索官网、恒生英文报告镜像及汇丰披露存档，尚未取得包含该子基金母规模的完整旧伞报告。"
+      ],
+      "source_url": "https://fundsresearch.investments.hsbc.com.cn/RBWM/Casdocument.aspx?documentid=196800694",
+      "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/amundi_bea_boc/amundi_growth2017.pdf"
+    },
+    {
+      "fund_id": "FSUSA0BBON",
+      "fund_name": "东方汇理香港灵活配置均衡基金",
+      "year": 2018,
+      "actual_report_end": "2018-12-31",
+      "reason": "已取到当年伞基金定报摘录，母基金规模尚缺",
+      "notes": [
+        "内地旧年度报告为已获批子基金的摘录，审计范围及封面列出平稳/均衡，但正文删减了其财务报表。继续检索官网、恒生英文报告镜像及汇丰披露存档，尚未取得包含该子基金母规模的完整旧伞报告。"
+      ],
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202007091390506133_1.pdf",
+      "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/amundi_bea_boc/968014_20190430_AN202007091390506133.pdf"
+    },
+    {
+      "fund_id": "FSUSA0BBON",
+      "fund_name": "东方汇理香港灵活配置均衡基金",
+      "year": 2019,
+      "actual_report_end": "2019-12-31",
+      "reason": "已取到当年伞基金定报摘录，母基金规模尚缺",
+      "notes": [
+        "内地旧年度报告为已获批子基金的摘录，审计范围及封面列出平稳/均衡，但正文删减了其财务报表。继续检索官网、恒生英文报告镜像及汇丰披露存档，尚未取得包含该子基金母规模的完整旧伞报告。"
+      ],
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202007091390506141_1.pdf",
+      "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/amundi_bea_boc/968014_20200429_AN202007091390506141.pdf"
+    },
+    {
+      "fund_id": "FSUSA0BBON",
+      "fund_name": "东方汇理香港灵活配置均衡基金",
+      "year": 2020,
+      "actual_report_end": "2020-12-31",
+      "reason": "已取到当年伞基金定报摘录，母基金规模尚缺",
+      "notes": [
+        "内地旧年度报告为已获批子基金的摘录，审计范围及封面列出平稳/均衡，但正文删减了其财务报表。继续检索官网、恒生英文报告镜像及汇丰披露存档，尚未取得包含该子基金母规模的完整旧伞报告。"
+      ],
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202104301488767766_1.pdf",
+      "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/amundi_bea_boc/968014_20210430_AN202104301488767766.pdf"
+    },
+    {
+      "fund_id": "FS0000D311",
+      "fund_name": "东方汇理香港创新动力股票基金",
+      "year": 2016,
+      "actual_report_end": null,
+      "reason": "2016-12-29已成立，2016期末报告未取得",
+      "notes": [
+        "创新动力于2016-12-29成立，不能将2016视为母基金未成立。2016内地摘录仅列增长及亚太新动力，未取得该基金2016实际期末报表，也未据后期报告日冒充2016。"
+      ],
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202007091390506144_1.pdf",
+      "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/amundi_bea_boc/968014_20171213_AN202007091390506144.pdf"
+    },
+    {
+      "fund_id": "FSUSA0BBOM",
+      "fund_name": "东方汇理香港灵活配置平稳基金",
+      "year": 2016,
+      "actual_report_end": "2016-12-31",
+      "reason": "已取到当年伞基金定报摘录，母基金规模尚缺",
+      "notes": [
+        "内地旧年度报告为已获批子基金的摘录，审计范围及封面列出平稳/均衡，但正文删减了其财务报表。继续检索官网、恒生英文报告镜像及汇丰披露存档，尚未取得包含该子基金母规模的完整旧伞报告。"
+      ],
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202007091390506144_1.pdf",
+      "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/amundi_bea_boc/968014_20171213_AN202007091390506144.pdf"
+    },
+    {
+      "fund_id": "FSUSA0BBOM",
+      "fund_name": "东方汇理香港灵活配置平稳基金",
+      "year": 2017,
+      "actual_report_end": "2017-12-31",
+      "reason": "已取到当年伞基金定报摘录，母基金规模尚缺",
+      "notes": [
+        "内地旧年度报告为已获批子基金的摘录，审计范围及封面列出平稳/均衡，但正文删减了其财务报表。继续检索官网、恒生英文报告镜像及汇丰披露存档，尚未取得包含该子基金母规模的完整旧伞报告。"
+      ],
+      "source_url": "https://fundsresearch.investments.hsbc.com.cn/RBWM/Casdocument.aspx?documentid=196800694",
+      "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/amundi_bea_boc/amundi_growth2017.pdf"
+    },
+    {
+      "fund_id": "FSUSA0BBOM",
+      "fund_name": "东方汇理香港灵活配置平稳基金",
+      "year": 2018,
+      "actual_report_end": "2018-12-31",
+      "reason": "已取到当年伞基金定报摘录，母基金规模尚缺",
+      "notes": [
+        "内地旧年度报告为已获批子基金的摘录，审计范围及封面列出平稳/均衡，但正文删减了其财务报表。继续检索官网、恒生英文报告镜像及汇丰披露存档，尚未取得包含该子基金母规模的完整旧伞报告。"
+      ],
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202007091390506133_1.pdf",
+      "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/amundi_bea_boc/968014_20190430_AN202007091390506133.pdf"
+    },
+    {
+      "fund_id": "FSUSA0BBOM",
+      "fund_name": "东方汇理香港灵活配置平稳基金",
+      "year": 2019,
+      "actual_report_end": "2019-12-31",
+      "reason": "已取到当年伞基金定报摘录，母基金规模尚缺",
+      "notes": [
+        "内地旧年度报告为已获批子基金的摘录，审计范围及封面列出平稳/均衡，但正文删减了其财务报表。继续检索官网、恒生英文报告镜像及汇丰披露存档，尚未取得包含该子基金母规模的完整旧伞报告。"
+      ],
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202007091390506141_1.pdf",
+      "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/amundi_bea_boc/968014_20200429_AN202007091390506141.pdf"
+    },
+    {
+      "fund_id": "FSUSA0BBOM",
+      "fund_name": "东方汇理香港灵活配置平稳基金",
+      "year": 2020,
+      "actual_report_end": "2020-12-31",
+      "reason": "已取到当年伞基金定报摘录，母基金规模尚缺",
+      "notes": [
+        "内地旧年度报告为已获批子基金的摘录，审计范围及封面列出平稳/均衡，但正文删减了其财务报表。继续检索官网、恒生英文报告镜像及汇丰披露存档，尚未取得包含该子基金母规模的完整旧伞报告。"
+      ],
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202104301488767766_1.pdf",
+      "report_file": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_2016_20261110/sources/amundi_bea_boc/968014_20210430_AN202104301488767766.pdf"
+    }
+  ],
+  "earlier_within_year_values": [
+    {
+      "fund_id": "FSHKG05HDB",
+      "fund_name": "中银香港环球股票基金",
+      "year": 2016,
+      "actual_report_end": "2016-03-31",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202106181498484018_1.pdf",
+      "pdf_page": 35,
+      "reason": "当前可取得报告中本年实际期末最晚的历史列为3月31日，9月中报尚未取得"
+    },
+    {
+      "fund_id": "FSHKG05HDB",
+      "fund_name": "中银香港环球股票基金",
+      "year": 2017,
+      "actual_report_end": "2017-03-31",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202106181498484018_1.pdf",
+      "pdf_page": 35,
+      "reason": "当前可取得报告中本年实际期末最晚的历史列为3月31日，9月中报尚未取得"
+    },
+    {
+      "fund_id": "FSHKG05HDB",
+      "fund_name": "中银香港环球股票基金",
+      "year": 2018,
+      "actual_report_end": "2018-03-31",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202106181498484018_1.pdf",
+      "pdf_page": 35,
+      "reason": "当前可取得报告中本年实际期末最晚的历史列为3月31日，9月中报尚未取得"
+    },
+    {
+      "fund_id": "FSHKG05HDB",
+      "fund_name": "中银香港环球股票基金",
+      "year": 2019,
+      "actual_report_end": "2019-03-31",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202106181498484018_1.pdf",
+      "pdf_page": 35,
+      "reason": "当前可取得报告中本年实际期末最晚的历史列为3月31日，9月中报尚未取得"
+    },
+    {
+      "fund_id": "FSHKG05HDE",
+      "fund_name": "中银香港香港股票基金",
+      "year": 2016,
+      "actual_report_end": "2016-03-31",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202106181498484021_1.pdf",
+      "pdf_page": 33,
+      "reason": "当前可取得报告中本年实际期末最晚的历史列为3月31日，9月中报尚未取得"
+    },
+    {
+      "fund_id": "FSHKG05HDE",
+      "fund_name": "中银香港香港股票基金",
+      "year": 2017,
+      "actual_report_end": "2017-03-31",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202106181498484021_1.pdf",
+      "pdf_page": 33,
+      "reason": "当前可取得报告中本年实际期末最晚的历史列为3月31日，9月中报尚未取得"
+    },
+    {
+      "fund_id": "FSHKG05HDE",
+      "fund_name": "中银香港香港股票基金",
+      "year": 2018,
+      "actual_report_end": "2018-03-31",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202106181498484021_1.pdf",
+      "pdf_page": 33,
+      "reason": "当前可取得报告中本年实际期末最晚的历史列为3月31日，9月中报尚未取得"
+    },
+    {
+      "fund_id": "FSHKG05HDE",
+      "fund_name": "中银香港香港股票基金",
+      "year": 2019,
+      "actual_report_end": "2019-03-31",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202106181498484021_1.pdf",
+      "pdf_page": 33,
+      "reason": "当前可取得报告中本年实际期末最晚的历史列为3月31日，9月中报尚未取得"
+    }
+  ],
+  "search_evidence": {
+    "official_bea_2018_2020_reports": "sources/amundi_bea_boc/manifest.json",
+    "eastmoney_full_announcement_inventory": "sources/amundi_bea_boc/em_*.json",
+    "hsbc_china_report_archive": "sources/amundi_bea_boc/hsbc_manifest.json",
+    "hangseng_old_period_attempts": "sources/amundi_bea_boc/mirror_manifest.json",
+    "bochk_official_2020_report": "sources/amundi_bea_boc/boc_official_manifest.json",
+    "boci_archive_filename_attempts": "sources/amundi_bea_boc/boci_archive_attempts.json",
+    "additional_bank_web_searches": [
+      "DBS fund shareholder archive only exposes Amundi HK Portfolios reports from 2023 onwards in returned old-report entries",
+      "HSBC HFI ut_pr_amhkp001_en.pdf is offering memorandum and does not supply old mother NAV",
+      "Searches exact Amundi HK Portfolios + 31 December 2016/2018/2020 returned current annual report and offering memoranda, no missing complete old financial report"
+    ]
+  },
+  "no_independent_report_claims": "Only BEA Asian Strategic Bond 2016 is confirmed not established. No claim that Amundi Defensive/Balanced had no independent reports, and no such claim for Amundi Disruptive 2016. Those source reports remain unavailable, not zero mother assets."
+}

@@ -1,0 +1,53 @@
+0.0809	0.0860	E FUND (HK) CHINA EQUITY DIVIDEND FUND
+0.0942	0.0881	(A Sub-Fund of E Fund Selection Investment Series)
+0.1231	0.0860	NOTES TO THE FINANCIAL STATEMENTS
+0.1499	0.0881	31 December 2025
+0.1929	0.0881	11.
+0.6306	0.0839	12.
+0.1916	0.1467	TRANSACTIONS WITH THE TRUSTEE AND MANAGER AND THEIR CONNECTED PERSONS
+0.2070	0.1446	(continued)
+0.2330	0.1467	Bank deposits and investments held by the affiliate companies of the Trustee
+0.2460	0.1488	The Sub-Fund's bank deposits and investments were held by Industrial and Commercial Bank of
+0.2611	0.1468	China (Asia) Limited, an affiliate company of the Trustee, with interest income amounted to
+0.2738	0.1467	HKD16,929(2024: HKD72,242). Further details of the balances held are described in Note 7 to the
+0.2878	0.1466	financial statements.
+0.3153	0.1447	Investments in other collective investment funds managed by the Manager
+0.3298	0.1467	As at the end of the reporting year, the Sub-Fund did not hold any units (2024: 130 units) in E Fund
+0.3435	0.1467	(HK) US Dollar Money Market Fund, an investment fund managed by the Manager, with nil fair value
+0.3569	0.1444	(2024: HKD122,463).
+0.3835	0.1447	Foreign currency transactions executed through the affiliate of the Trustee
+0.3976	0.1446	During the year ended 31 December 2025, the Sub-Fund has executed foreign currency contracts
+0.4108	0.1446	amounting to HKD211,322,200 (2024: HKD118,283,671) through Industrial and Commercial Bank of
+0.4251	0.1447	China (Asia) Limited, an affiliate company of the Trustee.
+0.4533	0.1447	Holdings of units
+0.4670	0.1446	As at 31 December 2025 and 31 December 2024, the Manager and its connected persons held the
+0.4799	0.1466	following units of the Sub-Fund
+0.5200	0.1551	Connected Person
+0.5349	0.1551	E Fund Management Co., Ltd.
+0.5467	0.1530	-a group company of a beneficial owner of the Manager
+0.5608	0.1530	Client mandate accounts managed by the Manager
+0.5742	0.1530	Subsidiaries of the ultimate beneficiary owners of the
+0.5905	0.1530	manager
+0.5059	0.6059	Units outstanding as at 31 December
+0.5185	0.6897	2025
+0.5185	0.8406	2024
+0.5460	0.6498	398,759.00
+0.5593	0.6582	22,140.04
+0.5727	0.6456	186,423.03
+0.5467	0.7964	398,759.00
+0.5601	0.8134	8,879.23
+0.5727	0.7987	146,324.36
+0.6298	0.1426	SOFT COMMISSION ARRANGEMENTS
+0.6565	0.1447	The Manager and its connected persons may enter into soft commission arrangements with brokers
+0.6699	0.1425	under which certain goods and services used to support investment decision making will be received.
+0.6856	0.1425	The Manager and its connected persons will not make direct payment for these services but will
+0.6976	0.1425	transact an agreed amount of business with the brokers on behalf of the Sub-Fund and commission
+0.7122	0.1447	will be paid on these transactions.
+0.7391	0.1446	The goods and services must be of demonstrable benefit to the Sub-Fund and may include research
+0.7528	0.1446	and advisory services, economic and political analysis, portfolio analysis including valuation and
+0.7660	0.1446	performance measurement, market analysis and data and quotation services, computer hardware
+0.7804	0.1447	and software incidental to the above goods and services, clearing and custodian services and
+0.7938	0.1426	investment-related publications.
+0.8205	0.1426	For the year ended 31 December 2025 and 2024, the Manager had not participated in any soft dollar
+0.8339	0.1425	arrangements in respect of any transactions for the accounts of the Sub-Fund (2024: Nil).
+0.9547	0.4654	- 41 -
