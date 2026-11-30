@@ -1,0 +1,50 @@
+[
+  {
+    "name": "amundi_full_2016",
+    "url": "https://cms.hangseng.com/ods/0c00001sy9/odar/0c00001sy9odar1343567e_20161231.pdf",
+    "error": 403,
+    "bytes": 324
+  },
+  {
+    "name": "amundi_full_2017",
+    "url": "https://cms.hangseng.com/ods/0c00001sy9/odar/0c00001sy9odar1343567e_20171231.pdf",
+    "error": 403,
+    "bytes": 324
+  },
+  {
+    "name": "amundi_full_2018",
+    "url": "https://cms.hangseng.com/ods/0c00001sy9/odar/0c00001sy9odar1343567e_20181231.pdf",
+    "error": 403,
+    "bytes": 324
+  },
+  {
+    "name": "amundi_full_2019",
+    "url": "https://cms.hangseng.com/ods/0c00001sy9/odar/0c00001sy9odar1343567e_20191231.pdf",
+    "error": 403,
+    "bytes": 324
+  },
+  {
+    "name": "amundi_full_2020",
+    "url": "https://cms.hangseng.com/ods/0c00001sy9/odar/0c00001sy9odar1343567e_20201231.pdf",
+    "error": 403,
+    "bytes": 324
+  },
+  {
+    "name": "amundi_full_2021",
+    "url": "https://cms.hangseng.com/ods/0c00001sy9/odar/0c00001sy9odar1343567e_20211231.pdf",
+    "error": 403,
+    "bytes": 324
+  },
+  {
+    "name": "amundi_full_2022",
+    "url": "https://cms.hangseng.com/ods/0c00001sy9/odar/0c00001sy9odar1343567e_20221231.pdf",
+    "error": 403,
+    "bytes": 324
+  },
+  {
+    "name": "boc_web",
+    "url": "https://www.bochkam.com/cn/funds/bochk-all-weather-china-high-yield-bond-fund.html",
+    "error": 404,
+    "bytes": 6076
+  }
+]

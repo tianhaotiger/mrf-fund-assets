@@ -1,0 +1,313 @@
+{
+  "generated_at": "2026-11-10T08:46:44.042395+00:00",
+  "scope": "Independent read-only audit of fixed 50-fund/185-class cohort, 2016-2020 extension and 2021-2026 numeric preservation",
+  "pass": true,
+  "errors": [],
+  "warnings": [
+    {
+      "kind": "existing_original_report_last_valuation_day_boundary",
+      "details": [
+        {
+          "report_id": "FS0000ABUL_2022",
+          "sec_id": "F00000UEIM",
+          "class_assets_date": "2022-12-30",
+          "report_end": "2022-12-31",
+          "notes": "报告期末2022-12-31为周六，业绩表列2022-12-30最后估值日，保留实际金额日期。 已到内地首售日 判定时点2022-12-31 内地获批2018-04-22 内地首售2019-11-27 本基金在内地公开销售的开始日期为2019年11月27日，A7人民币-H类。 审批来源PDF2 https://pdf.dfcfw.com/pdf/H2_AN202003051375890076_1.pdf",
+          "existing_before_extension": true
+        }
+      ],
+      "treatment": "Preserve source amount and actual asset date. Add the original last-valuation-day explanation in class notes and fund summary. This boundary predates the 2016 extension."
+    }
+  ],
+  "check_counts": {
+    "raw_fund_year_unique": 250,
+    "raw_class_cohort": 250,
+    "raw_actual_year": 250,
+    "raw_nonnegative_amount": 197,
+    "raw_amount_source": 197,
+    "new_raw_class_date_matches_period": 197,
+    "new_raw_units_nav_product": 98,
+    "fixed_cohort": 1,
+    "new_raw_fifty_funds_five_years": 1,
+    "report_slots_unique": 1,
+    "class_slots_unique": 1,
+    "year_coverage": 1,
+    "fx_no_future_date": 492,
+    "fx_quote_unit": 410,
+    "rmb_nominal_rate": 82,
+    "canonical_report_class_cohort": 550,
+    "canonical_actual_year": 550,
+    "latest_raw_parent_amount_merged": 250,
+    "latest_raw_period_merged": 250,
+    "mrf_class_subtotal": 525,
+    "source_report_date_not_earlier": 490,
+    "historical_column_label": 173,
+    "parent_rmb_100million": 480,
+    "same_record_ratio": 472,
+    "ratio_range": 472,
+    "old_report_numeric_preservation": 1800,
+    "partial_coverage_exposed": 57,
+    "parent_preinception_handling": 22,
+    "original_report_amount_preserved": 2035,
+    "original_report_currency_preserved": 2035,
+    "zero_has_explicit_date_or_balance_evidence": 1059,
+    "statistical_zero_values": 1059,
+    "pre_mainland_launch_contribution_zero": 979,
+    "class_rmb_100million": 885,
+    "old_class_numeric_preservation": 6660,
+    "amundi_2017_zero_from_report_opening_units_after_launch": 2,
+    "amundi_2017_explicit_balance_evidence": 2,
+    "csop_2020_opening_balance_source_and_mainland_zero": 1,
+    "csop_2021_rollforward_independent": 1,
+    "mainland_input_canonical_hash_matches": 1
+  },
+  "cohort": {
+    "funds": 50,
+    "classes": 185,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "reports": 550,
+    "class_slots": 2035
+  },
+  "statistics_snapshot": {
+    "funds": 50,
+    "share_classes": 185,
+    "report_slots": 550,
+    "class_slots": 2035,
+    "mainland_date_records": 185,
+    "class_statuses": {
+      "内地首售前，统计0": 888,
+      "直接披露": 400,
+      "近似测算": 453,
+      "报告确认无在外份额，统计0": 39,
+      "单类规模缺失": 47,
+      "明确零余额": 32,
+      "母基金尚未成立，内地统计0": 91,
+      "已内地发售，报告金额待核": 16,
+      "内地获批前，统计0": 29,
+      "上市时点或报告金额待核": 27,
+      "公告确认尚未内地发售，统计0": 12,
+      "基金终止，不适用": 1
+    },
+    "class_changes": 1102,
+    "previous_missing_to_zero": 1024,
+    "previous_positive_to_zero": 24,
+    "unresolved_listing_with_positive_assets": 0,
+    "by_year": {
+      "2016": {
+        "total_available": 28,
+        "mrf_selected": 50,
+        "mrf_positive": 5,
+        "partial": 0,
+        "not_issued": 44,
+        "fund_not_applicable": 9
+      },
+      "2017": {
+        "total_available": 34,
+        "mrf_selected": 50,
+        "mrf_positive": 7,
+        "partial": 0,
+        "not_issued": 42,
+        "fund_not_applicable": 5
+      },
+      "2018": {
+        "total_available": 40,
+        "mrf_selected": 50,
+        "mrf_positive": 12,
+        "partial": 0,
+        "not_issued": 38,
+        "fund_not_applicable": 3
+      },
+      "2019": {
+        "total_available": 42,
+        "mrf_selected": 50,
+        "mrf_positive": 18,
+        "partial": 0,
+        "not_issued": 32,
+        "fund_not_applicable": 2
+      },
+      "2020": {
+        "total_available": 43,
+        "mrf_selected": 50,
+        "mrf_positive": 26,
+        "partial": 5,
+        "not_issued": 23,
+        "fund_not_applicable": 2
+      },
+      "2021": {
+        "total_available": 45,
+        "mrf_selected": 49,
+        "mrf_positive": 34,
+        "partial": 6,
+        "not_issued": 12,
+        "fund_not_applicable": 1
+      },
+      "2022": {
+        "total_available": 49,
+        "mrf_selected": 49,
+        "mrf_positive": 34,
+        "partial": 5,
+        "not_issued": 12,
+        "fund_not_applicable": 0
+      },
+      "2023": {
+        "total_available": 50,
+        "mrf_selected": 49,
+        "mrf_positive": 36,
+        "partial": 4,
+        "not_issued": 11,
+        "fund_not_applicable": 0
+      },
+      "2024": {
+        "total_available": 50,
+        "mrf_selected": 48,
+        "mrf_positive": 37,
+        "partial": 4,
+        "not_issued": 9,
+        "fund_not_applicable": 0
+      },
+      "2025": {
+        "total_available": 50,
+        "mrf_selected": 49,
+        "mrf_positive": 39,
+        "partial": 3,
+        "not_issued": 6,
+        "fund_not_applicable": 0
+      },
+      "2026": {
+        "total_available": 49,
+        "mrf_selected": 48,
+        "mrf_positive": 41,
+        "partial": 6,
+        "not_issued": 5,
+        "fund_not_applicable": 1
+      }
+    }
+  },
+  "visual_sample_checks": [
+    {
+      "group": "root",
+      "pdf": "root/efund_bond_2018.pdf",
+      "page": 11,
+      "facts": "2018 USD266878709, comparative 2017 USD215184628",
+      "result": "visually_verified",
+      "source_sha256": "6e11db5ae481430d245927779a25e9cd9dcebd259acbb16256d539bccfe056bb"
+    },
+    {
+      "group": "root",
+      "pdf": "root/haitong_2019.pdf",
+      "page": 42,
+      "facts": "2019 H RMB class assets USD333464, all classes sum USD477892890",
+      "result": "visually_verified",
+      "source_sha256": "3fc091ebf4aa87dd6f6e8b0862c1e3b39447289a8f1fccf3a1498b8102ae6191"
+    },
+    {
+      "group": "amundi",
+      "pdf": "amundi_bea_boc/968012_20170227_AN201702280368837889.pdf",
+      "page": 4,
+      "facts": "2016 Asian bond trading NAV USD52357685, accounting USD52309650, kept separate",
+      "result": "visually_verified",
+      "source_sha256": "4f8f05c35f27adb5802318f42d538546f9922b163adfb65bc51eb27a427390e9"
+    },
+    {
+      "group": "amundi",
+      "pdf": "amundi_bea_boc/968012_20170227_AN201702280368837889.pdf",
+      "page": 37,
+      "facts": "2016 Asian bond A7 CNY41328407, preserved original Hong Kong assets, mainland contribution zero before launch",
+      "result": "visually_verified",
+      "source_sha256": "4f8f05c35f27adb5802318f42d538546f9922b163adfb65bc51eb27a427390e9"
+    },
+    {
+      "group": "jpm",
+      "pdf": "jpm/968075_2020-09-30.pdf",
+      "page": 81,
+      "facts": "2020 HM RMB class assets USD201197, five classes sum USD146565013",
+      "result": "visually_verified",
+      "source_sha256": "17e1897baba29523bbf518a9d133d4ad4fab332e90a7455b7365b565f0e5df2c"
+    },
+    {
+      "group": "jpm",
+      "pdf": "jpm/968166_2016-12-31.pdf",
+      "page": 19,
+      "facts": "2016-12-31 parent HKD34646211077",
+      "result": "visually_verified",
+      "source_sha256": "8253eb1d5f84589ab3c50495690a3558ba4d2c08598baa143204e2c38e61eff9"
+    },
+    {
+      "group": "other",
+      "pdf": "other/vphigh_2020.pdf",
+      "page": 58,
+      "facts": "2020 P Acc RMB units 53690",
+      "result": "visually_verified",
+      "source_sha256": "14859f33739761ff18a940b92b8de2fa281ba5fc5321ad492c1e944bf63c98fc"
+    },
+    {
+      "group": "other",
+      "pdf": "other/vphigh_2020.pdf",
+      "page": 59,
+      "facts": "2020 P Acc RMB NAV CNY12.4117, product CNY666384.173",
+      "result": "visually_verified",
+      "source_sha256": "14859f33739761ff18a940b92b8de2fa281ba5fc5321ad492c1e944bf63c98fc"
+    },
+    {
+      "group": "other",
+      "pdf": "other/ccb_2019.pdf",
+      "page": 8,
+      "facts": "2019 parent HKD210945174, comparative 2018 HKD211556064",
+      "result": "visually_verified",
+      "source_sha256": "a0ef85261d1d6404355126e3ce74e7d2074b4e2523beea34af284509aabd20d2"
+    },
+    {
+      "group": "amundi",
+      "pdf": "amundi_bea_boc/968014_20190430_AN202007091390506133.pdf",
+      "page": 26,
+      "facts": "2018 M RMB hedged accumulation and distribution opening units both zero, proving 2017-12-31 balance zero after mainland launch",
+      "result": "visually_verified",
+      "source_sha256": "d8d3a0ad657bc4ae391f65afdf064e4c75918410bea1a6d6e456c70394217cfc"
+    },
+    {
+      "group": "other",
+      "pdf": "/Users/tianhaotiger/Documents/Codex/2026-11-09/zai/work/mrf_history_20261110/sources/other/csop_2022.pdf",
+      "page": 12,
+      "facts": "2021 comparative opening USD25131233 equals 2020-12-31, plus subscriptions USD3309818 less operating loss USD1034443 equals 2021 closing USD27406608",
+      "result": "visually_verified",
+      "source_sha256": "0c7196a256b6149a6de593724550fdb3e9326d267669e3f48d2fb146a06be3aa"
+    }
+  ],
+  "input_sha256": {
+    "work/mrf_history_2016_20261110/canonical.json": "aead01e2c1ebf7aa7072a7ecb7a53a66d98b80062f82e0c9d50a5f1064713280",
+    "work/mrf_history_2016_20261110/canonical_mainland.json": "a51b5877953729e379b983ebd9620942ceee06451f35f050e7101cc94f8dcf19",
+    "work/mrf_launch_20261110/canonical.json": "0e45f32ea9e9b007dea52011a53d8e803923f37da9dd4b01c92ffe9be5375cdf",
+    "work/mrf_rebuild/export_data.json": "6ee250a28193c98d309c7f1c111c077a61447e1cb3ea3120d80eade95077b12e",
+    "work/mrf_history_20261110/normalize_history.py": "f4c801bd5fded2d83509c28639541cefc0d659b992f34260101536f5e7cc1202",
+    "work/mrf_launch_20261110/apply_mainland_dates.py": "5a613e1f1f17cf7479a5b3a9a2984389ab26d52c6e3bade5f257535d47a01c73",
+    "work/mrf_history_2016_20261110/fx_all_periods.json": "cd4415e16dcc3ca2e046bf6f811eb0ae9f88f6895652290936f95c3282fee7b4",
+    "work/mrf_history_2016_20261110/root_history.json": "e771eed9f2999c23bce70b1ed740a463a4dd6eea019842432695e197eb8b3b6c",
+    "work/mrf_history_20261110/root_history.json": "157dfe5f4614b1e310566610dd5097109daaff6fc1064b449b0496fbb02e1640",
+    "work/mrf_dates_20261110/root_selected.json": "aa6499219a5a70248302e19140068a698f42d13896c85cee5bc80bde674e188b",
+    "work/mrf_launch_20261110/root_launch.json": "9ab56de12916f8db832914b8d18a70a1bc5def851131a8bfea015251d4a3b655",
+    "work/mrf_history_2016_20261110/amundi_history.json": "a03c81e191debfea5df812db79b7250423b341bd1f46b1b393ba85277a560997",
+    "work/mrf_history_20261110/amundi_history.json": "87262c01c3ee5eadc367a9df4d434640e979a913d8910f09cef941988a8f3090",
+    "work/mrf_dates_20261110/amundi_selected.json": "e50250a8182cc70fb18282a6931d65e89a937b0a36d0c5d102d27f515735a94e",
+    "work/mrf_launch_20261110/amundi_launch.json": "bbda60ae971a67afc85ecb043c739a6bf000dba0cffb8bc71525b7dba9a48d4a",
+    "work/mrf_history_2016_20261110/jpm_history.json": "b8e2c71ae7b8bf3be7a0e970ede8e3dbf3b8d63d454efc0a31736359920549de",
+    "work/mrf_history_20261110/jpm_history.json": "e83b901a7e8f50584bf60c365ae7cd57593dcdf11eb2a8601edd6306f667f537",
+    "work/mrf_dates_20261110/jpm_selected.json": "cadd9321d8c17312529820daceff89d92a6785dea659f6ca6370dd69acb3c3d0",
+    "work/mrf_launch_20261110/jpm_launch.json": "af6f6b41480837f4907d1995721ec2c0509e6644bf90818a4a8a146960ae9cfb",
+    "work/mrf_history_2016_20261110/other_history.json": "d410e4c5d9fda2f1b0dda9fba11ab36127ecfc590c9d416da8d9acdb4e3e8741",
+    "work/mrf_history_20261110/other_history.json": "72bb0e6a273a42974146bb0138d90e32627e0bd93dec957def2d177de6ea095d",
+    "work/mrf_dates_20261110/other_selected.json": "7cb33782f7ff92fb415047aaf691eccb80129d5ecb6a3898d6bcb0c6431fdbbe",
+    "work/mrf_launch_20261110/other_launch.json": "816ea6acbc95c61fdff82f6d9365772b85915595cbb35fe86034c6f36e901a5a"
+  }
+}

@@ -1,0 +1,73 @@
+0.0878	0.1622	INCOME PARTNERS MANAGED VOLATILITY HIGH YIELD BOND FUND
+0.1038	0.1621	(Sub-Fund of Income Partners Strategy Fund)
+0.1315	0.1622	STATEMENT OF COMPREHENSIVE INCOME
+0.1461	0.1622	FOR THE YEAR ENDED 31 DECEMBER 2023
+0.1737	0.5914	Notes
+0.2177	0.1701	Income
+0.2303	0.1704	Debt interest income
+0.2448	0.1704	Net losses on financial assets and liabilities at fair
+0.2599	0.1764	value through profit or loss
+0.2747	0.1704	Net foreign exchange gains
+0.2876	0.1702	Bank interest income
+0.3016	0.1704	Other income
+0.3301	0.1684	Total investment income
+0.3605	0.1683	Expenses
+0.3735	0.1622	Management fee
+0.3874	0.1642	Trustee fee
+0.4020	0.1684	Custodian, administration, compliance monitoring,
+0.4157	0.1684	financial statement preparation fee and registrar and
+0.4309	0.1663	processing agent fee
+0.4441	0.1682	Auditor's remuneration
+0.4594	0.1684	Other operating expenses
+0.4738	0.1663	Legal and professional fees
+0.4884	0.1663	Impairment losses on other receivables
+0.5166	0.1680	Total operating expenses
+0.5596	0.1704	Operating loss
+0.5877	0.1680	Finance costs
+0.6011	0.1704	Distributions to holders of redeemable units
+0.6294	0.1684	Loss after distributions
+0.2616	0.6242	7
+0.3743	0.6016	9(2)
+0.3881	0.6037	9(b)
+0.4317	0.6016	9(8)
+0.4884	0.6160	14
+0.6025	0.6140	13
+0.1751	0.7310	2023
+0.1875	0.7331	RMB
+0.2311	0.6879	13,280,591
+0.2602	0.6775	(55,094,442)
+0.2754	0.6980	1,474,595
+0.2885	0.7002	1,591,58źął
+0.3031	0.7083	327,749
+0.3314	0.6816	(38,419,925)
+0.3735	0.6899	(4,624,121)
+0.3881	0.7146	(71,159)
+0.4310	0.7002	(873,566)
+0.4448	0.7019	(492,618)
+0.4593	0.7019	(493,524
+0.4738	0.7022	(198,414)
+0.4884	0.6960	(1,112,537łł
+0.5167	0.6854	(7,865,939)
+0.5589	0.6735	(46,285,864)
+0.6010	0.6795	(16,684,401)
+0.6301	0.6775	(62,970,265)
+0.1751	0.8665	2022
+0.1875	0.8686	RMB
+0.2318	0.8213	26,855,03ęŘł
+0.2602	0.8090	(118,661,289)
+0.2751	0.8313	6,105,999ł
+0.2892	0.8438	409,851ł
+0.3023	0.8459	222,766
+0.3314	0.8151	(85,067,639)
+0.3735	0.8232	(7,187,886)
+0.3874	0.8460	(69,188)
+0.4317	0.8376	(936,944)
+0.4455	0.8378	(387,427)
+0.4600	0.8337	(409,839)
+0.4738	0.8357	(294,902łą
+0.5160	0.8233	(9,286,186)
+0.5589	0.8128	(94,353,825)
+0.6032	0.8150	(29,513,576)
+0.6301	0.8089	(123,867,401)
+0.9295	0.1622	The accompanying notes form an integral part of these financial statements.
+0.9635	0.5133	- 12 -

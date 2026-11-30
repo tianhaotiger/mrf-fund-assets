@@ -1,0 +1,216 @@
+
+---PDF PAGE 1---
+                                                                                                 As of 30-09-2026         E Fund (HK) Select Bond Fund
+
+
+
+
+
+ Important Notes:01) Investment in the E Fund Selection Investment Series – E Fund (HK) Select Bond Fund (the “Sub-Fund”) is subject to normal market fluctuations and other risks inherent in the Sub-Fund’s assets. Accordingly,
+ there is a risk that you may not recoup the original amount invested in the Sub-Fund or may lose a substantial part or all of your investment. 02) The Sub-Fund invests primarily in a portfolio consisting primarily of investment grade debt
+ securities denominated in offshore RMB, USD, EUR or HKD which aim to generate a steady flow of income in addition to capital appreciation for the Sub-Fund and may be subject to a) Risks relating to debt securities (including Credit
+ risk, Risks relating to credit rating, credit rating downgrading risk, Interest rates risk, Valuation risk, Volatility and Liquidity risk, Sovereign/government debt risk, Below investment grade or unrated securities risk and Risks associated
+ with investments in debt instruments with loss-absorption features (LAP)), b) Concentration risk, c) Emerging market risk, d) Foreign exchange risk, e) Risks relating to sale and repurchase agreements, f) Risks relating to reverse
+ repurchase agreements, g) RMB currency risk and RMB denominated classes risk, h) Hedged RMB denominated classes risk, i) Convertible bonds risk, j) Risks relating to equity securities, k) Eurozone and European country risk and
+  l) “Dim sum” bond risk. 03) The Sub-Fund may invest in derivatives for hedging or investment purposes to the extent permitted by the Code and in adverse situations its use of financial derivative instruments may become ineffective
+ and/or cause the Sub-Fund to suffer significant loss. 04) Distributions of the Sub-Fund may be paid out of the capital of the Sub-Fund. Investors should note that payment of distributions out of capital amounts to a return or withdrawal
+ of part of an investor’s original investment or from any capital gains attributable to that original investment and such distributions will result in an immediate reduction of the net asset value of the relevant units. The distribution amount
+ and net asset value of the hedged unit class may be adversely affected by differences in the interest rates of the class currency of the hedged unit class and the Sub-Fund’s base currency, resulting in an increase in the amount of
+ distribution that is paid out of capital and hence a greater erosion of capital than other non-hedged unit classes. 05) You should not invest in the Sub-Fund unless the intermediary who sells it to you has explained to you that the Sub-
+ Fund is suitable for you having regard to your financial situation, investment experience and objectives. 06) Investors should not invest in the Sub-Fund based on this document alone. Before making any investment decision, the
+ investor should read the Sub-Fund’s offering documents carefully including the risk factors.
+
+
+
+Fund Information                                                          Investment Objective Summary
+Fund Manager:               E Fund Management (Hong Kong) Co., Limited           The investment objective of the Sub-Fund is to achieve long term capital growth through
+Inception date:                   2016-12-16                                                  investing globally in a portfolio consisting primarily of debt securities denominated in USD,
+Base Currency:             USD                                          EUR, HKD or offshore RMB (“CNH”), which aim to generate a steady flow of income in addition
+Dealing & Valuation Frequency:    Daily                                                            to capital appreciation for the Sub-Fund.
+Trustee:                      ICBC (Asia) Trustee Company Limited
+Auditor:                            Ernst & Young
+Fund Size:1                USD 1639.58 million
+Legal Structure:                     Unit Trust
+Fund Manager:                       Jeffrey QI, Fei Wang
+Domicile:                     Hong Kong
+
+
+
+Share Class Information
+Class                              NAV                Launch Date2                 ISIN Code            Bloomberg Ticker         Management Fee3
+Class A (Acc) USD                             12.36                    2018/01/09             HK0000311842          EFGBUAA HK                1.00%
+Class A (Dis) USD                               8.79                    2020/09/24             HK0000311859          EFGBUAD HK                1.00%
+Class A (Acc) HKD                            106.03                   2021/03/24             HK0000672128          ESESBAH HK                1.00%
+Class A (Dis) HKD                             87.32                    2021/03/24             HK0000672136          ESESAHK HK                1.00%
+Class A (Acc) RMB                            109.46                   2021/05/28             HK0000311768          EFGBCAA HK                1.00%
+Class A (Dis) RMB                             86.79                    2023/12/11             HK0000311776          EFGBCAD HK                1.00%
+Class I (Acc) USD                              11.03                    2023/02/02             HK0000880408            ESESIAU HK                 0.50%
+Class I2 (Dis) USD4                            12.71                    2016/12/29             HK0000311867            EFGBUIA HK                0.50%
+
+
+
+Performance5
+Class                                   1 Month  3 Months  6 Months   1 Year    YTD       Since Launch      2025      2024      2023      2022      2021
+Class A (Acc) USD                            -2.8%     -3.5%     -2.1%     -2.1%     -2.9%         23.6%         6.7%     3.0%      6.2%      -8.6%     1.8%
+Class A (Dis) USD                            -2.8%     -3.4%     -2.0%     -2.0%     -2.9%         8.0%          6.7%     3.0%      6.3%      -8.6%     1.9%
+Class A (Acc) HKD                            -2.8%     -3.4%     -2.0%     -1.2%     -2.1%         6.0%          6.9%     2.5%      6.3%      -8.5%     1.7%
+Class A (Dis) HKD                            -2.8%     -3.4%     -2.1%     -1.3%     -2.2%         7.6%          6.9%     2.2%      6.4%      -6.9%     1.6%
+Class A (Acc) RMB                            -3.0%     -4.6%     -4.8%     -7.8%     -6.7%         9.5%          1.3%     6.4%      8.5%      -0.7%     1.0%
+Class A (Dis) RMB                            -3.0%     -4.6%     -4.7%     -7.6%     -6.5%         3.7%          1.4%     6.6%      2.6%            -               -
+Class I (Acc) USD                             -2.8%     -3.4%     -1.9%     -1.6%     -2.6%         10.3%         7.2%     3.5%      2.0%            -               -
+Class I2 (Dis) USD4                           -2.8%     -3.3%     -1.9%     -1.5%     -2.5%         32.1%         7.1%     3.6%      6.6%      -8.4%     2.2%
+
+
+
+Class A (Acc) USD Historical NAV Per Unit Since Launch
+
+   13
+  12.5
+   12
+  11.5
+   11
+  10.5
+   10
+    9.5
+    9
+   2018-01-09        2019-01-09        2020-01-09        2021-01-09        2022-01-09        2023-01-09        2024-01-09        2025-01-09        2026-01-09
+
+
+
+
+
+Source: E Fund HK and Bloomberg unless specified otherwise.
+
+Notes: Past performance information is not indicative of future performance. Investors may not get back the full amount invested. Performance data has been calculated in the respective currencies of the classes, including ongoing
+charges and excluding subscription fee and redemption fee you might have to pay. No performance data can be displayed until 6 months from inception date. Where no past performance is shown there was insufficient data available in
+that year /period to provide performance.
+1 Including HK Classes and Mainland China Mutual Recognition Classes.
+2 "Launch Date" referenced herein denotes the launch date of the class. In the event of a full redemption followed by a relaunch, it refers to the date of the latest relaunch.
+3 You should note that some fees may be increased, up to a specified permitted maximum 3%, by giving Unitholders at least one month’s prior notice. For details please refer to the related section in the Explanatory
+Memorandum/Prospectus.
+4 Previous USD Class I (Acc) has been renamed to USD Class I2 (Dis) effective from 13 Oct 2022.
+5 NAV-to-NAV return, total return with dividend (if any) reinvested. For the performance of the class launch year, it reflects the period from the launch date to the year-end. As the class was not in operation for a full calendar year, it may
+not be indicative of long-term performance under varying market conditions.
+
+---PDF PAGE 2---
+Sector Exposure1                                                          Geographical Exposure2
+
+               Insurance                                     20.57%                   United States                                                     35.02%
+                Banks                               16.81%                        United Kingdom                  10.43%
+               Sovereign                      11.25%                                  Germany               8.02%
+                     Electric               7.31%                                         Mainland China            6.10%
+      Auto Manufacturers            5.57%                                                  Japan           5.78%
+     Diversified Finan Serv          4.12%                                                               Australia           5.71%
+     Telecommunications       2.47%                                                         France           5.42%
+ Engineering&Construction       2.08%                                                     South Korea        3.53%
+    Regional(state/provnc)       2.02%                                                            Indonesia     1.41%
+   Investment Companies      1.77%                                                                     Ireland     1.36%
+                  Others                                              26.03%              Others                            17.22%
+
+Bond Credit Rating3                                               Bond Duration Distribution3
+
+ AAA                   4.88%                                                 <1 yr                      9.80%
+ AA+                     5.32%                                                            1-2yr                              13.56%
+  AA    0.18%                                                                                 2-3yr                            12.60%
+  AA-                            7.52%                                                   3-5yr                                                 23.38%
+   A+                                                            17.05%
+                                                                                                  5-7yr                                                           28.65%   A                                                           16.69%
+    A-                                              12.87%                         7-10yr               6.13%
+BBB+                                   9.76%                                >10 yr               5.88%
+ BBB                                                           16.75%
+ BBB-                                8.67%
+ BB+    0.31%
+
+Portfolio Allocation                                                 Top 10 Holdings8
+Number of Bond Holdings    338          Portfolio Duration             4.39 Years     E Fund HK Global Opportunities Bond Fund                          3.70%
+Number of Bond Issuers      209        Average Credit Rating4      A           E Fund HK Yield Enhanced Bond Fund I                             3.04%
+Yield to Worst5              5.98%                                                                          TII 1 5/8 10/15/29                                               2.12%
+Distribution History:Class A (Dis) HKD6                                  UKT 4 1/2 03/07/35                                             2.11%
+                                                               HSBC 5.13 11/19/28                                            2.07%      Ex-Dividend Date            Divident Per Unit       Annualized Dividend Rate7
+                                                              GS 5.218 04/23/31                                              2.04%         2026-09-22                   0.4185                   5.50%
+                                                              BKO 1.9 09/16/27                                               2.03%         2026-08-21                   0.4185                   5.60%
+                                                              ACGB 4 1/4 03/21/36                                            2.03%         2026-07-21                   0.4185                   6.19%
+                                                           MBGGR 4 3/4 03/31/28                                          2.03%         2026-06-23                   0.4185                   5.18%
+                                                           MS 5.23 01/15/31                                               2.03%         2026-05-21                   0.4185                   5.73%
+         2026-04-21                   0.4185                   6.08%
+         2026-03-24                   0.4185                   6.37%
+         2026-02-25                   0.4185                   4.77%
+         2026-01-21                   0.4185                   5.83%
+         2025-12-23                   0.4654                   5.87%
+
+Distribution History:Class A (Dis) USD6                                            Distribution History:Class A (Dis) RMB
+      Ex-Dividend Date            Divident Per Unit       Annualized Dividend Rate7           Ex-Dividend Date            Divident Per Unit       Annualized Dividend Rate
+         2026-09-22                   0.0424                   5.54%                       2026-09-22                   0.4359                    5.78%
+         2026-08-21                   0.0424                   5.64%                       2026-08-21                   0.4359                    5.86%
+         2026-07-21                   0.0424                   6.23%                       2026-07-21                   0.4359                    6.43%
+         2026-06-23                   0.0424                   5.21%                       2026-06-23                   0.4359                    5.35%
+         2026-05-21                   0.0424                   5.77%                       2026-05-21                   0.4359                    5.92%
+         2026-04-21                   0.0424                   6.11%                       2026-04-21                   0.4359                    6.26%
+         2026-03-24                   0.0424                   6.40%                       2026-03-24                   0.4359                   6.49%
+         2026-02-25                   0.0424                   4.78%                       2026-02-25                   0.4359                    4.88%
+         2026-01-21                   0.0424                   5.83%                       2026-01-21                   0.4359                    5.86%
+         2025-12-23                   0.0473                   5.89%                       2025-12-23                   0.5068                    6.11%
+
+Monthly Market Commentary
+Market Review
+US August data released during the month painted a diverging picture of firm demand and benign inflation. The S&P US Services PMI rose to 58.8, the highest since July 2021, with new orders
+growing at the fastest pace in over four years and input prices at their highest since 2022, pointing to notably firm demand. Inflation, by contrast, stayed mild: both core CPI and core PCE were
+low or below expectations, and inflation expectations were broadly stable throughout the month. August nonfarm payrolls rose by 162k, well above the 55k expected, reversing earlier concerns
+about a weakening labour market.
+The Fed restarted its hiking cycle in September, driving long-end yields to more than 20-year highs. On 16 September the FOMC raised rates by 25bp to 3.75%-4.00%, the first hike since 2023;
+the dot plot implied one more increase this year, while market pricing was even more aggressive. The 10-year Treasury yield rose more than 50bp during the month and broke through 5%, while
+the 30-year reached 5.63%, the highest since June 2002. The move in the first half of the month was driven mainly by rate-hike expectations; in the second half the driver shifted to term premium
+- fiscal concerns, higher oil prices, heavy issuance of AI-related technology debt and a global long-end sell-off all pushed long yields higher. Over the month, 2-, 10- and 30-year yields rose by
+55bp, 54bp and 39bp respectively, with the curve bear-flattening. For index performance, The Bloomberg US Intermediate Aggregate Bond Index fell 2.1% this month.
+
+Portfolio Review
+In September, with the overall policy stance remaining hawkish, U.S. Treasury yields rose sharply across the curve, with the 10-year yield climbing to 5.29%, primarily driven by the rise in real
+rates. In terms of country/regional allocation, the portfolio focused on the United States, the United Kingdom, and Germany; sector allocation was concentrated in insurance, banks, and
+sovereigns.
+
+Market and Portfolio Outlook
+Looking ahead, the portfolio sees opportunities in duration strategies after the rate spike and plans to engage in tactical trading.
+
+
+
+
+Source: E Fund HK and Bloomberg unless specified otherwise.
+
+Notes: 1 Sector Exposure is expressed as a percentage of the aggregate market value of all holdings of time deposits, securities and derivatives (if any), where holdings such as time deposits, collective investment schemes and
+derivatives (if any) are included in “Others”.
+2 Geographical Exposure refers to the listing location of securities; for fixed income securities, it refers to Bloomberg's Country of Risk, and is expressed as a percentage of the aggregate market value of all holdings of time deposits,
+securities and derivatives (if any), where holdings such as time deposits, collective investment schemes and derivatives (if any) are included in “Others”.
+3 Expressed as a percentage of the aggregate market value of all bond holdings.
+4 The weighted average credit rating of all bond investment held in the portfolio.
+5 Non-bond instruments are not included. Yield to Worst is the lowest potential yield on a bond without the issuer actually defaulting. It is calculated by making the worst-case scenario assumption on each issue. It does not represent the
+actual performance of the fund or the interest that investors may receive.
+6 The distribution records for the last 12 months can be found on our website.
+7 Annualized dividend rate = [( 1 + Dividend per Unit / Sub-Fund NAV as of Ex-Date) ^ (365 Days or 366 Days (if applicable) / Days in distribution period) - 1 ] x 100%.
+8 Top 10 Holdings are the 10 largest holdings of time deposits, securities and derivatives (if any), expressed as a percentage of the aggregate market value of all holdings of time deposits, securities and derivatives (if any), plus cash and
+cash equivalent.
+
+---PDF PAGE 3---
+Awards
+
+2022 The Fund Awards Hong Kong - Global Bond Platinum Award by Fund Selector Asia
+2022 The Lipper Fund Awards - Bond Global USD (3 Years) by Refinitiv
+2023 The Fund of the Year Awards - Global Fixed Income Outstanding Achiever by BENCHMARK
+2024 The Lipper Fund Awards - Bond Global USD (5 Years) by Refinitiv
+2024 The Top Fund Awards - Mutual Funds Global Diversified Bond 5 years (Best Performer) and 1 year (Best Performer) by Bloomberg Businessweek/Chinese Edition
+2025 The BENCHMARK Fund of the Year Awards – Hong Kong Fixed Income (Outstanding Achiever)
+
+
+
+
+
+ Disclaimer:E Fund Management (Hong Kong) Co., Limited is the issuer of this material. This material is neither an offer nor solicitation to purchase units of the fund. Applications for units may only be made on forms of application
+ available with the offering documents. Investment involves risk. Fund value may go up and down. Past performance is not indicative of future performance. Investors should read carefully the offering documents (including the risk
+ factors) for the relevant risks associated with the investment in the fund before investing. Distribution of this material may be restricted in certain jurisdictions. This material does not constitute the distribution of any information or the
+ making of any offer or solicitation to any person in any jurisdiction where such distribution or offer or solicitation is unlawful. This material has not been reviewed by the Securities and Futures Commission of Hong Kong. SFC
+ authorization is not a recommendation or endorsement of a scheme nor does it guarantee the commercial merits of a scheme or its performance. It does not mean the scheme is suitable for all investors nor is it an endorsement of its
+ suitability for any particular investor or class of investors. Copyright© 2026. E Fund Management (Hong Kong) Co., Limited. All rights reserved.
+E Fund Management (Hong Kong) Co., Limited
+Address: 12/F, Nexxus Building, 41 Connaught Road Central, Hong Kong
+For enquiries: (852) 3929 0960
+Email: clientservice@efunds.com.hk
+Website: www.efunds.com.hk
