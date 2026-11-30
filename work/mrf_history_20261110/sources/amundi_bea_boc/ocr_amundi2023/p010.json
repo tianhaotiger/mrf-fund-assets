@@ -1,0 +1,314 @@
+[
+  {
+    "confidence" : 1,
+    "h" : 0.011627906582109437,
+    "text" : "INDEPENDENT AUDITOR'S REPORT",
+    "w" : 0.3264886996890074,
+    "x" : 0.10472279584671471,
+    "y" : 0.095930232751681555
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014702766956949276,
+    "text" : "TO THE UNITHOLDERS OF AMUNDI HK PORTFOLIOS (CONTINUED)",
+    "w" : 0.61409206518390824,
+    "x" : 0.10465938752438518,
+    "y" : 0.1076681864808553
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.018063223941753193,
+    "text" : "Auditor's Responsibilities for the Audit of the Financial Statements (Continued)",
+    "w" : 0.69014821916618607,
+    "x" : 0.10462015750833978,
+    "y" : 0.13511968702365496
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014827995255041526,
+    "text" : "As part of an audit in accordance with ISAs, we exercise professional judgment and maintain professional",
+    "w" : 0.78850104824808631,
+    "x" : 0.10472278176426413,
+    "y" : 0.1654804268332325
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014534883510458396,
+    "text" : "scepticism throughout the audit. We also:",
+    "w" : 0.31416837961081689,
+    "x" : 0.10266940355495058,
+    "y" : 0.18023255823727857
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.013305539621011553,
+    "text" : "Identify and assess the risks of material misstatement of the financial statements, whether due to",
+    "w" : 0.74332648155673242,
+    "x" : 0.14989733406577427,
+    "y" : 0.1945432977178656
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.013338298842858864,
+    "text" : "fraud or error, design and perform audit procedures responsive to those risks, and obtain audit",
+    "w" : 0.72689937105114821,
+    "x" : 0.16632444168670699,
+    "y" : 0.20759193384487895
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.018335551695184416,
+    "text" : "evidence that is sufficient and appropriate to provide a basis for our opinion. The risk of not",
+    "w" : 0.73117152476470737,
+    "x" : 0.16418925091426903,
+    "y" : 0.21988381979054394
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014876495759540864,
+    "text" : "detecting a material misstatement resulting from fraud is higher than for one resulting from error,",
+    "w" : 0.72696419530266876,
+    "x" : 0.16628551623842044,
+    "y" : 0.23382944504862491
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016017683601605603,
+    "text" : "as fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the override",
+    "w" : 0.72895275346384747,
+    "x" : 0.16427105643758208,
+    "y" : 0.24851720034048363
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.011627906582109437,
+    "text" : "of internal control.",
+    "w" : 0.14168378330717149,
+    "x" : 0.16632443268232247,
+    "y" : 0.26308139553692611
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.017537342696003155,
+    "text" : "• Obtain an understanding of internal control relevant to the audit in order to design audit procedures",
+    "w" : 0.7619497824035234,
+    "x" : 0.13134489176029662,
+    "y" : 0.27529587052329163
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014534883510458285,
+    "text" : "that are appropriate in the circumstances, but not for the purpose of expressing an opinion on the",
+    "w" : 0.72689937105114821,
+    "x" : 0.16632444643883368,
+    "y" : 0.28924418590949952
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.01318312256927312,
+    "text" : "effectiveness of the Sub-Funds' internal control.",
+    "w" : 0.35934292070017559,
+    "x" : 0.16427104483320717,
+    "y" : 0.3036773426689322
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014534883510458396,
+    "text" : "• Evaluate the appropriateness of accounting policies used and the reasonableness of accounting",
+    "w" : 0.76180697447501577,
+    "x" : 0.13141684125661446,
+    "y" : 0.31831395359043446
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.018724292198533998,
+    "text" : "estimates and related disclosures made by the Management.",
+    "w" : 0.45002562247666744,
+    "x" : 0.16413943364852493,
+    "y" : 0.3291385519664205
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016129755606147933,
+    "text" : "• Conclude on the appropriateness of the Management's use of the going concern basis of accounting",
+    "w" : 0.76180697447501589,
+    "x" : 0.13141684137645515,
+    "y" : 0.34578884926249187
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014534883510458396,
+    "text" : "and, based on the audit evidence obtained, whether a material uncertainty exists related to events",
+    "w" : 0.72895275346384758,
+    "x" : 0.16427105642377504,
+    "y" : 0.36046511638199852
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.017441860438807244,
+    "text" : "or conditions that may cast significant doubt on the Sub-Funds' ability to continue as a going",
+    "w" : 0.72895275346384758,
+    "x" : 0.16427105901756286,
+    "y" : 0.37063953472245681
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.018667299128087844,
+    "text" : "concern. If we conclude that a material uncertainty exists, we are required to draw attention in our",
+    "w" : 0.72914205461540482,
+    "x" : 0.16417555951350365,
+    "y" : 0.38445170890245461
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016734489201085223,
+    "text" : "auditor's report to the related disclosures in the financial statements or, if such disclosures are",
+    "w" : 0.73112282977008181,
+    "x" : 0.16216272125895836,
+    "y" : 0.39924156196649485
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014827995255041526,
+    "text" : "inadequate, to modify our opinion. Our conclusions are based on the audit evidence obtained up to",
+    "w" : 0.73100613587654673,
+    "x" : 0.16221767119715833,
+    "y" : 0.41399762739965706
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014827995255041526,
+    "text" : "the date of our auditor's report. However, future events or conditions may cause the Sub-Funds to",
+    "w" : 0.72895275346384769,
+    "x" : 0.16427105650634535,
+    "y" : 0.42704626352551345
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.013081395611927005,
+    "text" : "cease to continue as a going concern.",
+    "w" : 0.27515401136155099,
+    "x" : 0.16632443159714616,
+    "y" : 0.44186046497051534
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016014234875444733,
+    "text" : "• Evaluate the overall presentation, structure and content of the financial statements, including the",
+    "w" : 0.76386035688771503,
+    "x" : 0.13141684414341148,
+    "y" : 0.45492289422289045
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016977602618162058,
+    "text" : "disclosures, and whether the financial statements represent the underlying transactions and events",
+    "w" : 0.72908859764969591,
+    "x" : 0.16420186037972803,
+    "y" : 0.46731489570926299
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.015916147831637306,
+    "text" : "in a manner that achieves fair presentation.",
+    "w" : 0.33281828093048715,
+    "x" : 0.16213066094148834,
+    "y" : 0.48236395677772925
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016079753884782777,
+    "text" : "We communicate with the Management regarding, among other matters, the planned scope and timing of",
+    "w" : 0.79055443066078557,
+    "x" : 0.10472278485749223,
+    "y" : 0.51008303702852387
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.018321155511894616,
+    "text" : "the audit and significant audit findings, including any significant deficiencies in internal control that we",
+    "w" : 0.79070932273096683,
+    "x" : 0.10259676212445645,
+    "y" : 0.52347953576929263
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014534883510458285,
+    "text" : "identify during our audit.",
+    "w" : 0.19301848443562553,
+    "x" : 0.10266940243621525,
+    "y" : 0.54069767451539008
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.01617630803570913,
+    "text" : "Report on Matters under the Relevant Disclosure Provisions of the Trust Deed and Appendix",
+    "w" : 0.78850099704409615,
+    "x" : 0.10472281264838315,
+    "y" : 0.56686046529841216
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.013236572451155948,
+    "text" : "E of the SFC Code",
+    "w" : 0.15605749859905879,
+    "x" : 0.10472279082188832,
+    "y" : 0.58284883704931967
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.017039148550157979,
+    "text" : "In our opinion, the financial statements have been properly prepared, in all material respects, in accordance",
+    "w" : 0.79271114272559251,
+    "x" : 0.10261658778182323,
+    "y" : 0.60971229704920094
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014534883510458285,
+    "text" : "with the relevant disclosure provisions of the Trust Deed and Appendix E of the SFC Code.",
+    "w" : 0.67145789229629826,
+    "x" : 0.10472279933244137,
+    "y" : 0.62500000009831447
+  },
+  {
+    "confidence" : 0.30000001192092896,
+    "h" : 0.044200390400552791,
+    "text" : "Prenantoratg",
+    "w" : 0.21692718915491299,
+    "x" : 0.13957301424421564,
+    "y" : 0.65256339838077815
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.016568463326631755,
+    "text" : "PricewaterhouseCoopers",
+    "w" : 0.22221643332666996,
+    "x" : 0.10449543932228154,
+    "y" : 0.6960346838436573
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.011627906582109437,
+    "text" : "Certified Public Accountants",
+    "w" : 0.21560574217930734,
+    "x" : 0.10472279606564328,
+    "y" : 0.71220930251213221
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.014827995255041526,
+    "text" : "Hong Kong, 22 April 2024",
+    "w" : 0.20123202688742006,
+    "x" : 0.10472279549433963,
+    "y" : 0.7396204034919216
+  },
+  {
+    "confidence" : 1,
+    "h" : 0.0089623161623627601,
+    "text" : "- 7-",
+    "w" : 0.034907597023368653,
+    "x" : 0.48254620133431159,
+    "y" : 0.97383720926529815
+  }
+]

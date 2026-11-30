@@ -1,0 +1,23 @@
+[
+  {
+    "key": "csop_all_pdf_archive",
+    "url": "https://web.archive.org/cdx/search/cdx?url=csopasset.com/*&output=json&filter=mimetype:application/pdf&filter=statuscode:200&collapse=urlkey&to=2023",
+    "status": 200,
+    "bytes": 155756,
+    "excerpt": "[[\"urlkey\",\"timestamp\",\"original\",\"mimetype\",\"statuscode\",\"digest\",\"length\"],\n[\"com,csopasset)/asset"
+  },
+  {
+    "key": "fidelity_hk_pdf_archive",
+    "url": "https://web.archive.org/cdx/search/cdx?url=www.fidelity.com.hk/static/hongkong/media/pdf/*&output=json&filter=urlkey:.*fgif.*&filter=statuscode:200&collapse=urlkey&to=2023",
+    "status": 504,
+    "bytes": 160,
+    "excerpt": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</"
+  },
+  {
+    "key": "fidelity_hk_static_archive",
+    "url": "https://web.archive.org/cdx/search/cdx?url=www.fidelity.com.hk/static/*&output=json&filter=urlkey:.*fgif.*&filter=statuscode:200&collapse=urlkey&to=2023",
+    "status": 504,
+    "bytes": 160,
+    "excerpt": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</"
+  }
+]

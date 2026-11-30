@@ -1,0 +1,68 @@
+0.0853	0.0985	E FUND (HK) SELECT BOND FUND
+0.0979	0.1006	(A sub-fund of E Fund Selection Investment Series)
+0.1254	0.0985	NOTES TO THE FINANCIAL STATEMENTS
+0.1521	0.1006	31 December 2025
+0.1951	0.1006	11.
+0.1944	0.1530	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES (continued)
+0.2218	0.1572	Market risk (continued)
+0.2455	0.1593	Foreign exchange risk
+0.2726	0.1572	Foreign exchange risk is the risk that the fair value or future cash flows of a financial instrument will
+0.2871	0.1551	fluctuate because of changes in foreign exchange rates. Since HKD are pegged with USD, the foreign
+0.2999	0.1593	currency risk of financial assets and liabilities denominated in HKD is minimal.
+0.3286	0.1572	The Sub-Fund holds assets and liabilities mainly denominated in USD, HKD and RMB, other than the
+0.3419	0.1572	HKD and USD, the table below summarises the Sub-Fund's exposure to RMB:
+0.3665	0.6624	2025
+0.3813	0.5849	USD equivalent
+0.4073	0.1803	RMB
+0.4065	0.6163	38,535,243
+0.3665	0.8512	2024
+0.3816	0.7734	USD equivalent
+0.4080	0.8070	14,723,538
+0.4339	0.1572	The table below summarizes the impact on net assets attributable to unitholders as a result of
+0.4480	0.1551	increases/decreases of foreign exchange rates on the exposures tabled above, to which the Sub-
+0.4614	0.1572	Fund is exposed. The analysis is based on the assumption that the foreign exchange rates had
+0.4759	0.1572	increased/decreased by the respective percentage with all other variables held constant.
+0.5015	0.4570	2025
+0.5015	0.7421	2024
+0.5145	0.5133	Impact on net
+0.5415	0.3375	Change in foreign
+0.5549	0.3564	exchange rates
+0.5794	0.4528	+/-
+0.5935	0.1782	RMB
+0.5401	0.5115	attributable to
+0.5534	0.5304	unitholders
+0.5668	0.5765	USD
+0.5801	0.5912	+/-
+0.5935	0.5387	1,926,762
+0.5408	0.6331	Change in foreign
+0.5544	0.6475	exchange rates
+0.5660	0.7484	%
+0.5786	0.7421	+/-
+0.5912	0.7547	5
+0.5141	0.7904	Impact on net
+0.5267	0.8427	assets
+0.5401	0.7904	attributable to
+0.5527	0.8092	unitholders
+0.5653	0.8553	USD
+0.5786	0.8721	+/-
+0.5935	0.8302	736,177
+0.6202	0.1572	The Manager has used their view of what would be a &reasonable shift in the foreign exchange rates,
+0.6343	0.1551	having regard to historical volatility of those rates, to estimate the change for use in the currency risk
+0.6484	0.1551	sensitivity analysis above.
+0.6758	0.1551	Disclosures above are shown in absolute terms, changes and impacts could be positive or negative.
+0.6899	0.1530	Changes in foreign exchange rates percentage are revised annually depending on the Manager's
+0.7033	0.1551	current view of market volatility and other relevant factors.
+0.7315	0.1530	Liquidity risk
+0.7441	0.1530	Liquidity risk is the risk that an entity will encounter difficulty in meeting obligations associated with
+0.7577	0.1530	financial liabilities that are settled by delivering cash or another financial asset.
+0.7841	0.1551	The Sub-Fund invests in the PRC bond market, which is currently comprised of three markets: the
+0.7981	0.1530	interbank market, the exchange market and the book-entry market trading over-the-counter at
+0.8101	0.1530	commercial bank. The People's Bank of China oversees the interbank market and the over-the-
+0.8242	0.1530	counter market whereas the China Securities Regulatory Commission is responsible for supervising
+0.8383	0.1530	the exchange market in relation to bond transactions.
+0.8665	0.1509	The RMB denominated bond market is at a developing stage and the market capitalisation and trading
+0.8806	0.1509	volume may be lower than those of the more developed markets. Market volatility and potential lack
+0.8931	0.1530	of liquidity due to low trading volume in the RMB denominated bond market may result in prices of
+0.9073	0.1530	bonds traded on such markets fluctuating significantly and may increase the volatility of the Sub-
+0.9206	0.1530	Fund's net asset value.
+0.9407	0.4674	- 39 -
