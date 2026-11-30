@@ -1,0 +1,106 @@
+{
+  "funds": 50,
+  "share_classes": 185,
+  "report_slots": 550,
+  "class_slots": 2035,
+  "class_statuses": {
+    "报告期未发行": 612,
+    "当年报告未取得": 63,
+    "直接披露": 412,
+    "近似测算": 468,
+    "单类规模缺失": 345,
+    "明确零余额": 43,
+    "母基金尚未成立": 91,
+    "基金终止，不适用": 1
+  },
+  "by_year": {
+    "2016": {
+      "total_available": 28,
+      "mrf_selected": 17,
+      "mrf_positive": 8,
+      "partial": 0,
+      "not_issued": 8,
+      "fund_not_applicable": 9
+    },
+    "2017": {
+      "total_available": 34,
+      "mrf_selected": 24,
+      "mrf_positive": 10,
+      "partial": 0,
+      "not_issued": 11,
+      "fund_not_applicable": 5
+    },
+    "2018": {
+      "total_available": 40,
+      "mrf_selected": 28,
+      "mrf_positive": 14,
+      "partial": 0,
+      "not_issued": 12,
+      "fund_not_applicable": 3
+    },
+    "2019": {
+      "total_available": 42,
+      "mrf_selected": 33,
+      "mrf_positive": 19,
+      "partial": 2,
+      "not_issued": 12,
+      "fund_not_applicable": 2
+    },
+    "2020": {
+      "total_available": 43,
+      "mrf_selected": 35,
+      "mrf_positive": 27,
+      "partial": 6,
+      "not_issued": 5,
+      "fund_not_applicable": 2
+    },
+    "2021": {
+      "total_available": 45,
+      "mrf_selected": 47,
+      "mrf_positive": 35,
+      "partial": 2,
+      "not_issued": 11,
+      "fund_not_applicable": 1
+    },
+    "2022": {
+      "total_available": 49,
+      "mrf_selected": 48,
+      "mrf_positive": 35,
+      "partial": 2,
+      "not_issued": 12,
+      "fund_not_applicable": 0
+    },
+    "2023": {
+      "total_available": 50,
+      "mrf_selected": 48,
+      "mrf_positive": 36,
+      "partial": 2,
+      "not_issued": 11,
+      "fund_not_applicable": 0
+    },
+    "2024": {
+      "total_available": 50,
+      "mrf_selected": 47,
+      "mrf_positive": 37,
+      "partial": 2,
+      "not_issued": 9,
+      "fund_not_applicable": 0
+    },
+    "2025": {
+      "total_available": 50,
+      "mrf_selected": 48,
+      "mrf_positive": 39,
+      "partial": 2,
+      "not_issued": 6,
+      "fund_not_applicable": 0
+    },
+    "2026": {
+      "total_available": 49,
+      "mrf_selected": 47,
+      "mrf_positive": 41,
+      "partial": 5,
+      "not_issued": 5,
+      "fund_not_applicable": 1
+    }
+  }
+}

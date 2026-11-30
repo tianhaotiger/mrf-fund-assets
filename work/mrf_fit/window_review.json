@@ -1,0 +1,1203 @@
+{
+  "status": "provisional currency plausibility check, not final converted results",
+  "fx_assumption_for_plausibility_only": {
+    "CNY": 1,
+    "CNH": 1,
+    "USD": 7,
+    "HKD": 0.9,
+    "AUD": 4.7,
+    "EUR": 8,
+    "CAD": 5.2,
+    "GBP": 9,
+    "JPY": 0.05,
+    "SGD": 5.2,
+    "CHF": 8.5
+  },
+  "structural_zero_policy": "Allow documented pre-inception months only if the class has at least one observed asset value within the selected window. Exclude an all-pre-inception column from coverage counts.",
+  "zero_only_future_class_excluded": {
+    "sec_id": "F00002KKYJ",
+    "fund_name": "易方达（香港）中国股票股息基金",
+    "inception_date": "2026-10-20"
+  },
+  "windows": [
+    {
+      "start_month": "2024-01",
+      "end_month": "2026-09",
+      "month_count": 33,
+      "candidate_count": 84,
+      "fund_count": 17,
+      "months_upper_below_target": 33,
+      "minimum_upper_to_target_ratio": 0.47669170008625916,
+      "maximum_upper_to_target_ratio": 0.7024782043141229,
+      "all_selected_mape_approx": 0.4378508205702551,
+      "latest_upper_approx_cny_100m": 722.4059299999999,
+      "latest_target_cny_100m": 1131.960991,
+      "candidate_ids": [
+        "F00001R5VL",
+        "F00001R5VK",
+        "F00001MIEZ",
+        "F000014WSE",
+        "F000015ISE",
+        "F00001TIKK",
+        "F00001TIKR",
+        "F00001TIKP",
+        "F00001TIKM",
+        "F00001TIKO",
+        "F00001TIKQ",
+        "F0000125UB",
+        "F0000125UA",
+        "F0000125U9",
+        "F0000125UE",
+        "F0000125UD",
+        "F000026E19",
+        "F0000125UC",
+        "F00001NPED",
+        "F00001NPEC",
+        "F00000ZCSJ",
+        "F00001NPEE",
+        "F00000WR74",
+        "F00000WR73",
+        "F00000WR72",
+        "F00000WR75",
+        "F000026E1A",
+        "F000013F3B",
+        "F000013F3A",
+        "F000013F39",
+        "F000013F3D",
+        "F000013F3C",
+        "F000013F3E",
+        "F000026E1B",
+        "F000014JRY",
+        "F000014JRX",
+        "F000014JRZ",
+        "F000014WN3",
+        "F000014WN1",
+        "F000014WN2",
+        "F000014WN0",
+        "F000014WN5",
+        "F000014WN4",
+        "F000014WN6",
+        "F000014WMZ",
+        "F000014WMY",
+        "F000014XB8",
+        "F000014XB7",
+        "F000014XB9",
+        "F00000WYPF",
+        "F00000WYPG",
+        "F000014WND",
+        "F000014WNB",
+        "F000014WNC",
+        "F000014WNA",
+        "F000014WNF",
+        "F000014WNE",
+        "F000014WNG",
+        "F000014WN9",
+        "F000014WN8",
+        "F0000144BO",
+        "F000014VM0",
+        "F0000144BM",
+        "F0000144BJ",
+        "F0000144BL",
+        "F0000144BI",
+        "F000014VM1",
+        "F0000144BN",
+        "F0000144BK",
+        "F00001QTC7",
+        "F00001QTC5",
+        "F00001QTC6",
+        "F00001QTCA",
+        "F00001QTC8",
+        "F00001QTC9",
+        "F00001RFX1",
+        "F00001CIBO",
+        "F00000QDL7",
+        "F00000Z60Q",
+        "F000010ZVT",
+        "F00000Z60P",
+        "F00000Z60O",
+        "F000010ZVS",
+        "F000010ZVR"
+      ],
+      "monthly": [
+        {
+          "month": "2024-01",
+          "all_candidates_sum_approx_cny_100m": 131.16070999999997,
+          "target_cny_100m": 191.187412
+        },
+        {
+          "month": "2024-02",
+          "all_candidates_sum_approx_cny_100m": 133.70614,
+          "target_cny_100m": 214.435721
+        },
+        {
+          "month": "2024-03",
+          "all_candidates_sum_approx_cny_100m": 141.54908,
+          "target_cny_100m": 256.047296
+        },
+        {
+          "month": "2024-04",
+          "all_candidates_sum_approx_cny_100m": 144.28938,
+          "target_cny_100m": 256.402947
+        },
+        {
+          "month": "2024-05",
+          "all_candidates_sum_approx_cny_100m": 158.27304000000004,
+          "target_cny_100m": 273.198029
+        },
+        {
+          "month": "2024-06",
+          "all_candidates_sum_approx_cny_100m": 166.32615,
+          "target_cny_100m": 278.109844
+        },
+        {
+          "month": "2024-07",
+          "all_candidates_sum_approx_cny_100m": 174.45293,
+          "target_cny_100m": 291.58406
+        },
+        {
+          "month": "2024-08",
+          "all_candidates_sum_approx_cny_100m": 201.15197,
+          "target_cny_100m": 317.861872
+        },
+        {
+          "month": "2024-09",
+          "all_candidates_sum_approx_cny_100m": 247.69617000000002,
+          "target_cny_100m": 366.352884
+        },
+        {
+          "month": "2024-10",
+          "all_candidates_sum_approx_cny_100m": 248.78113999999997,
+          "target_cny_100m": 365.648976
+        },
+        {
+          "month": "2024-11",
+          "all_candidates_sum_approx_cny_100m": 291.78244,
+          "target_cny_100m": 415.361556
+        },
+        {
+          "month": "2024-12",
+          "all_candidates_sum_approx_cny_100m": 291.86766000000006,
+          "target_cny_100m": 426.651613
+        },
+        {
+          "month": "2025-01",
+          "all_candidates_sum_approx_cny_100m": 669.55613,
+          "target_cny_100m": 1390.558122
+        },
+        {
+          "month": "2025-02",
+          "all_candidates_sum_approx_cny_100m": 735.39415,
+          "target_cny_100m": 1473.170704
+        },
+        {
+          "month": "2025-03",
+          "all_candidates_sum_approx_cny_100m": 762.0581400000001,
+          "target_cny_100m": 1511.846257
+        },
+        {
+          "month": "2025-04",
+          "all_candidates_sum_approx_cny_100m": 616.28439,
+          "target_cny_100m": 1289.247253
+        },
+        {
+          "month": "2025-05",
+          "all_candidates_sum_approx_cny_100m": 597.68602,
+          "target_cny_100m": 1208.690348
+        },
+        {
+          "month": "2025-06",
+          "all_candidates_sum_approx_cny_100m": 596.4839,
+          "target_cny_100m": 1190.736646
+        },
+        {
+          "month": "2025-07",
+          "all_candidates_sum_approx_cny_100m": 592.2693300000001,
+          "target_cny_100m": 1187.782174
+        },
+        {
+          "month": "2025-08",
+          "all_candidates_sum_approx_cny_100m": 583.70178,
+          "target_cny_100m": 1207.114998
+        },
+        {
+          "month": "2025-09",
+          "all_candidates_sum_approx_cny_100m": 580.40991,
+          "target_cny_100m": 1205.20344
+        },
+        {
+          "month": "2025-10",
+          "all_candidates_sum_approx_cny_100m": 599.65854,
+          "target_cny_100m": 1239.361709
+        },
+        {
+          "month": "2025-11",
+          "all_candidates_sum_approx_cny_100m": 606.7110399999999,
+          "target_cny_100m": 1261.947179
+        },
+        {
+          "month": "2025-12",
+          "all_candidates_sum_approx_cny_100m": 596.8135399999999,
+          "target_cny_100m": 1251.990626
+        },
+        {
+          "month": "2026-01",
+          "all_candidates_sum_approx_cny_100m": 646.2722999999999,
+          "target_cny_100m": 1260.243856
+        },
+        {
+          "month": "2026-02",
+          "all_candidates_sum_approx_cny_100m": 675.4950099999999,
+          "target_cny_100m": 1282.805383
+        },
+        {
+          "month": "2026-03",
+          "all_candidates_sum_approx_cny_100m": 575.91568,
+          "target_cny_100m": 1157.973609
+        },
+        {
+          "month": "2026-04",
+          "all_candidates_sum_approx_cny_100m": 598.40757,
+          "target_cny_100m": 1118.300988
+        },
+        {
+          "month": "2026-05",
+          "all_candidates_sum_approx_cny_100m": 610.79005,
+          "target_cny_100m": 1069.261014
+        },
+        {
+          "month": "2026-06",
+          "all_candidates_sum_approx_cny_100m": 652.9137399999998,
+          "target_cny_100m": 1092.002707
+        },
+        {
+          "month": "2026-07",
+          "all_candidates_sum_approx_cny_100m": 650.4014599999999,
+          "target_cny_100m": 1084.395664
+        },
+        {
+          "month": "2026-08",
+          "all_candidates_sum_approx_cny_100m": 713.1313399999999,
+          "target_cny_100m": 1128.388722
+        },
+        {
+          "month": "2026-09",
+          "all_candidates_sum_approx_cny_100m": 722.4059299999999,
+          "target_cny_100m": 1131.960991
+        }
+      ]
+    },
+    {
+      "start_month": "2025-01",
+      "end_month": "2026-09",
+      "month_count": 21,
+      "candidate_count": 90,
+      "fund_count": 19,
+      "months_upper_below_target": 21,
+      "minimum_upper_to_target_ratio": 0.5371870123348637,
+      "maximum_upper_to_target_ratio": 0.6654946822279674,
+      "all_selected_mape_approx": 0.4224411345821413,
+      "latest_upper_approx_cny_100m": 753.31402,
+      "latest_target_cny_100m": 1131.960991,
+      "candidate_ids": [
+        "F00001R5VL",
+        "F00001R5VK",
+        "F00001MIEZ",
+        "F000014WSE",
+        "F000015ISE",
+        "F00001TIKK",
+        "F00001TIKR",
+        "F00001TIKP",
+        "F00001TIKM",
+        "F00001TIKO",
+        "F00001TIKQ",
+        "F0000125UB",
+        "F0000125UA",
+        "F0000125U9",
+        "F0000125UE",
+        "F0000125UD",
+        "F000026E19",
+        "F0000125UC",
+        "F00001NPED",
+        "F00001NPEC",
+        "F00000ZCSJ",
+        "F00001NPEE",
+        "F00000WR74",
+        "F00000WR73",
+        "F00000WR72",
+        "F00000WR75",
+        "F00001NPF0",
+        "F00001NPF1",
+        "F000026E1A",
+        "F000013F3B",
+        "F000013F3A",
+        "F000013F39",
+        "F000013F3D",
+        "F000013F3C",
+        "F000013F3E",
+        "F000026E1B",
+        "F000014JRY",
+        "F000014JRX",
+        "F000014JRZ",
+        "F000014WN3",
+        "F000014WN1",
+        "F000014WN2",
+        "F000014WN0",
+        "F000014WN5",
+        "F000014WN4",
+        "F000014WN6",
+        "F000014WMZ",
+        "F000014WMY",
+        "F000014XB8",
+        "F000014XB7",
+        "F000014XB9",
+        "F00001NPF2",
+        "F00000WYPF",
+        "F00000WYPG",
+        "F000014WND",
+        "F000014WNB",
+        "F000014WNC",
+        "F000014WNA",
+        "F000014WNF",
+        "F000014WNE",
+        "F000014WNG",
+        "F000014WN9",
+        "F000014WN8",
+        "F00000WS9W",
+        "F0000144BO",
+        "F000014VM0",
+        "F0000144BM",
+        "F0000144BJ",
+        "F0000144BL",
+        "F0000144BI",
+        "F000014VM1",
+        "F0000144BN",
+        "F0000144BK",
+        "F00001QTC7",
+        "F00001QTC5",
+        "F00001QTC6",
+        "F00001QTCA",
+        "F00001QTC8",
+        "F00001QTC9",
+        "F00001RFX1",
+        "F0HKG05BXX",
+        "F00000WRNB",
+        "F00001CIBO",
+        "F00000QDL7",
+        "F00000Z60Q",
+        "F000010ZVT",
+        "F00000Z60P",
+        "F00000Z60O",
+        "F000010ZVS",
+        "F000010ZVR"
+      ],
+      "monthly": [
+        {
+          "month": "2025-01",
+          "all_candidates_sum_approx_cny_100m": 775.50201,
+          "target_cny_100m": 1390.558122
+        },
+        {
+          "month": "2025-02",
+          "all_candidates_sum_approx_cny_100m": 848.6734299999999,
+          "target_cny_100m": 1473.170704
+        },
+        {
+          "month": "2025-03",
+          "all_candidates_sum_approx_cny_100m": 879.5310499999999,
+          "target_cny_100m": 1511.846257
+        },
+        {
+          "month": "2025-04",
+          "all_candidates_sum_approx_cny_100m": 692.5668800000001,
+          "target_cny_100m": 1289.247253
+        },
+        {
+          "month": "2025-05",
+          "all_candidates_sum_approx_cny_100m": 674.0762199999999,
+          "target_cny_100m": 1208.690348
+        },
+        {
+          "month": "2025-06",
+          "all_candidates_sum_approx_cny_100m": 671.02817,
+          "target_cny_100m": 1190.736646
+        },
+        {
+          "month": "2025-07",
+          "all_candidates_sum_approx_cny_100m": 663.41351,
+          "target_cny_100m": 1187.782174
+        },
+        {
+          "month": "2025-08",
+          "all_candidates_sum_approx_cny_100m": 659.52693,
+          "target_cny_100m": 1207.114998
+        },
+        {
+          "month": "2025-09",
+          "all_candidates_sum_approx_cny_100m": 662.2478999999998,
+          "target_cny_100m": 1205.20344
+        },
+        {
+          "month": "2025-10",
+          "all_candidates_sum_approx_cny_100m": 685.51825,
+          "target_cny_100m": 1239.361709
+        },
+        {
+          "month": "2025-11",
+          "all_candidates_sum_approx_cny_100m": 693.3276000000001,
+          "target_cny_100m": 1261.947179
+        },
+        {
+          "month": "2025-12",
+          "all_candidates_sum_approx_cny_100m": 679.47521,
+          "target_cny_100m": 1251.990626
+        },
+        {
+          "month": "2026-01",
+          "all_candidates_sum_approx_cny_100m": 711.87935,
+          "target_cny_100m": 1260.243856
+        },
+        {
+          "month": "2026-02",
+          "all_candidates_sum_approx_cny_100m": 733.90018,
+          "target_cny_100m": 1282.805383
+        },
+        {
+          "month": "2026-03",
+          "all_candidates_sum_approx_cny_100m": 624.02558,
+          "target_cny_100m": 1157.973609
+        },
+        {
+          "month": "2026-04",
+          "all_candidates_sum_approx_cny_100m": 647.2683000000001,
+          "target_cny_100m": 1118.300988
+        },
+        {
+          "month": "2026-05",
+          "all_candidates_sum_approx_cny_100m": 655.84653,
+          "target_cny_100m": 1069.261014
+        },
+        {
+          "month": "2026-06",
+          "all_candidates_sum_approx_cny_100m": 688.43903,
+          "target_cny_100m": 1092.002707
+        },
+        {
+          "month": "2026-07",
+          "all_candidates_sum_approx_cny_100m": 685.2221499999999,
+          "target_cny_100m": 1084.395664
+        },
+        {
+          "month": "2026-08",
+          "all_candidates_sum_approx_cny_100m": 743.9282000000001,
+          "target_cny_100m": 1128.388722
+        },
+        {
+          "month": "2026-09",
+          "all_candidates_sum_approx_cny_100m": 753.31402,
+          "target_cny_100m": 1131.960991
+        }
+      ]
+    },
+    {
+      "start_month": "2025-03",
+      "end_month": "2026-09",
+      "month_count": 19,
+      "candidate_count": 98,
+      "fund_count": 22,
+      "months_upper_below_target": 19,
+      "minimum_upper_to_target_ratio": 0.5425632502782614,
+      "maximum_upper_to_target_ratio": 0.6729819543754931,
+      "all_selected_mape_approx": 0.4149611808497005,
+      "latest_upper_approx_cny_100m": 761.78932,
+      "latest_target_cny_100m": 1131.960991,
+      "candidate_ids": [
+        "F00001R5VL",
+        "F00001R5VK",
+        "F00001MIEZ",
+        "F000014WSE",
+        "F000015ISE",
+        "F00001TIKK",
+        "F00001TIKR",
+        "F00001TIKP",
+        "F00001TIKM",
+        "F00001TIKO",
+        "F00001TIKQ",
+        "F0000125UB",
+        "F0000125UA",
+        "F0000125U9",
+        "F0000125UE",
+        "F0000125UD",
+        "F000026E19",
+        "F0000125UC",
+        "F00001NPED",
+        "F00001NPEC",
+        "F00000ZCSJ",
+        "F00001NPEE",
+        "F00000WR74",
+        "F00000WR73",
+        "F00000WR72",
+        "F00000WR75",
+        "F00001NPF0",
+        "F00001NPF1",
+        "F000026E1A",
+        "F000013F3B",
+        "F000013F3A",
+        "F000013F39",
+        "F000013F3D",
+        "F000013F3C",
+        "F000013F3E",
+        "F000026E1B",
+        "F000014JRY",
+        "F000014JRX",
+        "F000014JRZ",
+        "F000014WN3",
+        "F000014WN1",
+        "F000014WN2",
+        "F000014WN0",
+        "F000014WN5",
+        "F000014WN4",
+        "F000014WN6",
+        "F000014WMZ",
+        "F000014WMY",
+        "F000014XB8",
+        "F000014XB7",
+        "F000014XB9",
+        "F00001NPF2",
+        "F00000WYPF",
+        "F00000WYPG",
+        "F000014WND",
+        "F000014WNB",
+        "F000014WNC",
+        "F000014WNA",
+        "F000014WNF",
+        "F000014WNE",
+        "F000014WNG",
+        "F000014WN9",
+        "F000014WN8",
+        "F00000WS9W",
+        "F0000144BO",
+        "F000014VM0",
+        "F0000144BM",
+        "F0000144BJ",
+        "F0000144BL",
+        "F0000144BI",
+        "F000014VM1",
+        "F0000144BN",
+        "F0000144BK",
+        "F00001QTC7",
+        "F00001QTC5",
+        "F00001QTC6",
+        "F00001QTCA",
+        "F00001QTC8",
+        "F00001QTC9",
+        "F00001RFX1",
+        "F00001O6LS",
+        "F00001O6LT",
+        "F000015COU",
+        "F000015COV",
+        "F000011SIZ",
+        "F000011SIY",
+        "F0HKG05BXX",
+        "F00000WRNB",
+        "F00001CIBO",
+        "F00000QDL7",
+        "F00000Z60Q",
+        "F000010ZVT",
+        "F00000Z60P",
+        "F00000Z60O",
+        "F000010ZVS",
+        "F000010ZVR",
+        "F00000ZWDB",
+        "F00000ZWDC"
+      ],
+      "monthly": [
+        {
+          "month": "2025-03",
+          "all_candidates_sum_approx_cny_100m": 886.02085,
+          "target_cny_100m": 1511.846257
+        },
+        {
+          "month": "2025-04",
+          "all_candidates_sum_approx_cny_100m": 699.4981799999999,
+          "target_cny_100m": 1289.247253
+        },
+        {
+          "month": "2025-05",
+          "all_candidates_sum_approx_cny_100m": 681.16442,
+          "target_cny_100m": 1208.690348
+        },
+        {
+          "month": "2025-06",
+          "all_candidates_sum_approx_cny_100m": 677.92427,
+          "target_cny_100m": 1190.736646
+        },
+        {
+          "month": "2025-07",
+          "all_candidates_sum_approx_cny_100m": 670.22141,
+          "target_cny_100m": 1187.782174
+        },
+        {
+          "month": "2025-08",
+          "all_candidates_sum_approx_cny_100m": 665.4217300000001,
+          "target_cny_100m": 1207.114998
+        },
+        {
+          "month": "2025-09",
+          "all_candidates_sum_approx_cny_100m": 668.1333,
+          "target_cny_100m": 1205.20344
+        },
+        {
+          "month": "2025-10",
+          "all_candidates_sum_approx_cny_100m": 691.6692499999999,
+          "target_cny_100m": 1239.361709
+        },
+        {
+          "month": "2025-11",
+          "all_candidates_sum_approx_cny_100m": 700.3022000000002,
+          "target_cny_100m": 1261.947179
+        },
+        {
+          "month": "2025-12",
+          "all_candidates_sum_approx_cny_100m": 686.9268099999999,
+          "target_cny_100m": 1251.990626
+        },
+        {
+          "month": "2026-01",
+          "all_candidates_sum_approx_cny_100m": 720.8162499999999,
+          "target_cny_100m": 1260.243856
+        },
+        {
+          "month": "2026-02",
+          "all_candidates_sum_approx_cny_100m": 743.2837800000001,
+          "target_cny_100m": 1282.805383
+        },
+        {
+          "month": "2026-03",
+          "all_candidates_sum_approx_cny_100m": 632.74678,
+          "target_cny_100m": 1157.973609
+        },
+        {
+          "month": "2026-04",
+          "all_candidates_sum_approx_cny_100m": 656.0957,
+          "target_cny_100m": 1118.300988
+        },
+        {
+          "month": "2026-05",
+          "all_candidates_sum_approx_cny_100m": 664.17313,
+          "target_cny_100m": 1069.261014
+        },
+        {
+          "month": "2026-06",
+          "all_candidates_sum_approx_cny_100m": 696.7462300000001,
+          "target_cny_100m": 1092.002707
+        },
+        {
+          "month": "2026-07",
+          "all_candidates_sum_approx_cny_100m": 693.19595,
+          "target_cny_100m": 1084.395664
+        },
+        {
+          "month": "2026-08",
+          "all_candidates_sum_approx_cny_100m": 752.3322000000001,
+          "target_cny_100m": 1128.388722
+        },
+        {
+          "month": "2026-09",
+          "all_candidates_sum_approx_cny_100m": 761.78932,
+          "target_cny_100m": 1131.960991
+        }
+      ]
+    },
+    {
+      "start_month": "2026-04",
+      "end_month": "2026-09",
+      "month_count": 6,
+      "candidate_count": 100,
+      "fund_count": 23,
+      "months_upper_below_target": 6,
+      "minimum_upper_to_target_ratio": 0.6160132266645194,
+      "maximum_upper_to_target_ratio": 0.6951878432708288,
+      "all_selected_mape_approx": 0.3361653366905089,
+      "latest_upper_approx_cny_100m": 786.92552,
+      "latest_target_cny_100m": 1131.960991,
+      "candidate_ids": [
+        "F00001R5VL",
+        "F00001R5VK",
+        "F00001MIEZ",
+        "F000014WSE",
+        "F000015ISE",
+        "F00001TIKK",
+        "F00001TIKR",
+        "F00001TIKP",
+        "F00001TIKM",
+        "F00001TIKO",
+        "F00001TIKQ",
+        "F0000125UB",
+        "F0000125UA",
+        "F0000125U9",
+        "F0000125UE",
+        "F0000125UD",
+        "F000026E19",
+        "F0000125UC",
+        "F00001NPED",
+        "F00001NPEC",
+        "F00000ZCSJ",
+        "F00001NPEE",
+        "F00000WR74",
+        "F00000WR73",
+        "F00000WR72",
+        "F00000WR75",
+        "F00001NPF0",
+        "F00001NPF1",
+        "F000026E1A",
+        "F000013F3B",
+        "F000013F3A",
+        "F000013F39",
+        "F000013F3D",
+        "F000013F3C",
+        "F000013F3E",
+        "F000026E1B",
+        "F000014JRY",
+        "F000014JRX",
+        "F000014JRZ",
+        "F000014WN3",
+        "F000014WN1",
+        "F000014WN2",
+        "F000014WN0",
+        "F000014WN5",
+        "F000014WN4",
+        "F000014WN6",
+        "F000014WMZ",
+        "F000014WMY",
+        "F000014XB8",
+        "F000014XB7",
+        "F000014XB9",
+        "F00001NPF2",
+        "F00000WYPF",
+        "F00000WYPG",
+        "F000014WND",
+        "F000014WNB",
+        "F000014WNC",
+        "F000014WNA",
+        "F000014WNF",
+        "F000014WNE",
+        "F000014WNG",
+        "F000014WN9",
+        "F000014WN8",
+        "F00001CQ0V",
+        "F00001CQ10",
+        "F00000WS9W",
+        "F0000144BO",
+        "F000014VM0",
+        "F0000144BM",
+        "F0000144BJ",
+        "F0000144BL",
+        "F0000144BI",
+        "F000014VM1",
+        "F0000144BN",
+        "F0000144BK",
+        "F00001QTC7",
+        "F00001QTC5",
+        "F00001QTC6",
+        "F00001QTCA",
+        "F00001QTC8",
+        "F00001QTC9",
+        "F00001RFX1",
+        "F00001O6LS",
+        "F00001O6LT",
+        "F000015COU",
+        "F000015COV",
+        "F000011SIZ",
+        "F000011SIY",
+        "F0HKG05BXX",
+        "F00000WRNB",
+        "F00001CIBO",
+        "F00000QDL7",
+        "F00000Z60Q",
+        "F000010ZVT",
+        "F00000Z60P",
+        "F00000Z60O",
+        "F000010ZVS",
+        "F000010ZVR",
+        "F00000ZWDB",
+        "F00000ZWDC"
+      ],
+      "monthly": [
+        {
+          "month": "2026-04",
+          "all_candidates_sum_approx_cny_100m": 688.8882,
+          "target_cny_100m": 1118.300988
+        },
+        {
+          "month": "2026-05",
+          "all_candidates_sum_approx_cny_100m": 696.62983,
+          "target_cny_100m": 1069.261014
+        },
+        {
+          "month": "2026-06",
+          "all_candidates_sum_approx_cny_100m": 725.5618300000001,
+          "target_cny_100m": 1092.002707
+        },
+        {
+          "month": "2026-07",
+          "all_candidates_sum_approx_cny_100m": 720.73365,
+          "target_cny_100m": 1084.395664
+        },
+        {
+          "month": "2026-08",
+          "all_candidates_sum_approx_cny_100m": 779.9738000000001,
+          "target_cny_100m": 1128.388722
+        },
+        {
+          "month": "2026-09",
+          "all_candidates_sum_approx_cny_100m": 786.92552,
+          "target_cny_100m": 1131.960991
+        }
+      ]
+    }
+  ],
+  "all_available_observed_monthly": [
+    {
+      "month": "2024-01",
+      "observed_share_count": 61,
+      "observed_fund_count": 14,
+      "observed_subtotal_approx_cny_100m": 131.16071,
+      "target_cny_100m": 191.187412
+    },
+    {
+      "month": "2024-02",
+      "observed_share_count": 61,
+      "observed_fund_count": 14,
+      "observed_subtotal_approx_cny_100m": 133.70614,
+      "target_cny_100m": 214.435721
+    },
+    {
+      "month": "2024-03",
+      "observed_share_count": 61,
+      "observed_fund_count": 14,
+      "observed_subtotal_approx_cny_100m": 141.54908,
+      "target_cny_100m": 256.047296
+    },
+    {
+      "month": "2024-04",
+      "observed_share_count": 61,
+      "observed_fund_count": 14,
+      "observed_subtotal_approx_cny_100m": 144.28938,
+      "target_cny_100m": 256.402947
+    },
+    {
+      "month": "2024-05",
+      "observed_share_count": 61,
+      "observed_fund_count": 14,
+      "observed_subtotal_approx_cny_100m": 158.27304,
+      "target_cny_100m": 273.198029
+    },
+    {
+      "month": "2024-06",
+      "observed_share_count": 62,
+      "observed_fund_count": 14,
+      "observed_subtotal_approx_cny_100m": 166.32615,
+      "target_cny_100m": 278.109844
+    },
+    {
+      "month": "2024-07",
+      "observed_share_count": 65,
+      "observed_fund_count": 16,
+      "observed_subtotal_approx_cny_100m": 176.98609,
+      "target_cny_100m": 291.58406
+    },
+    {
+      "month": "2024-08",
+      "observed_share_count": 65,
+      "observed_fund_count": 16,
+      "observed_subtotal_approx_cny_100m": 203.75077,
+      "target_cny_100m": 317.861872
+    },
+    {
+      "month": "2024-09",
+      "observed_share_count": 65,
+      "observed_fund_count": 16,
+      "observed_subtotal_approx_cny_100m": 250.61458000000002,
+      "target_cny_100m": 366.352884
+    },
+    {
+      "month": "2024-10",
+      "observed_share_count": 65,
+      "observed_fund_count": 16,
+      "observed_subtotal_approx_cny_100m": 251.75979,
+      "target_cny_100m": 365.648976
+    },
+    {
+      "month": "2024-11",
+      "observed_share_count": 68,
+      "observed_fund_count": 16,
+      "observed_subtotal_approx_cny_100m": 294.75658,
+      "target_cny_100m": 415.361556
+    },
+    {
+      "month": "2024-12",
+      "observed_share_count": 79,
+      "observed_fund_count": 18,
+      "observed_subtotal_approx_cny_100m": 319.13343000000003,
+      "target_cny_100m": 426.651613
+    },
+    {
+      "month": "2025-01",
+      "observed_share_count": 80,
+      "observed_fund_count": 18,
+      "observed_subtotal_approx_cny_100m": 784.03891,
+      "target_cny_100m": 1390.558122
+    },
+    {
+      "month": "2025-02",
+      "observed_share_count": 80,
+      "observed_fund_count": 18,
+      "observed_subtotal_approx_cny_100m": 856.64193,
+      "target_cny_100m": 1473.170704
+    },
+    {
+      "month": "2025-03",
+      "observed_share_count": 88,
+      "observed_fund_count": 22,
+      "observed_subtotal_approx_cny_100m": 894.26085,
+      "target_cny_100m": 1511.846257
+    },
+    {
+      "month": "2025-04",
+      "observed_share_count": 88,
+      "observed_fund_count": 22,
+      "observed_subtotal_approx_cny_100m": 707.86848,
+      "target_cny_100m": 1289.247253
+    },
+    {
+      "month": "2025-05",
+      "observed_share_count": 88,
+      "observed_fund_count": 22,
+      "observed_subtotal_approx_cny_100m": 689.53692,
+      "target_cny_100m": 1208.690348
+    },
+    {
+      "month": "2025-06",
+      "observed_share_count": 88,
+      "observed_fund_count": 22,
+      "observed_subtotal_approx_cny_100m": 685.48717,
+      "target_cny_100m": 1190.736646
+    },
+    {
+      "month": "2025-07",
+      "observed_share_count": 90,
+      "observed_fund_count": 22,
+      "observed_subtotal_approx_cny_100m": 678.66061,
+      "target_cny_100m": 1187.782174
+    },
+    {
+      "month": "2025-08",
+      "observed_share_count": 91,
+      "observed_fund_count": 22,
+      "observed_subtotal_approx_cny_100m": 677.53343,
+      "target_cny_100m": 1207.114998
+    },
+    {
+      "month": "2025-09",
+      "observed_share_count": 98,
+      "observed_fund_count": 23,
+      "observed_subtotal_approx_cny_100m": 685.2331,
+      "target_cny_100m": 1205.20344
+    },
+    {
+      "month": "2025-10",
+      "observed_share_count": 98,
+      "observed_fund_count": 23,
+      "observed_subtotal_approx_cny_100m": 712.05575,
+      "target_cny_100m": 1239.361709
+    },
+    {
+      "month": "2025-11",
+      "observed_share_count": 98,
+      "observed_fund_count": 23,
+      "observed_subtotal_approx_cny_100m": 721.48168,
+      "target_cny_100m": 1261.947179
+    },
+    {
+      "month": "2025-12",
+      "observed_share_count": 89,
+      "observed_fund_count": 21,
+      "observed_subtotal_approx_cny_100m": 686.92681,
+      "target_cny_100m": 1251.990626
+    },
+    {
+      "month": "2026-01",
+      "observed_share_count": 92,
+      "observed_fund_count": 22,
+      "observed_subtotal_approx_cny_100m": 906.66955,
+      "target_cny_100m": 1260.243856
+    },
+    {
+      "month": "2026-02",
+      "observed_share_count": 92,
+      "observed_fund_count": 22,
+      "observed_subtotal_approx_cny_100m": 927.98938,
+      "target_cny_100m": 1282.805383
+    },
+    {
+      "month": "2026-03",
+      "observed_share_count": 89,
+      "observed_fund_count": 21,
+      "observed_subtotal_approx_cny_100m": 632.74678,
+      "target_cny_100m": 1157.973609
+    },
+    {
+      "month": "2026-04",
+      "observed_share_count": 100,
+      "observed_fund_count": 23,
+      "observed_subtotal_approx_cny_100m": 688.8882,
+      "target_cny_100m": 1118.300988
+    },
+    {
+      "month": "2026-05",
+      "observed_share_count": 100,
+      "observed_fund_count": 23,
+      "observed_subtotal_approx_cny_100m": 696.62983,
+      "target_cny_100m": 1069.261014
+    },
+    {
+      "month": "2026-06",
+      "observed_share_count": 100,
+      "observed_fund_count": 23,
+      "observed_subtotal_approx_cny_100m": 725.56183,
+      "target_cny_100m": 1092.002707
+    },
+    {
+      "month": "2026-07",
+      "observed_share_count": 100,
+      "observed_fund_count": 23,
+      "observed_subtotal_approx_cny_100m": 720.73365,
+      "target_cny_100m": 1084.395664
+    },
+    {
+      "month": "2026-08",
+      "observed_share_count": 100,
+      "observed_fund_count": 23,
+      "observed_subtotal_approx_cny_100m": 779.9738,
+      "target_cny_100m": 1128.388722
+    },
+    {
+      "month": "2026-09",
+      "observed_share_count": 100,
+      "observed_fund_count": 23,
+      "observed_subtotal_approx_cny_100m": 786.92552,
+      "target_cny_100m": 1131.960991
+    }
+  ],
+  "conclusion": "All complete-case candidates summed together remain below SAFE in every tested month. Once date-specific FX confirms this inequality, adding each nonnegative observed class always improves absolute and relative L1 fit, so the all-candidate subset is the mathematical optimum. This supplies a data-coverage shortfall diagnosis rather than meaningful share-class selection.",
+  "window_choice_recommendation": "Use 2024-01 to 2026-09 as the predeclared long-window diagnostic. Show 2025-03 to 2026-09 as a coverage expansion sensitivity (13 training months plus 6 validation months). Show 2026-04 to 2026-09 only as high-coverage short-window sensitivity, not adequate independent validation. Do not choose a window by smallest MAPE.",
+  "coverage_based_window_scan": [
+    {
+      "start_month": "2024-01",
+      "month_count": 33,
+      "candidate_count": 84,
+      "fund_count": 17
+    },
+    {
+      "start_month": "2024-02",
+      "month_count": 32,
+      "candidate_count": 84,
+      "fund_count": 17
+    },
+    {
+      "start_month": "2024-03",
+      "month_count": 31,
+      "candidate_count": 84,
+      "fund_count": 17
+    },
+    {
+      "start_month": "2024-04",
+      "month_count": 30,
+      "candidate_count": 84,
+      "fund_count": 17
+    },
+    {
+      "start_month": "2024-05",
+      "month_count": 29,
+      "candidate_count": 84,
+      "fund_count": 17
+    },
+    {
+      "start_month": "2024-06",
+      "month_count": 28,
+      "candidate_count": 84,
+      "fund_count": 17
+    },
+    {
+      "start_month": "2024-07",
+      "month_count": 27,
+      "candidate_count": 87,
+      "fund_count": 19
+    },
+    {
+      "start_month": "2024-08",
+      "month_count": 26,
+      "candidate_count": 87,
+      "fund_count": 19
+    },
+    {
+      "start_month": "2024-09",
+      "month_count": 25,
+      "candidate_count": 87,
+      "fund_count": 19
+    },
+    {
+      "start_month": "2024-10",
+      "month_count": 24,
+      "candidate_count": 87,
+      "fund_count": 19
+    },
+    {
+      "start_month": "2024-11",
+      "month_count": 23,
+      "candidate_count": 87,
+      "fund_count": 19
+    },
+    {
+      "start_month": "2024-12",
+      "month_count": 22,
+      "candidate_count": 90,
+      "fund_count": 19
+    },
+    {
+      "start_month": "2025-01",
+      "month_count": 21,
+      "candidate_count": 90,
+      "fund_count": 19
+    },
+    {
+      "start_month": "2025-02",
+      "month_count": 20,
+      "candidate_count": 90,
+      "fund_count": 19
+    },
+    {
+      "start_month": "2025-03",
+      "month_count": 19,
+      "candidate_count": 98,
+      "fund_count": 22
+    },
+    {
+      "start_month": "2025-04",
+      "month_count": 18,
+      "candidate_count": 98,
+      "fund_count": 22
+    }
+  ],
+  "coverage_priority_alternative": {
+    "rule": "Require at least 18 complete monthly observations, maximize funds with at least one fully observed eligible class, then maximize window length. Do not use fitting error to select the window.",
+    "chosen_start_month": "2025-03",
+    "chosen_end_month": "2026-09",
+    "candidate_count": 98,
+    "fund_count": 22,
+    "month_count": 19,
+    "training_months": 13,
+    "holdout_months": 6,
+    "comparison_window": "2024-01 through 2026-09 remains a longer-history, lower-coverage diagnostic."
+  }
+}
