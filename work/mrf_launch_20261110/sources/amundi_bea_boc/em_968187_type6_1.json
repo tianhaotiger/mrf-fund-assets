@@ -1,0 +1,50 @@
+{
+  "Data": [
+    {
+      "FUNDCODE": "968187",
+      "TITLE": "关于东方汇理香港组合-灵活配置均衡基金采用摆动定价调整机制及修改基金文件的公告",
+      "ShortTitle": "东方汇理灵活配置均衡人民币对冲累算",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-09-28T00:00:00",
+      "PUBLISHDATEDesc": "2026-09-28",
+      "ATTACHTYPE": "0",
+      "ID": "AN202609281829947957"
+    },
+    {
+      "FUNDCODE": "968187",
+      "TITLE": "关于东方汇理香港组合-灵活配置均衡基金增加在内地销售的份额类别及修改销售文件的公告",
+      "ShortTitle": "东方汇理灵活配置均衡人民币对冲累算",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-08-13T00:00:00",
+      "PUBLISHDATEDesc": "2026-08-13",
+      "ATTACHTYPE": "0",
+      "ID": "AN202608131827923406"
+    },
+    {
+      "FUNDCODE": "968187",
+      "TITLE": "关于东方汇理香港组合-灵活配置均衡基金修改基金文件的公告",
+      "ShortTitle": "东方汇理灵活配置均衡人民币对冲累算",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-06-29T00:00:00",
+      "PUBLISHDATEDesc": "2026-06-29",
+      "ATTACHTYPE": "0",
+      "ID": "AN202606291826522770"
+    },
+    {
+      "FUNDCODE": "968187",
+      "TITLE": "关于东方汇理资产管理香港有限公司旗下北上互认基金修改招募说明书及产品资料概要并开通基金份额转换业务的公告",
+      "ShortTitle": "东方汇理灵活配置均衡人民币对冲累算",
+      "NEWCATEGORY": "6",
+      "PUBLISHDATE": "2026-06-08T00:00:00",
+      "PUBLISHDATEDesc": "2026-06-08",
+      "ATTACHTYPE": "0",
+      "ID": "AN202606081823349700"
+    }
+  ],
+  "ErrCode": 0,
+  "ErrMsg": null,
+  "TotalCount": 4,
+  "Expansion": 6,
+  "PageSize": 100,
+  "PageIndex": 1
+}

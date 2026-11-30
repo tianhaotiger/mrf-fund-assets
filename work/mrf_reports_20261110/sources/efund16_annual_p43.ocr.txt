@@ -1,0 +1,89 @@
+0.0846	0.0985	E FUND (HK) SELECT BOND FUND
+0.0987	0.0985	(A sub-fund of E Fund Selection Investment Series)
+0.1254	0.0985	NOTES TO THE FINANCIAL STATEMENTS
+0.1528	0.0985	31 December 2025
+0.1944	0.0985	11.
+0.1936	0.1509	FINANCIAL RISK AND MANAGEMENT OBJECTIVE AND POLICIES (continued)
+0.2203	0.1572	Liquidity risk (continued)
+0.2626	0.1572	As at 31 December 2024
+0.2923	0.1551	Financial Assets
+0.3063	0.1549	Financial assets at FVPL
+0.3205	0.1551	Interest receivable on
+0.3338	0.1677	financial assets at FVPL
+0.3472	0.1572	Subscription receivables
+0.3613	0.1593	Other receivables
+0.3762	0.1591	Amounts due from brokers
+0.3902	0.1572	Cash at bank
+0.4043	0.1591	Total financial assets
+0.4340	0.1551	Financial Liabilities
+0.4473	0.1572	Financial liabilities at FVPL
+0.4629	0.1572	Management fees payable
+0.4779	0.1549	Trustee fees payable
+0.4918	0.1551	Redemption payable
+0.5045	0.1572	Accounts payable under
+0.5178	0.1698	repurchase agreement
+0.5323	0.1548	Other payables
+0.5453	0.1551	Net assets attributable to
+0.5586	0.1677	unitholders*
+0.5742	0.1468	Total financial liabilities
+0.2626	0.3857	On demand
+0.2767	0.4340	USD
+0.3754	0.3857	20,576,22¾šîźš
+0.3895	0.3878	22,801,563
+0.4036	0.3857	43,377,787
+0.5178	0.3753	124,266,444
+0.5731	0.3751	124,266,444
+0.2485	0.5387	Less than 3
+0.2626	0.5702	months
+0.2760	0.5891	USD
+0.2626	0.7338	Others
+0.2760	0.7484	USD
+0.3056	0.5178	2,097,732,351
+0.3338	0.5408	21,440,76ął
+0.3479	0.5639	830,852
+0.3613	0.5723	35,928
+0.3769	0.5639	680,000
+0.4038	0.5175	2,120,719,891
+0.4496	0.5492	6,372,650
+0.4622	0.5618	901,317
+0.4770	0.5639	214,94ął
+0.4911	0.5638	336,747
+0.5185	0.5408	17,147,195
+0.5326	0.5618	347,919
+0.5734	0.5387	25,320,768
+0.5593	0.6729	2,014,572,572
+0.5734	0.6730	2,014,572,572
+0.2619	0.8994	Total
+0.2760	0.9015	USD
+0.3049	0.8301	2,097,732,351
+0.3323	0.8531	21,440,76ł
+0.3472	0.8762	830,852
+0.3620	0.8847	35,928
+0.3761	0.8532	21,256,224
+0.3902	0.8531	22,801,563
+0.4050	0.8280	2,164,097,678
+0.4480	0.8612	6,372,650
+0.4636	0.8742	901,317ł
+0.4770	0.8742	214,940
+0.4911	0.8763	336,747
+0.5182	0.8425	141,413,639
+0.5326	0.8742	347,91ę
+0.5586	0.8278	2,014,572,57ząłą
+0.5732	0.8277	2,164,159,784
+0.6164	0.1530	* Subject to redemption terms detailed in the explanatory memorandum of the Sub-Fund
+0.6439	0.1530	Credit and counterparty risk
+0.6573	0.1551	Credit risk
+0.6699	0.1551	The Sub-Fund is exposed to credit risk, which is the risk that one party to a financial instrument will
+0.6855	0.1530	cause a financial loss for the other party by failing to discharge an obligation.
+0.7107	0.1551	The Sub-Fund invested in fixed income securities issued by corporations that carry a credit rating
+0.7255	0.1551	grade of at least BBB- by Standard & Poor's or Baa3 by Moody's or equivalent assigned by one of the
+0.7389	0.1551	international rating agencies recognised by the relevant authorities. If the issuer of any of the fixed
+0.7530	0.1530	interest securities in which the Sub-Fund's assets are invested defaults, the performance of the Sub-
+0.7663	0.1551	Fund will be adversely affected.
+0.7928	0.1551	All transactions in securities are settled/paid for upon delivery using approved brokers. The risk of
+0.8060	0.1530	default is considered minimal, as delivery of securities is only made once the broker has received
+0.8205	0.1530	payment. Payment is made on a purchase once the securities have been received by the broker.
+0.8338	0.1530	The trade will fail if either party fails to meet its obligation.
+0.8613	0.1551	Credit risk disclosures are segmented into two sections based on whether the underlying financial
+0.8739	0.1509	investment is subject to HKFRS 9's impairment disclosure or not.
+0.9399	0.4675	- 41 -
