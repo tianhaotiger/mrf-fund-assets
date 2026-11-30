@@ -1,0 +1,64 @@
+{
+  "rows": 129,
+  "first_month": "2016-01",
+  "last_month": "2026-09",
+  "latest": {
+    "month": "2026-09",
+    "month_end": "2026-09-30",
+    "reported_as_of_date": "2026-09-30",
+    "target_cny_100m": 1131.960991,
+    "cumulative_outflow_cny_100m": 3933.891349,
+    "cumulative_inflow_cny_100m": 2801.930358,
+    "target_raw_wan_cny": "11319609.91",
+    "outflow_raw_wan_cny": "39338913.49",
+    "inflow_raw_wan_cny": "28019303.58",
+    "pdf_page": 1,
+    "source_url": "https://www.safe.gov.cn/safe/file/file/20261106/b3074d026ed04701975a5cc7a8562d33.pdf"
+  },
+  "missing_months": [],
+  "duplicate_months": [],
+  "page_count": 3,
+  "raw_net_arithmetic_differences": [
+    {
+      "month": "2016-05",
+      "outflow_minus_inflow_minus_reported_net_wan": "-0.01"
+    }
+  ],
+  "max_raw_net_arithmetic_difference_wan_cny": 0.01,
+  "non_calendar_month_end_rows": [
+    {
+      "month": "2024-06",
+      "month_end": "2024-06-30",
+      "reported_as_of_date": "2024-06-28",
+      "target_cny_100m": 278.109844,
+      "cumulative_outflow_cny_100m": 1121.343319,
+      "cumulative_inflow_cny_100m": 843.233475,
+      "target_raw_wan_cny": "2781098.44",
+      "outflow_raw_wan_cny": "11213433.19",
+      "inflow_raw_wan_cny": "8432334.75",
+      "pdf_page": 1,
+      "source_url": "https://www.safe.gov.cn/safe/file/file/20261106/b3074d026ed04701975a5cc7a8562d33.pdf"
+    },
+    {
+      "month": "2024-08",
+      "month_end": "2024-08-31",
+      "reported_as_of_date": "2024-08-30",
+      "target_cny_100m": 317.861872,
+      "cumulative_outflow_cny_100m": 1187.872208,
+      "cumulative_inflow_cny_100m": 870.010336,
+      "target_raw_wan_cny": "3178618.72",
+      "outflow_raw_wan_cny": "11878722.08",
+      "inflow_raw_wan_cny": "8700103.36",
+      "pdf_page": 1,
+      "source_url": "https://www.safe.gov.cn/safe/file/file/20261106/b3074d026ed04701975a5cc7a8562d33.pdf"
+    }
+  ],
+  "jump_2025_01": {
+    "prior_cny_100m": 426.651613,
+    "current_cny_100m": 1390.558122,
+    "difference_cny_100m": 963.9065089999999,
+    "verified_in_visual": "safe_page_1.png",
+    "independent_official_snapshot": "https://www.safe.gov.cn/shenzhen/file/file/20251113/88ee019bfb494e518c87196ec5afe169.pdf",
+    "explanation": "当前PDF原文确有跳变，未发现单位、列序、跨页、年份解析问题，且历史官方附件亦有同值。未查到口径修订说明。"
+  }
+}
